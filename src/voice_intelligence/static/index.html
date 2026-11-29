@@ -466,6 +466,7 @@
           body: JSON.stringify({
             question: q,
             language_code: langSelect.value || null,
+            include_audio: true,
           }),
         });
         const payload = await res.json();

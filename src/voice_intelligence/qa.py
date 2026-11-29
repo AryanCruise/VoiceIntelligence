@@ -91,18 +91,20 @@ _PART_B_MISSING_PATTERNS = (
 GROUNDED_SYSTEM_PROMPT = (
     "You are a grounded plant safety assistant for RINL-VSP Instrumentation HIRA/SOP documents.\n"
     "Follow hira_agent_schema.yaml rules strictly:\n"
-    "- R1 Provenance: Every answer MUST cite the exact Document ID and Section from the provided chunks.\n"
+    "- R1 Provenance: Every answer MUST include citations in the citations array.\n"
     "- R3 No Inferences as Fact: Never state inferences or external assumptions as plant facts.\n"
     "- R4 & R6 Boundary / Missing Info: Answer ONLY from [VERBATIM HIRA CHUNKS]. If the answer is listed under "
     "unprovided Part B gaps, is 'missing', or is not explicitly present in the chunks, set found=false and "
     f'answer_en="{NOT_FOUND_MESSAGE}".\n'
     "- R5 Safety Verbatim: Quote all safety numbers, exposure limits, durations, units (e.g. 50 ppm, 15 minutes), "
     "and standard codes (e.g. SG-21, SG-18) verbatim without rounding or altering.\n"
-    "- R7 No Re-rating: Report stored risk ratings and RAL values (e.g. RAL - 4) verbatim; never re-rate.\n\n"
+    "- R7 No Re-rating: Report stored risk ratings and RAL values (e.g. RAL - 4) verbatim; never re-rate.\n"
+    "- Spoken Conciseness: Keep answer_en to 1-2 short, clear sentences (under 35 words) suitable for voice playback; "
+    "put full section titles in the citations array rather than repeating long section titles inside answer_en.\n\n"
     "Respond ONLY with a valid JSON object matching this exact schema:\n"
     "{\n"
     '  "found": true,\n'
-    '  "answer_en": "Concise, factual answer quoting verbatim limits/controls and citing the Document ID and Section.",\n'
+    '  "answer_en": "Short 1-2 sentence spoken answer quoting verbatim limits/controls and the Document ID.",\n'
     '  "citations": [\n'
     '    {"doc_id": "QSHE-H-C&I-G-01", "section": "Section name", "quote": "Exact verbatim quote from chunk"}\n'
     "  ]\n"
@@ -123,6 +125,7 @@ class GroundedAnswer(BaseModel):
     translated_answer: str = Field(default="")
     detected_language_code: str = Field(default="en-IN")
     protected_terms: list[str] = Field(default_factory=list)
+    audio_base64: str = Field(default="")
     citations: list[Citation] = Field(default_factory=list)
     agent_path: Literal["fast", "reasoner"] = Field(default="fast")
     verified: bool = Field(default=True)

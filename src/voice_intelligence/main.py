@@ -27,6 +27,7 @@ STATIC_DIR = Path(__file__).parent / "static"
 class QARequest(BaseModel):
     question: str = Field(min_length=1)
     language_code: str | None = Field(default=None)
+    include_audio: bool = Field(default=False)
 
 
 class VoiceQAResult(BaseModel):
@@ -139,6 +140,7 @@ def create_app(
         request: QARequest,
         agent_orchestrator: HIRAOrchestrator = Depends(get_orchestrator),
         tr_client: SarvamTranslator = Depends(get_translator),
+        v_client: SarvamVoiceClient = Depends(get_voice_client),
     ) -> GroundedAnswer:
         question = request.question.strip()
         if not question:
@@ -159,6 +161,15 @@ def create_app(
             answer.detected_language_code = target_lang
             answer.translated_answer = tr_res.translated_text
             answer.protected_terms = tr_res.protected_terms
+
+            if request.include_audio:
+                with StageTimer("tts", timings=answer.timings_ms):
+                    tts_res = v_client.text_to_speech(
+                        text=answer.translated_answer,
+                        language_code=target_lang,
+                    )
+                answer.audio_base64 = tts_res.audio_base64
+
             return answer
         except (LLMError, SarvamAPIError) as exc:
             logger.error("Grounded Q&A failed: %s", exc)
