@@ -6,38 +6,41 @@
   <title>Plant Voice Intelligence — HIRA & SOP Voice Assistant</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #f59e0b;
-      --accent-active: #ef4444;
-      --ok: #10b981;
-      --err: #f43f5e;
-      --fast: #38bdf8;
-      --reasoner: #a855f7;
+      --bg: #09090b;
+      --surface: #121215;
+      --surface-elevated: #18181c;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --text: #fafafa;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --primary: #fafafa;
+      --primary-fg: #09090b;
+      --danger-border: #7f1d1d;
+      --danger-bg: #1f1215;
+      --danger-text: #fecaca;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: 1.25rem;
+      line-height: 1.55;
+      padding: 2rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
     }
     .container {
-      max-width: 960px;
+      max-width: 880px;
       margin: 0 auto;
       display: grid;
       gap: 1.25rem;
     }
     header {
-      background: var(--panel);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem;
+      padding: 1.35rem 1.5rem;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
@@ -46,19 +49,21 @@
     }
     h1 {
       margin: 0;
-      font-size: 1.4rem;
-      color: var(--accent);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text);
     }
     .subtitle {
-      margin: 0.25rem 0 0;
-      color: var(--muted);
-      font-size: 0.9rem;
+      margin: 0.2rem 0 0;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
     }
     .controls-card, .result-card {
-      background: var(--panel);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem;
+      padding: 1.5rem;
     }
     .ptt-row {
       display: flex;
@@ -69,39 +74,49 @@
     }
     .ptt-btn {
       flex: 1 1 260px;
-      min-height: 72px;
-      border-radius: 12px;
-      border: 2px solid var(--accent);
-      background: rgba(245, 158, 11, 0.14);
+      min-height: 64px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
       color: var(--text);
-      font-size: 1.15rem;
-      font-weight: 700;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .ptt-btn:hover {
+      border-color: var(--text-secondary);
+      background: #202026;
     }
     .ptt-btn.recording {
-      border-color: var(--accent-active);
-      background: rgba(239, 68, 68, 0.28);
-      transform: scale(0.99);
+      border-color: var(--primary);
+      background: var(--primary);
+      color: var(--primary-fg);
+      transform: scale(0.995);
     }
     .ptt-btn:disabled {
-      opacity: 0.55;
+      opacity: 0.5;
       cursor: not-allowed;
     }
     .lang-select {
-      padding: 0.75rem 1rem;
+      padding: 0.6rem 0.9rem;
       border-radius: 8px;
       border: 1px solid var(--border);
-      background: var(--bg);
+      background: var(--surface-elevated);
       color: var(--text);
-      font-size: 1rem;
+      font-size: 0.875rem;
+      outline: none;
+    }
+    .lang-select:focus {
+      border-color: var(--text-secondary);
     }
     .image-row {
       margin-top: 1rem;
       padding: 0.85rem 1rem;
-      border-radius: 8px;
-      border: 1px dashed var(--border);
-      background: rgba(15, 23, 42, 0.6);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -112,20 +127,22 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.5rem;
     }
     .sec-btn {
-      padding: 0.5rem 0.85rem;
-      border-radius: 6px;
+      padding: 0.45rem 0.8rem;
+      border-radius: 7px;
       border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-size: 0.85rem;
-      font-weight: 600;
+      background: var(--surface-elevated);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 500;
       cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
     .sec-btn:hover {
-      border-color: var(--accent);
+      color: var(--text);
+      border-color: var(--border-strong);
     }
     .img-preview-wrap {
       display: none;
@@ -136,11 +153,11 @@
       display: flex;
     }
     .img-thumb {
-      width: 48px;
-      height: 48px;
+      width: 42px;
+      height: 42px;
       object-fit: cover;
       border-radius: 6px;
-      border: 1px solid var(--accent);
+      border: 1px solid var(--border-strong);
     }
     .text-form {
       margin-top: 1rem;
@@ -155,30 +172,40 @@
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 1rem;
+      font-size: 0.925rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .text-input:focus {
+      border-color: var(--text-secondary);
     }
     .text-input:is(:user-invalid, .user-invalid-fallback) {
-      border-color: var(--err);
+      border-color: var(--danger-border);
     }
     .ask-btn {
-      padding: 0.75rem 1.25rem;
+      padding: 0.75rem 1.35rem;
       border-radius: 8px;
-      border: none;
-      background: var(--accent);
-      color: #0f172a;
-      font-weight: 700;
-      font-size: 1rem;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: var(--primary-fg);
+      font-weight: 600;
+      font-size: 0.925rem;
       cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+    .ask-btn:hover {
+      opacity: 0.9;
     }
     .error-banner {
       display: none;
       margin-top: 1rem;
       padding: 0.85rem 1rem;
       border-radius: 8px;
-      border: 1px solid var(--err);
-      background: rgba(244, 63, 94, 0.15);
-      color: #fecdd3;
-      font-weight: 600;
+      border: 1px solid var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      font-size: 0.875rem;
+      font-weight: 500;
     }
     .error-banner.visible {
       display: block;
@@ -187,54 +214,65 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
-      margin-bottom: 1rem;
+      margin-bottom: 1.25rem;
     }
     .badge {
-      padding: 0.3rem 0.7rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
+      padding: 0.28rem 0.7rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
+      background: var(--surface-elevated);
+      color: var(--text-secondary);
       border: 1px solid var(--border);
     }
-    .badge.fast { color: var(--fast); border-color: var(--fast); }
-    .badge.reasoner { color: var(--reasoner); border-color: var(--reasoner); }
-    .badge.verified { color: var(--ok); border-color: var(--ok); }
-    .badge.rejected { color: var(--err); border-color: var(--err); }
+    .badge.fast, .badge.reasoner, .badge.verified {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .badge.rejected {
+      color: var(--danger-text);
+      border-color: var(--danger-border);
+      background: var(--danger-bg);
+    }
     .section-label {
-      font-size: 0.8rem;
+      font-size: 0.72rem;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      margin-bottom: 0.25rem;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
     }
     .box {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.85rem 1rem;
+      padding: 0.9rem 1rem;
       margin-bottom: 1rem;
+      font-size: 0.925rem;
+      color: var(--text);
     }
     .vector-code {
-      font-family: monospace;
-      font-size: 0.82rem;
-      color: #a5f3fc;
-      margin-top: 0.35rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 0.4rem;
       word-break: break-all;
     }
     .citation-item {
-      border-left: 3px solid var(--accent);
-      padding-left: 0.75rem;
+      border-left: 2px solid var(--border-strong);
+      padding-left: 0.85rem;
       margin-bottom: 0.75rem;
     }
     .citation-header {
-      font-weight: 700;
-      color: var(--accent);
-      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.875rem;
     }
     .citation-quote {
-      color: var(--muted);
-      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
       margin-top: 0.2rem;
     }
     .chips {
@@ -243,17 +281,18 @@
       gap: 0.4rem;
     }
     .chip {
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      color: #bae6fd;
-      padding: 0.15rem 0.55rem;
-      border-radius: 6px;
-      font-size: 0.8rem;
-      font-family: monospace;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 0.18rem 0.55rem;
+      border-radius: 5px;
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
     audio {
       width: 100%;
-      margin-top: 0.5rem;
+      height: 38px;
+      filter: grayscale(100%) contrast(95%);
     }
   </style>
 </head>
@@ -262,12 +301,12 @@
     <header>
       <div>
         <h1>Plant Voice Intelligence</h1>
-        <p class="subtitle">Hands-Free Grounded HIRA & SOP Assistant (RINL-VSP Instrumentation)</p>
+        <p class="subtitle">Grounded HIRA & SOP Voice Assistant · RINL-VSP Instrumentation</p>
       </div>
       <div>
-        <label for="langSelect" class="section-label">Worker Language</label><br>
+        <label for="langSelect" class="section-label" style="display:block;">Language</label>
         <select id="langSelect" class="lang-select">
-          <option value="">Auto-Detect Language</option>
+          <option value="">Auto-Detect</option>
           <option value="hi-IN">Hindi (hi-IN)</option>
           <option value="mr-IN">Marathi (mr-IN)</option>
           <option value="ta-IN">Tamil (ta-IN)</option>
@@ -288,15 +327,15 @@
 
       <div class="image-row">
         <div class="image-controls">
-          <label for="imageInput" class="section-label" style="margin:0;">Insert Plant / Equipment Image:</label>
+          <label for="imageInput" class="section-label" style="margin:0;">Equipment Image:</label>
           <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif" class="sec-btn">
-          <button id="demoGasImgBtn" type="button" class="sec-btn">Load Sample Gas Monitor Image</button>
-          <button id="demoSteamImgBtn" type="button" class="sec-btn">Load Sample Steam Valve Image</button>
+          <button id="demoGasImgBtn" type="button" class="sec-btn">Sample Gas Monitor</button>
+          <button id="demoSteamImgBtn" type="button" class="sec-btn">Sample Steam Valve</button>
         </div>
         <div id="imgPreviewWrap" class="img-preview-wrap">
           <img id="imageThumb" class="img-thumb" alt="Selected equipment preview">
-          <span id="imageNameLabel" style="font-size:0.85rem;color:var(--muted);"></span>
-          <button id="clearImageBtn" type="button" class="sec-btn">Clear Image</button>
+          <span id="imageNameLabel" style="font-size:0.8rem;color:var(--text-secondary);"></span>
+          <button id="clearImageBtn" type="button" class="sec-btn">Clear</button>
         </div>
       </div>
 
@@ -305,7 +344,7 @@
           id="questionInput"
           type="text"
           class="text-input"
-          placeholder="Ask or leave blank with an image attached (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
+          placeholder="Ask or dictate a HIRA question (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
           aria-invalid="false"
         >
         <button id="askBtn" type="submit" class="ask-btn">Ask HIRA</button>
@@ -316,31 +355,31 @@
 
     <section class="result-card" aria-label="Grounded Response">
       <div class="badges">
-        <span id="pathBadge" class="badge fast">Agent Path: Waiting</span>
+        <span id="pathBadge" class="badge fast">Path: Standby</span>
         <span id="verifyBadge" class="badge verified">Verifier: Ready</span>
         <span id="langBadge" class="badge">Language: --</span>
         <span id="latencyBadge" class="badge">Latency: --</span>
       </div>
 
-      <div class="section-label">Image Vector & Visual Inspection Context (64-D Feature Vector → Chroma HIRA Match)</div>
-      <div id="imageVectorBox" class="box">No image inserted. Upload a plant/equipment image or click "Load Sample Gas Monitor Image" above to vectorize visual features.</div>
+      <div class="section-label">Visual Vector Inspection (64-D Feature Vector → Chroma HIRA Match)</div>
+      <div id="imageVectorBox" class="box" style="color:var(--text-secondary);">No image attached. Upload an equipment image or select a sample above to extract visual features.</div>
 
       <div class="section-label">Transcript / Query</div>
-      <div id="transcriptBox" class="box">Speak, insert an image, or submit a question above.</div>
+      <div id="transcriptBox" class="box">Speak or submit a question above.</div>
 
-      <div class="section-label">Localized Answer (Worker Language)</div>
+      <div class="section-label">Localized Answer</div>
       <div id="localizedAnswerBox" class="box">--</div>
 
       <div class="section-label">Grounded English Answer (Verified R1–R7)</div>
       <div id="englishAnswerBox" class="box">--</div>
 
-      <div class="section-label">Spoken Audio Response (Sarvam Bulbul v3)</div>
+      <div class="section-label">Audio Response</div>
       <div class="box">
         <audio id="audioPlayer" controls></audio>
       </div>
 
       <div class="section-label">Verbatim Citations</div>
-      <div id="citationsBox" class="box">No citations yet.</div>
+      <div id="citationsBox" class="box" style="color:var(--text-secondary);">No citations yet.</div>
 
       <div class="section-label">Protected Glossary Terms</div>
       <div id="glossaryBox" class="box"><div class="chips" id="glossaryChips">--</div></div>
@@ -436,7 +475,7 @@
       ctx.strokeStyle = accentColor;
       ctx.lineWidth = 4;
       ctx.strokeRect(10, 10, 76, 76);
-      ctx.fillStyle = "#0f172a";
+      ctx.fillStyle = "#09090b";
       ctx.font = "bold 13px monospace";
       ctx.fillText(labelText, 16, 52);
       const dataUrl = canvas.toDataURL("image/png");
@@ -447,17 +486,17 @@
 
     demoGasImgBtn.addEventListener("click", () => {
       clearError();
-      generateSampleCanvasImage("#eab308", "#1e293b", "CO 50PPM", "co_gas_transmitter_G01.png");
+      generateSampleCanvasImage("#eab308", "#18181c", "CO 50PPM", "co_gas_transmitter_G01.png");
     });
 
     demoSteamImgBtn.addEventListener("click", () => {
       clearError();
-      generateSampleCanvasImage("#dc2626", "#fef2f2", "STEAM G02", "steam_valve_G02.png");
+      generateSampleCanvasImage("#dc2626", "#fafafa", "STEAM G02", "steam_valve_G02.png");
     });
 
     function renderResponse(data) {
       const path = (data.agent_path || "fast").toLowerCase();
-      pathBadge.textContent = "Agent Path: " + path.toUpperCase();
+      pathBadge.textContent = "Path: " + path.toUpperCase();
       pathBadge.className = "badge " + (path === "reasoner" ? "reasoner" : "fast");
 
       const ok = Boolean(data.verified && data.found);
@@ -476,23 +515,24 @@
         const ic = data.image_context;
         imageVectorBox.innerHTML = "";
         const titleDiv = document.createElement("div");
-        titleDiv.style.fontWeight = "700";
-        titleDiv.style.color = "var(--accent)";
+        titleDiv.style.fontWeight = "600";
+        titleDiv.style.color = "var(--text)";
         titleDiv.textContent = ic.visual_archetype + " (" + ic.width + "x" + ic.height + " " + ic.format + ")";
         const sumDiv = document.createElement("div");
-        sumDiv.style.fontSize = "0.9rem";
+        sumDiv.style.fontSize = "0.875rem";
+        sumDiv.style.color = "var(--text-secondary)";
         sumDiv.style.marginTop = "0.25rem";
         sumDiv.textContent = ic.context_summary;
         const vecDiv = document.createElement("div");
         vecDiv.className = "vector-code";
         vecDiv.textContent =
-          "64-D Vector Preview: [" +
+          "64-D Vector: [" +
           (ic.vector_preview || []).join(", ") +
-          ", ...] | L2 Norm: " +
+          ", ...] · L2 Norm: " +
           ic.vector_norm +
-          " | Matched HIRAs: " +
+          " · Matched HIRAs: " +
           (ic.matched_doc_ids || []).join(", ") +
-          " | Visual Cues: " +
+          " · Visual Cues: " +
           (ic.detected_cues || []).slice(0, 6).join(", ");
         imageVectorBox.appendChild(titleDiv);
         imageVectorBox.appendChild(sumDiv);
@@ -547,7 +587,7 @@
     async function sendAudioBlob(blob) {
       clearError();
       pttBtn.disabled = true;
-      pttBtn.textContent = "Processing Voice + Image Query...";
+      pttBtn.textContent = "Processing Voice Query...";
       try {
         const formData = new FormData();
         formData.append("file", blob, "recording.webm");
@@ -598,7 +638,8 @@
           };
           mediaRecorder.onstop = () => {
             stream.getTracks().forEach((track) => track.stop());
-            const blob = new Blob(recordedChunks, { type: mediaRecorder.mimeType || "audio/webm" });
+            const cleanMime = (mediaRecorder.mimeType || "audio/webm").split(";")[0].trim() || "audio/webm";
+            const blob = new Blob(recordedChunks, { type: cleanMime });
             if (blob.size === 0) {
               showError("Recorded audio was empty. Please speak clearly while recording.");
               return;
