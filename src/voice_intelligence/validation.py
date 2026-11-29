@@ -7,9 +7,26 @@ from voice_intelligence.translate import SUPPORTED_INDIC_LANGUAGES
 
 MAX_QUESTION_LENGTH = 1000
 MAX_AUDIO_BYTES = 10 * 1024 * 1024
+MAX_IMAGE_BYTES = 10 * 1024 * 1024
 
 ALLOWED_AUDIO_EXTENSIONS = frozenset(
     {".wav", ".mp3", ".webm", ".ogg", ".m4a", ".flac", ".aac", ".opus"}
+)
+
+ALLOWED_IMAGE_EXTENSIONS = frozenset(
+    {".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif"}
+)
+
+ALLOWED_IMAGE_CONTENT_TYPES = frozenset(
+    {
+        "image/png",
+        "image/jpeg",
+        "image/jpg",
+        "image/webp",
+        "image/bmp",
+        "image/gif",
+        "application/octet-stream",
+    }
 )
 
 ALLOWED_AUDIO_CONTENT_TYPES = frozenset(
@@ -100,4 +117,32 @@ def validate_audio_upload(
     if not ct_ok:
         raise ValueError(
             f"Unsupported audio content-type '{content_type}'."
+        )
+
+
+def validate_image_upload(
+    image_bytes: bytes,
+    filename: str | None = None,
+    content_type: str | None = None,
+) -> None:
+    if not image_bytes:
+        raise ValueError("Uploaded image file is empty.")
+    if len(image_bytes) > MAX_IMAGE_BYTES:
+        raise ValueError(
+            f"Uploaded image file size ({len(image_bytes)} bytes) exceeds 10 MB limit."
+        )
+
+    ext = Path(filename or "").suffix.lower()
+    base_ct = (content_type or "").split(";")[0].strip().lower()
+
+    ext_ok = not ext or ext in ALLOWED_IMAGE_EXTENSIONS
+    ct_ok = not base_ct or base_ct in ALLOWED_IMAGE_CONTENT_TYPES or base_ct.startswith("image/")
+
+    if not ext_ok and not (base_ct.startswith("image/") and base_ct in ALLOWED_IMAGE_CONTENT_TYPES):
+        raise ValueError(
+            f"Unsupported image file format (filename='{filename}', content_type='{content_type}')."
+        )
+    if not ct_ok:
+        raise ValueError(
+            f"Unsupported image content-type '{content_type}'."
         )

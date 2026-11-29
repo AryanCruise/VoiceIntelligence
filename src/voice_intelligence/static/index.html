@@ -96,6 +96,52 @@
       color: var(--text);
       font-size: 1rem;
     }
+    .image-row {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      border: 1px dashed var(--border);
+      background: rgba(15, 23, 42, 0.6);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      justify-content: space-between;
+    }
+    .image-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .sec-btn {
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sec-btn:hover {
+      border-color: var(--accent);
+    }
+    .img-preview-wrap {
+      display: none;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .img-preview-wrap.visible {
+      display: flex;
+    }
+    .img-thumb {
+      width: 48px;
+      height: 48px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--accent);
+    }
     .text-form {
       margin-top: 1rem;
       display: flex;
@@ -169,6 +215,13 @@
       padding: 0.85rem 1rem;
       margin-bottom: 1rem;
     }
+    .vector-code {
+      font-family: monospace;
+      font-size: 0.82rem;
+      color: #a5f3fc;
+      margin-top: 0.35rem;
+      word-break: break-all;
+    }
     .citation-item {
       border-left: 3px solid var(--accent);
       padding-left: 0.75rem;
@@ -226,11 +279,25 @@
       </div>
     </header>
 
-    <section class="controls-card" aria-label="Voice and Text Controls">
+    <section class="controls-card" aria-label="Voice, Image, and Text Controls">
       <div class="ptt-row">
         <button id="pttBtn" type="button" class="ptt-btn">
           Click to Start Recording (Push-to-Talk)
         </button>
+      </div>
+
+      <div class="image-row">
+        <div class="image-controls">
+          <label for="imageInput" class="section-label" style="margin:0;">Insert Plant / Equipment Image:</label>
+          <input id="imageInput" type="file" accept="image/*" class="sec-btn">
+          <button id="demoGasImgBtn" type="button" class="sec-btn">Load Sample Gas Monitor Image</button>
+          <button id="demoSteamImgBtn" type="button" class="sec-btn">Load Sample Steam Valve Image</button>
+        </div>
+        <div id="imgPreviewWrap" class="img-preview-wrap">
+          <img id="imageThumb" class="img-thumb" alt="Selected equipment preview">
+          <span id="imageNameLabel" style="font-size:0.85rem;color:var(--muted);"></span>
+          <button id="clearImageBtn" type="button" class="sec-btn">Clear Image</button>
+        </div>
       </div>
 
       <form id="textForm" class="text-form">
@@ -238,8 +305,7 @@
           id="questionInput"
           type="text"
           class="text-input"
-          placeholder="Or type / Wispr Flow dictate a HIRA question (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
-          required
+          placeholder="Ask or leave blank with an image attached (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
           aria-invalid="false"
         >
         <button id="askBtn" type="submit" class="ask-btn">Ask HIRA</button>
@@ -256,8 +322,11 @@
         <span id="latencyBadge" class="badge">Latency: --</span>
       </div>
 
-      <div class="section-label">Transcript (English Translation)</div>
-      <div id="transcriptBox" class="box">Speak or submit a question above.</div>
+      <div class="section-label">Image Vector & Visual Inspection Context (64-D Feature Vector → Chroma HIRA Match)</div>
+      <div id="imageVectorBox" class="box">No image inserted. Upload a plant/equipment image or click "Load Sample Gas Monitor Image" above to vectorize visual features.</div>
+
+      <div class="section-label">Transcript / Query</div>
+      <div id="transcriptBox" class="box">Speak, insert an image, or submit a question above.</div>
 
       <div class="section-label">Localized Answer (Worker Language)</div>
       <div id="localizedAnswerBox" class="box">--</div>
@@ -281,6 +350,13 @@
   <script>
     const pttBtn = document.getElementById("pttBtn");
     const langSelect = document.getElementById("langSelect");
+    const imageInput = document.getElementById("imageInput");
+    const demoGasImgBtn = document.getElementById("demoGasImgBtn");
+    const demoSteamImgBtn = document.getElementById("demoSteamImgBtn");
+    const imgPreviewWrap = document.getElementById("imgPreviewWrap");
+    const imageThumb = document.getElementById("imageThumb");
+    const imageNameLabel = document.getElementById("imageNameLabel");
+    const clearImageBtn = document.getElementById("clearImageBtn");
     const textForm = document.getElementById("textForm");
     const questionInput = document.getElementById("questionInput");
     const errorBanner = document.getElementById("errorBanner");
@@ -288,6 +364,7 @@
     const verifyBadge = document.getElementById("verifyBadge");
     const langBadge = document.getElementById("langBadge");
     const latencyBadge = document.getElementById("latencyBadge");
+    const imageVectorBox = document.getElementById("imageVectorBox");
     const transcriptBox = document.getElementById("transcriptBox");
     const localizedAnswerBox = document.getElementById("localizedAnswerBox");
     const englishAnswerBox = document.getElementById("englishAnswerBox");
@@ -298,6 +375,9 @@
     let mediaRecorder = null;
     let recordedChunks = [];
     let isRecording = false;
+    let currentImageDataUrl = null;
+    let currentImageBlob = null;
+    let currentImageFilename = null;
 
     function showError(msg) {
       errorBanner.textContent = msg;
@@ -308,6 +388,72 @@
       errorBanner.textContent = "";
       errorBanner.classList.remove("visible");
     }
+
+    function setSelectedImage(dataUrl, blob, filename) {
+      currentImageDataUrl = dataUrl;
+      currentImageBlob = blob;
+      currentImageFilename = filename;
+      imageThumb.src = dataUrl;
+      imageNameLabel.textContent = filename;
+      imgPreviewWrap.classList.add("visible");
+    }
+
+    function clearSelectedImage() {
+      currentImageDataUrl = null;
+      currentImageBlob = null;
+      currentImageFilename = null;
+      imageInput.value = "";
+      imageThumb.src = "";
+      imageNameLabel.textContent = "";
+      imgPreviewWrap.classList.remove("visible");
+    }
+
+    imageInput.addEventListener("change", () => {
+      clearError();
+      const file = imageInput.files && imageInput.files[0];
+      if (!file) {
+        clearSelectedImage();
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        setSelectedImage(e.target.result, file, file.name);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    clearImageBtn.addEventListener("click", () => {
+      clearSelectedImage();
+    });
+
+    function generateSampleCanvasImage(bgColor, accentColor, labelText, filename) {
+      const canvas = document.createElement("canvas");
+      canvas.width = 96;
+      canvas.height = 96;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = bgColor;
+      ctx.fillRect(0, 0, 96, 96);
+      ctx.strokeStyle = accentColor;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(10, 10, 76, 76);
+      ctx.fillStyle = "#0f172a";
+      ctx.font = "bold 13px monospace";
+      ctx.fillText(labelText, 16, 52);
+      const dataUrl = canvas.toDataURL("image/png");
+      canvas.toBlob((blob) => {
+        setSelectedImage(dataUrl, blob, filename);
+      }, "image/png");
+    }
+
+    demoGasImgBtn.addEventListener("click", () => {
+      clearError();
+      generateSampleCanvasImage("#eab308", "#1e293b", "CO 50PPM", "co_gas_transmitter_G01.png");
+    });
+
+    demoSteamImgBtn.addEventListener("click", () => {
+      clearError();
+      generateSampleCanvasImage("#dc2626", "#fef2f2", "STEAM G02", "steam_valve_G02.png");
+    });
 
     function renderResponse(data) {
       const path = (data.agent_path || "fast").toLowerCase();
@@ -325,6 +471,35 @@
       const timings = data.timings_ms || {};
       const totalMs = Object.values(timings).reduce((acc, v) => acc + Number(v || 0), 0);
       latencyBadge.textContent = "Latency: " + Math.round(totalMs) + " ms";
+
+      if (data.image_context) {
+        const ic = data.image_context;
+        imageVectorBox.innerHTML = "";
+        const titleDiv = document.createElement("div");
+        titleDiv.style.fontWeight = "700";
+        titleDiv.style.color = "var(--accent)";
+        titleDiv.textContent = ic.visual_archetype + " (" + ic.width + "x" + ic.height + " " + ic.format + ")";
+        const sumDiv = document.createElement("div");
+        sumDiv.style.fontSize = "0.9rem";
+        sumDiv.style.marginTop = "0.25rem";
+        sumDiv.textContent = ic.context_summary;
+        const vecDiv = document.createElement("div");
+        vecDiv.className = "vector-code";
+        vecDiv.textContent =
+          "64-D Vector Preview: [" +
+          (ic.vector_preview || []).join(", ") +
+          ", ...] | L2 Norm: " +
+          ic.vector_norm +
+          " | Matched HIRAs: " +
+          (ic.matched_doc_ids || []).join(", ") +
+          " | Visual Cues: " +
+          (ic.detected_cues || []).slice(0, 6).join(", ");
+        imageVectorBox.appendChild(titleDiv);
+        imageVectorBox.appendChild(sumDiv);
+        imageVectorBox.appendChild(vecDiv);
+      } else {
+        imageVectorBox.textContent = "No image attached to this query.";
+      }
 
       transcriptBox.textContent = data.transcript_en || data.question || "--";
       localizedAnswerBox.textContent = data.translated_answer || data.answer_en || "--";
@@ -372,10 +547,13 @@
     async function sendAudioBlob(blob) {
       clearError();
       pttBtn.disabled = true;
-      pttBtn.textContent = "Processing Voice Query...";
+      pttBtn.textContent = "Processing Voice + Image Query...";
       try {
         const formData = new FormData();
         formData.append("file", blob, "recording.webm");
+        if (currentImageBlob) {
+          formData.append("image", currentImageBlob, currentImageFilename || "plant_image.png");
+        }
         if (langSelect.value) {
           formData.append("language_code", langSelect.value);
         }
@@ -453,9 +631,9 @@
       evt.preventDefault();
       clearError();
       const q = questionInput.value.trim();
-      if (!q) {
+      if (!q && !currentImageDataUrl) {
         questionInput.setAttribute("aria-invalid", "true");
-        showError("Please enter a question.");
+        showError("Please enter a question or insert a plant/equipment image first.");
         return;
       }
       questionInput.setAttribute("aria-invalid", "false");
@@ -467,6 +645,8 @@
             question: q,
             language_code: langSelect.value || null,
             include_audio: true,
+            image_base64: currentImageDataUrl,
+            image_filename: currentImageFilename,
           }),
         });
         const payload = await res.json();

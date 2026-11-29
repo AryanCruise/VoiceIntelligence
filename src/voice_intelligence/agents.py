@@ -15,6 +15,7 @@ from voice_intelligence.qa import (
     is_part_b_missing_question,
 )
 from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
+from voice_intelligence.vision import ImageVectorContext
 
 _SAFETY_OR_REASONER_KEYWORDS = frozenset(
     {
@@ -369,29 +370,47 @@ class HIRAOrchestrator:
         self.reasoner_agent = ReasonerPathAgent(qa_engine=self.qa_engine)
         self.verifier = VerifierAgent()
 
-    def answer_question(self, question: str) -> GroundedAnswer:
+    def answer_question(
+        self,
+        question: str,
+        image_context: ImageVectorContext | None = None,
+    ) -> GroundedAnswer:
         timings: dict[str, float] = {}
+        effective_question = question
+        if image_context is not None:
+            doc_hint = ", ".join(image_context.matched_doc_ids[:2])
+            cue_hint = " ".join(image_context.detected_cues[:6])
+            effective_question = f"{question} ({doc_hint} {cue_hint})".strip()
 
         with StageTimer("router", timings=timings):
-            decision = self.router.route(question)
+            decision = self.router.route(effective_question)
 
         if decision.path == "fast":
-            draft, chunks = self.fast_agent.run(question, timings=timings)
+            draft, chunks = self.fast_agent.run(effective_question, timings=timings)
         else:
-            draft, chunks = self.reasoner_agent.run(question, decision=decision, timings=timings)
+            draft, chunks = self.reasoner_agent.run(effective_question, decision=decision, timings=timings)
+
+        draft.question = question
 
         with StageTimer("verifier", timings=timings):
             verification = self.verifier.verify(
-                question=question,
+                question=effective_question,
                 draft=draft,
                 retrieved_chunks=chunks,
             )
+
+        img_summary_dict = (
+            image_context.model_dump(exclude={"image_vector", "augmented_query_terms"})
+            if image_context is not None
+            else None
+        )
 
         if not verification.approved:
             return GroundedAnswer(
                 question=question,
                 found=False,
                 answer_en=NOT_FOUND_MESSAGE,
+                image_context=img_summary_dict,
                 citations=[],
                 agent_path=decision.path,
                 verified=False,
@@ -404,5 +423,6 @@ class HIRAOrchestrator:
         draft.verified = True
         draft.verification_reason = verification.reason
         draft.rules_checked = verification.rules_checked
+        draft.image_context = img_summary_dict
         draft.timings_ms = timings
         return draft

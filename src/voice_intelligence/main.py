@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import base64
 from pathlib import Path
+from typing import Any
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import HTMLResponse
@@ -21,17 +23,21 @@ from voice_intelligence.translate import (
 )
 from voice_intelligence.validation import (
     validate_audio_upload,
+    validate_image_upload,
     validate_question_input,
 )
+from voice_intelligence.vision import ImageVectorAnalyzer, ImageVectorContext
 from voice_intelligence.voice import SarvamAPIError, SarvamVoiceClient, VoiceLoopResult
 
 STATIC_DIR = Path(__file__).parent / "static"
 
 
 class QARequest(BaseModel):
-    question: str = Field(min_length=1)
+    question: str = Field(default="")
     language_code: str | None = Field(default=None)
     include_audio: bool = Field(default=False)
+    image_base64: str | None = Field(default=None)
+    image_filename: str | None = Field(default=None)
 
 
 class VoiceQAResult(BaseModel):
@@ -41,6 +47,7 @@ class VoiceQAResult(BaseModel):
     answer_en: str
     translated_answer: str = Field(default="")
     protected_terms: list[str] = Field(default_factory=list)
+    image_context: dict[str, Any] | None = Field(default=None)
     citations: list[Citation] = Field(default_factory=list)
     agent_path: str
     verified: bool
@@ -68,6 +75,16 @@ def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
         ingest_hiras(data_dir=cfg.hira_data_dir, store=store)
     llm_client = ConfigurableLLMClient(settings=cfg)
     return HIRAOrchestrator(store=store, llm_client=llm_client)
+
+
+def _decode_base64_image(raw_b64: str) -> bytes:
+    cleaned = raw_b64.strip()
+    if "," in cleaned and cleaned.lower().startswith("data:image"):
+        cleaned = cleaned.split(",", 1)[1]
+    try:
+        return base64.b64decode(cleaned)
+    except Exception as exc:
+        raise ValueError(f"Invalid base64 image payload: {exc}") from exc
 
 
 def create_app(
@@ -152,9 +169,30 @@ def create_app(
         tr_client: SarvamTranslator = Depends(get_translator),
         v_client: SarvamVoiceClient = Depends(get_voice_client),
     ) -> GroundedAnswer:
+        img_ctx: ImageVectorContext | None = None
+        image_timings: dict[str, float] = {}
+
+        if request.image_base64 and request.image_base64.strip():
+            try:
+                img_bytes = _decode_base64_image(request.image_base64)
+                validate_image_upload(img_bytes, filename=request.image_filename)
+                analyzer = ImageVectorAnalyzer(store=agent_orchestrator.store)
+                with StageTimer("image_vectorize", timings=image_timings):
+                    img_ctx = analyzer.analyze_image(img_bytes, filename=request.image_filename)
+            except ValueError as exc:
+                raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        raw_question = request.question.strip()
+        if not raw_question and img_ctx is not None:
+            matched_doc = img_ctx.matched_doc_ids[0] if img_ctx.matched_doc_ids else "QSHE-H-C&I-G-01"
+            raw_question = (
+                f"What are the hazards, existing safety controls, and requirements in {matched_doc} "
+                f"for {img_ctx.visual_archetype}?"
+            )
+
         try:
             question, validated_lang = validate_question_input(
-                question=request.question,
+                question=raw_question,
                 language_code=request.language_code,
             )
         except ValueError as exc:
@@ -166,7 +204,8 @@ def create_app(
         )
 
         try:
-            answer = agent_orchestrator.answer_question(question)
+            answer = agent_orchestrator.answer_question(question, image_context=img_ctx)
+            answer.timings_ms.update(image_timings)
             with StageTimer("translate_back", timings=answer.timings_ms):
                 tr_res = tr_client.translate_answer(
                     text_en=answer.answer_en,
@@ -192,6 +231,7 @@ def create_app(
     @app.post("/voice/ask", response_model=VoiceQAResult, tags=["voice", "qa"])
     async def voice_grounded_qa(
         file: UploadFile = File(...),
+        image: UploadFile | None = File(default=None),
         language_code: str | None = Form(default=None),
         client: SarvamVoiceClient = Depends(get_voice_client),
         agent_orchestrator: HIRAOrchestrator = Depends(get_orchestrator),
@@ -209,6 +249,23 @@ def create_app(
             raise HTTPException(status_code=400, detail=str(exc)) from exc
 
         timings: dict[str, float] = {}
+        img_ctx: ImageVectorContext | None = None
+
+        if image is not None and image.filename:
+            img_bytes = await image.read()
+            if img_bytes:
+                try:
+                    validate_image_upload(
+                        image_bytes=img_bytes,
+                        filename=image.filename,
+                        content_type=image.content_type,
+                    )
+                    analyzer = ImageVectorAnalyzer(store=agent_orchestrator.store)
+                    with StageTimer("image_vectorize", timings=timings):
+                        img_ctx = analyzer.analyze_image(img_bytes, filename=image.filename)
+                except ValueError as exc:
+                    raise HTTPException(status_code=400, detail=str(exc)) from exc
+
         try:
             with StageTimer("stt_translate", timings=timings):
                 stt_res = client.speech_to_english(
@@ -222,7 +279,10 @@ def create_app(
                 language_code or stt_res.detected_language_code
             )
 
-            qa_res = agent_orchestrator.answer_question(stt_res.transcript)
+            qa_res = agent_orchestrator.answer_question(
+                stt_res.transcript,
+                image_context=img_ctx,
+            )
             timings.update(qa_res.timings_ms)
 
             with StageTimer("translate_back", timings=timings):
@@ -244,6 +304,7 @@ def create_app(
                 answer_en=qa_res.answer_en,
                 translated_answer=tr_res.translated_text,
                 protected_terms=tr_res.protected_terms,
+                image_context=qa_res.image_context,
                 citations=qa_res.citations,
                 agent_path=qa_res.agent_path,
                 verified=qa_res.verified,
