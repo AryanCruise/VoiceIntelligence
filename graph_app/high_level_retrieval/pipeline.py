@@ -9,12 +9,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from compile_pack import compile_answer_pack, pack_to_jsonable, pack_to_yaml
-from config import HighLevelConfig
-from graph_collect import DocBundle, Unit, collect_units_for_docs
-from neo4j_client import Neo4jDocumentStore
-from reranker import Reranker, build_reranker
-from search import DocumentHit, HighLevelSearcher
+from .compile_pack import compile_answer_pack, pack_to_jsonable, pack_to_yaml
+from .config import HighLevelConfig
+from .graph_collect import DocBundle, Unit, collect_units_for_docs
+from .neo4j_client import Neo4jDocumentStore
+from .reranker import Reranker, build_reranker
+from .search import DocumentHit, HighLevelSearcher
 
 log = logging.getLogger(__name__)
 

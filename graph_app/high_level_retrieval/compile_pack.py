@@ -6,7 +6,7 @@ from typing import Any
 
 import yaml
 
-from graph_collect import DocBundle, Unit
+from .graph_collect import DocBundle, Unit
 
 
 class _LiteralStr(str):

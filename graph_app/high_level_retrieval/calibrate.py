@@ -13,9 +13,9 @@ from typing import Any
 
 import yaml
 
-from config import HighLevelConfig
-from graph_collect import DocBundle
-from pipeline import HighLevelPipeline
+from .config import HighLevelConfig
+from .graph_collect import DocBundle
+from .pipeline import HighLevelPipeline
 
 
 def load_questions(path: Path) -> list[dict[str, Any]]:
@@ -193,6 +193,7 @@ def calibrate(
         "reranker": per_q[0]["reranker"] if per_q else None,
     }
 
+    # Write under graph_app/build/runs (sandbox only)
     out_dir = out_dir or (Path(__file__).resolve().parent.parent / "build" / "runs")
     out_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")

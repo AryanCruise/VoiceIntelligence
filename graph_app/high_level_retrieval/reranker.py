@@ -11,7 +11,7 @@ from typing import Sequence
 
 import httpx
 
-from config import HighLevelConfig, RerankConfig
+from .config import HighLevelConfig, RerankConfig
 
 log = logging.getLogger(__name__)
 

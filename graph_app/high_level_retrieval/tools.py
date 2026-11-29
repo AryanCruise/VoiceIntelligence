@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from typing import Any
 
-from compile_pack import pack_to_jsonable
-from config import HighLevelConfig
-from pipeline import HighLevelPipeline
+from .compile_pack import pack_to_jsonable
+from .config import HighLevelConfig
+from .pipeline import HighLevelPipeline
 
 SEARCH_HIRA_HIGH_DESCRIPTION = (
     "Broad search over HIRA documents. Returns a compiled YAML pack containing "

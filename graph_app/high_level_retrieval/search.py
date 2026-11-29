@@ -2,21 +2,12 @@
 
 from __future__ import annotations
 
-import sys
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Any
 
-_FOLDER = Path(__file__).resolve().parent
-_PROJECT_ROOT = _FOLDER.parent
-for _p in (_PROJECT_ROOT, _FOLDER):
-    if str(_p) not in sys.path:
-        sys.path.insert(0, str(_p))
-
+from .config import HighLevelConfig  # sets graph_app on sys.path
+from .neo4j_client import Neo4jDocumentStore
 from ingest.ai import OpenRouterClient  # noqa: E402
-
-from config import HighLevelConfig  # noqa: E402
-from neo4j_client import Neo4jDocumentStore  # noqa: E402
 
 
 @dataclass
@@ -124,7 +115,6 @@ class HighLevelSearcher:
                 )
         return hits
 
-    # Back-compat alias
     def search(self, query: str, top_k: int | None = None) -> list[DocumentHit]:
         return self.search_documents(query, top_k=top_k)
 

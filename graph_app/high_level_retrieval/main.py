@@ -1,10 +1,10 @@
-"""High-level retrieval runner — no CLI flags.
+"""High-level retrieval runner for the graph_app sandbox — no CLI flags.
 
-Edit the variables below, then run from the project root:
+Edit variables below, then from repo root:
 
-    python "high level retrieval/main.py"
+    python -m high_level_retrieval.main
 
-All behaviour is controlled by constructor arguments / function calls.
+(with PYTHONPATH including graph_app)
 """
 
 from __future__ import annotations
@@ -15,43 +15,33 @@ from pathlib import Path
 from typing import Any, Literal
 
 _FOLDER = Path(__file__).resolve().parent
-_PROJECT_ROOT = _FOLDER.parent
-for _p in (_PROJECT_ROOT, _FOLDER):
+_GRAPH_APP = _FOLDER.parent
+_REPO_ROOT = _GRAPH_APP.parent
+for _p in (_GRAPH_APP,):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-from calibrate import calibrate, format_calibration_table  # noqa: E402
-from compile_pack import pack_to_jsonable  # noqa: E402
-from config import HighLevelConfig, RerankConfig  # noqa: E402
-from pipeline import HighLevelPipeline, PipelineResult  # noqa: E402
-from search import HighLevelSearcher  # noqa: E402
+from high_level_retrieval.calibrate import calibrate, format_calibration_table  # noqa: E402
+from high_level_retrieval.compile_pack import pack_to_jsonable  # noqa: E402
+from high_level_retrieval.config import HighLevelConfig, RerankConfig  # noqa: E402
+from high_level_retrieval.pipeline import HighLevelPipeline, PipelineResult  # noqa: E402
+from high_level_retrieval.search import HighLevelSearcher  # noqa: E402
 
-# ---------------------------------------------------------------------------
-# Edit these variables — then run:  python "high level retrieval/main.py"
-# ---------------------------------------------------------------------------
-
-# "search" = one query → answer pack | "calibrate" = threshold grid on questions file
 RUN_MODE: Literal["search", "calibrate"] = "search"
 
 QUERY = (
-    "cryogenic cold burn hazards when maintaining field instruments on liquid oxygen or nitrogen lines"
+    "blocked impulse line on a differential pressure transmitter "
+    "during maintenance on poisonous fuel gas field instruments"
 )
 
 TOP_K = 5
-# None → use RerankConfig.threshold from config.py
 THRESHOLD: float | None = None
-# "full" = vector + graph + rerank pack | "vector" = Document cards only
 STAGE: Literal["vector", "full"] = "full"
-# stdout: summary | yaml | json  (full stage always writes answer_pack.yaml)
 PRINT_FORMAT: Literal["summary", "yaml", "json"] = "summary"
-
 RERANK_PROVIDER: Literal["openrouter", "local", "fake"] = "openrouter"
 
-# calibrate mode only
-CALIBRATE_QUESTIONS = _PROJECT_ROOT / "tests" / "high_level_questions.yaml"
+CALIBRATE_QUESTIONS = _REPO_ROOT / "tests" / "high_level_questions.yaml"
 CALIBRATE_GRID_STEPS = 15
-
-# ---------------------------------------------------------------------------
 
 
 class HighLevelRetrievalRunner:
@@ -150,7 +140,6 @@ def run_calibration(
     grid_steps: int = CALIBRATE_GRID_STEPS,
     threshold: float | None = THRESHOLD,
 ) -> dict[str, Any]:
-    """Score starter questions and print a threshold grid (no config write)."""
     rerank = RerankConfig(provider=provider)
     if threshold is not None:
         rerank.threshold = float(threshold)
@@ -167,16 +156,14 @@ def main() -> int:
     if RUN_MODE == "calibrate":
         run_calibration()
         return 0
-
-    runner = HighLevelRetrievalRunner(
+    HighLevelRetrievalRunner(
         query=QUERY,
         top_k=TOP_K,
         threshold=THRESHOLD,
         stage=STAGE,
         print_format=PRINT_FORMAT,
         provider=RERANK_PROVIDER,
-    )
-    runner.run()
+    ).run()
     return 0
 
 
