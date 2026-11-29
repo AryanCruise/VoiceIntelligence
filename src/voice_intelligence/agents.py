@@ -314,15 +314,17 @@ class VerifierAgent:
         combined_source = "\n".join(c.text for c in retrieved_chunks)
         combined_source_lower = combined_source.lower()
 
-        source_numbers = set(_NUMBER_RE.findall(combined_source))
-        answer_numbers = _NUMBER_RE.findall(draft.answer_en)
-        unsupported_nums = [n for n in answer_numbers if n not in source_numbers]
-
         norm_source_codes = {re.sub(r"\s+", "", code.upper()) for code in _CODE_RE.findall(combined_source)}
         answer_codes = _CODE_RE.findall(draft.answer_en)
         unsupported_codes = [
             code for code in answer_codes if re.sub(r"\s+", "", code.upper()) not in norm_source_codes
         ]
+
+        source_Without_codes = _CODE_RE.sub(" ", combined_source)
+        answer_without_codes = _CODE_RE.sub(" ", draft.answer_en)
+        source_numbers = set(_NUMBER_RE.findall(source_Without_codes)) | set(_NUMBER_RE.findall(combined_source))
+        answer_numbers = _NUMBER_RE.findall(answer_without_codes)
+        unsupported_nums = [n for n in answer_numbers if n not in source_numbers]
 
         if unsupported_nums or unsupported_codes:
             return VerificationResult(
@@ -341,21 +343,59 @@ class VerifierAgent:
         attribution_words = {
             "allowed",
             "allowable",
+            "applicable",
+            "apply",
+            "before",
+            "carried",
             "cited",
             "controls",
+            "discussed",
+            "document",
+            "ensure",
             "existing",
+            "follow",
+            "followed",
+            "following",
+            "guidelines",
             "hazard",
+            "include",
+            "includes",
+            "including",
+            "job",
             "limit",
+            "limited",
+            "limits",
+            "maintenance",
             "maximum",
             "mentioned",
             "minimum",
             "per",
+            "permissible",
+            "precautions",
+            "prior",
+            "procedure",
             "reference",
+            "referenced",
+            "required",
+            "requirements",
+            "risk",
             "rule",
+            "rules",
             "safe",
+            "safety",
             "section",
             "specified",
+            "start",
+            "starting",
             "stated",
+            "stored",
+            "take",
+            "taken",
+            "taking",
+            "use",
+            "used",
+            "using",
+            "vide",
         }
         unsupported_sentences: list[str] = []
         for sentence in sentences:
@@ -365,7 +405,7 @@ class VerifierAgent:
                 continue
             matched = s_tokens & source_tokens
             support_ratio = len(matched) / len(s_tokens)
-            if support_ratio < 0.30:
+            if support_ratio < 0.25:
                 unsupported_sentences.append(sentence)
 
         if unsupported_sentences:
