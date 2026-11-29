@@ -10,10 +10,15 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 LLMProviderType = Literal["sarvam", "openai", "gemini", "groq", "ollama", "mock"]
 LogLevelType = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
 
+# graph_app/ — keep on-disk state out of the root src app's .chroma / .cache
+_GRAPH_APP_ROOT = Path(__file__).resolve().parents[2]
+_REPO_ROOT = _GRAPH_APP_ROOT.parent
+
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=".env",
+        # Secrets still read from repo-root .env (same keys); runtime data is isolated.
+        env_file=str(_REPO_ROOT / ".env"),
         env_file_encoding="utf-8",
         extra="ignore",
         case_sensitive=False,
@@ -21,7 +26,7 @@ class Settings(BaseSettings):
 
     app_env: str = Field(default="development")
     app_host: str = Field(default="127.0.0.1")
-    app_port: int = Field(default=8000, ge=1, le=65535)
+    app_port: int = Field(default=8001, ge=1, le=65535)
     log_level: LogLevelType = Field(default="INFO")
 
     sarvam_api_key: str = Field(default="")
@@ -51,15 +56,22 @@ class Settings(BaseSettings):
     ollama_fast_model: str = Field(default="qwen2.5:3b")
     ollama_reasoner_model: str = Field(default="qwen2.5:7b")
 
-    chroma_persist_dir: Path = Field(default=Path(".chroma"))
-    chroma_collection_name: str = Field(default="hira_knowledge")
-    hira_data_dir: Path = Field(default=Path("The 36 HIRAs"))
+    # Isolated from root `.chroma` / collection used by src/
+    chroma_persist_dir: Path = Field(default=_GRAPH_APP_ROOT / ".chroma")
+    chroma_collection_name: str = Field(default="graph_app_unused")
+    hira_data_dir: Path = Field(default=_REPO_ROOT / "The 36 HIRAs")
+
+    # Neo4j high-level retrieval (graph_app sandbox).
+    hlr_top_k: int = Field(default=5, ge=1, le=20)
+    hlr_threshold: float = Field(default=0.5, ge=0.0, le=1.0)
+    hlr_provider: str = Field(default="openrouter")
 
     cache_enabled: bool = Field(default=True)
     cache_hit_threshold: float = Field(default=0.92, ge=0.0, le=1.0)
     cache_safety_threshold: str = Field(default="0.95")
     cache_ttl_hours: float = Field(default=24.0, gt=0.0)
-    cache_dir: Path = Field(default=Path(".cache"))
+    # Isolated from root `.cache` used by src/
+    cache_dir: Path = Field(default=_GRAPH_APP_ROOT / ".cache")
 
     @field_validator("log_level", mode="before")
     @classmethod

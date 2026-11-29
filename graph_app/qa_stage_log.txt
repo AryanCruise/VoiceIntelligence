@@ -1,0 +1,1417 @@
+========================================================================
+GRAPH_APP QA STAGE LOG
+started: 2026-11-29 20:02:10 UTC
+log_file: C:\Users\msree\OneDrive\Desktop\projects\VoiceIntelligence\graph_app\qa_stage_log.txt
+========================================================================
+
+----- STAGE: request_received -----
+[question]
+What precautions do I need to take in hazardous gas systems?
+
+----- STAGE: effective_question -----
+[effective_question]
+What precautions do I need to take in hazardous gas systems?
+
+----- STAGE: router -----
+[path]
+reasoner
+
+[safety_critical]
+True
+
+[sub_queries]
+[
+  "What precautions do I need to take in hazardous gas systems?",
+  "What precautions do I need to take in hazardous gas systems? existing controls hazard identification",
+  "What precautions do I need to take in hazardous gas systems? legal requirements safety guidelines risk rating RAL"
+]
+
+[reason]
+Safety-critical or multi-step query (triggers: gas, hazardous, precautions)
+
+----- STAGE: graph_retrieval_start -----
+[query]
+What precautions do I need to take in hazardous gas systems?
+
+[top_k]
+5
+
+[threshold]
+0.5
+
+[provider]
+openrouter
+
+----- STAGE: graph_retrieval_done -----
+[matches]
+True
+
+[settings]
+{
+  "vector_top_k": 5,
+  "reranker": "openrouter/cohere/rerank-v3.5",
+  "threshold": 0.5,
+  "units_scored": 241,
+  "units_passed": 15
+}
+
+[result_doc_ids]
+[
+  "hira_1"
+]
+
+[n_chunks]
+18
+
+[chunk_summaries]
+[
+  {
+    "chunk_id": "hira_1:term:factories-act-section-36",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: Factories Act Section 36\nSection 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus b"
+  },
+  {
+    "chunk_id": "hira_1:H1",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Exposure to leakage of gases\nHarm: Gas poisoning, Irritation of eyes, nose, throat\nExplanation: During maintenance or replacement, opening or disturbing transmitters, im"
+  },
+  {
+    "chunk_id": "hira_1:H2",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Equipment Handling.\nHarm: Cuts. Fracture, sprain\nExplanation: Moving, supporting or working on instruments and related hardware can cut skin or cause fractures and sprai"
+  },
+  {
+    "chunk_id": "hira_1:H3",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Slip & Fall\nHarm: Sprain, cut injury, fracture\nExplanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury or fracture. Control"
+  },
+  {
+    "chunk_id": "hira_1:C1h",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Usage of all applicable PPEs.\nExplanation: Workers must use all personal protective equipment that applies to this job and the gases present. The HIRA does not list the items."
+  },
+  {
+    "chunk_id": "hira_1:C1g",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Limiting the time of exposure to 15 minutes\nExplanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how this duration limit combines with t"
+  },
+  {
+    "chunk_id": "hira_1:C1d",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.\nExplanation: Take the impulse lines out of service and drain them so trapped g"
+  },
+  {
+    "chunk_id": "hira_1:C1c",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Isolate the transmitter from process line before start of the job.\nExplanation: Disconnect or shut off the instrument from the live process line so process gas cannot feed into the"
+  },
+  {
+    "chunk_id": "hira_1:term:personal-protective-equipment",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: personal protective equipment\nPersonal protective equipment is clothing or equipment worn to protect a worker from a hazard when other controls are not enough on their own.\nR"
+  },
+  {
+    "chunk_id": "hira_1:C2a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Proper tools are to be used (Non-sparking tools or grease applied tools.)\nExplanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with greas"
+  },
+  {
+    "chunk_id": "hira_1:C1f",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).\nExplanation: The accepted carbon monoxide level for this control is below 50 parts per "
+  },
+  {
+    "chunk_id": "hira_1:C1b",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Clearance /Permission to be taken from competent  authority.\nExplanation: Work must not begin until the competent authority gives clearance or permission for the job."
+  },
+  {
+    "chunk_id": "hira_1:term:factories-act-1948",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: Factories Act 1948\nThe Factories Act 1948 was the central Indian law on factory safety and health, including exposure schedules and confined-space gas precautions.\nRole in th"
+  },
+  {
+    "chunk_id": "hira_1:C3a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Housekeeping, Caution boards , Training on safe practice, hand rails\nExplanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand rails so "
+  },
+  {
+    "chunk_id": "hira_1:C1i",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Following guidelines of MSDS for related gas.\nExplanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line being worked."
+  },
+  {
+    "chunk_id": "hira_1:term:instrument-isolation",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: instrument isolation\nInstrument isolation means shutting the instrument off from the live process so process fluid or gas cannot enter the device during maintenance.\nRole in "
+  },
+  {
+    "chunk_id": "hira_1:C1a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Safety aspects including behavior aspects are discussed before start of the job.\nExplanation: Before work starts, the team talks through safety and expected safe behaviour for this"
+  },
+  {
+    "chunk_id": "hira_1:C1e",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.\nExplanation: Use a calibrated portable ca"
+  }
+]
+
+[omitted]
+{
+  "below_threshold_units": 226,
+  "truncated_units": 0,
+  "retrieved_hiras_without_matches": [
+    "hira_16",
+    "hira_12",
+    "hira_15",
+    "hira_34"
+  ]
+}
+
+[yaml_chars]
+8264
+
+[pack_yaml_path]
+C:\Users\msree\OneDrive\Desktop\projects\VoiceIntelligence\graph_app\high_level_retrieval\retrieval results\answer_pack.yaml
+
+----- STAGE: graph_retrieval_start -----
+[query]
+What precautions do I need to take in hazardous gas systems? existing controls hazard identification
+
+[top_k]
+3
+
+[threshold]
+0.5
+
+[provider]
+openrouter
+
+----- STAGE: graph_retrieval_done -----
+[matches]
+True
+
+[settings]
+{
+  "vector_top_k": 3,
+  "reranker": "openrouter/cohere/rerank-v3.5",
+  "threshold": 0.5,
+  "units_scored": 145,
+  "units_passed": 14
+}
+
+[result_doc_ids]
+[
+  "hira_1"
+]
+
+[n_chunks]
+17
+
+[chunk_summaries]
+[
+  {
+    "chunk_id": "hira_1:C1d",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.\nExplanation: Take the impulse lines out of service and drain them so trapped g"
+  },
+  {
+    "chunk_id": "hira_1:C1h",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Usage of all applicable PPEs.\nExplanation: Workers must use all personal protective equipment that applies to this job and the gases present. The HIRA does not list the items."
+  },
+  {
+    "chunk_id": "hira_1:C2a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Proper tools are to be used (Non-sparking tools or grease applied tools.)\nExplanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with greas"
+  },
+  {
+    "chunk_id": "hira_1:C1g",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Limiting the time of exposure to 15 minutes\nExplanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how this duration limit combines with t"
+  },
+  {
+    "chunk_id": "hira_1:C1b",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Clearance /Permission to be taken from competent  authority.\nExplanation: Work must not begin until the competent authority gives clearance or permission for the job."
+  },
+  {
+    "chunk_id": "hira_1:C1c",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Isolate the transmitter from process line before start of the job.\nExplanation: Disconnect or shut off the instrument from the live process line so process gas cannot feed into the"
+  },
+  {
+    "chunk_id": "hira_1:C3a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Housekeeping, Caution boards , Training on safe practice, hand rails\nExplanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand rails so "
+  },
+  {
+    "chunk_id": "hira_1:C1i",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Following guidelines of MSDS for related gas.\nExplanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line being worked."
+  },
+  {
+    "chunk_id": "hira_1:C1f",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).\nExplanation: The accepted carbon monoxide level for this control is below 50 parts per "
+  },
+  {
+    "chunk_id": "hira_1:H1",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Exposure to leakage of gases\nHarm: Gas poisoning, Irritation of eyes, nose, throat\nExplanation: During maintenance or replacement, opening or disturbing transmitters, im"
+  },
+  {
+    "chunk_id": "hira_1:H2",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Equipment Handling.\nHarm: Cuts. Fracture, sprain\nExplanation: Moving, supporting or working on instruments and related hardware can cut skin or cause fractures and sprai"
+  },
+  {
+    "chunk_id": "hira_1:H3",
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "text_preview": "Situation: Slip & Fall\nHarm: Sprain, cut injury, fracture\nExplanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury or fracture. Control"
+  },
+  {
+    "chunk_id": "hira_1:C1a",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Safety aspects including behavior aspects are discussed before start of the job.\nExplanation: Before work starts, the team talks through safety and expected safe behaviour for this"
+  },
+  {
+    "chunk_id": "hira_1:C1e",
+    "doc_id": "hira_1",
+    "section": "control",
+    "text_preview": "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.\nExplanation: Use a calibrated portable ca"
+  },
+  {
+    "chunk_id": "hira_1:term:hira",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: HIRA\nHIRA means hazard identification and risk assessment: a structured record of hazards, controls and risk ratings for an activity.\nRole in this HIRA: This file is the HIRA"
+  },
+  {
+    "chunk_id": "hira_1:term:personal-protective-equipment",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: personal protective equipment\nPersonal protective equipment is clothing or equipment worn to protect a worker from a hazard when other controls are not enough on their own.\nR"
+  },
+  {
+    "chunk_id": "hira_1:term:factories-act-section-36",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: Factories Act Section 36\nSection 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus b"
+  }
+]
+
+[omitted]
+{
+  "below_threshold_units": 131,
+  "truncated_units": 0,
+  "retrieved_hiras_without_matches": [
+    "hira_16",
+    "hira_12"
+  ]
+}
+
+[yaml_chars]
+7731
+
+[pack_yaml_path]
+C:\Users\msree\OneDrive\Desktop\projects\VoiceIntelligence\graph_app\high_level_retrieval\retrieval results\answer_pack.yaml
+
+----- STAGE: graph_retrieval_start -----
+[query]
+What precautions do I need to take in hazardous gas systems? legal requirements safety guidelines risk rating RAL
+
+[top_k]
+3
+
+[threshold]
+0.5
+
+[provider]
+openrouter
+
+----- STAGE: graph_retrieval_done -----
+[matches]
+True
+
+[settings]
+{
+  "vector_top_k": 3,
+  "reranker": "openrouter/cohere/rerank-v3.5",
+  "threshold": 0.5,
+  "units_scored": 145,
+  "units_passed": 5
+}
+
+[result_doc_ids]
+[
+  "hira_1"
+]
+
+[n_chunks]
+5
+
+[chunk_summaries]
+[
+  {
+    "chunk_id": "hira_1:L3",
+    "doc_id": "hira_1",
+    "section": "legal",
+    "text_preview": "Ref: SG-21\na). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)\nRequires: Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) s"
+  },
+  {
+    "chunk_id": "hira_1:L4",
+    "doc_id": "hira_1",
+    "section": "legal",
+    "text_preview": "Ref: SG-18\nb). Management & use of PPEs. (SG-18)\nRequires: Ministry of Steel guideline SG/18 (Personal Protective Equipment Management, effective 14.10.2019) outlines selection, us"
+  },
+  {
+    "chunk_id": "hira_1:term:factories-act-section-36",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: Factories Act Section 36\nSection 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus b"
+  },
+  {
+    "chunk_id": "hira_1:term:ral",
+    "doc_id": "hira_1",
+    "section": "term",
+    "text_preview": "Name: RAL\nRAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.\n"
+  },
+  {
+    "chunk_id": "hira_1:L2",
+    "doc_id": "hira_1",
+    "section": "legal",
+    "text_preview": "Ref: Factories Act 1948 Section 36\nSection 36 of factories act 1948 for dangerous fumes and gases.\nRequires: Section 36 deals with precautions against dangerous fumes, gases and si"
+  }
+]
+
+[omitted]
+{
+  "below_threshold_units": 140,
+  "truncated_units": 0,
+  "retrieved_hiras_without_matches": [
+    "hira_16",
+    "hira_12"
+  ]
+}
+
+[yaml_chars]
+3627
+
+[pack_yaml_path]
+C:\Users\msree\OneDrive\Desktop\projects\VoiceIntelligence\graph_app\high_level_retrieval\retrieval results\answer_pack.yaml
+
+----- STAGE: reasoner_retrieval_done -----
+[queries]
+[
+  "What precautions do I need to take in hazardous gas systems?",
+  "What precautions do I need to take in hazardous gas systems? existing controls hazard identification",
+  "What precautions do I need to take in hazardous gas systems? legal requirements safety guidelines risk rating RAL"
+]
+
+[n_chunks]
+23
+
+[chunk_ids]
+[
+  "hira_1:term:factories-act-section-36",
+  "hira_1:H1",
+  "hira_1:H2",
+  "hira_1:H3",
+  "hira_1:C1h",
+  "hira_1:C1g",
+  "hira_1:C1d",
+  "hira_1:C1c",
+  "hira_1:term:personal-protective-equipment",
+  "hira_1:C2a",
+  "hira_1:C1f",
+  "hira_1:C1b",
+  "hira_1:term:factories-act-1948",
+  "hira_1:C3a",
+  "hira_1:C1i",
+  "hira_1:term:instrument-isolation",
+  "hira_1:C1a",
+  "hira_1:C1e",
+  "hira_1:term:hira",
+  "hira_1:L3",
+  "hira_1:L4",
+  "hira_1:term:ral",
+  "hira_1:L2"
+]
+
+[primary_matches]
+True
+
+[primary_docs]
+[
+  "hira_1"
+]
+
+----- STAGE: qa_answer_from_chunks_input -----
+[question]
+What precautions do I need to take in hazardous gas systems?
+
+[agent_path]
+reasoner
+
+[tier]
+reasoner
+
+[from_graph_pack]
+True
+
+[n_chunks]
+23
+
+[chunk_ids]
+[
+  "hira_1:term:factories-act-section-36",
+  "hira_1:H1",
+  "hira_1:H2",
+  "hira_1:H3",
+  "hira_1:C1h",
+  "hira_1:C1g",
+  "hira_1:C1d",
+  "hira_1:C1c",
+  "hira_1:term:personal-protective-equipment",
+  "hira_1:C2a",
+  "hira_1:C1f",
+  "hira_1:C1b",
+  "hira_1:term:factories-act-1948",
+  "hira_1:C3a",
+  "hira_1:C1i",
+  "hira_1:term:instrument-isolation",
+  "hira_1:C1a",
+  "hira_1:C1e",
+  "hira_1:term:hira",
+  "hira_1:L3",
+  "hira_1:L4",
+  "hira_1:term:ral",
+  "hira_1:L2"
+]
+
+[chunk_doc_ids]
+[
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1",
+  "hira_1"
+]
+
+[pack_yaml_chars]
+19632
+
+[part_b_missing_flag]
+False
+
+----- STAGE: qa_llm_prompt -----
+[system_prompt_preview]
+You are a grounded plant safety assistant for RINL-VSP Instrumentation HIRA/SOP documents.
+Follow hira_agent_schema.yaml rules strictly:
+- R1 Provenance: Every answer MUST include citations in the citations array.
+- R3 No Inferences as Fact: Never state inferences or external assumptions as plant facts.
+- R4 & R6 Boundary / Missing Info: Answer ONLY from [HIGH-LEVEL HIRA ANSWER PACK — VERBATIM] and [VERBATIM HIRA CHUNKS]. If the asked fact is not explicitly present there, set found=false and ans...
+
+[user_prompt_chars]
+29072
+
+[user_prompt]
+[STATIC SCHEMA & VERIFICATION INSTRUCTIONS]
+Output valid JSON with keys: found (bool), answer_en (string), citations (list of {doc_id, section, quote}).
+Preserve all numbers, units, standard codes (SG-*, RAL-*), and HIRA document IDs (QSHE-*) verbatim.
+Citation doc_id values must be HIRA ids from the pack (e.g. hira_1) or document refs when present.
+
+[HIGH-LEVEL HIRA ANSWER PACK — VERBATIM]
+query: What precautions do I need to take in hazardous gas systems?
+matches: true
+settings:
+  vector_top_k: 5
+  reranker: openrouter/cohere/rerank-v3.5
+  threshold: 0.5
+  units_scored: 241
+  units_passed: 15
+results:
+- rank: 1
+  doc_id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: This HIRA covers maintenance or replacement of field instruments (pressure transmitters, differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas, converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall are also assessed. With the listed controls kept in place, the document rates all three hazards very low (RAL - 4) and states the risks are acceptable.
+  vector_similarity: 0.798
+  relevance: 0.7087
+  passed_units: 15
+  hazards:
+  - id: hira_1:H1
+    situation: Exposure to leakage of gases
+    harm: Gas poisoning, Irritation of eyes, nose, throat
+    explanation: During maintenance or replacement, opening or disturbing transmitters, impulse lines or fittings on coke oven gas, blast furnace gas, converter gas or mixed gas can release process gas into the breathing zone. Those fuel gases contain carbon monoxide, which can poison a person, and other constituents that can irritate eyes, nose and throat.
+    rating:
+      likelihood: Un Likely
+      severity: Slight harm
+      category: Very Low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C1h
+      text: Usage of all applicable PPEs.
+      explanation: Workers must use all personal protective equipment that applies to this job and the gases present. The HIRA does not list the items.
+      source_ref: 6.0 h
+      score: 0.6208291
+    - id: hira_1:C1g
+      text: Limiting the time of exposure to 15 minutes
+      explanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how this duration limit combines with the 50 ppm eight-hour TWA rule or with the Second Schedule 400 ppm fifteen-minute STEL.
+      source_ref: 6.0 g
+      score: 0.5957048
+    - id: hira_1:C1d
+      text: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.
+      explanation: Take the impulse lines out of service and drain them so trapped gas or fluid is removed before the system is opened.
+      source_ref: 6.0 d
+      score: 0.5920305
+    - id: hira_1:C1c
+      text: Isolate the transmitter from process line before start of the job.
+      explanation: Disconnect or shut off the instrument from the live process line so process gas cannot feed into the device while it is opened or removed.
+      source_ref: 6.0 c
+      score: 0.57035583
+    - id: hira_1:C1f
+      text: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+      explanation: The accepted carbon monoxide level for this control is below 50 parts per million on an eight-hour time-weighted-average basis, matching the Factories Act Second Schedule figure cited in the legal section.
+      source_ref: 6.0 f
+      score: 0.55478466
+    - id: hira_1:C1b
+      text: Clearance /Permission to be taken from competent  authority.
+      explanation: Work must not begin until the competent authority gives clearance or permission for the job.
+      source_ref: 6.0 b
+      score: 0.55449516
+    - id: hira_1:C1i
+      text: Following guidelines of MSDS for related gas.
+      explanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line being worked.
+      source_ref: 6.0 i
+      score: 0.5249554
+    - id: hira_1:C1a
+      text: Safety aspects including behavior aspects are discussed before start of the job.
+      explanation: Before work starts, the team talks through safety and expected safe behaviour for this gas-instrument job so people know the hazards and controls.
+      source_ref: 6.0 a
+      score: 0.5126688
+    - id: hira_1:C1e
+      text: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.
+      explanation: Use a calibrated portable carbon monoxide monitor to check the air before and after impulse-line isolation so workers know whether carbon monoxide is present around the job.
+      source_ref: 6.0 e
+      score: 0.5019781
+  - id: hira_1:H2
+    situation: Equipment Handling.
+    harm: Cuts. Fracture, sprain
+    explanation: Moving, supporting or working on instruments and related hardware can cut skin or cause fractures and sprains if tools, edges or awkward handling injure the worker. The listed control requires proper tools, including non-sparking or grease-applied tools.
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C2a
+      text: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+      explanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with grease applied, which reduces hot friction sparks near flammable fuel gas as well as supporting safer mechanical handling.
+      source_ref: 6.0 a
+      score: 0.56431514
+  - id: hira_1:H3
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury or fracture. Controls named are housekeeping, caution boards, training on safe practice and hand rails.
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C3a
+      text: Housekeeping, Caution boards , Training on safe practice, hand rails
+      explanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand rails so people are less likely to slip or fall.
+      source_ref: 6.0 a
+      score: 0.52597815
+  terms:
+  - key: factories-act-section-36
+    name: Factories Act Section 36
+    kind: standard
+    meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus before entry.
+    role_in_this_hira: The HIRA cites Section 36 for dangerous fumes and gases as a legal requirement for this fuel-gas instrument work.
+    score: 0.70871735
+  - key: personal-protective-equipment
+    name: personal protective equipment
+    kind: control
+    meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard when other controls are not enough on their own.
+    role_in_this_hira: Control C1h requires use of all applicable personal protective equipment; SG-18 is cited for management and use of personal protective equipment.
+    score: 0.56690645
+  - key: factories-act-1948
+    name: Factories Act 1948
+    kind: standard
+    meaning: The Factories Act 1948 was the central Indian law on factory safety and health, including exposure schedules and confined-space gas precautions.
+    role_in_this_hira: 'This HIRA cites the Factories Act Second Schedule and Section 36. Note: the Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act, subject to savings.'
+    score: 0.5504388
+  - key: instrument-isolation
+    name: instrument isolation
+    kind: method
+    meaning: Instrument isolation means shutting the instrument off from the live process so process fluid or gas cannot enter the device during maintenance.
+    role_in_this_hira: Control C1c requires isolating the transmitter from the process line before the job starts, together with impulse-line shutdown and drain.
+    score: 0.5128152
+omitted:
+  below_threshold_units: 226
+  truncated_units: 0
+  retrieved_hiras_without_matches:
+  - hira_16
+  - hira_12
+  - hira_15
+  - hira_34
+
+---
+query: What precautions do I need to take in hazardous gas systems? existing controls hazard identification
+matches: true
+settings:
+  vector_top_k: 3
+  reranker: openrouter/cohere/rerank-v3.5
+  threshold: 0.5
+  units_scored: 145
+  units_passed: 14
+results:
+- rank: 1
+  doc_id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: This HIRA covers maintenance or replacement of field instruments (pressure transmitters, differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas, converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall are also assessed. With the listed controls kept in place, the document rates all three hazards very low (RAL - 4) and states the risks are acceptable.
+  vector_similarity: 0.8099
+  relevance: 0.6136
+  passed_units: 14
+  hazards:
+  - id: hira_1:H1
+    situation: Exposure to leakage of gases
+    harm: Gas poisoning, Irritation of eyes, nose, throat
+    explanation: During maintenance or replacement, opening or disturbing transmitters, impulse lines or fittings on coke oven gas, blast furnace gas, converter gas or mixed gas can release process gas into the breathing zone. Those fuel gases contain carbon monoxide, which can poison a person, and other constituents that can irritate eyes, nose and throat.
+    rating:
+      likelihood: Un Likely
+      severity: Slight harm
+      category: Very Low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C1d
+      text: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.
+      explanation: Take the impulse lines out of service and drain them so trapped gas or fluid is removed before the system is opened.
+      source_ref: 6.0 d
+      score: 0.61363083
+    - id: hira_1:C1h
+      text: Usage of all applicable PPEs.
+      explanation: Workers must use all personal protective equipment that applies to this job and the gases present. The HIRA does not list the items.
+      source_ref: 6.0 h
+      score: 0.61307496
+    - id: hira_1:C1g
+      text: Limiting the time of exposure to 15 minutes
+      explanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how this duration limit combines with the 50 ppm eight-hour TWA rule or with the Second Schedule 400 ppm fifteen-minute STEL.
+      source_ref: 6.0 g
+      score: 0.61057013
+    - id: hira_1:C1b
+      text: Clearance /Permission to be taken from competent  authority.
+      explanation: Work must not begin until the competent authority gives clearance or permission for the job.
+      source_ref: 6.0 b
+      score: 0.5999311
+    - id: hira_1:C1c
+      text: Isolate the transmitter from process line before start of the job.
+      explanation: Disconnect or shut off the instrument from the live process line so process gas cannot feed into the device while it is opened or removed.
+      source_ref: 6.0 c
+      score: 0.59880555
+    - id: hira_1:C1i
+      text: Following guidelines of MSDS for related gas.
+      explanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line being worked.
+      source_ref: 6.0 i
+      score: 0.57952
+    - id: hira_1:C1f
+      text: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+      explanation: The accepted carbon monoxide level for this control is below 50 parts per million on an eight-hour time-weighted-average basis, matching the Factories Act Second Schedule figure cited in the legal section.
+      source_ref: 6.0 f
+      score: 0.568057
+    - id: hira_1:C1a
+      text: Safety aspects including behavior aspects are discussed before start of the job.
+      explanation: Before work starts, the team talks through safety and expected safe behaviour for this gas-instrument job so people know the hazards and controls.
+      source_ref: 6.0 a
+      score: 0.5617203
+    - id: hira_1:C1e
+      text: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.
+      explanation: Use a calibrated portable carbon monoxide monitor to check the air before and after impulse-line isolation so workers know whether carbon monoxide is present around the job.
+      source_ref: 6.0 e
+      score: 0.54477775
+  - id: hira_1:H2
+    situation: Equipment Handling.
+    harm: Cuts. Fracture, sprain
+    explanation: Moving, supporting or working on instruments and related hardware can cut skin or cause fractures and sprains if tools, edges or awkward handling injure the worker. The listed control requires proper tools, including non-sparking or grease-applied tools.
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C2a
+      text: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+      explanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with grease applied, which reduces hot friction sparks near flammable fuel gas as well as supporting safer mechanical handling.
+      source_ref: 6.0 a
+      score: 0.61307496
+  - id: hira_1:H3
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury or fracture. Controls named are housekeeping, caution boards, training on safe practice and hand rails.
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C3a
+      text: Housekeeping, Caution boards , Training on safe practice, hand rails
+      explanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand rails so people are less likely to slip or fall.
+      source_ref: 6.0 a
+      score: 0.5951402
+  terms:
+  - key: hira
+    name: HIRA
+    kind: method
+    meaning: 'HIRA means hazard identification and risk assessment: a structured record of hazards, controls and risk ratings for an activity.'
+    role_in_this_hira: This file is the HIRA document whose reference is given in the header, covering field-instrument work on poisonous or hazardous gas services.
+    score: 0.5444871
+  - key: personal-protective-equipment
+    name: personal protective equipment
+    kind: control
+    meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard when other controls are not enough on their own.
+    role_in_this_hira: Control C1h requires use of all applicable personal protective equipment; SG-18 is cited for management and use of personal protective equipment.
+    score: 0.54361504
+  - key: factories-act-section-36
+    name: Factories Act Section 36
+    kind: standard
+    meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus before entry.
+    role_in_this_hira: The HIRA cites Section 36 for dangerous fumes and gases as a legal requirement for this fuel-gas instrument work.
+    score: 0.5377946
+omitted:
+  below_threshold_units: 131
+  truncated_units: 0
+  retrieved_hiras_without_matches:
+  - hira_16
+  - hira_12
+
+---
+query: What precautions do I need to take in hazardous gas systems? legal requirements safety guidelines risk rating RAL
+matches: true
+settings:
+  vector_top_k: 3
+  reranker: openrouter/cohere/rerank-v3.5
+  threshold: 0.5
+  units_scored: 145
+  units_passed: 5
+results:
+- rank: 1
+  doc_id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: This HIRA covers maintenance or replacement of field instruments (pressure transmitters, differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas, converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall are also assessed. With the listed controls kept in place, the document rates all three hazards very low (RAL - 4) and states the risks are acceptable.
+  vector_similarity: 0.8074
+  relevance: 0.6576
+  passed_units: 5
+  legal:
+  - id: hira_1:L3
+    ref: SG-21
+    text: 'a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)'
+    requires: Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) sets basic safety requirements for blast furnace gas, coke oven gas, LD/converter gas, mixed gas and LPG/propane, covering fire, explosion and gas poisoning controls, including carbon monoxide awareness, non-sparking tools and monitoring practices.
+    source_ref: 7.0 a)
+    score: 0.657561
+  - id: hira_1:L4
+    ref: SG-18
+    text: b). Management & use of PPEs. (SG-18)
+    requires: Ministry of Steel guideline SG/18 (Personal Protective Equipment Management, effective 14.10.2019) outlines selection, use, handling and maintenance of personal protective equipment for iron and steel workplaces.
+    source_ref: 7.0 b)
+    score: 0.650934
+  - id: hira_1:L2
+    ref: Factories Act 1948 Section 36
+    text: Section 36 of factories act 1948 for dangerous fumes and gases.
+    requires: 'Section 36 deals with precautions against dangerous fumes, gases and similar atmospheres in confined spaces: safe means of egress, practicable measures to bring the atmosphere within permissible limits, and either a competent-person written certificate after testing or suitable breathing apparatus with a lifeline held outside. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites Section 36 as written.'
+    source_ref: 7.0 legal 2
+    score: 0.5052006
+  terms:
+  - key: factories-act-section-36
+    name: Factories Act Section 36
+    kind: standard
+    meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus before entry.
+    role_in_this_hira: The HIRA cites Section 36 for dangerous fumes and gases as a legal requirement for this fuel-gas instrument work.
+    score: 0.59089786
+  - key: ral
+    name: RAL
+    kind: acronym
+    meaning: RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+    role_in_this_hira: All three hazards are scored RAL - 4 together with very low risk categories.
+    score: 0.58408195
+omitted:
+  below_threshold_units: 140
+  truncated_units: 0
+  retrieved_hiras_without_matches:
+  - hira_16
+  - hira_12
+
+[VERBATIM HIRA CHUNKS]
+--- Chunk 1 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: Factories Act Section 36
+Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus before entry.
+Role in this HIRA: The HIRA cites Section 36 for dangerous fumes and gases as a legal requirement for this fuel-gas instrument work.
+
+--- Chunk 2 ---
+Document ID: hira_1
+Section: hazard
+Safety Critical: True
+Content:
+Situation: Exposure to leakage of gases
+Harm: Gas poisoning, Irritation of eyes, nose, throat
+Explanation: During maintenance or replacement, opening or disturbing transmitters, impulse lines or fittings on coke oven gas, blast furnace gas, converter gas or mixed gas can release process gas into the breathing zone. Those fuel gases contain carbon monoxide, which can poison a person, and other constituents that can irritate eyes, nose and throat.
+
+--- Chunk 3 ---
+Document ID: hira_1
+Section: hazard
+Safety Critical: True
+Content:
+Situation: Equipment Handling.
+Harm: Cuts. Fracture, sprain
+Explanation: Moving, supporting or working on instruments and related hardware can cut skin or cause fractures and sprains if tools, edges or awkward handling injure the worker. The listed control requires proper tools, including non-sparking or grease-applied tools.
+
+--- Chunk 4 ---
+Document ID: hira_1
+Section: hazard
+Safety Critical: True
+Content:
+Situation: Slip & Fall
+Harm: Sprain, cut injury, fracture
+Explanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury or fracture. Controls named are housekeeping, caution boards, training on safe practice and hand rails.
+
+--- Chunk 5 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Usage of all applicable PPEs.
+Explanation: Workers must use all personal protective equipment that applies to this job and the gases present. The HIRA does not list the items.
+
+--- Chunk 6 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Limiting the time of exposure to 15 minutes
+Explanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how this duration limit combines with the 50 ppm eight-hour TWA rule or with the Second Schedule 400 ppm fifteen-minute STEL.
+
+--- Chunk 7 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.
+Explanation: Take the impulse lines out of service and drain them so trapped gas or fluid is removed before the system is opened.
+
+--- Chunk 8 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Isolate the transmitter from process line before start of the job.
+Explanation: Disconnect or shut off the instrument from the live process line so process gas cannot feed into the device while it is opened or removed.
+
+--- Chunk 9 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: personal protective equipment
+Personal protective equipment is clothing or equipment worn to protect a worker from a hazard when other controls are not enough on their own.
+Role in this HIRA: Control C1h requires use of all applicable personal protective equipment; SG-18 is cited for management and use of personal protective equipment.
+
+--- Chunk 10 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Proper tools are to be used (Non-sparking tools or grease applied tools.)
+Explanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with grease applied, which reduces hot friction sparks near flammable fuel gas as well as supporting safer mechanical handling.
+
+--- Chunk 11 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+Explanation: The accepted carbon monoxide level for this control is below 50 parts per million on an eight-hour time-weighted-average basis, matching the Factories Act Second Schedule figure cited in the legal section.
+
+--- Chunk 12 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Clearance /Permission to be taken from competent  authority.
+Explanation: Work must not begin until the competent authority gives clearance or permission for the job.
+
+--- Chunk 13 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: Factories Act 1948
+The Factories Act 1948 was the central Indian law on factory safety and health, including exposure schedules and confined-space gas precautions.
+Role in this HIRA: This HIRA cites the Factories Act Second Schedule and Section 36. Note: the Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act, subject to savings.
+
+--- Chunk 14 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Housekeeping, Caution boards , Training on safe practice, hand rails
+Explanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand rails so people are less likely to slip or fall.
+
+--- Chunk 15 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Following guidelines of MSDS for related gas.
+Explanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line being worked.
+
+--- Chunk 16 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: instrument isolation
+Instrument isolation means shutting the instrument off from the live process so process fluid or gas cannot enter the device during maintenance.
+Role in this HIRA: Control C1c requires isolating the transmitter from the process line before the job starts, together with impulse-line shutdown and drain.
+
+--- Chunk 17 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Safety aspects including behavior aspects are discussed before start of the job.
+Explanation: Before work starts, the team talks through safety and expected safe behaviour for this gas-instrument job so people know the hazards and controls.
+
+--- Chunk 18 ---
+Document ID: hira_1
+Section: control
+Safety Critical: True
+Content:
+Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.
+Explanation: Use a calibrated portable carbon monoxide monitor to check the air before and after impulse-line isolation so workers know whether carbon monoxide is present around the job.
+
+--- Chunk 19 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: HIRA
+HIRA means hazard identification and risk assessment: a structured record of hazards, controls and risk ratings for an activity.
+Role in this HIRA: This file is the HIRA document whose reference is given in the header, covering field-instrument work on poisonous or hazardous gas services.
+
+--- Chunk 20 ---
+Document ID: hira_1
+Section: legal
+Safety Critical: True
+Content:
+Ref: SG-21
+a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)
+Requires: Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) sets basic safety requirements for blast furnace gas, coke oven gas, LD/converter gas, mixed gas and LPG/propane, covering fire, explosion and gas poisoning controls, including carbon monoxide awareness, non-sparking tools and monitoring practices.
+
+--- Chunk 21 ---
+Document ID: hira_1
+Section: legal
+Safety Critical: True
+Content:
+Ref: SG-18
+b). Management & use of PPEs. (SG-18)
+Requires: Ministry of Steel guideline SG/18 (Personal Protective Equipment Management, effective 14.10.2019) outlines selection, use, handling and maintenance of personal protective equipment for iron and steel workplaces.
+
+--- Chunk 22 ---
+Document ID: hira_1
+Section: term
+Safety Critical: False
+Content:
+Name: RAL
+RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+Role in this HIRA: All three hazards are scored RAL - 4 together with very low risk categories.
+
+--- Chunk 23 ---
+Document ID: hira_1
+Section: legal
+Safety Critical: True
+Content:
+Ref: Factories Act 1948 Section 36
+Section 36 of factories act 1948 for dangerous fumes and gases.
+Requires: Section 36 deals with precautions against dangerous fumes, gases and similar atmospheres in confined spaces: safe means of egress, practicable measures to bring the atmosphere within permissible limits, and either a competent-person written certificate after testing or suitable breathing apparatus with a lifeline held outside. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites Section 36 as written.
+
+[WORKER QUESTION]
+What precautions do I need to take in hazardous gas systems?
+
+----- STAGE: qa_llm_raw_json -----
+[raw_json]
+{
+  "found": true,
+  "answer_en": "You must isolate the transmitter and drain impulse lines, limit exposure to 15 minutes, keep CO below 50 ppm for 8 hours TWA, use applicable PPEs, and get clearance from the competent authority. All hazards are rated RAL - 4. hira_1",
+  "citations": [
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Limiting the time of exposure to 15 minutes"
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA)."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Usage of all applicable PPEs."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Clearance /Permission to be taken from competent  authority."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "hazard",
+      "quote": "ral: RAL - 4"
+    }
+  ]
+}
+
+----- STAGE: qa_citations_resolved -----
+[found_flag_from_model]
+True
+
+[answer_en]
+You must isolate the transmitter and drain impulse lines, limit exposure to 15 minutes, keep CO below 50 ppm for 8 hours TWA, use applicable PPEs, and get clearance from the competent authority. All hazards are rated RAL - 4. hira_1
+
+[accepted_citations]
+[
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Limiting the time of exposure to 15 minutes"
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA)."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Usage of all applicable PPEs."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Clearance /Permission to be taken from competent  authority."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "quote": "ral: RAL - 4"
+  }
+]
+
+[rejected_citations]
+[]
+
+[valid_doc_ids]
+[
+  "HIRA_1",
+  "QSHE-H-C&I-G-01",
+  "hira_1"
+]
+
+----- STAGE: qa_draft_ready -----
+[draft]
+{
+  "question": "What precautions do I need to take in hazardous gas systems?",
+  "found": true,
+  "answer_en": "You must isolate the transmitter and drain impulse lines, limit exposure to 15 minutes, keep CO below 50 ppm for 8 hours TWA, use applicable PPEs, and get clearance from the competent authority. All hazards are rated RAL - 4. hira_1",
+  "translated_answer": "",
+  "detected_language_code": "en-IN",
+  "protected_terms": [],
+  "audio_base64": "",
+  "image_context": null,
+  "citations": [
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Limiting the time of exposure to 15 minutes"
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA)."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Usage of all applicable PPEs."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Clearance /Permission to be taken from competent  authority."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "hazard",
+      "quote": "ral: RAL - 4"
+    }
+  ],
+  "agent_path": "reasoner",
+  "verified": true,
+  "verification_reason": "draft_before_verifier",
+  "cache_status": "miss",
+  "cache_layer": "none",
+  "cache_similarity": 0.0,
+  "tokens_saved": 0,
+  "rules_checked": [
+    "R1",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+  ],
+  "timings_ms": {
+    "router": 0.15,
+    "cache_lookup": 0.37,
+    "retrieval": 27879.66,
+    "llm_generate": 1713.26
+  }
+}
+
+----- STAGE: pre_verifier_draft -----
+[found]
+True
+
+[answer_en]
+You must isolate the transmitter and drain impulse lines, limit exposure to 15 minutes, keep CO below 50 ppm for 8 hours TWA, use applicable PPEs, and get clearance from the competent authority. All hazards are rated RAL - 4. hira_1
+
+[verification_reason]
+draft_before_verifier
+
+[citations]
+[
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Limiting the time of exposure to 15 minutes"
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA)."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Usage of all applicable PPEs."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "control",
+    "quote": "Clearance /Permission to be taken from competent  authority."
+  },
+  {
+    "doc_id": "hira_1",
+    "section": "hazard",
+    "quote": "ral: RAL - 4"
+  }
+]
+
+[n_chunks]
+23
+
+----- STAGE: verifier_result -----
+[approved]
+True
+
+[reason]
+verified_against_retrieved_chunks
+
+[unsupported_claims]
+[]
+
+[unsupported_numbers_or_codes]
+[]
+
+[rules_checked]
+[
+  "R1",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7"
+]
+
+----- STAGE: final_output -----
+[output]
+{
+  "question": "What precautions do I need to take in hazardous gas systems?",
+  "found": true,
+  "answer_en": "You must isolate the transmitter and drain impulse lines, limit exposure to 15 minutes, keep CO below 50 ppm for 8 hours TWA, use applicable PPEs, and get clearance from the competent authority. All hazards are rated RAL - 4. hira_1",
+  "translated_answer": "",
+  "detected_language_code": "en-IN",
+  "protected_terms": [],
+  "audio_base64": "",
+  "image_context": null,
+  "citations": [
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Limiting the time of exposure to 15 minutes"
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA)."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Usage of all applicable PPEs."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "control",
+      "quote": "Clearance /Permission to be taken from competent  authority."
+    },
+    {
+      "doc_id": "hira_1",
+      "section": "hazard",
+      "quote": "ral: RAL - 4"
+    }
+  ],
+  "agent_path": "reasoner",
+  "verified": true,
+  "verification_reason": "verified_against_retrieved_chunks",
+  "cache_status": "miss",
+  "cache_layer": "none",
+  "cache_similarity": 0.0,
+  "tokens_saved": 0,
+  "rules_checked": [
+    "R1",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+  ],
+  "timings_ms": {
+    "router": 0.15,
+    "cache_lookup": 0.37,
+    "retrieval": 27879.66,
+    "llm_generate": 1713.26,
+    "verifier": 1.36
+  }
+}
+
+========================================================================
+END RUN 2026-11-29T20:02:40.609499+00:00
+OK found=True path=reasoner
+========================================================================

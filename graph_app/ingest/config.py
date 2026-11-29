@@ -15,6 +15,10 @@ _DEFAULT_CONFIG = _INGEST_DIR / "config.yaml"
 
 
 def _project_root() -> Path:
+    # This copy lives at graph_app/ingest — repo root (for .env + HIRA paths)
+    # is the parent of graph_app. Do not point at graph_app itself.
+    if _INGEST_DIR.parent.name == "graph_app":
+        return _INGEST_DIR.parent.parent
     return _INGEST_DIR.parent
 
 

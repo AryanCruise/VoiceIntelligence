@@ -12,7 +12,6 @@ from voice_intelligence import __version__
 from voice_intelligence.agents import HIRAOrchestrator
 from voice_intelligence.cache import CacheMetrics, HIRACacheManager
 from voice_intelligence.config import Settings, get_settings
-from voice_intelligence.ingest import ingest_hiras
 from voice_intelligence.llm import ConfigurableLLMClient, LLMError
 from voice_intelligence.logging_utils import StageTimer, configure_logging, get_logger
 from voice_intelligence.qa import Citation, GroundedAnswer
@@ -72,14 +71,39 @@ def get_translator(cfg: Settings = Depends(get_settings)) -> SarvamTranslator:
 
 
 def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
+    """Bootstrap graph_app QA: Neo4j high-level retrieval; no Chroma ingest.
+
+    An empty in-memory Chroma store is kept only so optional image analysis
+    can no-op safely without blocking voice/text QA.
+    """
+    # Fail loud if graph stack is missing critical env (same keys as ingest).
+    import sys
+    from pathlib import Path
+
+    _graph_app = Path(__file__).resolve().parents[2]
+    if str(_graph_app) not in sys.path:
+        sys.path.insert(0, str(_graph_app))
+    from ingest.config import load_settings as load_ingest_settings
+
+    ingest_settings = load_ingest_settings()
+    if not ingest_settings.neo4j_uri:
+        raise RuntimeError("NEO4J_URI required for graph_app orchestrator")
+    if not (ingest_settings.openrouter_api_key or "").strip():
+        raise RuntimeError("OPENROUTER_API_KEY required for graph_app retrieval")
+
     store = HIRAChromaStore(
         persist_dir=cfg.chroma_persist_dir,
         collection_name=cfg.chroma_collection_name,
+        in_memory=True,
     )
-    if store.count() == 0 and cfg.hira_data_dir.exists():
-        ingest_hiras(data_dir=cfg.hira_data_dir, store=store)
     llm_client = ConfigurableLLMClient(settings=cfg)
-    return HIRAOrchestrator(store=store, llm_client=llm_client)
+    return HIRAOrchestrator(
+        store=store,
+        llm_client=llm_client,
+        hlr_top_k=cfg.hlr_top_k,
+        hlr_threshold=cfg.hlr_threshold,
+        hlr_provider=cfg.hlr_provider,
+    )
 
 
 def _decode_base64_image(raw_b64: str) -> bytes:
@@ -257,6 +281,21 @@ def create_app(
         except (LLMError, SarvamAPIError) as exc:
             logger.error("Grounded Q&A failed: %s", exc)
             raise HTTPException(status_code=502, detail=str(exc)) from exc
+        except Exception as exc:
+            # Neo4j down / unreachable → clear 503 instead of opaque 500
+            name = type(exc).__name__
+            msg = str(exc)
+            if "ServiceUnavailable" in name or "Unable to retrieve routing" in msg or "7687" in msg:
+                logger.error("Neo4j unavailable during Q&A: %s", exc)
+                raise HTTPException(
+                    status_code=503,
+                    detail=(
+                        "Neo4j is not reachable on NEO4J_URI. "
+                        "Start DBMS VoiceIntelligence-1 (run: powershell -File graph_app/start_neo4j.ps1) "
+                        "or start it from Neo4j Desktop 2, then retry."
+                    ),
+                ) from exc
+            raise
 
     @app.post("/voice/ask", response_model=VoiceQAResult, tags=["voice", "qa"])
     async def voice_grounded_qa(
@@ -349,6 +388,20 @@ def create_app(
         except (SarvamAPIError, LLMError) as exc:
             logger.error("Voice grounded Q&A failed: %s", exc)
             raise HTTPException(status_code=502, detail=str(exc)) from exc
+        except Exception as exc:
+            name = type(exc).__name__
+            msg = str(exc)
+            if "ServiceUnavailable" in name or "Unable to retrieve routing" in msg or "7687" in msg:
+                logger.error("Neo4j unavailable during voice Q&A: %s", exc)
+                raise HTTPException(
+                    status_code=503,
+                    detail=(
+                        "Neo4j is not reachable on NEO4J_URI. "
+                        "Start DBMS VoiceIntelligence-1 (run: powershell -File graph_app/start_neo4j.ps1) "
+                        "or start it from Neo4j Desktop 2, then retry."
+                    ),
+                ) from exc
+            raise
 
     return app
 
