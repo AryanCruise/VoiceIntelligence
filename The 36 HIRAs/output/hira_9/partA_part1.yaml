@@ -1,0 +1,592 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-09
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of UV Flame Scanners
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - UV flame scanner maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of UV Flame Scanners.
+    prerequisites:
+    - K03
+  - id: K02
+    term: TPP, BF, CO&CCP, CRMP scope units
+    type: system
+    origin: in_hira
+    why_needed: Named scope units.
+    depth: explain
+    search_hints:
+    - TPP blast furnace CO CCP CRMP
+    found_in:
+      section: '2.0'
+      quote: TPP, BF-1, 2 & 3, CO&CCP and CRMP
+  - id: K03
+    term: UV Flame Scanner
+    type: equipment
+    origin: in_hira
+    why_needed: Device maintained.
+    depth: detail
+    search_hints:
+    - UV flame detector burner
+    found_in:
+      section: '1.0'
+      quote: UV Flame Scanners
+    prerequisites:
+    - K04
+  - id: K04
+    term: Burner / furnace flame supervision context
+    type: system
+    origin: prerequisite
+    why_needed: Why scanners exist.
+    depth: explain
+    search_hints:
+    - flame supervision interlock
+    needed_by:
+    - K03
+    stop_reason: one_sentence_explainable
+  - id: K05
+    term: Inhaling particulate dust
+    type: hazard
+    origin: in_hira
+    why_needed: H1.
+    depth: detail
+    search_hints:
+    - dust irritation
+    found_in:
+      section: 5.0 H1
+      quote: Particulate matter
+  - id: K06
+    term: Contact with hot surfaces / flames
+    type: hazard
+    origin: in_hira
+    why_needed: H2 burns.
+    depth: detail
+    search_hints:
+    - hot surface burns furnace
+    found_in:
+      section: 5.0 H2
+      quote: Hot Surfaces / Flames
+  - id: K07
+    term: Contact with live wires
+    type: hazard
+    origin: in_hira
+    why_needed: H3 shock.
+    depth: detail
+    search_hints:
+    - electric shock
+    found_in:
+      section: 5.0 H3
+      quote: Live wires
+  - id: K08
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: H4.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H4
+      quote: Slip & Fall
+  - id: K09
+    term: Pre-job talk / dust mask
+    type: control
+    origin: in_hira
+    why_needed: H1 controls.
+    depth: explain
+    search_hints:
+    - dust mask
+    found_in:
+      section: 6.0 h1
+      quote: dust mask
+  - id: K10
+    term: Gloves for hot surfaces
+    type: control
+    origin: in_hira
+    why_needed: H2 PPE.
+    depth: explain
+    search_hints:
+    - heat gloves
+    found_in:
+      section: 6.0 h2
+      quote: hand gloves
+  - id: K11
+    term: Electrical isolation / shutdown / qualified / earthing / insulated tools / rubber gloves
+    type: control
+    origin: in_hira
+    why_needed: H3 electrical.
+    depth: detail
+    search_hints:
+    - electrical isolation flame scanner
+    found_in:
+      section: 6.0 h3
+      quote: Electrical supply is to be isolated
+  - id: K12
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H4.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h4
+      quote: Housekeeping
+  - id: K20
+    term: CEA / Rule 61E
+    type: standard
+    origin: in_hira
+    why_needed: Legal verbatim.
+    depth: explain
+    search_hints:
+    - CEA Rule 61E
+    found_in:
+      section: verbatim
+      quote: CEA Regulations
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K49
+    term: JB
+    type: acronym
+    origin: in_hira
+    why_needed: Junction boxes in H3 controls.
+    depth: define
+    search_hints:
+    - junction box
+    found_in:
+      section: 6.0 h3
+      quote: JBs
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: UV flame scanner maintenance
+  type: system
+  one_line: Maintain or replace ultraviolet flame scanners on fired equipment.
+  purpose_in_plant: Keeps flame-failure detection available for burner safety.
+  where_in_plant: 'Named units: TPP, blast furnaces, CO&CCP, CRMP.'
+  sources:
+  - &id002
+    url: https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/his/en-us/products/burner-and-boiler/documents/sps-his-c7076-uv-flame-detector-product-data.pdf
+    publisher: Honeywell – UV flame detector data
+    date_read: '2026-11-29'
+  - &id001
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Discuss hazards, use dust/heat/electrical PPE and isolations, replace scanner, restore
+    wiring/earthing, test as per site procedure.
+  hazards_to_people:
+  - Dust irritation
+  - Burns from hot surfaces/flames
+  - Shock
+  - Slips
+  usual_safeguards:
+  - Dust mask
+  - Gloves
+  - Electrical LOTO
+  - Housekeeping
+  why_humans_work_on_it: Dirty/failed scanners and planned replacement.
+  operating_conditions: []
+- id: K02
+  term: Named plant units in scope
+  type: system
+  one_line: Thermal power plant (TPP), blast furnaces 1–3, coke oven & by-product areas (CO&CCP), and
+    CRMP as written.
+  purpose_in_plant: Defines where scanner maintenance applies.
+  where_in_plant: Those process areas' fired equipment.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Expansion of CRMP
+  - Exact furnace list
+  how_it_works: Scanners are installed on burners/furnaces in these units; exact tag list is plant-specific.
+- id: K03
+  term: UV flame scanner
+  type: equipment
+  one_line: Detector that senses ultraviolet radiation from a flame to confirm flame presence.
+  purpose_in_plant: Inputs burner management / flame-failure trips.
+  where_in_plant: Sighted on burner flame via mounting tube/port.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: UV sensor generates a flame-present signal; loss of signal initiates safety response per
+    BMS logic.
+  hazards_to_people:
+  - Hot mounting
+  - Electrical terminals
+  - Dust at furnace
+  failure_modes:
+  - Dirty lens false flame loss
+  - Sensor failure
+  usual_safeguards:
+  - Isolate electrically
+  - Cool/guard hot surfaces
+  why_humans_work_on_it: Cleaning, alignment, replacement.
+  operating_conditions: []
+- id: K04
+  term: Flame supervision context
+  type: system
+  one_line: Burner management practice that proves flame and cuts fuel on flame failure.
+  purpose_in_plant: Explains why UV scanners are safety-critical.
+  where_in_plant: Fired heaters, boilers, furnaces.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Interlocks prevent unburned fuel accumulation.
+- id: K05
+  term: Dust inhalation
+  type: hazard
+  one_line: Breathing dust that irritates eyes, nose and throat.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: Dusty furnace areas.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation of eyes, nose, throat
+  usual_safeguards:
+  - Dust mask
+- id: K06
+  term: Hot surfaces / flames
+  type: hazard
+  one_line: Contact with hot metal or open flame causing burns.
+  purpose_in_plant: Hazard 2.
+  where_in_plant: Near burner fronts and scanner mounts.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns
+  usual_safeguards:
+  - Gloves
+  - Cooldown-down/shutdown
+- id: K07
+  term: Live electrical contact
+  type: hazard
+  one_line: Touching energised conductors causing shock or burns.
+  purpose_in_plant: Hazard 3.
+  where_in_plant: Scanner wiring, JBs, panels.
+  sources:
+  - &id003
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+    publisher: CEA – Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Shock
+  - burns
+  usual_safeguards:
+  - Isolate
+  - Insulated tools
+  - Rubber gloves
+  - Earthing
+- id: K08
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - *id001
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job talk and dust mask
+  type: control
+  one_line: Discuss safety then wear dust mask PPE.
+  purpose_in_plant: Addresses dust hazard.
+  where_in_plant: At job start.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Brief then don mask.
+- id: K10
+  term: Hand gloves for heat
+  type: control
+  one_line: Wear hand gloves against hot contact.
+  purpose_in_plant: Addresses burn hazard.
+  where_in_plant: When handling scanner near hot surfaces.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select heat-resistant gloves; wear while exposed.
+- id: K11
+  term: Electrical safe-work set
+  type: control
+  one_line: Isolate supply, take shutdown, PPE, qualified persons, earth JBs/panels, insulated tools,
+    rubber gloves.
+  purpose_in_plant: Prevents shock/burns.
+  where_in_plant: At scanner wiring and panels.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: LOTO, prove dead, earth, insulated tools, PPE.
+- id: K12
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: CEA electrical + Rule 61E PPE
+  type: standard
+  one_line: CEA regulations for electrical apparatus and AP Rule 61E for PPE as cited.
+  purpose_in_plant: Legal anchors for H3/PPE.
+  where_in_plant: Electrical and PPE compliance.
+  sources:
+  - *id003
+  - url: https://labour.ap.gov.in/
+    publisher: AP Labour Dept – Factories Rules context
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: CEA / AP Factories Rules
+    version_or_date: as cited
+    who_it_applies_to: Electrical work and PPE
+    clause_summary: Safe handling of supply lines/apparatus; PPE rule.
+    link: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id001
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id001
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id001
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id001
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id001
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id001
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source:
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id001
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id001
+  expansion: missing
+- id: K49
+  term: JB
+  expansion: Junction Box
+  definition: Enclosure where instrument/electrical cables are terminated and connected.
+  source:
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'

@@ -1,0 +1,2324 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-01
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of field instruments in poisonous / hazardous gas systems
+    type: system
+    origin: in_hira
+    why_needed: This is the whole activity the HIRA assesses; without it the document has no subject.
+    depth: detail
+    search_hints:
+    - instrument maintenance fuel gas lines steel plant
+    - field instrument replacement CO hazard
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+        transmitters, switches and other instruments like Analyzer ,which are used in systems and services
+        of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas.
+    prerequisites:
+    - K02
+    - K03
+    - K04
+    - K06
+    - K09
+    - K10
+    - K11
+    - K12
+  - id: K02
+    term: Steel plant fuel gas systems (end-to-end process context)
+    type: system
+    origin: in_hira
+    why_needed: The instruments sit on coke-oven, blast-furnace, converter and mixed-gas services; the
+      reader must know that process chain.
+    depth: detail
+    search_hints:
+    - integrated steel plant by-product fuel gas network
+    - BFG COG BOF mixed gas distribution
+    found_in:
+      section: 1.0 Activity
+      quote: systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas
+    prerequisites:
+    - K26
+    - K09
+    - K10
+    - K11
+    - K12
+    - K13
+  - id: K03
+    term: pressure transmitters
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment being maintained; isolation and gas exposure happen at this device.
+    depth: detail
+    search_hints:
+    - pressure transmitter working principle
+    - pressure transmitter isolation manifold
+    found_in:
+      section: 1.0 Activity
+      quote: pressure transmitters, differential pressure transmitters, switches and other instruments
+        like Analyzer
+    prerequisites:
+    - K07
+    - K36
+  - id: K04
+    term: differential pressure transmitters
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment; DP manifolds and dual impulse lines change how isolation is done.
+    depth: detail
+    search_hints:
+    - differential pressure transmitter three valve manifold
+    - DP transmitter impulse lines
+    found_in:
+      section: 1.0 Activity
+      quote: differential pressure transmitters
+    prerequisites:
+    - K07
+    - K03
+  - id: K05
+    term: switches
+    type: equipment
+    origin: in_hira
+    why_needed: Named field instruments in the activity list; readers need what a process switch is.
+    depth: explain
+    search_hints:
+    - pressure switch process instrumentation
+    - limit switch industrial gas line
+    found_in:
+      section: 1.0 Activity
+      quote: switches and other instruments like Analyzer
+    prerequisites:
+    - K36
+  - id: K06
+    term: Analyzer
+    type: equipment
+    origin: in_hira
+    why_needed: Named instrument type on gas services; sampling/analyzer interfaces can release gas.
+    depth: detail
+    search_hints:
+    - process gas analyzer steel plant
+    - CO analyzer sample system hazards
+    found_in:
+      section: 1.0 Activity
+      quote: other instruments like Analyzer
+    prerequisites:
+    - K13
+    - K07
+  - id: K07
+    term: impulse lines
+    type: equipment
+    origin: in_hira
+    why_needed: Controls require shutdown, isolation and draining of impulse lines before work.
+    depth: detail
+    search_hints:
+    - instrument impulse line gas service
+    - impulse tubing isolation drain vent
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 4
+      quote: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+        of job.
+    prerequisites:
+    - K36
+    - K13
+  - id: K08
+    term: portable monitor
+    type: equipment
+    origin: in_hira
+    why_needed: CO is measured with a calibrated portable monitor before and after isolation.
+    depth: detail
+    search_hints:
+    - portable CO monitor electrochemical calibration
+    - multi-gas detector carbon monoxide
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 5
+      quote: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor
+    prerequisites:
+    - K13
+    - K37
+  - id: K09
+    term: Coke oven gas
+    type: substance
+    origin: in_hira
+    why_needed: Named hazardous gas service on which instruments are maintained.
+    depth: detail
+    search_hints:
+    - coke oven gas composition CO H2S hazards SDS
+    - COG toxicity flammability steel plant
+    found_in:
+      section: 1.0 Activity
+      quote: Coke oven gas
+    prerequisites:
+    - K13
+  - id: K10
+    term: Blast furnace gas
+    type: substance
+    origin: in_hira
+    why_needed: Named hazardous gas service; high CO content drives poisoning risk.
+    depth: detail
+    search_hints:
+    - blast furnace gas composition carbon monoxide SDS
+    - BFG toxicity steel plant
+    found_in:
+      section: 1.0 Activity
+      quote: Blast furnace gas
+    prerequisites:
+    - K13
+  - id: K11
+    term: Converter gas
+    type: substance
+    origin: in_hira
+    why_needed: Named hazardous gas service; often extremely high CO.
+    depth: detail
+    search_hints:
+    - converter gas BOF LD gas composition CO
+    - converter gas SDS hazards
+    found_in:
+      section: 1.0 Activity
+      quote: Converter gas
+    prerequisites:
+    - K13
+  - id: K12
+    term: Mixed gas
+    type: substance
+    origin: in_hira
+    why_needed: Named blended fuel-gas service; CO content depends on blend.
+    depth: detail
+    search_hints:
+    - mixed gas steel plant BFG COG blend
+    - SG-21 mixed gas properties
+    found_in:
+      section: 1.0 Activity
+      quote: Mixed gas
+    prerequisites:
+    - K09
+    - K10
+    - K11
+    - K13
+  - id: K13
+    term: Carbon Monoxide (CO)
+    type: substance
+    origin: in_hira
+    why_needed: Primary toxic component measured and limited in the controls and legal section.
+    depth: detail
+    search_hints:
+    - carbon monoxide toxicity TWA STEL IDLH
+    - CO poisoning mechanism carboxyhemoglobin
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 5-6
+      quote: Carbon Monoxide (CO) gas ... CO concentration should be less than 50 ppm
+    prerequisites: []
+  - id: K14
+    term: Exposure to leakage of gases
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 is the main health risk the HIRA rates.
+    depth: detail
+    search_hints:
+    - fuel gas leak poisoning steel plant
+    - CO exposure irritation eyes nose throat
+    found_in:
+      section: 5.0 Hazard identification, Hazard 1
+      quote: 'Exposure to leakage of gases | Injury/ill-health: Gas poisoning, Irritation of eyes, nose,
+        throat'
+    prerequisites:
+    - K13
+    - K09
+    - K10
+    - K11
+    - K12
+  - id: K15
+    term: Equipment Handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 covers cuts, fracture and sprain during handling instruments/tools.
+    depth: detail
+    search_hints:
+    - manual handling injury industrial maintenance
+    - instrument removal musculoskeletal hazard
+    found_in:
+      section: 5.0 Hazard identification, Hazard 2
+      quote: 'Equipment Handling. | Injury/ill-health: Cuts. Fracture, sprain'
+    prerequisites: []
+  - id: K16
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3 covers sprain, cut injury and fracture from slips and falls.
+    depth: detail
+    search_hints:
+    - slip trip fall industrial workplace controls
+    - handrail housekeeping caution boards
+    found_in:
+      section: 5.0 Hazard identification, Hazard 3
+      quote: 'Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture'
+    prerequisites: []
+  - id: K17
+    term: Isolate the transmitter from process line
+    type: control
+    origin: in_hira
+    why_needed: Physical isolation control that stops live gas reaching the instrument being worked on.
+    depth: detail
+    search_hints:
+    - instrument isolation process line block valve
+    - LOTO pressure transmitter isolation
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 3
+      quote: Isolate the transmitter from process line before start of the job.
+    prerequisites:
+    - K03
+    - K36
+  - id: K18
+    term: Shutdown / isolation of the impulse lines and draining of impulse lines
+    type: control
+    origin: in_hira
+    why_needed: Removes trapped pressurized gas/fluid from tubing before opening the system.
+    depth: detail
+    search_hints:
+    - drain vent impulse lines before maintenance
+    - SG-21 gas impulse line isolation
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 4
+      quote: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+        of job.
+    prerequisites:
+    - K07
+    - K13
+  - id: K19
+    term: Measuring CO with properly calibrated portable monitor
+    type: control
+    origin: in_hira
+    why_needed: Verifies atmosphere is within the stated limit before/after isolation.
+    depth: detail
+    search_hints:
+    - CO monitoring before impulse line isolation
+    - calibrated portable gas detector procedure
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 5
+      quote: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor
+        before and after isolating impulse lines.
+    prerequisites:
+    - K08
+    - K13
+  - id: K20
+    term: CO concentration less than 50 ppm for 8 hours TWA
+    type: control
+    origin: in_hira
+    why_needed: Numeric acceptance criterion tied to legal TWA and used as a go/no-go limit.
+    depth: detail
+    search_hints:
+    - carbon monoxide 50 ppm TWA Factories Act
+    - occupational exposure limit CO 8 hour
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 6
+      quote: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+    prerequisites:
+    - K13
+    - K37
+    - K23
+  - id: K21
+    term: Limiting the time of exposure to 15 minutes
+    type: control
+    origin: in_hira
+    why_needed: Time-limiting control for exposure duration during the job.
+    depth: detail
+    search_hints:
+    - short term exposure limit 15 minutes CO
+    - time limiting exposure toxic gas work
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 7
+      quote: Limiting the time of exposure to 15 minutes
+    prerequisites:
+    - K13
+    - K23
+  - id: K22
+    term: Non-sparking tools or grease applied tools
+    type: control
+    origin: in_hira
+    why_needed: Control for hazard 2 that also reduces ignition risk near flammable gas.
+    depth: detail
+    search_hints:
+    - non-sparking tools fuel gas line
+    - grease smeared tools SG-21
+    found_in:
+      section: 6.0 Existing controls, hazard 2, control 1
+      quote: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+    prerequisites:
+    - K09
+    - K10
+    - K11
+    - K12
+  - id: K23
+    term: Second Schedule of the Factories Act 1948, Carbon Monoxide gas 50 ppm TWA
+    type: standard
+    origin: in_hira
+    why_needed: Legal exposure limit cited for CO in the HIRA.
+    depth: detail
+    search_hints:
+    - Factories Act 1948 Second Schedule carbon monoxide
+    - section 41F permissible limits
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.
+    prerequisites:
+    - K13
+    - K37
+  - id: K24
+    term: Section 36 of factories act 1948 for dangerous fumes and gases
+    type: standard
+    origin: in_hira
+    why_needed: Legal duty cited for precautions against dangerous fumes and gases.
+    depth: detail
+    search_hints:
+    - Factories Act 1948 Section 36 confined space fumes
+    - precautions dangerous fumes gases India
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: Section 36 of factories act 1948 for dangerous fumes and gases.
+    prerequisites:
+    - K14
+  - id: K25
+    term: 'Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21)'
+    type: standard
+    origin: in_hira
+    why_needed: Industry guideline cited for fuel-gas handling practice behind many controls.
+    depth: detail
+    search_hints:
+    - SG-21 Ministry of Steel handling fuel gases
+    - SG/21 BFG COG LDG mixed gas
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: 'Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)'
+    prerequisites:
+    - K09
+    - K10
+    - K11
+    - K12
+    - K13
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root plant context so a newcomer understands where fuel-gas systems exist.
+    depth: explain
+    search_hints:
+    - integrated steel plant process overview
+    - coke oven blast furnace BOF gas recovery
+    needed_by:
+    - K02
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K27
+    term: Instrumentation Department / C&I instrumentation context
+    type: concept
+    origin: in_hira
+    why_needed: Owning department and C&I context for who does the work.
+    depth: explain
+    search_hints:
+    - control and instrumentation department steel plant
+    - field instrumentation maintenance role
+    found_in:
+      section: header / 3.0 Personnel at risk
+      quote: Instrumentation Department ... Instrumentation department employees & contract workmen.
+    prerequisites:
+    - K44
+  - id: K28
+    term: Safety aspects including behavior aspects are discussed before start of the job
+    type: control
+    origin: in_hira
+    why_needed: Administrative pre-job discussion control for hazard 1.
+    depth: explain
+    search_hints:
+    - toolbox talk gas line work
+    - pre-job safety briefing steel plant
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K29
+    term: Clearance / Permission from competent authority
+    type: control
+    origin: in_hira
+    why_needed: Permission control that gates start of work.
+    depth: explain
+    search_hints:
+    - work permit clearance competent authority factory
+    - permit to work gas area
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 2
+      quote: Clearance /Permission to be taken from competent  authority.
+    prerequisites:
+    - K45
+  - id: K30
+    term: Usage of all applicable PPEs
+    type: control
+    origin: in_hira
+    why_needed: PPE control listed for gas exposure hazard.
+    depth: explain
+    search_hints:
+    - PPE for CO gas area steel plant
+    - respiratory protection fuel gas maintenance
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 8
+      quote: Usage of all applicable PPEs.
+    prerequisites:
+    - K38
+    - K33
+  - id: K31
+    term: Following guidelines of MSDS for related gas
+    type: control
+    origin: in_hira
+    why_needed: Requires workers to follow the substance safety data sheet for the gas being handled.
+    depth: explain
+    search_hints:
+    - MSDS SDS fuel gas workplace controls
+    - how to use safety data sheet maintenance
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 9
+      quote: Following guidelines of MSDS for related gas.
+    prerequisites:
+    - K34
+    - K40
+  - id: K32
+    term: Housekeeping, Caution boards, Training on safe practice, hand rails
+    type: control
+    origin: in_hira
+    why_needed: Controls listed against slip and fall.
+    depth: explain
+    search_hints:
+    - housekeeping handrails caution boards slip prevention
+    - safety training safe practice industrial
+    found_in:
+      section: 6.0 Existing controls, hazard 3, control 1
+      quote: Housekeeping, Caution boards , Training on safe practice, hand rails
+    prerequisites:
+    - K16
+  - id: K33
+    term: Management & use of PPEs (SG-18)
+    type: standard
+    origin: in_hira
+    why_needed: Cited industry guideline for PPE management.
+    depth: explain
+    search_hints:
+    - SG-18 PPE management Ministry of Steel
+    - personal protective equipment iron steel guidelines
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: Management & use of PPEs. (SG-18)
+    prerequisites:
+    - K38
+  - id: K34
+    term: MSDS
+    type: method
+    origin: in_hira
+    why_needed: Method/document type workers must follow for the related gas.
+    depth: explain
+    search_hints:
+    - material safety data sheet GHS SDS sections
+    - how MSDS informs workplace controls
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 9
+      quote: Following guidelines of MSDS for related gas.
+  - id: K35
+    term: Risk assessment ratings (likelihood, severity, category, RAL)
+    type: method
+    origin: in_hira
+    why_needed: Reader must know what likelihood/severity/RAL mean in general to read section 9 without
+      changing ratings.
+    depth: explain
+    search_hints:
+    - occupational risk matrix likelihood severity
+    - risk acceptable level RAL concept
+    found_in:
+      section: 9.0 Risk ratings
+      quote: likelihood=Un Likely; severity=Slight harm; category=Very Low risk; RAL=RAL - 4
+    prerequisites:
+    - K41
+  - id: K36
+    term: process line
+    type: equipment
+    origin: in_hira
+    why_needed: The live piping the transmitter is isolated from.
+    depth: explain
+    search_hints:
+    - process piping instrument tap root valve
+    - fuel gas process line instrumentation
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 3
+      quote: Isolate the transmitter from process line before start of the job.
+  - id: K37
+    term: TWA
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in the 50 ppm control and legal citation.
+    depth: define
+    search_hints:
+    - time weighted average exposure limit definition
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 6
+      quote: 8 hours working Time WeightedAverage (TWA)
+  - id: K38
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in controls and SG-18 citation.
+    depth: define
+    search_hints:
+    - personal protective equipment definition
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 8
+      quote: Usage of all applicable PPEs.
+  - id: K39
+    term: CO
+    type: acronym
+    origin: in_hira
+    why_needed: Chemical formula/acronym used throughout controls and legal text.
+    depth: define
+    search_hints:
+    - CO carbon monoxide acronym
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 5
+      quote: Carbon Monoxide (CO)
+  - id: K40
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: Acronym for the safety data document named in controls.
+    depth: define
+    search_hints:
+    - MSDS material safety data sheet acronym SDS
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 9
+      quote: guidelines of MSDS
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Risk Acceptable Level code used in ratings (RAL - 4).
+    depth: define
+    search_hints:
+    - risk acceptable level RAL occupational risk assessment
+    found_in:
+      section: 9.0 Risk ratings
+      quote: RAL=RAL - 4
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in OH&S Opportunities section.
+    depth: define
+    search_hints:
+    - OH&S occupational health and safety acronym
+    found_in:
+      section: 8.0 Risk assessment
+      quote: 'OH&S Opportunities: Nil.'
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in document reference QSHE-H-C&I-G-01.
+    depth: define
+    search_hints:
+    - QSHE quality safety health environment acronym
+    found_in:
+      section: header
+      quote: QSHE-H-C&I-G-01
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in document reference and denotes instrumentation domain.
+    depth: define
+    search_hints:
+    - C&I control and instrumentation acronym
+    found_in:
+      section: header
+      quote: QSHE-H-C&I-G-01
+  - id: K45
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Role that grants clearance/permission before the job.
+    depth: define
+    search_hints:
+    - competent authority factories permit to work
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 2
+      quote: Clearance /Permission to be taken from competent  authority.
+  - id: K46
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: One of the groups listed as personnel at risk.
+    depth: define
+    search_hints:
+    - contract workmen industrial safety definition
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation department employees & contract workmen.
+  - id: K47
+    term: Instrumentation department employees
+    type: role
+    origin: in_hira
+    why_needed: Employees named as at risk and owning the activity.
+    depth: define
+    search_hints:
+    - instrumentation technician steel plant role
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation department employees & contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance / replacement of field instruments on poisonous/hazardous fuel-gas systems
+  type: system
+  one_line: Scheduled or breakdown work to service or swap measuring instruments mounted on toxic fuel-gas
+    piping without leaving the gas free to escape into the work area.
+  purpose_in_plant: Keeps pressure, flow and composition measurements available so operators can run and
+    protect furnaces and gas networks safely.
+  where_in_plant: Typically at instrument racks, local panels and tapping points along coke-oven gas,
+    blast-furnace gas, converter/LD gas and mixed-gas mains and consumers across an integrated steel plant.
+  sources:
+  - &id001
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - &id003
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.aist.org/AIST/aist/AIST/Publications/safety%20first/17_may_safety_first.pdf
+    publisher: AIST – Gas odorization / steel mill gas safety article
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Exact job steps and restore-to-service sequence at this site
+  - Which zones and gas services are in scope for this HIRA
+  - Permit and competent-authority names used locally
+  how_it_works: 'Sequence in general: (1) pre-job safety discussion and permission from the area authority;
+    (2) confirm atmosphere with a calibrated CO/portable monitor; (3) isolate the instrument from the
+    live process line using root/block valves or manifold valves; (4) shut, isolate and drain/vent impulse
+    lines so trapped gas/pressure is relieved to a safe place; (5) re-check CO; (6) open, remove or replace
+    the transmitter/switch/analyzer hardware using correct tools; (7) remake joints, leak-check, restore
+    valves in the correct order, and return the loop to service. On fuel-gas service the critical physical
+    idea is positive isolation plus verification that residual toxic gas is below the plant/legal limit
+    before flanges are opened.'
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: India Factories Act Second Schedule 8-hour TWA limit for carbon monoxide (also used as HIRA
+      acceptance criterion)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: <=50
+    unit: ppm
+    basis: 'SG/21 example criterion: check CO in working area / vicinity less than or equal to 50 ppm
+      before hot work near charged gas lines'
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Working on a transmitter that is still open to the process line → sudden release of fuel gas / CO.
+  - Draining impulse lines without monitoring → unrecognized toxic atmosphere.
+  - Using sparking tools on flammable gas service → ignition at a leak.
+  - Restoring valves in the wrong order on a DP manifold → over-ranging the sensor or bypassing process
+    fluid through the equalizer.
+  hazards_to_people:
+  - Inhalation of leaked fuel gas (especially CO) causing poisoning, eye/nose/throat irritation, unconsciousness
+    or death.
+  - Cuts, sprains or fractures while lifting/handling instruments and tools.
+  - Slips and falls on platforms, stairs or oily floors around gas systems.
+  usual_safeguards:
+  - 'Typical practice (not claiming this plant): permit/clearance, toolbox talk, calibrated portable CO
+    monitor, isolation and drain of impulse lines, PPE per SDS/SG-18, non-sparking tools, housekeeping
+    and handrails.'
+  why_humans_work_on_it: Transmitters, switches and analyzers drift, plug, leak or fail; impulse lines
+    foul; and replacements are needed after damage. Work is typically periodic preventive maintenance
+    plus breakdown repair. The job involves isolation, venting/draining, mechanical change-out, electrical/loop
+    checks and controlled return to service.
+  related:
+  - K02
+  - K03
+  - K04
+  - K07
+  - K08
+  - K14
+- id: K02
+  term: Steel plant fuel gas systems (BFG, COG, converter/LD gas, mixed gas)
+  type: system
+  one_line: The network that collects by-product gases from ironmaking and steelmaking, cleans and stores
+    them, blends them as needed, and distributes them as fuel to plant consumers.
+  purpose_in_plant: Recovers chemical energy from process gases and supplies burners, stoves, boilers
+    and furnaces while the same pipes create toxic and flammable atmospheres if they leak.
+  where_in_plant: Typically from coke ovens and by-product plant, blast furnace gas cleaning/holders,
+    BOF/converter gas recovery, mixing stations, and distribution mains to reheating furnaces, power plant
+    and other consumers.
+  sources:
+  - *id001
+  - &id005
+    url: https://ep.liu.se/ecp/057/vol7/008/ecp57vol7_008.pdf
+    publisher: Linköping University ECP – Oxygen enrichment / mixed process gases in steel plant
+    date_read: '2026-11-29'
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Site-specific gas network diagram and which services feed each instrument zone
+  how_it_works: Coal is carbonized in coke ovens → coke oven gas is cleaned and sent to the fuel-gas network.
+    Iron ore is reduced in the blast furnace → blast furnace gas is cleaned and often stored in a gas
+    holder. Hot metal is refined in a basic oxygen converter → converter/LD gas rich in CO may be recovered.
+    Gases are sometimes blended (mixed gas) to a target heating value, then piped under controlled pressure
+    to users. Field instruments on these systems measure pressure, differential pressure, and composition
+    so the network can be operated safely.
+  operating_conditions:
+  - value: 23-27
+    unit: '% by volume'
+    basis: Typical CO content of blast furnace gas in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: 6-10
+    unit: '% by volume'
+    basis: Typical CO content of coke oven gas in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: 60-70
+    unit: '% by volume'
+    basis: Typical CO content of LD/converter gas in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: 10-60
+    unit: '% by volume'
+    basis: CO content of mixed gas depending on composition (SG/21 Table 1)
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak at flange, valve packing, instrument tap or impulse line → toxic/flammable atmosphere.
+  - Loss of positive pressure / air ingress → explosive mixture inside a gas main.
+  - Failed isolation during maintenance → worker exposure to undiluted process gas.
+  hazards_to_people:
+  - CO poisoning from invisible/odourless leaks (BFG, LDG, many mixed gases).
+  - Fire or explosion if an ignition source meets a flammable leak or air-gas mixture.
+  - Eye/nose/throat irritation from gas constituents and combustion products.
+  usual_safeguards:
+  - 'Typical practice: continuous/portable CO monitoring, permits, positive isolation, purging, non-sparking
+    tools, training, emergency response arrangements (per SG/21 style guidance).'
+  why_humans_work_on_it: Instruments and impulse lines on the gas network need calibration, unplugging,
+    gasket changes and replacements. Humans must approach live or recently isolated gas equipment to keep
+    measurement and control available.
+  related:
+  - K09
+  - K10
+  - K11
+  - K12
+  - K13
+  - K26
+- id: K03
+  term: Pressure transmitter (process pressure transmitter)
+  type: equipment
+  one_line: A field device that senses process pressure and converts it into a standard electrical or
+    digital signal for indication and control.
+  purpose_in_plant: Tells operators and control systems the pressure in a pipe, vessel or gas main so
+    the process can be regulated and protected.
+  where_in_plant: Typically mounted near the process tap or on an instrument rack, connected through impulse
+    tubing and isolation/root valves; signal cables go to a junction box or control system.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Manufacturer models and ranges used on each gas service
+  - Local isolation valve / manifold arrangement
+  how_it_works: Process pressure reaches a sensing diaphragm or similar element through an impulse line.
+    The deflection is converted (capacitance, piezoresistive, etc.) into a 4–20 mA or digital output.
+    A block/root valve isolates the transmitter; a vent/drain relieves trapped pressure before the instrument
+    is opened or removed.
+  operating_conditions: []
+  failure_modes:
+  - Plugged impulse line → false pressure reading.
+  - Diaphragm damage from overpressure or corrosive/dirty gas.
+  - Leak at process connection or vent → gas release to atmosphere.
+  - Electronics/power failure → loss of signal (fail direction depends on configuration).
+  hazards_to_people:
+  - Opening a still-pressurized transmitter or fitting on toxic fuel gas → inhalation of CO-bearing gas.
+  - Sharp edges and weight of the device during handling → cuts/sprains.
+  usual_safeguards:
+  - 'Typical: isolate, vent/drain, gas test, PPE, correct tools, leak check on return.'
+  why_humans_work_on_it: Calibration, zero checks, diaphragm seal issues, wiring faults and mechanical
+    damage require periodic attendance. Frequency varies by criticality; work usually includes isolation,
+    venting, replacement or calibration, and controlled recommissioning.
+  related:
+  - K04
+  - K07
+  - K17
+  - K36
+- id: K04
+  term: Differential pressure transmitter (DP transmitter)
+  type: equipment
+  one_line: A transmitter that measures the difference between two pressures (high and low taps), commonly
+    for flow, level or filter differential.
+  purpose_in_plant: Provides the differential signal used for flow inference across orifices, level in
+    pressurized vessels, or differential across equipment on gas services.
+  where_in_plant: Usually close-coupled to a three-valve or five-valve manifold with two impulse lines
+    from high and low process taps.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Manifold type and tap locations on each DP application
+  how_it_works: High-side and low-side pressures act on opposite sides of a sensing capsule. A three-valve
+    manifold has two block valves and an equalizing valve. To take the transmitter out of service safely,
+    block valves are closed and the equalizer used so the cell is not over-ranged; then vents/drains relieve
+    trapped fluid/gas before disconnection.
+  operating_conditions: []
+  failure_modes:
+  - Equalizer left open with both blocks open → cross-flow through impulse lines / loss of fill fluid.
+  - One side plugged → large false DP and possible control upset.
+  - Leak on either impulse line → gas escape and wrong reading.
+  hazards_to_people:
+  - Same toxic-gas release risk as pressure transmitters when impulse lines contain fuel gas.
+  - Handling heavy manifolds/transmitters → musculoskeletal injury.
+  usual_safeguards:
+  - 'Typical: follow manifold sequence, isolate and drain both sides, CO monitoring on gas service, tag
+    valves.'
+  why_humans_work_on_it: DP cells need zeroing, calibration, manifold gasket changes and unplugging of
+    impulse lines. Humans perform this under isolation because wrong valve order can damage the sensor
+    or release process gas.
+  related:
+  - K03
+  - K07
+  - K18
+- id: K05
+  term: Process switches (pressure/flow/level switches)
+  type: equipment
+  one_line: Field devices that change an electrical contact state when a process variable crosses a set
+    point.
+  purpose_in_plant: Provide simple on/off signals for alarms, interlocks or starting/stopping equipment
+    based on pressure or related variables.
+  where_in_plant: Mounted on process piping or vessels, often via the same style of impulse connection
+    used by transmitters.
+  sources:
+  - *id003
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Which switch types and set points exist on the named gas services
+  how_it_works: A sensing element moves with pressure (or another variable) and actuates a microswitch
+    or similar contact at a calibrated trip point. Maintenance still requires isolation from the process
+    because the sensing chamber may contain process gas.
+  hazards_to_people:
+  - Opening a switch still connected to fuel gas → toxic exposure.
+  - Manual handling injuries during replacement.
+  related:
+  - K03
+  - K36
+- id: K06
+  term: Analyzer (process / gas analyzer)
+  type: equipment
+  one_line: An instrument that measures composition of a process or sample gas stream (for example CO
+    or multi-component fuel gas analysis).
+  purpose_in_plant: Gives operators composition information needed for combustion control, gas mixing,
+    environmental reporting or safety monitoring.
+  where_in_plant: Often installed in analyzer houses or local shelters with sample takeoff, conditioning
+    (filters, coolers), and return/vent of sample gas.
+  sources:
+  - *id001
+  - *id002
+  - &id004
+    url: https://www.osha.gov/chemicaldata/462
+    publisher: OSHA – Carbon monoxide chemical data
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Analyzer technologies and sample-system tags used on these gas services
+  how_it_works: A sample is drawn from the process, conditioned, and presented to a sensing method (infrared,
+    electrochemical, chromatography, etc.). Sample lines and vents can contain the same toxic fuel gas
+    as the main, so isolation and gas testing apply when maintaining analyzers or their sample systems.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Workplace CO TWA reference often used when checking areas around gas equipment (Factories Act
+      Second Schedule)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Sample line leak → local toxic atmosphere.
+  - Plugged filter/cooler → bad reading and possible overpressure of sample components.
+  - Calibration drift → false composition used for control decisions.
+  hazards_to_people:
+  - Exposure to sample or vented fuel gas containing high CO.
+  - Confined analyzer-shelter atmospheres if ventilation fails.
+  usual_safeguards:
+  - 'Typical: ventilation, fixed/portable CO monitors, isolation of sample points, SDS-based PPE.'
+  why_humans_work_on_it: Analyzers need calibration gases, filter changes, sensor replacement and sample-line
+    cleaning. Humans enter analyzer areas and open sample systems that may still contain process gas.
+  related:
+  - K08
+  - K13
+  - K07
+- id: K07
+  term: Impulse lines (instrument impulse tubing)
+  type: equipment
+  one_line: Small-bore tubing that carries process pressure (and a small volume of process fluid or gas)
+    from the pipe tap to a transmitter, switch or manifold.
+  purpose_in_plant: Lets the sensitive instrument be mounted in an accessible place while still seeing
+    true process pressure.
+  where_in_plant: Run from root valves on gas mains or equipment to local instrument stands; may include
+    condensate pots, drip legs and manifolds.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Tubing material, routing and drain points on each gas service
+  how_it_works: When the root/block valve is open, process pressure communicates through the tube to the
+    instrument. For gas service the tube volume is process gas. Before maintenance, lines are isolated
+    and drained/vented so that opening fittings does not release pressurized toxic gas. SG/21 states gas
+    impulse lines shall not be repaired under pressure and shall not be blown out with the mouth; cleaning
+    uses compressed air/nitrogen after proper isolation.
+  operating_conditions: []
+  failure_modes:
+  - Leak at fitting → continuous gas release.
+  - Blockage → false instrument reading.
+  - Repair under pressure → sudden blowout of gas into the face/work area.
+  hazards_to_people:
+  - Direct jet or cloud of CO-bearing gas when a fitting is opened.
+  - Aspiration hazard if someone attempts to blow a line by mouth (prohibited in SG/21).
+  usual_safeguards:
+  - 'Typical: isolate both ends, drain/vent safely, gas test, never mouth-blow, use N2/air only after
+    isolation.'
+  why_humans_work_on_it: Impulse lines plug with dust, condensate or deposits and develop leaks. Clearing,
+    re-tubing and remaking joints is routine instrument maintenance on gas systems.
+  related:
+  - K03
+  - K04
+  - K18
+  common_confusions:
+  - Impulse line is not the main process pipe; it is the small instrument connection that still contains
+    process gas when open to the tap.
+- id: K08
+  term: Portable CO / multi-gas monitor (calibrated portable monitor)
+  type: equipment
+  one_line: A hand-carried detector that measures carbon monoxide (and often other gases) in air and displays
+    concentration in ppm.
+  purpose_in_plant: Gives workers a real-time check that the workplace atmosphere is within the accepted
+    CO limit before and after isolating impulse lines.
+  where_in_plant: Carried by people entering gas-hazard areas; used at the job point around transmitters,
+    flanges and drains.
+  sources:
+  - &id006
+    url: https://www.cdc.gov/niosh/docs/2003-154/pdfs/chapter-h.pdf
+    publisher: NIOSH – Portable electrochemical sensor methods (NMAM Chapter H)
+    date_read: '2026-11-29'
+  - url: https://www.figarosensor.com/product/docs/tgs5141-p00_technical%20infomation(en)_rev07.pdf
+    publisher: Figaro Engineering – CO electrochemical sensor technical information
+    date_read: '2026-11-29'
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm:
+  - Monitor make/model, alarm set points and calibration gas used on site
+  how_it_works: 'Most portable CO sensors are electrochemical: CO diffuses to a working electrode, is
+    oxidized, and produces a current proportional to concentration. Electronics convert that current to
+    a ppm reading and trigger alarms. Calibration uses clean zero air and a certified CO span gas; NIOSH
+    guidance stresses calibrating near expected temperature/humidity and checking often.'
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Common workplace reference / HIRA criterion for CO (8-h TWA basis in Factories Act Second Schedule)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '1200'
+    unit: ppm
+    basis: NIOSH IDLH for carbon monoxide
+    source:
+      url: https://cdc.gov/niosh/idlh/630080.html
+      publisher: NIOSH / CDC – Carbon monoxide IDLH
+      date_read: '2026-11-29'
+  - value: 20 to 50
+    unit: ppm
+    basis: Example span-gas concentration range often used to calibrate portable CO monitors (NIOSH NMAM
+      method guidance)
+    source:
+      url: https://www.cdc.gov/niosh/nmam/pdf/6604.pdf
+      publisher: NIOSH NMAM Method 6604 (CO)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Out-of-calibration or expired sensor → false low reading (fail-dangerous for the worker).
+  - Blocked inlet filter → slow or no response.
+  - Cross-interference or damage from other gases → biased reading.
+  hazards_to_people:
+  - Relying on a faulty monitor can leave workers in a toxic atmosphere without warning.
+  usual_safeguards:
+  - 'Typical: bump test/calibration before use, fresh-air zero, spare batteries, two-person working in
+    gas areas (SG/21).'
+  why_humans_work_on_it: Monitors themselves need calibration, sensor replacement and battery care. More
+    importantly, humans carry them as the primary atmospheric check during instrument jobs on gas systems.
+  related:
+  - K13
+  - K19
+  - K20
+- id: K09
+  term: Coke oven gas (COG)
+  type: substance
+  one_line: A flammable, toxic by-product gas from heating coal in coke ovens, containing hydrogen, methane,
+    carbon monoxide and often sulfur compounds.
+  purpose_in_plant: Used as a medium-to-high calorific fuel within the steelworks after cleaning.
+  where_in_plant: Generated at coke ovens/by-product plant and distributed in COG mains to consumers and
+    mixing stations.
+  sources:
+  - &id011
+    url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Raw-Coke-Oven-Gas.pdf
+    publisher: Stelco – Raw Coke Oven Gas SDS
+    date_read: '2026-11-29'
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Actual cleaned vs raw COG composition and H2S residual at this plant
+  how_it_works: Coal is heated without air in ovens; volatile matter leaves as raw coke oven gas, is cooled
+    and cleaned (tar, ammonia, light oil, sulfur removal to varying degrees), then compressed/distributed
+    as fuel.
+  operating_conditions:
+  - value: 4.5-7.0
+    unit: '% weight'
+    basis: Carbon monoxide fraction in example raw coke oven gas SDS (Stelco)
+    source:
+      url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Raw-Coke-Oven-Gas.pdf
+      publisher: Stelco – Raw Coke Oven Gas SDS
+      date_read: '2026-11-29'
+  - value: 6-10
+    unit: '% by volume'
+    basis: CO content of COG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '6'
+    unit: '% in air'
+    basis: Lower explosive limit for COG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '31'
+    unit: '% in air'
+    basis: Higher explosive limit for COG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak from piping, flanges, valves or instrument taps → atmospheric exposure.
+  - Accumulation in poorly ventilated pockets → rapid poisoning.
+  hazards_to_people:
+  - CO poisoning; additional toxicity from H2S/HCN/aromatics in raw gas.
+  - Fire/explosion; pyrophoric deposits can ignite when COG lines are opened to air (SG/21).
+  - Irritation of eyes, nose and throat.
+  usual_safeguards:
+  - 'Typical: CO monitoring, isolation/purging, SDS-based PPE, ignition control, training (SG/21 style).'
+  substance_extras:
+    composition_notes: 'Example raw COG SDS (Stelco): H2 about 52-59%, CH4 26-33%, CO 4.5-7%, plus H2S,
+      HCN and other toxics. SG/21 lists cleaned COG CO typically 6-10% vol.'
+    toxic_exposure_limits:
+    - value: '50'
+      unit: ppm
+      basis: Factories Act Second Schedule 8-hour TWA for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '400'
+      unit: ppm
+      basis: Factories Act Second Schedule 15-minute STEL for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '35'
+      unit: ppm
+      basis: NIOSH REL TWA for carbon monoxide (up to 10-hour)
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '200'
+      unit: ppm
+      basis: NIOSH ceiling for carbon monoxide
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    flammable_range_notes: Fuel gases are flammable/explosive in air within gas-specific LEL–UEL bands
+      (see SG/21 tables and SDS).
+    density_versus_air: CO vapor density about 0.97 (slightly lighter than air) per OSHA chemical data.
+    odour: 'Depends on gas: BFG/LDG/many mixed gases odourless; raw COG may have sulfur/tar odour.'
+    health_effects: CO binds hemoglobin forming carboxyhemoglobin; symptoms progress from headache/irritation
+      to confusion, unconsciousness and death. Eyes/nose/throat irritation also listed in this HIRA.
+    first_aid_high_level: Remove to fresh air, seek emergency medical care for CO poisoning; follow the
+      specific SDS for the gas mixture. Site emergency arrangements belong in Part B.
+  related:
+  - K13
+  - K12
+  - K14
+- id: K10
+  term: Blast furnace gas (BFG)
+  type: substance
+  one_line: A low-calorific, usually odourless process gas from the blast furnace that contains a large
+    fraction of carbon monoxide mixed with nitrogen and carbon dioxide.
+  purpose_in_plant: Recovered as fuel for hot stoves, boilers and other consumers after cleaning and often
+    storage in a gas holder.
+  where_in_plant: From blast-furnace top-gas cleaning plant through BFG mains and holders to users and
+    mixing stations.
+  sources:
+  - &id010
+    url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Blast-Furnace-Gas.pdf
+    publisher: Stelco – Blast Furnace Gas SDS
+    date_read: '2026-11-29'
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Plant BFG typical analysis and holder pressures
+  how_it_works: Air (often oxygen-enriched) blasts through a burden of ore, coke and flux; off-gas leaves
+    the furnace top, is cleaned of dust, and is used as fuel. High nitrogen content lowers heating value
+    but CO remains high enough to be lethal if leaked.
+  operating_conditions:
+  - value: 19-25
+    unit: '% weight'
+    basis: Carbon monoxide in example blast furnace gas SDS (Stelco)
+    source:
+      url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Blast-Furnace-Gas.pdf
+      publisher: Stelco – Blast Furnace Gas SDS
+      date_read: '2026-11-29'
+  - value: 23-27
+    unit: '% by volume'
+    basis: CO content of BFG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '35'
+    unit: '% in air'
+    basis: Lower explosive limit for BFG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '73.5'
+    unit: '% in air'
+    basis: Higher explosive limit for BFG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak from piping, flanges, valves or instrument taps → atmospheric exposure.
+  - Accumulation in poorly ventilated pockets → rapid poisoning.
+  hazards_to_people:
+  - Rapid CO poisoning because leaks give no smell warning.
+  - Asphyxiation and flammability/explosion hazards.
+  - Irritation listed in HIRA for gas exposure.
+  usual_safeguards:
+  - 'Typical: CO monitoring, isolation/purging, SDS-based PPE, ignition control, training (SG/21 style).'
+  substance_extras:
+    composition_notes: 'Example SDS (Stelco): N2 47-60%, CO 19-25%, CO2 17-25%, H2 2-9.6%. SG/21: CO typically
+      23-27% vol; odourless; highly toxic.'
+    toxic_exposure_limits:
+    - value: '50'
+      unit: ppm
+      basis: Factories Act Second Schedule 8-hour TWA for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '400'
+      unit: ppm
+      basis: Factories Act Second Schedule 15-minute STEL for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '35'
+      unit: ppm
+      basis: NIOSH REL TWA for carbon monoxide (up to 10-hour)
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '200'
+      unit: ppm
+      basis: NIOSH ceiling for carbon monoxide
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    flammable_range_notes: Fuel gases are flammable/explosive in air within gas-specific LEL–UEL bands
+      (see SG/21 tables and SDS).
+    density_versus_air: CO vapor density about 0.97 (slightly lighter than air) per OSHA chemical data.
+    odour: 'Depends on gas: BFG/LDG/many mixed gases odourless; raw COG may have sulfur/tar odour.'
+    health_effects: CO binds hemoglobin forming carboxyhemoglobin; symptoms progress from headache/irritation
+      to confusion, unconsciousness and death. Eyes/nose/throat irritation also listed in this HIRA.
+    first_aid_high_level: Remove to fresh air, seek emergency medical care for CO poisoning; follow the
+      specific SDS for the gas mixture. Site emergency arrangements belong in Part B.
+  related:
+  - K13
+  - K12
+  - K14
+- id: K11
+  term: Converter gas (BOF / LD gas)
+  type: substance
+  one_line: A process gas recovered during basic oxygen steelmaking that is often extremely rich in carbon
+    monoxide.
+  purpose_in_plant: Used as a high-CO fuel after recovery and cleaning, alone or blended into mixed gas.
+  where_in_plant: At the steel melting shop / converter gas recovery system, then into plant fuel-gas
+    distribution.
+  sources:
+  - &id012
+    url: https://europeanprocurementorg-avileshub.arcelormittal.com/asturias%20documentation/Seguridad%20y%20Salud/Emergencias/02_EMERGENCIAS%20AVIL%C3%89S/ENERGIAS_FLUIDOS%20AVILES/4_FLUIDOS%20AVILES%20PAU%20ANEXO%20VI%20FDS%20rev3/FDS%20GAS%20CONVERTIDOR%202020.pdf
+    publisher: ArcelorMittal España – Gas de convertidor SDS
+    date_read: '2026-11-29'
+  - *id001
+  - url: https://ifrf.net/research/handbook/what-are-the-fuel-combustion-and-flue-gas-properties-of-basic-oxygen-furnace-gas-bofg/
+    publisher: IFRF – BOFG fuel properties handbook
+    date_read: '2026-11-29'
+  - url: https://www.ispatguru.com/converter-gas-its-characteristics-and-safety-requirements/
+    publisher: IspatGuru – Converter gas characteristics and safety
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Whether converter gas is recovered on this site and its design composition
+  how_it_works: Oxygen blown onto hot metal decarburizes the bath; off-gas rich in CO is captured in a
+    recovery hood/system during part of the blow, cleaned, and sent to holders or the mixed-gas network.
+  operating_conditions:
+  - value: 50-85
+    unit: '% by volume'
+    basis: Carbon monoxide range in ArcelorMittal converter-gas SDS
+    source:
+      url: https://europeanprocurementorg-avileshub.arcelormittal.com/asturias%20documentation/Seguridad%20y%20Salud/Emergencias/02_EMERGENCIAS%20AVIL%C3%89S/ENERGIAS_FLUIDOS%20AVILES/4_FLUIDOS%20AVILES%20PAU%20ANEXO%20VI%20FDS%20rev3/FDS%20GAS%20CONVERTIDOR%202020.pdf
+      publisher: ArcelorMittal España – Gas de convertidor SDS
+      date_read: '2026-11-29'
+  - value: 60-70
+    unit: '% by volume'
+    basis: CO content of LDG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '15'
+    unit: '% in air'
+    basis: Lower explosive limit for LDG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: '72'
+    unit: '% in air'
+    basis: Higher explosive limit for LDG in SG/21 Table 1
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak from piping, flanges, valves or instrument taps → atmospheric exposure.
+  - Accumulation in poorly ventilated pockets → rapid poisoning.
+  hazards_to_people:
+  - Very high acute toxicity from CO; short exposures to undiluted gas can be fatal.
+  - Extremely flammable compressed/process gas hazards.
+  - Reproductive toxicity classifications appear on some converter-gas SDS documents (confirm local SDS).
+  usual_safeguards:
+  - 'Typical: CO monitoring, isolation/purging, SDS-based PPE, ignition control, training (SG/21 style).'
+  substance_extras:
+    composition_notes: 'ArcelorMittal SDS example: CO 50-85 vol%, N2 10-30%, CO2 10-25%, H2 0.4-7%. SG/21
+      LDG: CO 60-70% vol; extremely toxic; odourless.'
+    toxic_exposure_limits:
+    - value: '50'
+      unit: ppm
+      basis: Factories Act Second Schedule 8-hour TWA for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '400'
+      unit: ppm
+      basis: Factories Act Second Schedule 15-minute STEL for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '35'
+      unit: ppm
+      basis: NIOSH REL TWA for carbon monoxide (up to 10-hour)
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '200'
+      unit: ppm
+      basis: NIOSH ceiling for carbon monoxide
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    flammable_range_notes: Fuel gases are flammable/explosive in air within gas-specific LEL–UEL bands
+      (see SG/21 tables and SDS).
+    density_versus_air: CO vapor density about 0.97 (slightly lighter than air) per OSHA chemical data.
+    odour: 'Depends on gas: BFG/LDG/many mixed gases odourless; raw COG may have sulfur/tar odour.'
+    health_effects: CO binds hemoglobin forming carboxyhemoglobin; symptoms progress from headache/irritation
+      to confusion, unconsciousness and death. Eyes/nose/throat irritation also listed in this HIRA.
+    first_aid_high_level: Remove to fresh air, seek emergency medical care for CO poisoning; follow the
+      specific SDS for the gas mixture. Site emergency arrangements belong in Part B.
+  related:
+  - K13
+  - K12
+  - K14
+- id: K12
+  term: Mixed gas (MG) – blended steel-plant fuel gas
+  type: substance
+  one_line: A blended fuel made from blast-furnace gas, coke-oven gas and/or converter gas mixed to a
+    target heating value and flow.
+  purpose_in_plant: Stabilizes fuel quality for boilers, reheating furnaces and other consumers when individual
+    by-product gases vary.
+  where_in_plant: At mixing stations / mixed-gas holders and on mixed-gas distribution mains and instrument
+    taps.
+  sources:
+  - *id001
+  - *id005
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Blend recipe and resulting CO% used at this plant
+  how_it_works: Individual process gases are metered into a mixer or holder so the outgoing stream meets
+    a heating-value target. Composition—and therefore CO content and explosivity—changes with the recipe.
+  operating_conditions:
+  - value: 10-60
+    unit: '% by volume'
+    basis: CO content of mixed gas depending on composition (SG/21 Table 1)
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: 10-30
+    unit: '% in air'
+    basis: Lower explosive limit range for mixed gas (SG/21 Table 1)
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  - value: 35-70
+    unit: '% in air'
+    basis: Higher explosive limit range for mixed gas (SG/21 Table 1)
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak from piping, flanges, valves or instrument taps → atmospheric exposure.
+  - Accumulation in poorly ventilated pockets → rapid poisoning.
+  hazards_to_people:
+  - CO poisoning risk varies with blend but remains serious.
+  - Fire/explosion; no reliable odour warning for many blends.
+  usual_safeguards:
+  - 'Typical: CO monitoring, isolation/purging, SDS-based PPE, ignition control, training (SG/21 style).'
+  substance_extras:
+    composition_notes: 'SG/21: mixed gas highly toxic; CO 10-60% depending on composition; odourless;
+      LEL/HEL depend on blend.'
+    toxic_exposure_limits:
+    - value: '50'
+      unit: ppm
+      basis: Factories Act Second Schedule 8-hour TWA for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '400'
+      unit: ppm
+      basis: Factories Act Second Schedule 15-minute STEL for carbon monoxide
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '35'
+      unit: ppm
+      basis: NIOSH REL TWA for carbon monoxide (up to 10-hour)
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '200'
+      unit: ppm
+      basis: NIOSH ceiling for carbon monoxide
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    flammable_range_notes: Fuel gases are flammable/explosive in air within gas-specific LEL–UEL bands
+      (see SG/21 tables and SDS).
+    density_versus_air: CO vapor density about 0.97 (slightly lighter than air) per OSHA chemical data.
+    odour: 'Depends on gas: BFG/LDG/many mixed gases odourless; raw COG may have sulfur/tar odour.'
+    health_effects: CO binds hemoglobin forming carboxyhemoglobin; symptoms progress from headache/irritation
+      to confusion, unconsciousness and death. Eyes/nose/throat irritation also listed in this HIRA.
+    first_aid_high_level: Remove to fresh air, seek emergency medical care for CO poisoning; follow the
+      specific SDS for the gas mixture. Site emergency arrangements belong in Part B.
+  related:
+  - K09
+  - K10
+  - K11
+  - K13
+- id: K13
+  term: Carbon monoxide (CO)
+  type: substance
+  one_line: A colorless, odorless, flammable gas that binds to hemoglobin more strongly than oxygen and
+    causes chemical asphyxia.
+  purpose_in_plant: Present as a major toxic constituent of steel-plant fuel gases; workplace concentration
+    is the key measured control parameter in this HIRA.
+  where_in_plant: Inside fuel-gas pipes and, after leaks or during venting/draining of impulse lines,
+    in workplace air around gas systems and instrument jobs.
+  sources:
+  - *id004
+  - url: https://cdc.gov/niosh/idlh/630080.html
+    publisher: NIOSH / CDC – Carbon monoxide IDLH
+    date_read: '2026-11-29'
+  - &id007
+    url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+    date_read: '2026-11-29'
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Plant alarm set points and response actions for given CO readings
+  how_it_works: CO is produced whenever carbonaceous material reacts with limited oxygen (as in blast
+    furnaces, coke ovens and converters). Inhaled CO forms carboxyhemoglobin, reducing oxygen delivery
+    to tissues. SG/21 notes hemoglobin affinity for CO hundreds of times that for oxygen. Because CO is
+    colorless and odorless, instruments—not smell—are required to detect it.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Factories Act Second Schedule 8-hour TWA; OSHA PEL 8-hour TWA
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '55'
+    unit: mg/m3
+    basis: Factories Act Second Schedule / OSHA equivalent mass concentration for 50 ppm TWA
+    source:
+      url: https://www.osha.gov/chemicaldata/462
+      publisher: OSHA – Carbon monoxide chemical data
+      date_read: '2026-11-29'
+  - value: '400'
+    unit: ppm
+    basis: Factories Act Second Schedule 15-minute STEL
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '1200'
+    unit: ppm
+    basis: NIOSH IDLH
+    source:
+      url: https://cdc.gov/niosh/idlh/630080.html
+      publisher: NIOSH / CDC – Carbon monoxide IDLH
+      date_read: '2026-11-29'
+  - value: '12.5'
+    unit: '% by volume'
+    basis: Lower explosive limit (OSHA)
+    source:
+      url: https://www.osha.gov/chemicaldata/462
+      publisher: OSHA – Carbon monoxide chemical data
+      date_read: '2026-11-29'
+  - value: '74'
+    unit: '% by volume'
+    basis: Upper explosive limit (OSHA)
+    source:
+      url: https://www.osha.gov/chemicaldata/462
+      publisher: OSHA – Carbon monoxide chemical data
+      date_read: '2026-11-29'
+  failure_modes:
+  - Undetected accumulation in work area.
+  - Monitor reading trusted despite failed calibration.
+  hazards_to_people:
+  - Headache, nausea, giddiness, impaired judgment, unconsciousness, death (SG/21 symptom progression).
+  - Irritation of eyes, nose and throat as listed in this HIRA for gas exposure.
+  - Fire/explosion within flammable range.
+  usual_safeguards:
+  - 'Typical: exposure limits, continuous/portable monitoring, ventilation, isolation, respiratory PPE
+    per SDS when required.'
+  substance_extras:
+    cas: 630-08-0
+    toxic_exposure_limits:
+    - value: '50'
+      unit: ppm
+      basis: 8-hour TWA – Factories Act Second Schedule / OSHA PEL
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '400'
+      unit: ppm
+      basis: 15-minute STEL – Factories Act Second Schedule
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    - value: '35'
+      unit: ppm
+      basis: NIOSH REL TWA
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '200'
+      unit: ppm
+      basis: NIOSH ceiling
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    - value: '1200'
+      unit: ppm
+      basis: NIOSH IDLH
+      source:
+        url: https://cdc.gov/niosh/idlh/630080.html
+        publisher: NIOSH / CDC – Carbon monoxide IDLH
+        date_read: '2026-11-29'
+    flammable_range: LEL 12.5% to UEL 74% by volume (OSHA)
+    density_versus_air: Vapor density about 0.97 (OSHA)
+    odour: Odorless
+    health_effects_by_dose: Effects scale with concentration and time via carboxyhemoglobin; SG/21 blood-CO
+      table links rising %COHb to headache, confusion, unconsciousness and death.
+    first_aid_high_level: Fresh air, emergency medical treatment; follow SDS. Do not treat plant emergency
+      phone numbers as Part A facts.
+  related:
+  - K09
+  - K10
+  - K11
+  - K12
+  - K20
+  common_confusions:
+  - 50 ppm TWA is an 8-hour average limit, not a guarantee that short peaks are harmless; the Second Schedule
+    also lists a 400 ppm 15-min STEL.
+  - The HIRA also lists a separate administrative limit of 15 minutes exposure time—confirm how the plant
+    applies TWA vs short-duration rules in Part B.
+- id: K14
+  term: Exposure to leakage of gases (gas poisoning / irritation)
+  type: hazard
+  one_line: Unplanned presence of fuel gas in the breathing zone leading to poisoning and irritation of
+    eyes, nose and throat.
+  purpose_in_plant: Names the primary health hazard when maintaining instruments on toxic gas systems.
+  where_in_plant: 'At any leak path: impulse-line drains, opened transmitter flanges, valve packings,
+    sample points, or poorly ventilated pockets near gas mains.'
+  sources:
+  - *id001
+  - *id004
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Historical leak locations and fixed monitor coverage on site
+  hazards_to_people:
+  - Inhalation of CO-bearing gas → carboxyhemoglobin formation → headache to fatal poisoning.
+  - Irritation of eyes, nose and throat as stated in the HIRA.
+  - Secondary trauma if a worker collapses in a hazardous area.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: HIRA / Factories Act referenced CO TWA acceptance level
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Isolation omitted
+  - Drain directed into work area
+  - Monitor not used or not calibrated
+  usual_safeguards:
+  - Isolation, draining, CO measurement, time limits, PPE, MSDS, clearance, pre-job talk – as listed in
+    the HIRA and detailed in SG/21 generically.
+  related:
+  - K13
+  - K17
+  - K18
+  - K19
+- id: K15
+  term: Equipment handling injuries
+  type: hazard
+  one_line: Injury from manually lifting, positioning or using tools and instruments—cuts, fractures and
+    sprains.
+  purpose_in_plant: Captures mechanical injury risk during instrument removal and tool use, separate from
+    gas toxicity.
+  where_in_plant: At local instrument racks, platforms and workshops where transmitters and tools are
+    handled.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Typical instrument weights and preferred handling aids on site
+  hazards_to_people:
+  - Cuts from sharp edges or tools
+  - Sprains and fractures from drops, awkward posture or slips while carrying equipment
+  usual_safeguards:
+  - 'Typical: proper tools (including non-sparking where required), training, gloves, stable footing,
+    team lifts for heavy items.'
+  related:
+  - K22
+  - K03
+- id: K16
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance leading to sprain, cut injury or fracture.
+  purpose_in_plant: Addresses access hazards on plant floors, stairs and platforms around the job.
+  where_in_plant: Walkways, stairways, oily or wet floors, and elevated instrument platforms near gas
+    systems.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Platform standards and known slip locations in applicable zones
+  hazards_to_people:
+  - Sprain, cut injury, fracture as listed in the HIRA
+  - Fall from height if handrails missing on elevated racks
+  usual_safeguards:
+  - Housekeeping, caution boards, training on safe practice, hand rails (as listed).
+  related:
+  - K32
+- id: K17
+  term: Isolate transmitter from process line
+  type: control
+  one_line: Closing the valves that connect the live process pipe to the transmitter so process gas cannot
+    reach the instrument being opened.
+  purpose_in_plant: Creates a physical barrier between the hazardous gas main and the work.
+  where_in_plant: At root valves and/or manifold block valves adjacent to the transmitter.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Valve tagging/LOTO practice and who verifies isolation
+  how_it_works: A root or block valve in the impulse path is closed so the process pressure path is interrupted.
+    Isolation alone may leave pressurized gas trapped between the valve and the transmitter; draining/venting
+    (K18) is still required before opening fittings.
+  operating_conditions: []
+  failure_modes:
+  - Wrong valve closed
+  - Passing/leaking isolation valve
+  - Isolation not verified
+  hazards_to_people:
+  - False belief of isolation → opening a live gas connection
+  usual_safeguards:
+  - 'Typical: dual isolation where required, tagging, pressure-zero verification, independent check.'
+  related:
+  - K03
+  - K18
+  - K36
+- id: K18
+  term: Shutdown / isolation and draining of impulse lines
+  type: control
+  one_line: Taking impulse tubing out of service and emptying trapped process gas/fluid to a safe relief
+    path before starting mechanical work.
+  purpose_in_plant: Removes residual energy and toxic inventory from the small-bore lines workers will
+    open.
+  where_in_plant: At manifold vents/drains and designated safe drain points for instrument tubing on gas
+    services.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Approved drain/vent points and whether drains go to flare, safe area, or atmosphere
+  how_it_works: 'After block valves are closed, vent/drain valves are opened slowly so trapped pressure
+    falls. On gas service the discharged gas may be toxic—atmosphere monitoring is required. SG/21: do
+    not repair gas impulse lines under pressure; do not blow them with the mouth; clean with air/N2 only
+    after isolation.'
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: CO acceptance referenced by HIRA for work atmosphere
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Drain into occupied area without monitoring
+  - Incomplete drain leaving pressure in fittings
+  hazards_to_people:
+  - Face-level CO release during venting
+  - Projectile injury from pressurized fittings
+  usual_safeguards:
+  - Monitor before/after, PPE, controlled vent path, verify zero energy.
+  related:
+  - K07
+  - K19
+- id: K19
+  term: Measuring CO with a calibrated portable monitor before and after isolating impulse lines
+  type: control
+  one_line: Using a working, calibrated detector to prove the air CO level is acceptable at the key moments
+    of the job.
+  purpose_in_plant: Detects invisible CO that smell cannot warn about, both before workers trust isolation
+    and after lines are disturbed.
+  where_in_plant: At the breathing zone and near drain/vent points of the instrument job.
+  sources:
+  - *id006
+  - *id001
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Exact alarm set points and actions if reading exceeds limit
+  how_it_works: Worker zeros/bump-tests the monitor, measures before isolation work, performs isolation/drain,
+    then measures again. If readings exceed the acceptance criterion, work stops and controls are reinforced.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: HIRA stated CO criterion linked to 8-hour TWA
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Uncalibrated instrument
+  - Measuring at the wrong location
+  - Ignoring alarms
+  hazards_to_people:
+  - False negative reading → continued work in toxic air
+  usual_safeguards:
+  - Calibration regime, bump tests, two-person rule in gas areas (SG/21).
+  related:
+  - K08
+  - K20
+- id: K20
+  term: CO < 50 ppm for 8-hour TWA
+  type: control
+  one_line: 'A numeric atmospheric acceptance rule: carbon monoxide in the work environment should be
+    below 50 parts per million on an 8-hour time-weighted-average basis.'
+  purpose_in_plant: Gives a clear go/no-go criterion aligned with the Factories Act Second Schedule limit
+    cited in the HIRA.
+  where_in_plant: Applied to the workplace air where instrument maintenance on gas systems is performed.
+  sources:
+  - *id007
+  - *id004
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - How the plant applies 50 ppm instantaneous portable readings versus true 8-hour TWA averaging
+  how_it_works: TWA means the average concentration over an 8-hour workday. The Second Schedule lists
+    CO at 50 ppm (55 mg/m3) TWA and also 400 ppm (440 mg/m3) as a 15-minute STEL. Portable monitors show
+    instantaneous ppm; plants must define how that reading is used against the TWA rule.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: 8-hour TWA permissible limit for CO – Factories Act Second Schedule
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '55'
+    unit: mg/m3
+    basis: Mass concentration equivalent listed with 50 ppm TWA
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '400'
+    unit: ppm
+    basis: 15-minute STEL for CO – Factories Act Second Schedule
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Treating any reading under 50 ppm as safe for unlimited time without considering peaks or STEL
+  hazards_to_people:
+  - Chronic or peak exposures still harmful if averaging rules are misunderstood
+  usual_safeguards:
+  - Combine with short-duration limits, continuous monitoring and stop-work triggers (Part B).
+  related:
+  - K23
+  - K21
+  - K37
+  common_confusions:
+  - HIRA also limits exposure duration to 15 minutes—relationship to the legal 15-min STEL of 400 ppm
+    must be confirmed in Part B, not assumed.
+- id: K21
+  term: Limiting exposure time to 15 minutes
+  type: control
+  one_line: An administrative rule that caps how long a person may remain exposed during the job at 15
+    minutes.
+  purpose_in_plant: Reduces dose when some exposure potential remains even with other controls.
+  where_in_plant: At the instrument job site during gas-system maintenance.
+  sources:
+  - *id007
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Whether 15 minutes is a hard stop-work limit regardless of CO reading
+  - How it interacts with the legal 15-minute STEL of 400 ppm CO
+  how_it_works: 'Time limiting reduces cumulative intake of toxic gas. It is a different control from
+    the concentration limit: even at moderate concentrations, shorter time lowers dose. The Factories
+    Act Second Schedule separately defines a 15-minute STEL of 400 ppm for CO; the HIRA''s 15-minute exposure
+    cap is an organisational control that Part B must explain.'
+  operating_conditions:
+  - value: '400'
+    unit: ppm
+    basis: Legal 15-minute STEL for CO in Factories Act Second Schedule (related but not identical concept)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - No timekeeping
+  - Multiple 15-minute entries without recovery intervals
+  hazards_to_people:
+  - Dose still accumulates if re-entry is repeated without limits
+  usual_safeguards:
+  - Rotation of workers, stopwatches/permits stating duration, atmosphere monitoring.
+  related:
+  - K20
+  - K23
+- id: K22
+  term: Non-sparking tools or grease-applied tools
+  type: control
+  one_line: Using tools that are less likely to create an ignition spark (non-sparking alloys) or that
+    have grease applied to reduce sparking when working near flammable gas.
+  purpose_in_plant: Lowers the chance that a tool impact ignites a flammable gas-air mixture during equipment
+    handling.
+  where_in_plant: At flanges, fittings and fasteners on or near fuel-gas instrument jobs.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Approved tool list and when grease-applied steel tools are accepted versus true non-sparking alloys
+  how_it_works: Friction or impact between certain metals can throw sparks. Non-ferrous non-sparking tools
+    reduce that risk. SG/21 also mentions grease-smeared tools as a practice when opening flanges on gas
+    systems to reduce spark generation. This control addresses ignition; it does not remove toxicity.
+  operating_conditions: []
+  failure_modes:
+  - Ordinary steel tools used in a flammable atmosphere
+  - Grease contaminated with grit still sparking
+  hazards_to_people:
+  - Fire/explosion if a spark meets a leak; also tool-related cuts if wrong tools improvised
+  usual_safeguards:
+  - Tool checks in permit, gas testing, remove ignition sources.
+  related:
+  - K15
+  - K09
+  - K25
+- id: K23
+  term: Factories Act 1948 – Second Schedule (permissible exposure limits) – Carbon monoxide
+  type: standard
+  one_line: Indian factories legislation schedule that sets numerical workplace exposure limits for listed
+    chemicals, including carbon monoxide.
+  purpose_in_plant: Provides the legal 50 ppm TWA figure cited in the HIRA for CO.
+  where_in_plant: Referenced by safety/legal compliance teams and used to set workplace exposure criteria
+    for CO.
+  sources:
+  - *id007
+  - &id008
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  - url: https://indiankanoon.org/doc/86061/
+    publisher: Indian Kanoon – Factories Act Section 41F
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Whether the plant still cites Factories Act schedules or successor OSHWC rules as the controlled legal
+    copy
+  standard_extras:
+    issuer: Government of India (Factories Act, 1948)
+    version_or_date: Second Schedule as substituted (see S.O. notifications); CO entry as published in
+      Schedule II tables
+    who_it_applies_to: Factories covered by the Act; Section 41F points to Second Schedule values as maximum
+      permissible thresholds
+    clause_summary: For Carbon monoxide, Time-weighted average concentration (TWA) (8 hrs) is 50 ppm and
+      55 mg/m3; Short-term exposure limit (STEL) (15 min) is 400 ppm and 440 mg/m3.
+    link: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  related:
+  - K20
+  - K13
+  common_confusions:
+  - HIRA text says 'second Schedule' and 'Carbon Mono Oxide gas 50 ppm TWA'—it does not restate the 400
+    ppm STEL; readers should still know STEL exists in the Schedule.
+- id: K24
+  term: Factories Act 1948 – Section 36 (precautions against dangerous fumes, gases, etc.)
+  type: standard
+  one_line: A legal provision requiring safe egress and atmospheric controls before people enter confined
+    spaces where dangerous gas, fume, vapour or dust may overcome them.
+  purpose_in_plant: Underpins the duty to test/control dangerous atmospheres and not send people into
+    hazardous confined spaces unprotected.
+  where_in_plant: Cited in legal requirements of HIRAs involving dangerous fumes and gases.
+  sources:
+  - &id009
+    url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  - *id008
+  confidence: high
+  plant_to_confirm:
+  - How the plant maps Section 36 duties to open-air impulse-line jobs versus true confined-space entry
+  standard_extras:
+    issuer: Government of India (Factories Act, 1948)
+    version_or_date: Section 36 as substituted by the Factories (Amendment) Act, 1987 (historical text
+      widely cited; successor codes may now apply nationally)
+    who_it_applies_to: Factories; persons controlling entry to confined spaces with dangerous atmospheres
+    clause_summary: No entry to listed confined spaces with dangerous gas/fume/vapour/dust without adequate
+      egress; before entry, practicable measures to bring levels within permissible limits and prevent
+      ingress, plus either competent-person written certification after testing or suitable breathing
+      apparatus with belt/rope held outside.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+  related:
+  - K14
+  - K45
+- id: K25
+  term: SG/21 – Safety Guideline for Handling of Fuel Gases (Ministry of Steel)
+  type: standard
+  one_line: An Indian Ministry of Steel safety guideline for handling blast-furnace gas, coke-oven gas,
+    LD/converter gas, mixed gas and LPG/propane in iron and steel plants.
+  purpose_in_plant: Gives sector practice for preventing fire, explosion and gas poisoning during work
+    on fuel-gas systems—including instrument impulse lines.
+  where_in_plant: Used as industry guidance referenced from HIRAs on fuel-gas work.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Controlled copy version in force at the organisation and any local stricter rules
+  standard_extras:
+    issuer: Ministry of Steel, Government of India
+    version_or_date: 'Doc. No: SG/21, Rev no. 00, Effective Date: 14.10.2019 (as published in the compiled
+      Safety Guidelines book)'
+    who_it_applies_to: Iron and steel industry workplaces handling the listed fuel gases
+    clause_summary: Sets properties/toxicity tables for BFG/COG/LDG/MG; CO health effects; non-sparking
+      tools; CO monitoring (including working-area CO <= 50 ppm examples for hot work); permits/clearances;
+      isolation; and specific rules such as not repairing gas impulse lines under pressure and not blowing
+      them by mouth.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Example SG/21 working-area CO check criterion before hot work near charged gas lines
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  related:
+  - K09
+  - K10
+  - K11
+  - K12
+  - K22
+- id: K26
+  term: Integrated steel plant (generic)
+  type: system
+  one_line: A steelworks that links raw-material handling, coke making, ironmaking, steelmaking, rolling
+    and energy networks on one site.
+  purpose_in_plant: 'Explains why coke-oven, blast-furnace, converter and mixed gases all appear in one
+    instrumentation HIRA: they are by-products of that linked process chain.'
+  where_in_plant: Typical layout stretches from coke plant and blast furnace through steel melting shop
+    to mills, with a shared fuel-gas and utilities network.
+  sources:
+  - *id005
+  - *id001
+  - *id002
+  confidence: medium
+  plant_to_confirm:
+  - Site map and which production units exist here
+  how_it_works: Iron ore and coke feed the blast furnace to make hot metal; converters refine hot metal
+    to steel; coke ovens supply coke and COG; recovered gases become plant fuel. Instrumentation departments
+    maintain field devices across these units.
+  related:
+  - K02
+- id: K27
+  term: Instrumentation / C&I department context
+  type: concept
+  one_line: The plant function that owns field measurement and control hardware—transmitters, switches,
+    analyzers—and keeps them working.
+  purpose_in_plant: Identifies who is exposed while maintaining instruments on hazardous gas services.
+  where_in_plant: Workshops, instrument racks and field locations across production units; document coding
+    often uses C&I in the reference.
+  sources:
+  - *id001
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Department structure and contractor supervision rules
+  how_it_works: C&I technicians diagnose faults, calibrate and replace field instruments, working under
+    permits from area owners. On gas systems they must combine instrument craft skill with gas-safety
+    controls.
+  related:
+  - K44
+  - K47
+  - K46
+- id: K28
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short meeting before work where hazards, controls and expected behaviours are talked through
+    with the team.
+  purpose_in_plant: Aligns everyone on gas, handling and access risks before tools come out.
+  where_in_plant: At the workplace or muster point immediately before the job starts.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Required briefing checklist and attendance records
+  how_it_works: Supervisor/competent person reviews the task, hazards, PPE, gas readings, isolation plan
+    and stop-work rules; workers confirm understanding. SG/21 similarly expects toolbox/pep talks before
+    gas work.
+  related:
+  - K01
+- id: K29
+  term: Clearance / permission from competent authority
+  type: control
+  one_line: Formal go-ahead from the role authorised to allow work in the area or on the system.
+  purpose_in_plant: Prevents unilateral start of work on hazardous gas equipment without area control.
+  where_in_plant: Issued by the nominated competent authority for the zone/system before maintenance begins.
+  sources:
+  - *id001
+  - *id009
+  confidence: medium
+  plant_to_confirm:
+  - Exact role title, permit form IDs and validity duration
+  how_it_works: Worker requests clearance; authority confirms process conditions, isolations and concurrent
+    activities; written or system permit is issued; work proceeds only within that permission.
+  related:
+  - K45
+- id: K30
+  term: Usage of applicable PPE
+  type: control
+  one_line: Wearing the personal protective equipment required for the hazards of the job and area.
+  purpose_in_plant: Last line of defence against residual gas, mechanical and slip hazards after higher
+    controls.
+  where_in_plant: On the person at the job site for the duration of exposure.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Mandatory PPE matrix for gas-instrument jobs including any respirator type
+  how_it_works: Based on hazard assessment and SDS/SG-18 style guidance, select helmet, eye protection,
+    gloves, footwear, clothing and respiratory protection as applicable; inspect before use; wear correctly.
+  related:
+  - K33
+  - K38
+- id: K31
+  term: Following MSDS guidelines for the related gas
+  type: control
+  one_line: Using the safety data sheet of the fuel gas as the reference for hazards, PPE, first aid and
+    handling precautions.
+  purpose_in_plant: Connects the generic job controls to the specific chemistry of COG, BFG, converter
+    or mixed gas.
+  where_in_plant: Referenced at planning and at the worksite whenever that gas is present.
+  sources:
+  - *id010
+  - *id011
+  - *id012
+  confidence: high
+  plant_to_confirm:
+  - Which SDS revision is controlled for each site gas
+  how_it_works: Before work, read the SDS sections on hazards, exposure controls, PPE and emergency measures
+    for the gas in the line; apply those instructions together with plant permits.
+  related:
+  - K34
+  - K40
+- id: K32
+  term: Housekeeping, caution boards, training, hand rails
+  type: control
+  one_line: 'A bundle of slip-and-fall controls: clean access, warning signs, safe-practice training and
+    physical edge protection.'
+  purpose_in_plant: Keeps walking/working surfaces usable and warns people of hazards while preventing
+    falls from edges.
+  where_in_plant: Along routes to instrument locations and on elevated platforms.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Inspection frequency for handrails and housekeeping ownership
+  how_it_works: Remove oil/debris (housekeeping); post caution boards; train people in safe movement practices;
+    maintain handrails on stairs and platforms.
+  related:
+  - K16
+- id: K33
+  term: SG/18 – Personal Protective Equipment (PPE) Management
+  type: standard
+  one_line: Ministry of Steel guideline on selecting, using, handling and maintaining PPE in iron and
+    steel workplaces.
+  purpose_in_plant: Supports the HIRA control that applicable PPE must be used, and the citation of SG-18.
+  where_in_plant: Referenced when specifying PPE programmes.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm:
+  - Local PPE standard referencing SG/18
+  standard_extras:
+    issuer: Ministry of Steel, Government of India
+    version_or_date: 'Doc. No: SG/18, Rev no. 00, Effective Date: 14.10.2019'
+    who_it_applies_to: Iron and steel industry workplaces needing PPE against physical, chemical and related
+      hazards
+    clause_summary: Defines PPE as clothing/equipment protecting the wearer; treats PPE as last line of
+      defence; assigns roles to managers, contractors and employees for selection, provision, use and
+      maintenance.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  related:
+  - K30
+  - K38
+- id: K34
+  term: MSDS / SDS (safety data sheet method of informing hazards)
+  type: method
+  one_line: A standardized document that states a substance's hazards, composition, controls, PPE and
+    emergency measures.
+  purpose_in_plant: Gives workers and planners the substance-specific rules the HIRA says must be followed
+    for the related gas.
+  where_in_plant: Kept with chemical inventories and at points of use; consulted before maintenance on
+    gas systems.
+  sources:
+  - *id010
+  - *id004
+  confidence: high
+  plant_to_confirm:
+  - Document control path for gas SDS binders
+  method_extras:
+    steps:
+    - Identify the exact gas/service
+    - Obtain the current SDS
+    - Read hazard classification, exposure limits, PPE, handling and first aid
+    - Apply those controls in the job plan and briefing
+    how_results_are_read: SDS exposure limits and PPE tables are inputs to permits and PPE selection;
+      they do not replace legal limits where law is stricter.
+  how_it_works: Manufacturer/importer publishes SDS sections; users retrieve the sheet for the product
+    and translate its controls into site practice.
+  related:
+  - K31
+  - K40
+- id: K35
+  term: Occupational risk rating method (likelihood × severity → category / RAL)
+  type: method
+  one_line: A structured way to judge how likely harm is and how bad it would be, then place the risk
+    in a category such as 'very low' with a Risk Acceptable Level code.
+  purpose_in_plant: Lets readers interpret section 9 ratings without changing them; organisation-specific
+    scales belong in Part B.
+  where_in_plant: Used when HIRAs are prepared and reviewed by safety and line organisations.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Exact likelihood and severity definitions
+  - Matrix and meaning of RAL - 4
+  - Acceptance rule used to declare 'no further action'
+  method_extras:
+    steps:
+    - Identify hazard
+    - Estimate likelihood using the organisation scale
+    - Estimate severity using the organisation scale
+    - Combine via the matrix into a risk category and RAL
+    - Decide actions from the acceptance rule
+    scales: Organisation-specific; Part A must not invent the plant matrix.
+    how_results_are_read: Report the stored rating only (R7). If scales are missing in Part B, say the
+      plant has not provided them (R6).
+  how_it_works: Assessors assign qualitative likelihood and severity labels, read the intersecting risk
+    category from a matrix, and record an RAL. This HIRA states risks are acceptable with RAL - 4 for
+    all three hazards.
+  related:
+  - K41
+- id: K36
+  term: Process line (live process piping)
+  type: equipment
+  one_line: The main piping that carries process fluid or gas at operating pressure, as distinct from
+    the small impulse tubing to instruments.
+  purpose_in_plant: Is the hazardous inventory source that must be valved off before instrument work.
+  where_in_plant: Gas mains, branch lines and equipment nozzles where instrument root valves are welded
+    or flanged.
+  sources:
+  - *id003
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Line lists and P&IDs for in-scope services
+  how_it_works: Process gas flows in the main line under controlled pressure. A root valve taps a small
+    flow path into impulse lines. Closing that path isolates the instrument from the process line.
+  hazards_to_people:
+  - Opening into a live process line releases large volumes of toxic/flammable gas compared with a short
+    impulse tube.
+  related:
+  - K17
+  - K07
+glossary:
+- id: K37
+  term: TWA
+  expansion: Time Weighted Average
+  definition: The average exposure to a substance over a stated working period, commonly 8 hours, used
+    in occupational exposure limits.
+  source: *id007
+- id: K38
+  term: PPE
+  expansion: Personal Protective Equipment
+  definition: Clothing and equipment worn to protect a person from workplace hazards when higher-order
+    controls do not remove all risk.
+  source: *id001
+- id: K39
+  term: CO
+  expansion: Carbon Monoxide
+  definition: A colorless, odorless, toxic and flammable gas (CAS 630-08-0) that is the principal poisonous
+    constituent of concern in steel-plant fuel gases.
+  source: *id004
+- id: K40
+  term: MSDS
+  expansion: Material Safety Data Sheet (now commonly Safety Data Sheet, SDS)
+  definition: A document giving hazard, handling, exposure-control and emergency information for a substance
+    or mixture.
+  source: *id010
+- id: K41
+  term: RAL
+  expansion: Risk Acceptable Level
+  definition: A code produced by the organisation's risk method indicating where a rated risk sits relative
+    to acceptance and required action; the plant must define what RAL - 4 means.
+  source: *id001
+- id: K42
+  term: OH&S
+  expansion: Occupational Health and Safety
+  definition: The discipline and management system concerned with preventing work-related injury and ill-health;
+    in this HIRA, OH&S opportunities are recorded as Nil.
+  source: *id001
+- id: K43
+  term: QSHE
+  expansion: Quality, Safety, Health and Environment (common expansion in industrial document coding;
+    confirm locally if different)
+  definition: A document-series prefix used in the HIRA reference QSHE-H-C&I-G-01 for quality/safety/health/environment
+    controlled documents.
+  source: *id001
+- id: K44
+  term: C&I
+  expansion: Control and Instrumentation
+  definition: The engineering domain that deals with measurement, control devices and related systems;
+    appears in the document reference QSHE-H-C&I-G-01.
+  source: *id003
+- id: K45
+  term: competent authority
+  expansion: missing
+  definition: The role empowered to grant clearance or permission for the job; the HIRA uses the phrase
+    without naming the title—organisation must define who it is.
+  source: *id009
+- id: K46
+  term: contract workmen
+  expansion: missing
+  definition: Workers engaged through a contractor rather than as direct employees; listed alongside instrumentation
+    department employees as personnel at risk.
+  source: *id001
+- id: K47
+  term: Instrumentation department employees
+  expansion: missing
+  definition: Direct employees of the instrumentation department who perform or supervise field-instrument
+    work and are listed as at risk in this HIRA.
+  source: *id001

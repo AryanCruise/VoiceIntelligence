@@ -1,0 +1,433 @@
+hira_ref: QSHE-H-C&I-G-01
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-01 | MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS
+    AND SERVICES | Instrumentation Department | Issue date 20-01-2024
+
+    1.0 Activity: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+    transmitters, switches and other instruments like Analyzer ,which are used in systems and services
+    of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas.'
+  plain_meaning: This controlled HIRA covers maintaining or replacing field instruments (pressure and
+    DP transmitters, switches, analyzers) that sit on toxic fuel-gas services—coke oven gas, blast furnace
+    gas, converter gas and mixed gas—owned by the instrumentation department.
+  topics_used:
+  - K01.one_line
+  - K01.how_it_works
+  - K02.one_line
+  - K03.one_line
+  - K04.one_line
+  - K09.one_line
+  - K10.one_line
+  - K11.one_line
+  - K12.one_line
+  - K27.one_line
+  - K43.definition
+  - K44.definition
+  does_not_say:
+  - Whether this is the live current revision
+  - Approver name/role and review interval
+  - Linked procedure IDs (permits, gas clearance, SMP)
+  implies:
+  - '[inference from K01.how_it_works, K02.how_it_works] The job is not generic instrument work in a safe
+    area; every named device may contain or release CO-bearing fuel gas when opened.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+    transmitters, switches and other instruments like Analyzer ,which are used in systems and services
+    of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas.
+  plain_meaning: 'People will service or swap pressure transmitters, differential-pressure transmitters,
+    switches and analyzers that are connected to four steel-plant fuel gases: coke oven gas, blast furnace
+    gas, converter gas and mixed gas.'
+  topics_used:
+  - K01.how_it_works
+  - K03.purpose_in_plant
+  - K04.how_it_works
+  - K05.one_line
+  - K06.one_line
+  - K09.substance_extras
+  - K10.substance_extras
+  - K11.substance_extras
+  - K12.one_line
+  does_not_say:
+  - Step-by-step site procedure including restore-to-service
+  - Which analyzer types and switch types are in scope
+  implies:
+  - '[inference from K01.how_it_works, K07.how_it_works] Replacement implies opening process connections
+    and impulse paths that can release gas unless isolated and drained.'
+- section: 2.0 Scope / applicability
+  as_written: all zones of the plant
+  plain_meaning: The activity is said to apply in every plant zone, not only one shop.
+  topics_used:
+  - K02.where_in_plant
+  - K26.one_line
+  does_not_say:
+  - Named zone list and which gas systems run through each zone
+  - Any zones excluded in practice despite the wording
+  implies:
+  - '[inference from K02.where_in_plant, K26.one_line] ''All zones'' means instrument workers may face
+    these gas hazards anywhere fuel-gas services exist across the integrated plant.'
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation department employees & contract workmen.
+  plain_meaning: Both direct instrumentation staff and contractor workers can be harmed by this activity.
+  topics_used:
+  - K47.definition
+  - K46.definition
+  - K27.one_line
+  does_not_say:
+  - Headcounts and which tasks contractors may perform
+  - Training/competency required before gas-instrument work
+  - Contractor induction and supervision rules
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ---------------
+
+    4.3 | Causes | ----------------'
+  plain_meaning: The incident fields for counts, injury nature and causes are blank in the extracted document.
+    Blank count boxes should be read as empty (not as the section number '4.2' which is parse noise for
+    Total).
+  topics_used:
+  - K35.one_line
+  does_not_say:
+  - Whether blank means zero incidents or not recorded
+  - Any near misses relevant to gas-instrument work
+  implies:
+  - '[inference from K35.method_extras] Without a filled incident history, past frequency cannot be used
+    to cross-check the ''Un Likely'' / ''Very unlikely'' ratings.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Exposure to leakage of gases | Injury/ill-health: Gas poisoning, Irritation of
+    eyes, nose, throat'
+  plain_meaning: If fuel gas leaks into the breathing zone during the job, people can be poisoned and
+    their eyes, nose and throat irritated—driven mainly by carbon monoxide and other gas constituents.
+  topics_used:
+  - K14.hazards_to_people
+  - K13.one_line
+  - K13.substance_extras
+  - K09.hazards_to_people
+  - K10.hazards_to_people
+  - K11.hazards_to_people
+  - K12.hazards_to_people
+  does_not_say:
+  - Which gas services historically leak at instrument taps
+  - Fixed CO monitor coverage at typical job points
+  implies:
+  - '[inference from K13.how_it_works, K14.hazards_to_people] Because CO is odorless, leakage exposure
+    can progress without smell warning; portable monitoring is therefore central to the later controls.'
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: 'Hazard 2: Equipment Handling. | Injury/ill-health: Cuts. Fracture, sprain'
+  plain_meaning: Moving or working with instruments and tools can cut people or cause fractures and sprains.
+  topics_used:
+  - K15.hazards_to_people
+  - K03.why_humans_work_on_it
+  does_not_say:
+  - Weight of typical assemblies and required lifting aids
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: 'Hazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture'
+  plain_meaning: Losing footing at the worksite can cause sprains, cuts or fractures.
+  topics_used:
+  - K16.hazards_to_people
+  - K32.one_line
+  does_not_say:
+  - Whether elevated instrument racks are in scope and fall-protection rules
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Before starting, the team holds a safety discussion covering hazards and expected safe
+    behaviours.
+  topics_used:
+  - K28.one_line
+  - K28.how_it_works
+  does_not_say:
+  - Required briefing checklist content and record form
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Clearance /Permission to be taken from competent  authority.
+  plain_meaning: Work must not start until the competent authority gives clearance/permission.
+  topics_used:
+  - K29.one_line
+  - K45.definition
+  does_not_say:
+  - Role title of competent authority and permit document ID
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Isolate the transmitter from process line before start of the job.
+  plain_meaning: Close the path from the live process pipe to the transmitter before mechanical work begins.
+  topics_used:
+  - K17.how_it_works
+  - K36.one_line
+  - K03.how_it_works
+  does_not_say:
+  - Root/manifold valve sequence and lock-out practice
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+    of job.
+  plain_meaning: Take impulse tubing out of service and drain/vent trapped gas/fluid before opening the
+    system.
+  topics_used:
+  - K18.how_it_works
+  - K07.how_it_works
+  - K07.usual_safeguards
+  does_not_say:
+  - Approved drain/vent destination for fuel-gas impulse lines
+  implies:
+  - '[inference from K07.how_it_works, K18.how_it_works] Draining on gas service can itself create a local
+    CO hazard, so monitoring (control 5) is needed around this step.'
+- section: 6.0 Existing controls, hazard 1, control 5
+  as_written: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor
+    before and after isolating impulse lines.
+  plain_meaning: Use a calibrated portable CO monitor to check the air before and after impulse-line isolation.
+  topics_used:
+  - K19.how_it_works
+  - K08.how_it_works
+  - K13.one_line
+  - K39.definition
+  does_not_say:
+  - Monitor model, calibration frequency and alarm set points
+- section: 6.0 Existing controls, hazard 1, control 6
+  as_written: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+  plain_meaning: The accepted CO level is below 50 ppm on an 8-hour time-weighted-average basis, matching
+    the cited legal TWA.
+  topics_used:
+  - K20.how_it_works
+  - K20.operating_conditions
+  - K37.definition
+  - K23.standard_extras
+  does_not_say:
+  - How portable instantaneous readings are judged against the 8-hour TWA wording
+  - Stop-work trigger if reading reaches or exceeds 50 ppm
+  implies:
+  - '[inference from K20.common_confusions, K23.standard_extras] The Second Schedule also lists a 400
+    ppm 15-minute STEL; the HIRA text only quotes the 50 ppm TWA.'
+- section: 6.0 Existing controls, hazard 1, control 7
+  as_written: Limiting the time of exposure to 15 minutes
+  plain_meaning: Even with other controls, time in the exposure situation is capped at 15 minutes.
+  topics_used:
+  - K21.how_it_works
+  - K21.plant_to_confirm
+  does_not_say:
+  - Whether 15 minutes is independent of the CO reading
+  - Allowed number of entries and rest intervals
+  implies:
+  - '[inference from K21.how_it_works, K23.standard_extras] The legal STEL uses a 15-minute window at
+    up to 400 ppm; this HIRA control uses 15 minutes as an exposure-duration cap—Part B must say how both
+    are applied.'
+- section: 6.0 Existing controls, hazard 1, control 8
+  as_written: Usage of all applicable PPEs.
+  plain_meaning: Workers must wear all PPE required for the job and gases present.
+  topics_used:
+  - K30.how_it_works
+  - K33.standard_extras
+  - K38.definition
+  does_not_say:
+  - Exact PPE list including any breathing apparatus / gas mask type
+- section: 6.0 Existing controls, hazard 1, control 9
+  as_written: Following guidelines of MSDS for related gas.
+  plain_meaning: Follow the safety data sheet for whichever fuel gas is in the line being worked.
+  topics_used:
+  - K31.how_it_works
+  - K34.method_extras
+  - K40.definition
+  does_not_say:
+  - Controlled SDS references for COG, BFG, converter gas and mixed gas
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+  plain_meaning: Use proper tools—specifically non-sparking tools or tools with grease applied—when handling
+    equipment, reducing both mechanical injury risk and ignition risk near flammable gas.
+  topics_used:
+  - K22.how_it_works
+  - K15.one_line
+  - K25.standard_extras
+  does_not_say:
+  - Approved non-sparking tool inventory and inspection rules
+  implies:
+  - '[inference from K22.how_it_works, K14.one_line] Although listed under equipment handling, this control
+    also addresses fire/explosion potential from fuel-gas leaks.'
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice, hand rails
+  plain_meaning: Keep the area tidy, post caution boards, train people in safe practice, and provide handrails
+    to prevent slips and falls.
+  topics_used:
+  - K32.how_it_works
+  - K16.usual_safeguards
+  does_not_say:
+  - Who owns housekeeping and handrail inspection frequency
+- section: 7.0 Legal / other requirements
+  as_written: 'The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.
+
+    Section 36 of factories act 1948 for dangerous fumes and gases.
+
+    a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)
+
+    b). Management & use of PPEs. (SG-18)'
+  plain_meaning: The HIRA cites the Factories Act Second Schedule CO 50 ppm TWA, Section 36 on dangerous
+    fumes/gases, Ministry of Steel SG-21 for fuel-gas handling, and SG-18 for PPE management.
+  topics_used:
+  - K23.standard_extras
+  - K24.standard_extras
+  - K25.standard_extras
+  - K33.standard_extras
+  - K20.operating_conditions
+  does_not_say:
+  - Plant-controlled copy versions of SG-21, SG-18 and the legal schedules in force
+  - Whether successor OSHWC Code rules have replaced Factories Act citations administratively
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 and 2 and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH&S Opportunities: Nil.'
+  plain_meaning: For all three hazards the document concludes the risks are acceptable if existing controls
+    are kept in place; no extra actions and no OH&S opportunities are listed.
+  topics_used:
+  - K35.how_it_works
+  - K42.definition
+  does_not_say:
+  - Written acceptance rule that maps ratings to 'acceptable'
+  - Who signed the acceptance decision and when
+  implies:
+  - '[inference from K35.method_extras, K20.one_line] Acceptability is declared relative to the organisation''s
+    method and the listed controls; Part A must not re-rate the hazards (R7).'
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Un Likely; severity=Slight harm; category=Very Low risk; RAL=RAL -
+    4
+
+    Hazard 2: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: 'As stored: Hazard 1 is Un Likely / Slight harm / Very Low risk / RAL-4; Hazard 2 is
+    Very unlikely / Moderate harm / Very low risk / RAL-4; Hazard 3 is Very unlikely / Slight harm / Very
+    low risk / RAL-4. These ratings are reported unchanged.'
+  topics_used:
+  - K35.method_extras
+  - K41.definition
+  - K14.one_line
+  - K15.one_line
+  - K16.one_line
+  does_not_say:
+  - Definitions of each likelihood and severity label
+  - Matrix showing how Un Likely + Slight harm becomes Very Low / RAL-4
+  - Meaning of RAL - 4 and required actions
+- section: Overall analysis
+  as_written: (reading-guide synthesis; not a HIRA section)
+  plain_meaning: 'The HIRA''s safety story is: instrument work on CO-bearing fuel gases can poison or
+    irritate people (hazard 1), with secondary handling and slip hazards. Controls combine permission,
+    isolation, impulse-line drain, calibrated CO checks against a 50 ppm TWA-linked limit, a 15-minute
+    exposure cap, PPE, SDS use, non-sparking/greased tools, and slip prevention. Legal anchors are Factories
+    Act Schedule II / Section 36 plus SG-21 and SG-18. All three hazards are rated very low / RAL-4 and
+    called acceptable if controls are maintained. Organisation-specific scales, competent-authority identity,
+    PPE lists, SDS copies and blank incident meaning remain for Part B.'
+  topics_used:
+  - K01.how_it_works
+  - K14.hazards_to_people
+  - K20.operating_conditions
+  - K25.one_line
+  - K35.how_it_works
+  does_not_say:
+  - End-to-end validated job procedure tying every control to a verifier
+  - Emergency response specific to CO incidents on instrument jobs
+  implies:
+  - '[inference from K13.hazards_to_people, K09.operating_conditions, K11.operating_conditions] Severity
+    labelled ''Slight harm'' for hazard 1 is a plant rating judgment; general knowledge of undiluted converter/BF
+    gas CO content shows why atmosphere control and isolation are non-negotiable even when the stored
+    rating is very low.'
+  - '[inference from K21.how_it_works, K20.how_it_works] The pair of concentration and duration controls
+    needs a plant rule explaining joint use before a reading agent can fully check adequacy.'
+cross_checks:
+- claim: Hazard 1 controls address gas poisoning and eye/nose/throat irritation from leakage.
+  check: Compared hazard 1 injury list with controls 1–9 and topic docs K14/K13/K17–K21/K30/K31.
+  result: consistent
+- claim: Control 'CO < 50 ppm 8-hour TWA' matches the Factories Act Second Schedule citation.
+  check: Compared control 6 text and legal section to K23.standard_extras (50 ppm TWA).
+  result: consistent
+- claim: 15-minute exposure limit is the same thing as the legal 15-minute STEL of 400 ppm CO.
+  check: Compared K21 plain text (duration cap) with Second Schedule STEL in K23; HIRA never states 400
+    ppm.
+  result: questionable
+- claim: Hazard 2 control (non-sparking/grease tools) addresses cuts/fracture/sprain.
+  check: Tool-type control primarily mitigates ignition and 'proper tools'; musculoskeletal link is indirect
+    versus injury list.
+  result: questionable
+- claim: Hazard 3 controls (housekeeping, caution boards, training, handrails) address slip & fall injuries.
+  check: Compared K16 and K32 with hazard 3 injury list.
+  result: consistent
+- claim: Risk ratings are consistent with 'risks considered acceptable' and RAL-4 for all hazards.
+  check: Section 8 acceptance statement vs section 9 categories; organisation matrix for RAL-4 not in
+    Part A.
+  result: cannot_tell
+- claim: Blank incident history supports 'Un Likely' / 'Very unlikely' likelihood labels.
+  check: Section 4 fields blank; no counts to compare with likelihood ratings (K35).
+  result: cannot_tell
+- claim: SG-21 citation supports impulse-line isolation/drain and portable CO monitoring controls.
+  check: K25.standard_extras and SG/21 impulse-line / portable detector clauses vs controls 4–5.
+  result: consistent
+employee_questions:
+- id: Q01
+  question: Provide the organisation's likelihood scale, severity scale, risk matrix and the meaning of
+    RAL - 4, including the acceptance rule used in this HIRA.
+  why_it_matters: Without these definitions a reading agent cannot explain or check the stored ratings
+    (priority for R7/R6).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: Who is the 'competent authority' that grants clearance/permission for this job, and what permit/clearance
+    form is used?
+  why_it_matters: Control 2 is otherwise an unnamed role; agents cannot verify the permission path.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 1
+- id: Q03
+  question: What is the step-by-step site procedure for isolating, draining and restoring transmitters/impulse
+    lines on each gas service, including stop-work triggers?
+  why_it_matters: Needed to explain how controls 3–5 are actually performed and verified.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q04
+  question: Does a blank incident-history section mean zero incidents or not recorded, and for what period?
+  why_it_matters: Required to interpret section 4 and to avoid misreading parse noise in totals.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q05
+  question: List the mandatory PPE (including respirator/gas-mask type if any) for this activity and the
+    controlled reference to SG-18.
+  why_it_matters: Control 8 says 'all applicable PPEs' without listing them.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled SDS references and actual compositions for coke oven gas, blast furnace
+    gas, converter gas and mixed gas used on site.
+  why_it_matters: Control 9 and substance hazards need plant-specific SDS/composition.
+  fills_part_b_field: organisation_context.substances_on_site
+  priority: 2
+- id: Q07
+  question: How should workers apply the 'CO < 50 ppm 8-hour TWA' rule together with the '15 minutes exposure'
+    limit using portable monitor readings?
+  why_it_matters: Resolves the questionable relationship between TWA, STEL and the administrative time
+    cap.
+  fills_part_b_field: organisation_context.job.stop_work_triggers
+  priority: 1
+- id: Q08
+  question: Confirm whether this issue (20-01-2024) is the live version, who approved it, and the review
+    interval.
+  why_it_matters: Identity/currency of the HIRA is required before relying on it operationally.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q09
+  question: Name the zones/units where this HIRA applies and which of the four gas systems are present
+    in each.
+  why_it_matters: '''All zones of the plant'' needs a concrete zone inventory for briefing and checks.'
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Provide the plant-controlled copies (version and file location) of SG-21, SG-18 and the Factories
+    Act schedules cited.
+  why_it_matters: Legal/other requirements must be tied to the texts the organisation actually follows.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q11
+  question: What emergency arrangements and contacts apply for CO poisoning or gas leak during this instrument
+    work?
+  why_it_matters: HIRA does not describe rescue/first aid/evacuation for hazard 1.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q12
+  question: What training is required for instrumentation employees and contract workmen before this job?
+  why_it_matters: Personnel-at-risk section does not state competency requirements.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3

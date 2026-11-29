@@ -1,0 +1,556 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-22
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Flushing of impulse lines in hazardous liquid services
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - impulse line flushing acid alkali benzol
+    found_in:
+      section: '1.0'
+      quote: Flushing of impulse lines for transmitters, switches and other instruments installed in different
+        hazardous liquid medium  , like Acids, Alkalis, Different Benzol products .
+    prerequisites:
+    - K02
+    - K03
+    - K04
+    - K05
+  - id: K02
+    term: impulse lines
+    type: equipment
+    origin: in_hira
+    why_needed: Tubing being flushed.
+    depth: detail
+    search_hints:
+    - instrument impulse line liquid service
+    found_in:
+      section: '1.0'
+      quote: Flushing of impulse lines
+    prerequisites:
+    - K06
+  - id: K03
+    term: Acids
+    type: substance
+    origin: in_hira
+    why_needed: Named hazardous liquid class.
+    depth: detail
+    search_hints:
+    - sulfuric acid workplace hazards SDS
+    found_in:
+      section: '1.0'
+      quote: Acids, Alkalis, Different Benzol products
+  - id: K04
+    term: Alkalis
+    type: substance
+    origin: in_hira
+    why_needed: Named hazardous liquid class.
+    depth: detail
+    search_hints:
+    - sodium hydroxide alkali burns
+    found_in:
+      section: '1.0'
+      quote: Acids, Alkalis, Different Benzol products
+  - id: K05
+    term: Benzol products
+    type: substance
+    origin: in_hira
+    why_needed: Named aromatic liquid products (benzol ≈ benzene family).
+    depth: detail
+    search_hints:
+    - benzol benzene coke oven byproduct
+    found_in:
+      section: '1.0'
+      quote: Different Benzol products
+  - id: K06
+    term: transmitters / switches / instruments on liquid services
+    type: equipment
+    origin: in_hira
+    why_needed: Instruments whose impulse lines are flushed.
+    depth: explain
+    search_hints:
+    - pressure transmitter liquid impulse line
+    found_in:
+      section: '1.0'
+      quote: transmitters, switches and other instruments
+  - id: K07
+    term: Exposure to fumes and vapours of Hazardous liquid
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 vapour exposure.
+    depth: detail
+    search_hints:
+    - chemical vapour eye nose throat irritation
+    found_in:
+      section: 5.0 H1
+      quote: Exposure to fumes and vapours of Hazardous liquid | Irritation of eyes, nose and throat
+  - id: K08
+    term: Contact to the hazardous liquid
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 liquid contact (from source table).
+    depth: detail
+    search_hints:
+    - corrosive liquid skin burn
+    found_in:
+      section: 5.0 H2 (docx)
+      quote: Contact to the hazardous liquid | Burns, Irritation of skin
+  - id: K09
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3 slip/fall (from source table).
+    depth: detail
+    search_hints:
+    - slip fall chemical area
+    found_in:
+      section: 5.0 H3 (docx)
+      quote: Slip & Fall | Sprain, Cut injury, Fracture
+  - id: K10
+    term: Face shield / nose mask / gloves / apron / MSDS
+    type: control
+    origin: in_hira
+    why_needed: PPE and SDS-following controls.
+    depth: explain
+    search_hints:
+    - chemical PPE face shield gloves apron SDS
+    found_in:
+      section: '6.0'
+      quote: Face shield; nose mask; Hand gloves; Apron; MSDS
+  - id: K11
+    term: Section 36 Factories Act / Rule 61E / SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Cited legal/other requirements.
+    depth: detail
+    search_hints:
+    - Factories Act section 36 fumes
+    - SG-04 SG-18
+    found_in:
+      section: '7.0'
+      quote: 'Section 36 of factories act 1948 for dangerous fumes and gases.
+
+        Rule 61E of AP factories rules  1950'
+  - id: K12
+    term: MSDS
+    type: method
+    origin: in_hira
+    why_needed: Workers must follow MSDS for the liquid.
+    depth: explain
+    search_hints:
+    - SDS sections PPE first aid
+    found_in:
+      section: '6.0'
+      quote: Following MSDS guide lines
+  - id: K13
+    term: CO & CCP / TPP plant units
+    type: system
+    origin: in_hira
+    why_needed: Scope names coke oven & CCP, TPP areas.
+    depth: explain
+    search_hints:
+    - coke oven byproduct plant TPP instruments
+    found_in:
+      section: '2.0'
+      quote: CO &CCP , TPP, and other areas of plant unit where instruments are used  for hazardous liquid
+        services
+  - id: K14
+    term: Pre-job safety discussion / housekeeping controls
+    type: control
+    origin: in_hira
+    why_needed: Admin controls for start and slip prevention.
+    depth: explain
+    search_hints:
+    - toolbox talk housekeeping caution boards
+    found_in:
+      section: '6.0'
+      quote: Safety aspects including behavior aspects are discussed before the start of the work. / Housekeeping,
+        Caution boards , Training on safe practice
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored ratings.
+    depth: explain
+    search_hints:
+    - RAL HIRA
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: Very unlikely / Slight harm / Very low risk / RAL-4'
+  - id: K16
+    term: Personnel roles named in HIRA
+    type: role
+    origin: in_hira
+    why_needed: People at risk.
+    depth: define
+    search_hints:
+    - steel plant roles
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K17
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K18
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA meaning
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K19
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department.
+    depth: explain
+    search_hints:
+    - C&I department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Flushing impulse lines on hazardous liquid services
+  type: system
+  one_line: Clearing process liquid from instrument impulse tubing on acid, alkali or benzol services.
+  purpose_in_plant: Restores correct transmitter/switch readings by removing blockages/contaminated fluid.
+  where_in_plant: CO&CCP, TPP and other hazardous liquid instrument locations.
+  sources:
+  - &id001
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.cdc.gov/niosh/npg/npgd0049.html
+    publisher: NIOSH Pocket Guide – Benzene (benzol)
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.cdc.gov/niosh/npg/npgd0577.html
+    publisher: NIOSH Pocket Guide – Sulfuric acid
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Flush medium
+  - isolation valves
+  - waste disposal
+  how_it_works: Isolate/depressurise as required, open drain/vent or flush path, collect fluid, refill/return
+    to service per procedure.
+  failure_modes:
+  - Incomplete isolation
+  - spray of corrosive/toxic liquid
+  - slip on spilled liquid
+  hazards_to_people:
+  - Vapour irritation
+  - skin/eye burns from liquid
+  - slip/fall
+  usual_safeguards:
+  - Briefing
+  - face shield
+  - mask
+  - gloves
+  - apron
+  - MSDS
+  - housekeeping (typical)
+  why_humans_work_on_it: Impulse lines plug or need periodic flushing for measurement integrity.
+- id: K02
+  term: impulse lines
+  type: equipment
+  one_line: Small-bore tubing carrying process pressure/fluid from the tap to the instrument.
+  purpose_in_plant: Transmit process condition to transmitters/switches.
+  where_in_plant: Between process tap and instrument manifold.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Fluid-filled tubing equalises pressure to the sensor; flushing renews or clears the column.
+  failure_modes:
+  - blockage
+  - leak at fittings
+  hazards_to_people:
+  - Release of hazardous liquid/vapour when opened
+  usual_safeguards:
+  - Isolation
+  - PPE
+  - drain to safe collection
+  why_humans_work_on_it: Need clearing, leak repair, instrument changeout.
+- id: K03
+  term: Acids (corrosive)
+  type: substance
+  one_line: Acidic process liquids that can burn tissue and evolve irritating fumes.
+  purpose_in_plant: Used in water treatment and chemical services where instruments measure the fluid.
+  where_in_plant: Acid lines, dosing and CWTP-related services (typical).
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Which acids
+  - MSDS refs
+  hazards_to_people:
+  - Eye/skin burns
+  - respiratory irritation from fumes
+  substance_extras:
+    composition_notes: Specific acid identity is plant-specific (Part B).
+    health_effects: Corrosive burns; fume irritation of eyes/nose/throat.
+    typical_controls: Face shield, gloves, apron, SDS-directed respirator/mask.
+- id: K04
+  term: Alkalis (corrosive)
+  type: substance
+  one_line: Alkaline process liquids (e.g. caustic) that cause deep tissue burns and irritant mists.
+  purpose_in_plant: Used in treatment and cleaning circuits with instrument taps.
+  where_in_plant: Alkali dosing/transfer lines (typical).
+  sources:
+  - &id005
+    url: https://www.cdc.gov/niosh/npg/npgd0565.html
+    publisher: NIOSH Pocket Guide – Sodium hydroxide
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Skin/eye burns
+  - irritation from mists
+  substance_extras:
+    composition_notes: Exact alkali is plant-specific.
+    health_effects: Corrosive; delayed pain possible with some alkalis.
+    typical_controls: Chemical PPE per SDS.
+- id: K05
+  term: Benzol products (benzene family)
+  type: substance
+  one_line: Benzol is a workplace name for benzene-rich products; flammable toxic aromatics that irritate
+    eyes/skin/airways and are carcinogenic.
+  purpose_in_plant: By-product/chemical services in coke oven & CCP areas often handle benzol products.
+  where_in_plant: Benzol plant and related liquid instrument services.
+  sources:
+  - *id003
+  - url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1028
+    publisher: eCFR – OSHA 29 CFR 1910.1028 Benzene
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Exact benzol stream composition
+  - local OELs
+  operating_conditions: &id004
+  - value: '1'
+    unit: ppm
+    basis: OSHA PEL 8-hour TWA benzene
+    source:
+      url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1028
+      publisher: eCFR – OSHA 29 CFR 1910.1028 Benzene
+      date_read: '2026-11-29'
+  - value: '5'
+    unit: ppm
+    basis: OSHA STEL 15-minute benzene
+    source:
+      url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1028
+      publisher: eCFR – OSHA 29 CFR 1910.1028 Benzene
+      date_read: '2026-11-29'
+  - value: '0.1'
+    unit: ppm
+    basis: NIOSH REL TWA benzene
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0049.html
+      publisher: NIOSH Pocket Guide – Benzene (benzol)
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Irritation eyes/skin/respiratory system
+  - systemic toxicity with significant exposure
+  - fire/explosion if vapours ignite
+  substance_extras:
+    composition_notes: Benzene CAS 71-43-2; plant mixtures vary.
+    toxic_limits: *id004
+    health_effects: Irritation; dizziness/headache; bone marrow effects; potential occupational carcinogen
+      (NIOSH).
+    first_aid_summary: Eye irrigation, soap wash skin, respiratory support if inhaled—follow SDS.
+- id: K06
+  term: transmitters/switches on liquid services
+  type: equipment
+  one_line: Pressure/DP transmitters and process switches connected via impulse lines to liquid processes.
+  purpose_in_plant: Measure or switch on liquid pressure/level conditions.
+  where_in_plant: Field stands near process lines.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Sensor sees line pressure through impulse tubing.
+  hazards_to_people:
+  - Opening connections releases process liquid
+- id: K07
+  term: Exposure to fumes and vapours of Hazardous liquid
+  type: hazard
+  one_line: Breathing or eye contact with fumes/vapours from hazardous liquids during flushing.
+  purpose_in_plant: Hazard 1 in the HIRA.
+  where_in_plant: At open drains/vents during flush.
+  sources:
+  - &id006
+    url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation of eyes, nose and throat
+- id: K08
+  term: Contact to the hazardous liquid
+  type: hazard
+  one_line: Liquid acid/alkali/benzol contacting skin or eyes causing burns/irritation.
+  purpose_in_plant: Hazard 2 from source table.
+  where_in_plant: At fittings and collection points.
+  sources:
+  - *id002
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns, skin irritation
+- id: K09
+  term: Slip & Fall
+  type: hazard
+  one_line: Slipping on floors contaminated by flush liquid or housekeeping failures.
+  purpose_in_plant: Hazard 3 from source table.
+  where_in_plant: Work area floors.
+  sources:
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+- id: K10
+  term: Chemical PPE and MSDS-following controls
+  type: control
+  one_line: Face shield, nose mask, gloves, apron and obedience to the liquid's MSDS.
+  purpose_in_plant: Reduce vapour and contact injury during flush.
+  where_in_plant: On the worker during the job.
+  sources:
+  - &id007
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+- id: K11
+  term: Section 36 / Rule 61E / SG-04 / SG-18
+  type: standard
+  one_line: Factories Act s.36 dangerous fumes; AP Factories Rules PPE rule 61E; MoS SG-04 and SG-18.
+  purpose_in_plant: Cited compliance references.
+  where_in_plant: Factory chemical and PPE programmes.
+  sources:
+  - *id006
+  - *id007
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: GoI Factories Act / AP Factories Rules / Ministry of Steel
+    version_or_date: as cited
+    applies_to: Dangerous fumes work and PPE / PTW
+    clause_summary: s.36 addresses dangerous fumes/gases precautions; Rule 61E PPE; SG-04 PTW; SG-18 PPE
+      management.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+- id: K12
+  term: MSDS / SDS use
+  type: method
+  one_line: Read and follow the safety data sheet for the specific liquid before opening lines.
+  purpose_in_plant: Tells PPE, hazards, first aid and spill response for that substance.
+  where_in_plant: At planning and during the job.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Identify liquid
+    - Open SDS
+    - Select PPE/controls
+    - Follow first aid/spill sections
+    scales: n/a
+    how_results_read: SDS instructions override generic assumptions.
+- id: K13
+  term: CO & CCP / TPP context
+  type: system
+  one_line: Coke oven & by-product plant and thermal power plant areas where hazardous liquid instruments
+    exist.
+  purpose_in_plant: Defines where flushing jobs occur per scope.
+  where_in_plant: CO&CCP, TPP and similar units.
+  sources:
+  - &id008
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+- id: K14
+  term: Pre-job briefing and housekeeping/caution/training
+  type: control
+  one_line: Discuss safety first; keep area clear; post warnings; train safe practice.
+  purpose_in_plant: Admin controls for vapour and slip hazards.
+  where_in_plant: Job site.
+  sources:
+  - *id008
+  confidence: medium
+  plant_to_confirm: []
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood, severity, category and RAL labels for each hazard.
+  purpose_in_plant: Communicate assessed risk; never re-rate (R7).
+  where_in_plant: Risk ratings section of the HIRA.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions in Part B
+    how_results_read: 'Hazard 1: Very unlikely / Slight harm / Very low risk / RAL-4
+
+      Hazard 2: Unlikely / slight harm / Very low risk / RAL-4
+
+      Hazard 3: Unlikely / slight harm / Very low risk / RAL-4'
+- id: K19
+  term: Instrumentation Department
+  type: concept
+  one_line: C&I function performing impulse-line flushing.
+  purpose_in_plant: Owns the activity.
+  where_in_plant: Across named units.
+  sources:
+  - *id008
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K16
+  term: Personnel roles named in HIRA
+  definition: Officers/chargemen/technicians/khalasis/employees as written.
+  source: *id008
+- id: K17
+  term: Contract workmen
+  definition: Contractor-engaged workers on site.
+  source: *id008
+- id: K18
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id007
+  expansion: Hazard Identification and Risk Assessment

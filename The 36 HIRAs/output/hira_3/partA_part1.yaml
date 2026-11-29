@@ -1,0 +1,714 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-03
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of pneumatic actuators of control valves/dampers
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - pneumatic actuator maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of pneumatic actuators of control valves and dampers.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Pneumatic actuator
+    type: equipment
+    origin: in_hira
+    why_needed: Device being maintained.
+    depth: detail
+    search_hints:
+    - pneumatic diaphragm actuator
+    found_in:
+      section: '1.0'
+      quote: pneumatic actuators
+    prerequisites:
+    - K04
+  - id: K03
+    term: Control valves and dampers
+    type: equipment
+    origin: in_hira
+    why_needed: Actuated final elements.
+    depth: detail
+    search_hints:
+    - control valve damper moving parts
+    found_in:
+      section: '1.0'
+      quote: control valves and dampers
+  - id: K04
+    term: Pneumatic supply line
+    type: equipment
+    origin: in_hira
+    why_needed: Must be isolated before work.
+    depth: detail
+    search_hints:
+    - instrument air isolation
+    found_in:
+      section: 6.0 h2 c2
+      quote: Isolation the Pneumatic supply line
+  - id: K05
+    term: Noise
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 hearing loss.
+    depth: detail
+    search_hints:
+    - noise hearing loss
+    found_in:
+      section: '5.0'
+      quote: Noise | Hearing loss
+  - id: K06
+    term: Moving parts / crush (implied H2)
+    type: hazard
+    origin: prerequisite
+    why_needed: H2 controls address moving parts.
+    depth: detail
+    search_hints:
+    - pinch crush valve actuator
+    needed_by:
+    - K12
+    - K13
+  - id: K07
+    term: Gas / MSDS related exposure (implied H3)
+    type: hazard
+    origin: prerequisite
+    why_needed: H3 mentions MSDS for related gas.
+    depth: explain
+    search_hints:
+    - MSDS gas exposure PPE
+    needed_by:
+    - K14
+    - K15
+  - id: K08
+    term: Slip/housekeeping (implied H4)
+    type: hazard
+    origin: prerequisite
+    why_needed: H4 housekeeping controls.
+    depth: explain
+    search_hints:
+    - slip fall housekeeping
+    needed_by:
+    - K16
+  - id: K09
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects including behavior
+  - id: K10
+    term: Ear plugs PPE
+    type: control
+    origin: in_hira
+    why_needed: Hearing PPE.
+    depth: explain
+    search_hints:
+    - ear plugs
+    found_in:
+      section: 6.0 h1 c2
+      quote: ear plugs
+  - id: K12
+    term: Do not touch moving parts
+    type: control
+    origin: in_hira
+    why_needed: Crush prevention.
+    depth: detail
+    search_hints:
+    - moving parts valve
+    found_in:
+      section: 6.0 h2 c1
+      quote: Moving parts of the valve / damper should not be touched
+  - id: K13
+    term: Isolate pneumatic supply
+    type: control
+    origin: in_hira
+    why_needed: Remove motive energy.
+    depth: detail
+    search_hints:
+    - isolate instrument air
+    found_in:
+      section: 6.0 h2 c2
+      quote: Isolation the Pneumatic supply line
+  - id: K14
+    term: Isolate valve and depressurize
+    type: control
+    origin: in_hira
+    why_needed: Depressurise valve.
+    depth: detail
+    search_hints:
+    - depressurize control valve
+    found_in:
+      section: 6.0 h2 c3
+      quote: Isolation of the control valve and depressurizing
+  - id: K15
+    term: PPE / MSDS for related gas
+    type: control
+    origin: in_hira
+    why_needed: PPE and SDS follow.
+    depth: explain
+    search_hints:
+    - MSDS PPE gas
+    found_in:
+      section: 6.0 h3
+      quote: Following guidelines of MSDS
+  - id: K16
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H4 controls.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h4 c1
+      quote: Housekeeping, Caution boards
+  - id: K20
+    term: AP Factories noise / CO / benzene / Sec36 (from verbatim)
+    type: standard
+    origin: in_hira
+    why_needed: Legal text in verbatim.
+    depth: detail
+    search_hints:
+    - AP factories noise 90 dB
+    - Factories Act CO benzene
+    found_in:
+      section: 7.0/verbatim
+      quote: Permissible noise level less than 90 dB
+  - id: K21
+    term: SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Other requirements in verbatim.
+    depth: explain
+    search_hints:
+    - SG-04 SG-18
+    found_in:
+      section: verbatim
+      quote: SG-04
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Sections 8–9.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root context.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Pneumatic actuator maintenance on valves/dampers
+  type: system
+  one_line: Maintain or replace air-powered actuators on control valves and dampers.
+  purpose_in_plant: Restores reliable positioning of final control elements.
+  where_in_plant: Throughout plant zones with pneumatic control valves/dampers.
+  sources:
+  - &id001
+    url: https://www.emerson.com/documents/automation/manual-fisher-657-667-diaphragm-actuators-en-124786.pdf
+    publisher: Emerson Fisher – Diaphragm actuators
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate air supply, depressurise actuator/valve, avoid moving parts, service actuator,
+    restore.
+  hazards_to_people:
+  - Noise
+  - Crush from moving stem
+  - Possible process/gas exposure if valve opened
+  failure_modes:
+  - Stored air moves actuator unexpectedly
+  usual_safeguards:
+  - Isolate air
+  - Depressurise
+  - PPE
+  - PTW
+  why_humans_work_on_it: Actuators fail, leak or need calibration/replacement.
+  operating_conditions:
+  - value: typical
+    unit: bar g
+    basis: Instrument air supply pressure is plant-specific
+    source: *id001
+- id: K02
+  term: Pneumatic actuator
+  type: equipment
+  one_line: Device using compressed air to position a valve or damper.
+  purpose_in_plant: Converts air signal/pressure into mechanical stem travel.
+  where_in_plant: Mounted on control valves and dampers.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Diaphragm/piston force opposes spring; air pressure sets position.
+  hazards_to_people:
+  - Sudden stem movement can crush fingers
+  failure_modes:
+  - Diaphragm leak
+  - Stuck stem
+  usual_safeguards:
+  - Isolate and vent air before work
+  why_humans_work_on_it: Maintenance and replacement.
+  operating_conditions: []
+- id: K03
+  term: Control valve / damper
+  type: equipment
+  one_line: Final element that throttles fluid or air flow.
+  purpose_in_plant: Controls process flow/pressure/combustion air.
+  where_in_plant: Process lines and ducting.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Plug/blade moves to change restriction; actuator provides force.
+  hazards_to_people:
+  - Pinch points
+  - Process energy if not isolated
+  failure_modes:
+  - Seat leak
+  - Stuck
+  usual_safeguards:
+  - Process isolation/depressurisation when required
+  why_humans_work_on_it: Actuator jobs often involve the valve assembly.
+  operating_conditions: []
+- id: K04
+  term: Pneumatic supply line
+  type: equipment
+  one_line: Tubing carrying instrument air to the actuator.
+  purpose_in_plant: Provides motive energy for the actuator.
+  where_in_plant: From air header/filter-regulator to actuator.
+  sources:
+  - *id001
+  - &id004
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Pressurized air is admitted/exhausted to move the actuator.
+  hazards_to_people:
+  - Unexpected actuation if air not isolated
+  failure_modes:
+  - Leaking tubing
+  usual_safeguards:
+  - Isolate and depressurise before disconnect
+  why_humans_work_on_it: Disconnected during actuator change-out.
+  operating_conditions: []
+- id: K05
+  term: Occupational noise / hearing loss
+  type: hazard
+  one_line: Workplace sound that can permanently damage hearing.
+  purpose_in_plant: Explains ear-plug and noise controls in actuator/cryogenic HIRAs.
+  where_in_plant: Near valves, vents, compressors and process noise sources.
+  sources:
+  - &id003
+    url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH – Noise and hearing loss
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/noise
+    publisher: OSHA – Noise
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sound energy damages cochlear hair cells with sufficient dose.
+  hazards_to_people:
+  - Noise-induced hearing loss (deafness)
+  usual_safeguards:
+  - Ear plugs/muffs
+  - Time limits
+  - Engineering noise control
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Commonly cited TWA-style limit in AP Factories Rules Rule 95 references
+    source: &id005
+      url: https://labour.ap.gov.in/
+      publisher: AP Labour Dept – Factories Rules context
+      date_read: '2026-11-29'
+- id: K06
+  term: Moving parts crush/pinch
+  type: hazard
+  one_line: Injury from contacting a moving valve/damper stem or linkage.
+  purpose_in_plant: Explains 'do not touch moving parts' control.
+  where_in_plant: At actuator yokes and damper linkages.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Crush, pinch, fracture
+  usual_safeguards:
+  - Isolate energy
+  - Keep clear of travel path
+- id: K07
+  term: Process gas exposure context
+  type: hazard
+  one_line: Possible contact with process/fuel gases when working on valves if containment is broken.
+  purpose_in_plant: Explains MSDS/PPE controls under hazard 3.
+  where_in_plant: At valves on gas services.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation or toxic exposure depending on gas
+  usual_safeguards:
+  - PPE
+  - Follow SDS
+  - Isolation
+- id: K08
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - *id002
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short talk covering hazards and expected behaviours before work.
+  purpose_in_plant: Aligns the crew on controls to be used.
+  where_in_plant: At the job site before starting.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards/PPE/isolation; crew confirms understanding.
+- id: K10
+  term: Ear plugs
+  type: control
+  one_line: Hearing protectors for noisy work areas.
+  purpose_in_plant: Reduces hearing-loss risk.
+  where_in_plant: Hearing protection zones.
+  sources:
+  - *id003
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Insert to seal ear canal.
+- id: K12
+  term: Do not touch moving parts
+  type: control
+  one_line: Keep hands clear of valve/damper moving parts.
+  purpose_in_plant: Prevents crush injuries during residual movement.
+  where_in_plant: At actuator/valve.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate energy first; never place hands in travel path.
+- id: K13
+  term: Isolate pneumatic supply
+  type: control
+  one_line: Shut off instrument air to the actuator before work.
+  purpose_in_plant: Removes motive energy.
+  where_in_plant: At air isolation valve/regulator.
+  sources:
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Close air supply and vent residual pressure.
+- id: K14
+  term: Isolate valve and depressurize
+  type: control
+  one_line: Isolate the control valve from process and relieve pressure.
+  purpose_in_plant: Removes process energy that could move the valve or release fluid.
+  where_in_plant: At process block valves and vents.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Block process path; vent/drain to safe place.
+- id: K15
+  term: PPE and MSDS follow
+  type: control
+  one_line: Wear PPE and follow the SDS for any related gas.
+  purpose_in_plant: Controls residual chemical exposure risk.
+  where_in_plant: At the job site.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Read SDS controls; don listed PPE.
+- id: K16
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: Noise/CO/benzene/Sec36 legal anchors
+  type: standard
+  one_line: Legal citations in the HIRA verbatim for noise 90 dB TWA, CO 50 ppm, benzene 10 ppm, and Section
+    36.
+  purpose_in_plant: Provides numeric/legal anchors for controls.
+  where_in_plant: Cited against hazards in this form.
+  sources:
+  - &id006
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI – Factories Act 1948
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act Section 36
+    date_read: '2026-11-29'
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: AP Factories Rules / Factories Act 1948
+    version_or_date: as cited in HIRA verbatim
+    who_it_applies_to: Factories covered by those instruments
+    clause_summary: Noise <90 dB TWA (Rule 95 schedule); CO 50 ppm TWA; benzene 10 ppm TWA; Sec 36 dangerous
+      fumes.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Permissible noise level less than 90 dB TWA as cited
+    source: *id005
+  - value: '50'
+    unit: ppm
+    basis: CO TWA as cited from Factories Act Second Schedule
+    source: *id006
+  - value: '10'
+    unit: ppm
+    basis: Benzene TWA as cited from Factories Act Second Schedule
+    source: *id006
+- id: K21
+  term: SG-04 and SG-18
+  type: standard
+  one_line: Steel sector PTW and PPE guidelines cited as other requirements.
+  purpose_in_plant: Backs permit and PPE practice.
+  where_in_plant: Plant SG programme.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/04 and SG/18 in guidelines PDF
+    who_it_applies_to: Iron & steel plants adopting SG suite
+    clause_summary: PTW for O&M; PPE management.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id002
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id002
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id002
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id002
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id002
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id002
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source: *id004
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id002
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id002
+  expansion: missing

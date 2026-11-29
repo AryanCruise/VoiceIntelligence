@@ -1,0 +1,13 @@
+term: Electric actuator
+key_facts:
+- Motor-driven actuators position valves/dampers; electrical isolation and earthing
+  are required before work.
+- Only qualified persons should work on electrical installations (CEA/OSHA practice).
+sources:
+- url: https://www.rotork.com/en/products-and-services/actuators/electric-actuators
+  publisher: Rotork – Electric actuators overview
+  date_read: '2026-11-29'
+- url: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+  publisher: CEA – Safety and Electric Supply Regulations
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

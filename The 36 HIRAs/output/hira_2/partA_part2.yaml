@@ -1,0 +1,281 @@
+hira_ref: QSHE-H-C&I-G-02
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-02 | MAINTENANCE OF FIELD INSTRUMENTS IN STEAM SERVICES | Instrumentation
+    Department
+
+    1.0: Maintenance / replacement of different field instruments installed in Steam services .'
+  plain_meaning: 'Controlled HIRA for: Maintenance / replacement of different field instruments installed
+    in Steam services .'
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K43.definition
+  - K44.definition
+  does_not_say:
+  - Live revision confirmation
+  - Approver / review interval
+- section: 1.0 Activity
+  as_written: Maintenance / replacement of different field instruments installed in Steam services .
+  plain_meaning: Maintenance / replacement of different field instruments installed in Steam services
+    .
+  topics_used:
+  - K01.how_it_works
+  - K01.purpose_in_plant
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: all the zones in the plant where steam is in use
+  plain_meaning: all the zones in the plant where steam is in use
+  topics_used:
+  - K02.where_in_plant
+  does_not_say:
+  - Concrete zone/unit list
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation dept. Employees & Contract workmen.
+  plain_meaning: Instrumentation dept. Employees & Contract workmen.
+  topics_used:
+  - K48.definition
+  - K47.definition
+  does_not_say:
+  - Training/competency requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------
+
+    4.3 | Causes | --------'
+  plain_meaning: Incident fields are blank or missing in the extract; heading numbers in totals are parse
+    noise.
+  topics_used:
+  - K24.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K24.method_extras] Blank history cannot cross-check likelihood ratings.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Contact with high pressure steam | Injury/ill-health: Burns.'
+  plain_meaning: Contact with high-pressure steam can cause burns.
+  topics_used:
+  - K06.hazards_to_people
+  - K02.hazards_to_people
+  does_not_say:
+  - Whether condensate flash is included
+- section: 5.0 Hazard identification (extract gap – hazards 2–3)
+  as_written: (no identification rows for hazards 2–3; controls/ratings exist)
+  plain_meaning: Controls imply noise (ear plugs) and slip/housekeeping hazards.
+  topics_used:
+  - K07.one_line
+  - K08.one_line
+  does_not_say:
+  - Authoritative hazard 2–3 wording
+  implies:
+  - '[inference from K15.one_line, K07.hazards_to_people] Hazard 2 is likely noise/hearing loss.'
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: Hold pre-job safety/behaviour discussion.
+  topics_used:
+  - K09.one_line
+  - K09.how_it_works
+  does_not_say:
+  - Briefing checklist
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Clearance /Permission to be taken from competent  authority.
+  plain_meaning: Obtain clearance from competent authority.
+  topics_used:
+  - K10.one_line
+  - K46.definition
+  - K22.one_line
+  does_not_say:
+  - Authority role / PTW form
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Check heartiness of the Root valves/Isolation valves before start of the job.
+  plain_meaning: Check root/isolation valves are sound.
+  topics_used:
+  - K11.how_it_works
+  - K05.how_it_works
+  does_not_say:
+  - Prove-isolation method
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Isolation and draining of impulse line prior to commencement of job.
+  plain_meaning: Isolate and drain impulse line before work.
+  topics_used:
+  - K12.how_it_works
+  - K04.how_it_works
+  does_not_say:
+  - Drain destination
+  implies:
+  - '[inference from K12.how_it_works, K06.hazards_to_people] Poorly directed draining can scald.'
+- section: 6.0 Existing controls, hazard 1, control 5
+  as_written: Usage of PPEs like gloves, etc.
+  plain_meaning: Use PPE such as gloves.
+  topics_used:
+  - K13.how_it_works
+  - K40.definition
+  - K23.one_line
+  does_not_say:
+  - Exact PPE list
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Usage of PPEs like ear plugsetc.
+  plain_meaning: Use ear plugs.
+  topics_used:
+  - K15.how_it_works
+  - K07.hazards_to_people
+  does_not_say:
+  - Ear-plug spec
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Limited exposure
+  plain_meaning: Limit exposure duration.
+  topics_used:
+  - K16.how_it_works
+  - K07.operating_conditions
+  does_not_say:
+  - Numeric time limit
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards, Training on safe practice.
+  plain_meaning: Housekeeping, caution boards, training.
+  topics_used:
+  - K17.how_it_works
+  - K08.usual_safeguards
+  does_not_say:
+  - Training ID
+- section: 7.0 Legal / other requirements
+  as_written: 'a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance:
+    SG-04).
+
+    b)    Management of PPEs (SG-18)'
+  plain_meaning: Cites SG-04 PTW and SG-18 PPE.
+  topics_used:
+  - K22.standard_extras
+  - K23.standard_extras
+  does_not_say:
+  - Plant-controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 ,2 and 3:
+
+    These risks are considered acceptable
+
+    Since the risk level is very low, existing controls are adequate and monitored.
+
+    OH&S Opportunities: Nil'
+  plain_meaning: 'Risk Control Action Plan: For hazards 1 ,2 and 3:
+
+    These risks are considered acceptable
+
+    Since the risk level is very low, existing controls are adequate and monitored.
+
+    OH&S Opportunities: Nil'
+  topics_used:
+  - K24.how_it_works
+  - K42.definition
+  does_not_say:
+  - Written acceptance rule / signer
+  implies:
+  - '[inference from K24.method_extras] Part A reports acceptance as written and does not re-rate (R7).'
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Moderate harm; category=Low risk; RAL=RAL - 4'
+  plain_meaning: Stored ratings reported unchanged from the extract.
+  topics_used:
+  - K24.method_extras
+  - K41.definition
+  does_not_say:
+  - Scale definitions and matrix
+- section: Overall analysis
+  as_written: (reading-guide synthesis; not a HIRA section)
+  plain_meaning: 'Steam instrument work can burn people; implied noise and slip controls address hazards
+    2–3 despite weak extract rows. Controls: briefing, PTW, valve check, impulse drain, gloves, ear plugs,
+    limited exposure, housekeeping. Anchors SG-04/SG-18. Ratings very low/low RAL-4, acceptable if controls
+    maintained.'
+  topics_used:
+  - K01.how_it_works
+  - K06.hazards_to_people
+  - K12.how_it_works
+  - K22.one_line
+  - K24.how_it_works
+  does_not_say:
+  - End-to-end verified procedure
+  - Emergency arrangements
+  implies:
+  - '[inference from K06.hazards_to_people, K12.how_it_works] Isolation/cool-down remain mandatory despite
+    very-low stored rating.'
+  - '[inference from K07.one_line, K15.one_line] Extract deviation: hazard 2–3 identification missing.'
+cross_checks:
+- claim: H1 controls address steam burns
+  check: Isolation/drain/PPE vs K06
+  result: consistent
+- claim: H2 ear plugs address documented noise hazard
+  check: H2 ID missing in extract
+  result: questionable
+- claim: H3 housekeeping addresses slip
+  check: H3 ID missing; controls match K08
+  result: questionable
+- claim: SG-04 supports clearance
+  check: K22 vs control 2
+  result: consistent
+- claim: Blank incidents support Very unlikely
+  check: Section 4 blank
+  result: cannot_tell
+- claim: RAL-4 acceptance matches section 8
+  check: Matrix not in Part A
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scales, matrix and RAL meaning used in section 9.0.
+  why_it_matters: Ratings cannot be explained or checked without plant scales (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: Who is the competent authority and what permit/clearance form is used?
+  why_it_matters: Permission controls name an unnamed role.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 1
+- id: Q03
+  question: Provide step-by-step site procedure including isolation and restore-to-service.
+  why_it_matters: Needed to verify how controls are performed.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q04
+  question: Does blank incident history mean zero or not recorded?
+  why_it_matters: Section 4 interpretation.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q05
+  question: List mandatory PPE for this activity.
+  why_it_matters: PPE controls often say 'applicable' without listing.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Currency of the HIRA.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q07
+  question: Name zones/units where this HIRA applies.
+  why_it_matters: Scope needs concrete inventory.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q08
+  question: Provide controlled copies of cited legal/other instruments.
+  why_it_matters: Plant must confirm texts in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q09
+  question: What emergency arrangements apply for the main hazard?
+  why_it_matters: HIRA omits rescue/first aid detail.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q10
+  question: What training is required for employees and contractors?
+  why_it_matters: Competency not stated.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q11
+  question: Provide controlled wording for hazards 2 and 3 missing from extract.
+  why_it_matters: Extract incomplete.
+  fills_part_b_field: organisation_context.controls
+  priority: 1

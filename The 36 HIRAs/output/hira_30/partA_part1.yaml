@@ -1,0 +1,541 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-30
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Repair / Replacement of Manual Temperature lances used for measuring the Liquid Iron/Liquid
+      Steel Temperature.
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - manual temperature lance maintenance liquid steel
+    found_in:
+      section: '1.0'
+      quote: Repair / Replacement of Manual Temperature lances used for measuring the Liquid Iron/Liquid
+        Steel Temperature.
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: Manual Temperature lances
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - immersion thermocouple lance steel
+    found_in:
+      section: '1.0'
+      quote: Manual Temperature lances
+    prerequisites:
+    - K03
+  - id: K03
+    term: Liquid Iron / Liquid Steel temperature measurement
+    type: system
+    origin: in_hira
+    why_needed: Process purpose of the lance.
+    depth: explain
+    search_hints:
+    - liquid steel temperature immersion
+    found_in:
+      section: '1.0'
+      quote: Liquid Iron/Liquid Steel Temperature
+  - id: K04
+    term: SMS1 and SMS2
+    type: system
+    origin: in_hira
+    why_needed: Scope zones.
+    depth: explain
+    search_hints:
+    - steel melting shop
+    found_in:
+      section: '2.0'
+      quote: SMS1 and SMS2
+    prerequisites:
+    - K15
+  - id: K05
+    term: Contact with hot surfaces
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - hot surface burn industrial
+    found_in:
+      section: 5.0 H1
+      quote: Contact with hot surfaces.
+  - id: K06
+    term: Exposure to hot conditions
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - heat stress radiant heat steel plant
+    found_in:
+      section: 5.0 H2
+      quote: Exposure to hot conditions.
+  - id: K07
+    term: Cooling of lance before work
+    type: control
+    origin: in_hira
+    why_needed: Cool-down control.
+    depth: explain
+    search_hints:
+    - equipment cooldown before maintenance
+    found_in:
+      section: 6.0 H1 C2
+      quote: cooling of lance
+  - id: K08
+    term: F.R. Coats, dust masks, leather gloves
+    type: control
+    origin: in_hira
+    why_needed: Heat/dust PPE.
+    depth: explain
+    search_hints:
+    - flame retardant coat steel plant PPE
+    found_in:
+      section: '6.0'
+      quote: F.R. Coats
+  - id: K09
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing control.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects
+  - id: K10
+    term: Section 36 / Section 22 Factories Act (from verbatim)
+    type: standard
+    origin: in_hira
+    why_needed: Legal citations in risk verbatim.
+    depth: explain
+    search_hints:
+    - Factories Act section 36
+    - section 22 machinery
+    found_in:
+      section: 7.0/verbatim
+      quote: Section 36 of Factories act 1948
+  - id: K11
+    term: SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Cited guidelines in verbatim.
+    depth: explain
+    search_hints:
+    - SG-04 permit
+    - SG-18 PPE
+    found_in:
+      section: verbatim
+      quote: SG-04 / SG-18
+  - id: K12
+    term: Risk method / RAL
+    type: method
+    origin: in_hira
+    why_needed: Read ratings.
+    depth: explain
+    search_hints:
+    - HIRA RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K13
+    term: Instrumentation dept employees & contract workmen
+    type: concept
+    origin: in_hira
+    why_needed: People at risk.
+    depth: explain
+    search_hints:
+    - instrumentation department
+    found_in:
+      section: '3.0'
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K14
+    term: Normal PPEs
+    type: concept
+    origin: in_hira
+    why_needed: Baseline PPE plus extras.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: normal PPE's
+  - id: K15
+    term: Integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root context.
+    depth: explain
+    search_hints:
+    - integrated steel plant
+    needed_by:
+    - K04
+    stop_reason: one_sentence_explainable
+  - id: K16
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K17
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K18
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K19
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K20
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  - id: K21
+    term: SMS
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as SMS.
+    depth: define
+    search_hints:
+    - SMS
+    found_in:
+      section: header/controls
+      quote: SMS
+  - id: K22
+    term: F.R. Coats
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as F.R. Coats.
+    depth: define
+    search_hints:
+    - F.R. Coats
+    found_in:
+      section: header/controls
+      quote: F.R. Coats
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Repair/replacement of manual temperature lances
+  type: system
+  one_line: Maintain or replace hand-held immersion lances used to measure liquid iron/steel temperature.
+  purpose_in_plant: Keeps SMS temperature measurement capability available.
+  where_in_plant: SMS1 and SMS2
+  sources:
+  - &id001
+    url: https://www.ametek-land.com/-/media/AmetekLandInstruments/Documentation/Industries/Steel/AMETEK_Land_Liquid_Metal_Temperature_Measurement_Application_Note_Rev_2_EN.pdf
+    publisher: AMETEK Land – Liquid metal temperature measurement
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.heraeus-electro-nite.com/dam/jcr:434922de-a99b-415b-bb62-ebb7a0af120f/celoxforon-lineprocesscontrolinmodernsteelmaking-rudimaes%20-%20clean.pdf
+    publisher: Heraeus Electro-Nite – Celox / immersion lance
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Lance OEM
+  - Cool-down criteria
+  how_it_works: Disposable thermocouple tips on a lance are immersed briefly into liquid metal; the lance
+    and cables need repair/replacement between uses.
+  hazards_to_people:
+  - Burns from hot lance surfaces and radiant heat.
+  - Splash/fume exposure during related operations.
+  usual_safeguards:
+  - Cool-down time, FR clothing, gloves, dust masks, pre-job brief.
+  why_humans_work_on_it: Tips, cables and contact blocks wear or contaminate and need change-out.
+- id: K02
+  term: Manual temperature lance
+  type: equipment
+  one_line: A hand-held pole that carries a disposable immersion thermocouple into liquid iron or steel.
+  purpose_in_plant: Gives bath temperature for process control.
+  where_in_plant: Ladle/furnace areas in SMS
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Tip type
+  how_it_works: Operator dips tip 30–40 cm into metal (typical practice literature); tip is usually single-
+    or few-use.
+  operating_conditions:
+  - value: 30 to 40
+    unit: cm
+    basis: Typical immersion depth cited in immersion-probe practice literature
+    source:
+      url: https://www.heraeus-electro-nite.com/dam/jcr:434922de-a99b-415b-bb62-ebb7a0af120f/celoxforon-lineprocesscontrolinmodernsteelmaking-rudimaes%20-%20clean.pdf
+      publisher: Heraeus Electro-Nite – Celox / immersion lance
+      date_read: '2026-11-29'
+  failure_modes:
+  - Cable/contact contamination causes temperature error; bent lances.
+  hazards_to_people:
+  - Hot surfaces after use; proximity to liquid metal heat.
+  usual_safeguards:
+  - Cool before maintenance; heat PPE.
+  why_humans_work_on_it: Repair cables, holders and replace damaged lances.
+- id: K03
+  term: Liquid iron/steel temperature measurement
+  type: system
+  one_line: Measuring the temperature of molten iron or steel for process control.
+  purpose_in_plant: Critical quality and safety process parameter in steelmaking.
+  where_in_plant: SMS vessels and ladles
+  sources:
+  - *id001
+  - &id003
+    url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Immersion thermocouples or continuous sensors read bath temperature for operator/automation
+    decisions.
+- id: K04
+  term: SMS1 and SMS2 (steel melting shops)
+  type: system
+  one_line: Two steelmaking shop areas where liquid iron/steel is processed.
+  purpose_in_plant: Defines where lance maintenance is done.
+  where_in_plant: Steelmaking zone
+  sources:
+  - *id003
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: BOF/EAF and secondary metallurgy units produce and treat liquid steel.
+- id: K05
+  term: Contact with hot surfaces / hot conditions
+  type: hazard
+  one_line: Skin contact with hot equipment or work in high radiant/ambient heat causing burns.
+  purpose_in_plant: Dominant hazard for temperature-lance maintenance near liquid metal.
+  where_in_plant: SMS ladle/furnace areas
+  sources:
+  - &id004
+    url: https://www.osha.gov/heat-exposure
+    publisher: OSHA – Heat exposure
+    date_read: '2026-11-29'
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Stored heat in lance tubes and radiant heat from liquid metal transfer energy to skin/clothing.
+  hazards_to_people:
+  - Burns at contact areas; heat illness in hot conditions.
+- id: K06
+  term: Exposure to hot conditions
+  type: hazard
+  one_line: Working in high radiant or ambient heat that can cause burn injuries or heat illness.
+  purpose_in_plant: Hazard 2 for lance work near liquid metal areas.
+  where_in_plant: SMS floors
+  sources:
+  - *id004
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Radiant heat and hot air raise skin and core temperature.
+  hazards_to_people:
+  - Burn injuries; heat stress.
+- id: K07
+  term: Allow lance to cool before work
+  type: control
+  one_line: Wait until the lance has cooled enough before handling for repair.
+  purpose_in_plant: Prevents contact burns from stored heat.
+  where_in_plant: At the lance storage/repair point
+  sources:
+  - *id004
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Time delay after use until surfaces are safe to touch; exact criteria are plant-specific.
+- id: K08
+  term: FR coats, dust masks, leather gloves (+ normal PPE)
+  type: control
+  one_line: Heat- and dust-oriented PPE layered on top of standard kit.
+  purpose_in_plant: Reduces burn and dust irritation severity.
+  where_in_plant: On the person
+  sources:
+  - *id005
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Flame-retardant coat, dust mask and leather gloves limit heat and particulate contact.
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short briefing on hazards, controls and behaviours before work starts.
+  purpose_in_plant: Aligns the crew before tools come out.
+  where_in_plant: Job site / permit office
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Supervisor-led talk; often recorded on the permit.
+- id: K10
+  term: Factories Act ss.36 and 22 (as cited in extract verbatim)
+  type: standard
+  one_line: Indian factories provisions on dangerous fumes and work near machinery in motion.
+  purpose_in_plant: Legal backdrop quoted in the document verbatim block.
+  where_in_plant: Cited for SMS maintenance context
+  sources:
+  - url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: s.36 addresses dangerous fumes; s.22 addresses work on/near machinery in motion.
+  standard_extras:
+    issuer: Government of India
+    version_or_date: Factories Act 1948
+    who_it_applies_to: Factories
+    clause_summary: s.36 fumes; s.22 machinery in motion.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+- id: K11
+  term: SG-04 Permit to Work and SG-18 PPE
+  type: standard
+  one_line: Ministry of Steel guidelines for permits and PPE management.
+  purpose_in_plant: Cited other requirements in extract verbatim.
+  where_in_plant: Maintenance under PTW/PPE programmes
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: SG-04 frames permit expectations; SG-18 frames PPE programmes.
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG-04 / SG-18 in sector PDF
+    who_it_applies_to: Iron & steel sector
+    clause_summary: PTW and PPE management.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K12
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K13
+  term: Instrumentation employees and contract workmen
+  type: concept
+  one_line: Direct C&I staff and contractor workers who may do the job.
+  purpose_in_plant: Defines populations at risk.
+  where_in_plant: SMS instrumentation crews
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Both groups can be assigned under plant contractor rules.
+- id: K15
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: SMS and linked units
+  sources:
+  - *id005
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+glossary:
+- id: K14
+  term: Normal PPEs
+  definition: Baseline personal protective equipment required on site before job-specific extras.
+  source: *id005
+  expansion: Personal Protective Equipment (baseline)
+- id: K16
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id005
+  expansion: Personal Protective Equipment
+- id: K17
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id005
+  expansion: Risk Acceptable Level
+- id: K18
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id005
+  expansion: Occupational Health and Safety
+- id: K19
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id005
+  expansion: Quality, Safety, Health and Environment
+- id: K20
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id005
+  expansion: Control and Instrumentation
+- id: K21
+  term: SMS
+  definition: Steelmaking area of an integrated works.
+  source: *id003
+  expansion: Steel Melting Shop
+- id: K22
+  term: F.R. Coats
+  definition: Clothing resisting ignition/heat.
+  source: *id005
+  expansion: Flame Retardant / Fire Resistant

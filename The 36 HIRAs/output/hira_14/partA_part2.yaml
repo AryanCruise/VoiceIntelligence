@@ -1,0 +1,284 @@
+hira_ref: QSHE-H-C&I-G-14
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-14 | INSTALLATION/FABRICATION/REPAIR WORK RELATED TO INSTRUMENTATION ITEMS
+    | Instrumentation Department
+
+    1.0 Laying/repair of impulse lines, Junction box, pull box, canopy, instrument stand and'
+  plain_meaning: Install/fabricate/repair impulse lines, junction/pull boxes, canopies and instrument
+    stands.
+  topics_used:
+  - K01.one_line
+  - K03.one_line
+  - K05.one_line
+  - K08.one_line
+  - K21.one_line
+  - K04.one_line
+  does_not_say:
+  - Live revision/approver
+  - Linked procedure IDs
+  implies:
+  - '[inference from K01.one_line, K03.one_line] The HIRA''s hazards and controls must be read together
+    with the activity''s energy/substance sources.'
+- section: 1.0 Activity
+  as_written: Laying/repair of impulse lines, Junction box, pull box, canopy, instrument stand and
+  plain_meaning: Install/fabricate/repair impulse lines, junction/pull boxes, canopies and instrument
+    stands.
+  topics_used:
+  - K01.one_line
+  - K03.one_line
+  - K05.one_line
+  - K08.one_line
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: all sections including
+  plain_meaning: all sections including
+  topics_used:
+  - K21.one_line
+  does_not_say:
+  - Concrete zone inventory
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Named supervisory, trade and contract roles can be harmed.
+  topics_used:
+  - K22.definition
+  - K23.definition
+  - K24.definition
+  - K25.definition
+  - K26.definition
+  does_not_say:
+  - Headcounts
+  - Training requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ------------------
+
+    4.3 | Causes | -------------------'
+  plain_meaning: Incident fields appear blank in the extract; avoid mistaking section numbers for totals.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Blank means zero vs not recorded
+  implies:
+  - '[inference from K20.method_extras] Blank history cannot validate stored likelihood labels.'
+- section: 5.0 Hazard 1
+  as_written: Slip and Fall | Muscle pull /sprains/fracture
+  plain_meaning: Footing failures cause musculoskeletal and cut injuries.
+  topics_used:
+  - K04.hazards_to_people
+  does_not_say:
+  - Routes used
+- section: 5.0 Hazard 2
+  as_written: Contact with live wires | Shock, burns
+  plain_meaning: Energised conductors can shock or burn.
+  topics_used:
+  - K05.hazards_to_people
+  - K08.one_line
+  does_not_say:
+  - Voltage levels
+- section: 5.0 Hazard 3
+  as_written: Material handling | Cut, crush, muscle pull, sprains
+  plain_meaning: Manual handling can injure.
+  topics_used:
+  - K06.hazards_to_people
+  does_not_say:
+  - Weight limits practiced
+- section: 5.0 Hazard 4
+  as_written: Gas cylinders/Oxygen cylinder | Burns
+  plain_meaning: Cylinder/oxygen mishaps can cause burns.
+  topics_used:
+  - K07.hazards_to_people
+  - K14.one_line
+  does_not_say:
+  - Which gases used on these jobs
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: 'Control: Safety aspects including behavior aspects are discussed before start of the
+    job.'
+  topics_used:
+  - K11.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Use of PPEs like shoes, hand gloves, dust mask, etc.
+  plain_meaning: 'Control: Use of PPEs like shoes, hand gloves, dust mask, etc.'
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Ensuring good housekeeping at the work spot.
+  plain_meaning: 'Control: Ensuring good housekeeping at the work spot.'
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Use of hand rails while climbing up/down the stairs
+  plain_meaning: 'Control: Use of hand rails while climbing up/down the stairs'
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Electrical supply is to be isolated.
+  plain_meaning: 'Control: Electrical supply is to be isolated.'
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Proper clearance/Permit to be taken from competent authority as applicable.
+  plain_meaning: 'Control: Proper clearance/Permit to be taken from competent authority as applicable.'
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: PPEs to be used.
+  plain_meaning: 'Control: PPEs to be used.'
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Qualified people only to be allowed to work on electrical installations.
+  plain_meaning: 'Control: Qualified people only to be allowed to work on electrical installations.'
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 5
+  as_written: Proper earthling of JBs and control panels to be ensured or of the supply source when electrical
+    supply is necessary for the job.
+  plain_meaning: 'Control: Proper earthling of JBs and control panels to be ensured or of the supply source
+    when electrical supply is necessary for the job.'
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 6
+  as_written: Usage of insulated tools to be ensured.
+  plain_meaning: 'Control: Usage of insulated tools to be ensured.'
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 7
+  as_written: Rubber gloves to be used to avoid shock.
+  plain_meaning: 'Control: Rubber gloves to be used to avoid shock.'
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: missing
+  plain_meaning: Legal/risk sections largely missing in extract — plant must confirm citations in Part
+    B.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Controlled copy versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: missing
+
+    OH&S Opportunities: missing'
+  plain_meaning: Action plan text as extracted; acceptance/further-action statements are reported as written.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Who accepted risks and when
+- section: 9.0 Risk ratings
+  as_written: missing
+  plain_meaning: Stored rating labels are reported exactly (R7) — not recalculated.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Plant scale definitions
+- section: Overall analysis
+  as_written: Synthesis for QSHE-H-C&I-G-14.
+  plain_meaning: Fabrication/install HIRA covering slip, electricity, handling and cylinders; electrical
+    isolation and PPE dominate controls; risk ratings missing in extract.
+  topics_used:
+  - K01.one_line
+  - K03.one_line
+  - K05.one_line
+  - K08.one_line
+  - K21.one_line
+  - K04.one_line
+  does_not_say:
+  - Site procedure detail
+  - Scale definitions
+  implies:
+  - '[inference from K01.one_line, K20.method_extras] Acceptance depends on maintaining the listed controls
+    — not on re-rating.'
+cross_checks:
+- claim: Electrical isolation controls address live-wire hazard.
+  check: K08 vs K05
+  result: consistent
+- claim: Hazards 3–4 lack dedicated control rows in extract.
+  check: existing_controls vs hazards 3–4
+  result: questionable
+- claim: Risk ratings/assessment missing.
+  check: extract risk_ratings empty
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scale definitions, matrix and meaning of RAL used on this form.
+  why_it_matters: Required to explain stored ratings without re-rating (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for this activity including restore-to-service?
+  why_it_matters: HIRA names activity/controls but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Do blank incident fields mean zero incidents or not recorded, and for what period?
+  why_it_matters: Interpreting section 4 and likelihood claims.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q04
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Identity/currency often missing in extract.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q05
+  question: List mandatory PPE items for this job under local SG-18 rules.
+  why_it_matters: Controls often say 'PPE' without listing items.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled copies of legal/other instruments cited.
+  why_it_matters: Legal citations need plant-controlled texts.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q07
+  question: What emergency arrangements apply for the hazards in this HIRA?
+  why_it_matters: Emergency response is not described in the HIRA body.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q08
+  question: What training is required before this work for employees and contract workmen?
+  why_it_matters: Personnel section lists roles but not competency.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q09
+  question: Name concrete zones/units and equipment tags in scope.
+  why_it_matters: Scope text is often high-level or incomplete.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Who is the competent authority for any clearance/permit required?
+  why_it_matters: Permit/clearance controls need a named grantor.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 2
+- id: Q11
+  question: Provide the missing risk ratings and method for hazards 1–4.
+  why_it_matters: Extract has empty risk_ratings.
+  fills_part_b_field: organisation_context.risk_method.rated_by_and_date
+  priority: 1

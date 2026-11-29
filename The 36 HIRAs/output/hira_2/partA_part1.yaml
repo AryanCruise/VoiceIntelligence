@@ -1,0 +1,771 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-02
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of field instruments in Steam services
+    type: system
+    origin: in_hira
+    why_needed: Whole activity assessed.
+    depth: detail
+    search_hints:
+    - steam field instrument maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / replacement of different field instruments installed in Steam services .
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Steam services
+    type: system
+    origin: in_hira
+    why_needed: Instruments sit on steam distribution.
+    depth: detail
+    search_hints:
+    - industrial steam distribution hazards
+    found_in:
+      section: 1.0/2.0
+      quote: Steam services
+    prerequisites:
+    - K26
+  - id: K03
+    term: field instruments (steam)
+    type: equipment
+    origin: in_hira
+    why_needed: Devices being maintained.
+    depth: detail
+    search_hints:
+    - steam pressure transmitter
+    found_in:
+      section: '1.0'
+      quote: field instruments
+    prerequisites:
+    - K04
+  - id: K04
+    term: impulse line
+    type: equipment
+    origin: in_hira
+    why_needed: Isolation/draining required.
+    depth: detail
+    search_hints:
+    - steam impulse line drain
+    found_in:
+      section: 6.0 h1 c4
+      quote: Isolation and draining of impulse line
+    prerequisites:
+    - K05
+  - id: K05
+    term: Root valves / Isolation valves
+    type: equipment
+    origin: in_hira
+    why_needed: Heartiness check required.
+    depth: detail
+    search_hints:
+    - root valve integrity
+    found_in:
+      section: 6.0 h1 c3
+      quote: Root valves/Isolation valves
+  - id: K06
+    term: Contact with high pressure steam
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 burns.
+    depth: detail
+    search_hints:
+    - steam burn hazard
+    found_in:
+      section: 5.0 H1
+      quote: Contact with high pressure steam | Burns.
+    prerequisites:
+    - K02
+  - id: K07
+    term: Noise / hearing loss (implied hazard 2)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 2 controls imply noise.
+    depth: detail
+    search_hints:
+    - occupational noise hearing loss
+    needed_by:
+    - K15
+    - K16
+  - id: K08
+    term: Slip / housekeeping (implied hazard 3)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 3 controls.
+    depth: explain
+    search_hints:
+    - slip trip fall housekeeping
+    needed_by:
+    - K17
+  - id: K09
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing control.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects including behavior aspects
+  - id: K10
+    term: Clearance / Permission
+    type: control
+    origin: in_hira
+    why_needed: Permission gate.
+    depth: explain
+    search_hints:
+    - permit to work
+    found_in:
+      section: 6.0 h1 c2
+      quote: Clearance /Permission
+    prerequisites:
+    - K46
+  - id: K11
+    term: Check heartiness of isolation valves
+    type: control
+    origin: in_hira
+    why_needed: Prove valves hold.
+    depth: detail
+    search_hints:
+    - prove isolation
+    found_in:
+      section: 6.0 h1 c3
+      quote: Check heartiness
+    prerequisites:
+    - K05
+  - id: K12
+    term: Isolation and draining of impulse line
+    type: control
+    origin: in_hira
+    why_needed: Remove steam energy.
+    depth: detail
+    search_hints:
+    - drain steam impulse
+    found_in:
+      section: 6.0 h1 c4
+      quote: Isolation and draining
+    prerequisites:
+    - K04
+  - id: K13
+    term: PPE gloves
+    type: control
+    origin: in_hira
+    why_needed: Thermal contact PPE.
+    depth: explain
+    search_hints:
+    - heat resistant gloves
+    found_in:
+      section: 6.0 h1 c5
+      quote: PPEs like gloves
+  - id: K15
+    term: Ear plugs
+    type: control
+    origin: in_hira
+    why_needed: Hearing PPE.
+    depth: explain
+    search_hints:
+    - ear plugs
+    found_in:
+      section: 6.0 h2 c1
+      quote: ear plugs
+  - id: K16
+    term: Limited exposure
+    type: control
+    origin: in_hira
+    why_needed: Noise time limit.
+    depth: explain
+    search_hints:
+    - limit noise exposure
+    found_in:
+      section: 6.0 h2 c2
+      quote: Limited exposure
+  - id: K17
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: Slip controls.
+    depth: explain
+    search_hints:
+    - housekeeping caution boards
+    found_in:
+      section: 6.0 h3 c1
+      quote: Housekeeping, Caution boards
+  - id: K22
+    term: SG-04 Permit to work
+    type: standard
+    origin: in_hira
+    why_needed: Cited other requirement.
+    depth: detail
+    search_hints:
+    - SG-04 PTW
+    found_in:
+      section: '7.0'
+      quote: SG-04
+  - id: K23
+    term: SG-18 PPE
+    type: standard
+    origin: in_hira
+    why_needed: Cited PPE guideline.
+    depth: explain
+    search_hints:
+    - SG-18 PPE
+    found_in:
+      section: '7.0'
+      quote: SG-18
+  - id: K24
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Sections 8–9 ratings.
+    depth: explain
+    search_hints:
+    - HIRA RAL risk matrix
+    found_in:
+      section: 8.0/9.0
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Plant root context.
+    depth: explain
+    search_hints:
+    - integrated steel plant
+    needed_by:
+    - K01
+    - K02
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPEs
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: TWA
+    type: acronym
+    origin: prerequisite
+    why_needed: Noise TWA context.
+    depth: define
+    search_hints:
+    - TWA
+    needed_by:
+    - K07
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Grants permission.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent  authority
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract workmen
+  - id: K48
+    term: Instrumentation dept. Employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation dept. Employees
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Steam-service field instrument maintenance
+  type: system
+  one_line: Service or replace field instruments installed on pressurized steam lines.
+  purpose_in_plant: Keeps steam measurement/control devices working safely.
+  where_in_plant: Steam headers, PRDS, boilers, process heaters across steam-using zones.
+  sources:
+  - &id001
+    url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/tva-im-p192_11-en.ashx
+    publisher: Spirax Sarco – Steam equipment IM
+    date_read: '2026-11-29'
+  - &id006
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Steam classes in scope
+  how_it_works: Isolate from steam, drain impulse lines, cool down, service/replace instrument, restore
+    under clearance.
+  failure_modes:
+  - Live break-in → steam release
+  - Passing isolation valve
+  hazards_to_people:
+  - Steam/condensate burns
+  usual_safeguards:
+  - PTW
+  - Prove isolation
+  - Drain/cool
+  - Heat PPE
+  why_humans_work_on_it: Calibration, failure replacement and planned overhauls.
+  operating_conditions:
+  - value: varies
+    unit: bar/degC
+    basis: Site steam design conditions
+    source: *id001
+- id: K02
+  term: Steam services
+  type: system
+  one_line: Plant network distributing pressurized steam for heat and motive use.
+  purpose_in_plant: Supplies process heating and utilities.
+  where_in_plant: Boiler house to consumer branches.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Steam generated, distributed at set pressures, condensed at users.
+  hazards_to_people:
+  - Burns from steam/condensate release
+  - Noise near vents/PRVs
+  failure_modes:
+  - Header leak
+  - Water hammer
+  usual_safeguards:
+  - Insulation
+  - Permit for break-in
+  why_humans_work_on_it: Instruments and valves need maintenance.
+  operating_conditions:
+  - value: above ambient
+    unit: degC
+    basis: Hot enough to burn until cooled
+    source: *id001
+- id: K03
+  term: Field instruments on steam
+  type: equipment
+  one_line: Transmitters/switches piped to steam process connections.
+  purpose_in_plant: Provide pressure/DP/trip signals.
+  where_in_plant: Local impulse racks on steam equipment.
+  sources:
+  - &id003
+    url: https://www.emerson.com/documents/automation/manual-rosemount-2051-pressure-transmitter-en-74870.pdf
+    publisher: Emerson – Rosemount 2051 manual
+    date_read: '2026-11-29'
+  - &id005
+    url: https://instrumentationtools.com/pressure-transmitter-manifolds/
+    publisher: InstrumentationTools – Pressure transmitter manifolds
+    date_read: '2026-11-29'
+  - &id004
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com – Impulse lines / accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sensor sees pressure via impulse tubing; electronics convert to signal.
+  hazards_to_people:
+  - Opening fittings releases steam
+  failure_modes:
+  - Plugged impulse
+  - Over-temp damage
+  usual_safeguards:
+  - Root valves
+  - Manifold bleed
+  why_humans_work_on_it: Calibration and replacement.
+  operating_conditions:
+  - value: '121'
+    unit: degC
+    basis: 'Example caution: keep very hot steam from many sensors via condensate seal'
+    source: *id003
+- id: K04
+  term: Impulse line (steam)
+  type: equipment
+  one_line: Small tubing carrying steam-side pressure to the instrument.
+  purpose_in_plant: Allows remote mounting of transmitters.
+  where_in_plant: Between root valve and manifold.
+  sources:
+  - *id004
+  - *id005
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Transmits pressure; often condensate-sealed on steam.
+  hazards_to_people:
+  - Ejection of steam/condensate when opened live
+  failure_modes:
+  - Leak
+  - Blockage
+  usual_safeguards:
+  - Isolate and drain before opening
+  why_humans_work_on_it: Disconnected during device jobs.
+  operating_conditions:
+  - value: process
+    unit: bar
+    basis: Sees process pressure until vented
+    source: *id006
+- id: K05
+  term: Root / isolation valves
+  type: equipment
+  one_line: Valves that shut off process pressure to the instrument path.
+  purpose_in_plant: Primary isolation barrier.
+  where_in_plant: At process tap and manifold.
+  sources:
+  - *id005
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Closed valve blocks steam; 'heartiness' means it actually holds.
+  hazards_to_people:
+  - Passing valve leaves line live
+  failure_modes:
+  - Passing seat
+  - Seized stem
+  usual_safeguards:
+  - Prove isolation
+  why_humans_work_on_it: Operated every instrument job.
+  operating_conditions: []
+- id: K06
+  term: High-pressure steam contact
+  type: hazard
+  one_line: Burns from escaping pressurized steam or hot condensate.
+  purpose_in_plant: Why isolation/drain/PPE are mandatory.
+  where_in_plant: At opened fittings, vents, drains.
+  sources:
+  - *id001
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Thermal/pressure energy discharges through an opening.
+  hazards_to_people:
+  - Skin/eye burns
+  - Scalds
+  usual_safeguards:
+  - Prove isolation
+  - Cool-down
+  - Face/hand protection
+  operating_conditions: []
+- id: K07
+  term: Occupational noise
+  type: hazard
+  one_line: Sound levels that can permanently damage hearing.
+  purpose_in_plant: Explains ear plugs / limited exposure under hazard 2.
+  where_in_plant: Near steam vents, PRVs, turbines.
+  sources:
+  - &id007
+    url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH – Noise and hearing loss
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/noise
+    publisher: OSHA – Noise
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Loud sound damages cochlear cells over dose.
+  hazards_to_people:
+  - Noise-induced hearing loss
+  usual_safeguards:
+  - Hearing PPE
+  - Time limits
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Commonly cited 8-h style limit in AP Factories Rules Rule 95 references in this HIRA set
+    source:
+      url: https://labour.ap.gov.in/
+      publisher: AP Labour Dept – Factories Rules context
+      date_read: '2026-11-29'
+- id: K08
+  term: Slip/trip/fall context
+  type: hazard
+  one_line: Loss of footing leading to sprain/cut/fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways and platforms at instrument racks.
+  sources:
+  - *id002
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Training
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Team talk on hazards and behaviours before starting.
+  purpose_in_plant: Aligns crew on steam burn controls.
+  where_in_plant: At job site before break-in.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards, PPE, isolation plan; crew confirms.
+- id: K10
+  term: Clearance / permission
+  type: control
+  one_line: Work starts only after authorised clearance.
+  purpose_in_plant: Operations know instrument is out and isolation agreed.
+  where_in_plant: Permit office / shift authority.
+  sources:
+  - *id002
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Request → verify isolation → issue → work → close.
+- id: K11
+  term: Check valve heartiness
+  type: control
+  one_line: Verify isolation valves hold before trusting them.
+  purpose_in_plant: Prevents work against a passing valve.
+  where_in_plant: At root/manifold valves.
+  sources:
+  - *id006
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Close, observe bleed/pressure behaviour, confirm no pass.
+- id: K12
+  term: Isolate and drain impulse line
+  type: control
+  one_line: Shut off and drain/vent impulse contents before opening.
+  purpose_in_plant: Removes steam/condensate energy.
+  where_in_plant: Impulse tubing to instrument.
+  sources:
+  - *id005
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, vent to safe place, cool, then open fittings.
+  usual_safeguards:
+  - Direct bleed away from body
+  - Heat PPE
+- id: K13
+  term: Gloves PPE
+  type: control
+  one_line: Wear gloves (and other PPE) against heat/contact.
+  purpose_in_plant: Last line of defence for residual heat.
+  where_in_plant: At worksite.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select per SG-18/site matrix; inspect; wear.
+- id: K15
+  term: Ear plugs
+  type: control
+  one_line: Hearing protectors reducing ear sound level.
+  purpose_in_plant: Reduces hearing-loss risk.
+  where_in_plant: Hearing-protection zones.
+  sources:
+  - *id007
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Correct insertion; combine with time limits.
+- id: K16
+  term: Limited exposure
+  type: control
+  one_line: Administrative limit on time in noise.
+  purpose_in_plant: Cuts cumulative noise dose.
+  where_in_plant: Job planning near noisy steam plant.
+  sources:
+  - *id007
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Plan duration/rotation within site rules.
+- id: K17
+  term: Housekeeping / caution / training
+  type: control
+  one_line: Tidy area, warn others, train safe practice.
+  purpose_in_plant: Reduces slips and improves awareness.
+  where_in_plant: Around instrument locations.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris, post boards, deliver training.
+- id: K22
+  term: SG-04 Permit to work
+  type: standard
+  one_line: Ministry of Steel PTW guideline for O&M.
+  purpose_in_plant: Backs clearance before intrusive work.
+  where_in_plant: Where plant adopts Steel SG suite.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/04 in Steel sector guidelines PDF
+    who_it_applies_to: Iron & steel O&M PTW
+    clause_summary: Permit-to-work expectations for hazardous O&M.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K23
+  term: SG-18 PPE management
+  type: standard
+  one_line: Ministry of Steel PPE management guideline.
+  purpose_in_plant: Supports PPE controls.
+  where_in_plant: Plant PPE programme reference.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/18 in guidelines PDF
+    who_it_applies_to: Iron & steel PPE programmes
+    clause_summary: PPE selection/use/control.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K24
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this form family.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign labels from plant scales, read category/RAL, decide accept/further action. Do not
+    re-rate (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate L/S
+    - Read category/RAL
+    - Accept or act
+    scales_note: Definitions belong in Part B.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron/steel with shared utilities including steam.
+  purpose_in_plant: Context for multi-zone steam instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process chain supported by steam and other utilities.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id002
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; meaning is organisation-specific.
+  source: *id002
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id002
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for quality/safety/health/environment procedures.
+  source: *id002
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation discipline.
+  source: *id002
+  expansion: Control and Instrumentation
+- id: K45
+  term: TWA
+  definition: Average exposure over a reference working period.
+  source:
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI – Factories Act 1948
+    date_read: '2026-11-29'
+  expansion: Time-Weighted Average
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant job clearance; plant-specific title.
+  source: *id006
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers who may perform the job under site rules.
+  source: *id002
+  expansion: missing
+- id: K48
+  term: Instrumentation dept. Employees
+  definition: Direct employees of the instrumentation department.
+  source: *id002
+  expansion: missing

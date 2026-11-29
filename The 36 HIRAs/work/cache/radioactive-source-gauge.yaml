@@ -1,0 +1,14 @@
+term: Industrial radioactive source / detector
+key_facts:
+- Sealed sources used in level/density gauges; external dose rate limits often cited
+  from ICRP recommendations.
+- HIRA cites <2 mR/hr at 1 m or <20 mR/hr within 5 cm (ICRP 1990 page reference).
+- AERB regulates radiation sources in India.
+sources:
+- url: https://www.icrp.org/publication.asp?id=ICRP%20Publication%2060
+  publisher: ICRP Publication 60
+  date_read: '2026-11-29'
+- url: https://www.aerb.gov.in/english/acts-regulations
+  publisher: AERB India – Acts & Regulations
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,238 @@
+hira_ref: QSHE-H-C&I-G-36
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-36 | MAINTENANCE OF WEIGHING SYSTEM OF COAL CONVEYOR CC63 AND CC64 (TPP)
+  plain_meaning: HIRA for belt-scale maintenance/calibration on coal conveyors CC63/CC64 (TPP), including
+    load cells and tachometer.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K03.one_line
+  - K22.definition
+  does_not_say:
+  - Full hazard texts for 2–4
+  implies:
+  - '[inference from K10.one_line, K08.hazards_to_people] Shutdown/permit is central because belt motion
+    is life-critical near conveyors.'
+- section: 1.0 Activity
+  as_written: 'Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which
+    includes handling and of calibration of Load cells, and Tachometer. The calibration will be carried
+    out as per work procedure vide Ref: QSHE-P-Q-C&I-03.'
+  plain_meaning: Maintain/replace/calibrate belt scales on CC63/CC64 including load cells and tachometer
+    per QSHE-P-Q-C&I-03.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K03.one_line
+  - K04.one_line
+  does_not_say:
+  - Attach procedure
+- section: 2.0 Scope / applicability
+  as_written: all areas of plant
+  plain_meaning: Wording says all areas of plant (conveyors named in activity).
+  topics_used:
+  - K14.one_line
+  - K22.definition
+  does_not_say:
+  - Confirm only CC63/CC64 vs plant-wide
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation employees & Contract workmen.
+  plain_meaning: Instrumentation employees and contract workmen.
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Training
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------
+
+    4.3 | Causes | ---------'
+  plain_meaning: Incident fields blank.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Blank meaning
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: Exposure to dust | Irritation of eyes, nose and throat
+  plain_meaning: Dust can irritate eyes, nose and throat.
+  topics_used:
+  - K05.hazards_to_people
+  - K09.one_line
+  does_not_say:
+  - Dust monitoring
+- section: 5.0 Hazard identification (hazards 2–4 text incomplete)
+  as_written: Controls/ratings imply handling, housekeeping and a fourth hazard; only dust fully extracted.
+  plain_meaning: H2 handling, H3 housekeeping/slip, H4 likely conveyor energy — confirm with plant.
+  topics_used:
+  - K06.one_line
+  - K07.one_line
+  - K08.one_line
+  does_not_say:
+  - Authoritative hazard statements
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Safety aspects including behavior aspects are discussed before start of the job.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Shutdown / Work permit as applicable is to be taken
+  plain_meaning: Shutdown / Work permit as applicable is to be taken
+  topics_used:
+  - K10.one_line
+  - K08.hazards_to_people
+  does_not_say:
+  - LOTO points
+  implies:
+  - '[inference from K08.how_it_works, K10.one_line] Permit/shutdown must include proving the belt cannot
+    move.'
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPE’s like dust mask’s, safety goggles etc.
+  plain_meaning: Usage of PPE’s like dust mask’s, safety goggles etc.
+  topics_used:
+  - K09.one_line
+  - K17.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Usage of proper tools / tackles for the required job.
+  plain_meaning: Usage of proper tools / tackles for the required job.
+  topics_used:
+  - K11.one_line
+  - K06.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Usage of proper tools / tackles for lifting of equipment, Instruments etc.
+  plain_meaning: Usage of proper tools / tackles for lifting of equipment, Instruments etc.
+  topics_used:
+  - K11.one_line
+  - K06.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: Safety training on material handling.
+  plain_meaning: Safety training on material handling.
+  topics_used:
+  - K11.one_line
+  - K06.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: a.  Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: a.  Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K12.one_line
+  - K07.one_line
+  does_not_say:
+  - Training
+- section: 7.0 Legal / other requirements
+  as_written: missing
+  plain_meaning: No legal citations extracted.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Any conveyor electrical rules used
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1 , 2 , 3 and 4:
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    9.0 OH & S Opportunities:
+
+    Nil.'
+  plain_meaning: Hazards 1–4 acceptable; controls adequate; OH&S Nil.
+  topics_used:
+  - K13.one_line
+  - K18.definition
+  does_not_say:
+  - Who accepted
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 4: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Four hazards all Very Unlikely / Slight / Very low / RAL-4. Unchanged (R7).
+  topics_used:
+  - K13.one_line
+  - K18.definition
+  does_not_say:
+  - Hazard 4 statement text
+  - Scale definitions
+- section: Overall analysis
+  as_written: Coal belt-scale HIRA.
+  plain_meaning: Dust PPE + handling + housekeeping + shutdown/permit. Fourth hazard rated but not fully
+    extracted — do not invent its text; do not re-rate.
+  topics_used:
+  - K01.one_line
+  - K10.one_line
+  - K13.one_line
+  does_not_say:
+  - Full hazard 2–4 text
+  implies:
+  - '[inference from K02.how_it_works, K10.one_line] Belt-scale work without LOTO would be inconsistent
+    with conveyor safety practice.'
+cross_checks:
+- claim: Dust PPE addresses dust irritation.
+  check: K09 vs K05.
+  result: consistent
+- claim: Four ratings but only one full hazard statement.
+  check: Extract completeness.
+  result: questionable
+- claim: Scale definitions.
+  check: Not in HIRA.
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision and who approved it?
+  why_it_matters: Need currency before relying on controls.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning.
+  why_it_matters: Ratings lack scale definitions (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean?
+  why_it_matters: Interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact zones/units and equipment tags in scope.
+  why_it_matters: Scope text is coarse or missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority.
+  why_it_matters: Permission mentioned without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for this job?
+  why_it_matters: HIRA omits rescue details.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: Provide hazard statements 2–4 and confirm CC63/CC64 LOTO points.
+  why_it_matters: Ratings list four hazards; extract only details dust fully.
+  fills_part_b_field: organisation_context.job.stop_work_triggers
+  priority: 1

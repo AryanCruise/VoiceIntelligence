@@ -1,0 +1,561 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-33
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of Slag Detection System
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - slag detection system maintenance SMS
+    found_in:
+      section: '1.0'
+      quote: Maintenance of Slag Detection System.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Slag Detection System
+    type: equipment
+    origin: in_hira
+    why_needed: Named system.
+    depth: detail
+    search_hints:
+    - electromagnetic slag detection ladle
+    found_in:
+      section: '1.0'
+      quote: Slag Detection System
+  - id: K03
+    term: SMS zone
+    type: system
+    origin: in_hira
+    why_needed: Scope.
+    depth: explain
+    search_hints:
+    - steel melting shop
+    found_in:
+      section: '2.0'
+      quote: SMS zone
+  - id: K04
+    term: Inhaling particulate matter (dusts)
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 injury text (source parse '1').
+    depth: detail
+    search_hints:
+    - dust inhalation
+    found_in:
+      section: 5.0 H1
+      quote: Inhaling of Particulate matter (Dusts)
+  - id: K05
+    term: Hand/tool injury (inferred hazard 2)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 2 control is hand gloves.
+    depth: explain
+    search_hints:
+    - hand injury gloves
+    needed_by:
+    - K01
+  - id: K06
+    term: Electrical hazard (hazard 3 controls)
+    type: hazard
+    origin: prerequisite
+    why_needed: Extensive electrical isolation controls.
+    depth: detail
+    search_hints:
+    - electrical isolation JB earthing
+    needed_by:
+    - K01
+  - id: K07
+    term: Slip/housekeeping (hazard 4)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 4 housekeeping controls.
+    depth: explain
+    search_hints:
+    - housekeeping slip
+    needed_by:
+    - K01
+  - id: K08
+    term: Dust mask PPE
+    type: control
+    origin: in_hira
+    why_needed: Dust control.
+    depth: explain
+    search_hints:
+    - dust mask
+    found_in:
+      section: 6.0 H1
+      quote: dust mask
+  - id: K09
+    term: Electrical isolation / earthing / insulated tools / rubber gloves
+    type: control
+    origin: in_hira
+    why_needed: Electrical control set.
+    depth: detail
+    search_hints:
+    - LOTO earthing insulated tools
+    found_in:
+      section: 6.0 H3
+      quote: Electrical supply is to be isolated
+  - id: K10
+    term: Shutdown / qualified people
+    type: control
+    origin: in_hira
+    why_needed: Shutdown and competence.
+    depth: explain
+    search_hints:
+    - shutdown qualified electrical
+    found_in:
+      section: 6.0 H3
+      quote: Shut down / Qualified people
+  - id: K11
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects
+  - id: K12
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H4 control.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H4
+      quote: Housekeeping
+  - id: K13
+    term: Risk method / RAL
+    type: method
+    origin: in_hira
+    why_needed: Ratings present.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K14
+    term: Officers, Chargemen, Technicians, Khalasis, contract workmen
+    type: concept
+    origin: in_hira
+    why_needed: People at risk.
+    depth: explain
+    search_hints:
+    - steel plant roles
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K15
+    term: Integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K03
+    stop_reason: one_sentence_explainable
+  - id: K16
+    term: JB (junction boxes)
+    type: equipment
+    origin: in_hira
+    why_needed: Named in earthing control.
+    depth: explain
+    search_hints:
+    - instrument junction box earthing
+    found_in:
+      section: 6.0 H3
+      quote: earthing of JBs
+  - id: K17
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K18
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K19
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K20
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K21
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  - id: K22
+    term: SMS
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as SMS.
+    depth: define
+    search_hints:
+    - SMS
+    found_in:
+      section: header/controls
+      quote: SMS
+  - id: K23
+    term: JB
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as JB.
+    depth: define
+    search_hints:
+    - JB
+    found_in:
+      section: header/controls
+      quote: JB
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance of slag detection system
+  type: system
+  one_line: Maintain sensors/electronics that detect slag during ladle-to-tundish transfer.
+  purpose_in_plant: Keeps slag carry-over detection available for steel quality and process safety.
+  where_in_plant: SMS zone
+  sources:
+  - &id001
+    url: https://amepa.com/produkte/esd/
+    publisher: AMEPA – Electromagnetic Slag Detection
+    date_read: '2026-11-29'
+  - &id002
+    url: https://dbmsteel.com/ladle-slag-detection-methods/
+    publisher: DBM Steel – Ladle slag detection methods
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - ESD vs optical technology on site
+  how_it_works: Electromagnetic or optical sensors detect slag; alarms can close gates; technicians service
+    sensors, JBs and panels.
+  hazards_to_people:
+  - Dust, electrical shock, handling, slips.
+  usual_safeguards:
+  - PPE, electrical isolation, shutdown, qualified people, housekeeping.
+  why_humans_work_on_it: Sensors and electronics need inspection, repair and replacement.
+- id: K02
+  term: Slag detection system
+  type: equipment
+  one_line: System that detects slag in the steel stream, commonly electromagnetic coils at the ladle
+    nozzle or optical viewing of the stream.
+  purpose_in_plant: Limits unwanted slag transfer into the tundish.
+  where_in_plant: Ladle slide-gate / tundish area
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: EM systems sense conductivity change when slag enters; optical systems sense emissivity/stream
+    changes.
+  failure_modes:
+  - Coil damage, cabling faults, contaminated optics, threshold mis-set.
+  hazards_to_people:
+  - Work near SMS dust/heat; electrical panels and JBs.
+  usual_safeguards:
+  - Shutdown, isolation, qualified electrical workers.
+  why_humans_work_on_it: Calibration, cable/JB work, sensor replacement.
+- id: K03
+  term: SMS zone
+  type: system
+  one_line: Steel melting shop zone.
+  purpose_in_plant: Scope of work.
+  where_in_plant: Steelmaking area
+  sources:
+  - &id007
+    url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Liquid steelmaking and casting-related operations.
+- id: K04
+  term: Exposure to dust / particulate
+  type: hazard
+  one_line: Inhaling or contacting airborne dust that irritates eyes, nose and throat.
+  purpose_in_plant: Common in SMS, crane bays, boiler feeder floors and coal conveyors.
+  where_in_plant: Dusty process areas
+  sources:
+  - url: https://www.cdc.gov/niosh/topics/dust/
+    publisher: NIOSH – Dust topics
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Disturbing settled dust or process emissions raises particulate in the breathing zone.
+  hazards_to_people:
+  - Irritation of eyes, nose, throat; chronic lung risk depends on dust type (Part B).
+- id: K05
+  term: Equipment / material handling
+  type: hazard
+  one_line: Manual lifting and tool use that can cut, strain or crush.
+  purpose_in_plant: Applies when moving instruments, load cells or calibration weights.
+  where_in_plant: At the equipment
+  sources:
+  - url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Overexertion, dropped loads and sharp edges injure hands/body.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Example per-person lift limit stated in some plant HIRAs (organisation rule)
+    source:
+      url: https://www.osha.gov/material-handling
+      publisher: OSHA – Materials handling and storage
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Cuts, sprains, fractures.
+- id: K06
+  term: Electrical hazard during instrument work
+  type: hazard
+  one_line: Shock or arc from energised circuits, panels or poorly earthed junction boxes.
+  purpose_in_plant: Present when maintaining powered sensors, displays and panels.
+  where_in_plant: Instrument JB/panels
+  sources:
+  - &id004
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  - &id005
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Contact with live conductors or failed earthing exposes the body to current.
+  hazards_to_people:
+  - Electric shock, burns.
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing leading to same-level or lower-level fall injuries.
+  purpose_in_plant: Named or implied hazard on platforms and mill floors.
+  where_in_plant: Platforms, stairs, monkey ladders
+  sources:
+  - &id006
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Low friction, clutter or missing edge protection causes falls.
+  hazards_to_people:
+  - Sprain, cut, fracture, crush.
+- id: K08
+  term: Usage of PPE
+  type: control
+  one_line: Wearing required personal protective equipment for residual risk.
+  purpose_in_plant: Last layer of defence.
+  where_in_plant: On the person during the job
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select from plant PPE matrix for the hazards present.
+- id: K09
+  term: Electrical isolation, earthing, insulated tools, rubber gloves
+  type: control
+  one_line: 'Make electrical equipment safe: isolate supply, earth JBs/panels, use insulated tools and
+    rubber gloves.'
+  purpose_in_plant: Prevents shock during slag-detection electrical work.
+  where_in_plant: JBs and control panels
+  sources:
+  - *id004
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: LOTO isolation, verify earthing, use insulated tools and gloves.
+- id: K10
+  term: Shutdown and qualified people only
+  type: control
+  one_line: Take shutdown and allow only qualified people on electrical installations.
+  purpose_in_plant: Competence and energy control.
+  where_in_plant: At the equipment
+  sources:
+  - *id004
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Shutdown granted; competency gate for electrical work.
+- id: K11
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short briefing on hazards, controls and behaviours before work starts.
+  purpose_in_plant: Aligns the crew before tools come out.
+  where_in_plant: Job site / permit office
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Supervisor-led talk; often recorded on the permit.
+- id: K12
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep floors clear, post warnings, and use trained people to reduce slips and mishaps.
+  purpose_in_plant: Supports slip/fall and general safe practice.
+  where_in_plant: Work platforms and access routes
+  sources:
+  - *id006
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Clean floors, signs and training reduce incidents.
+- id: K13
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K14
+  term: Officers, Chargemen, Technicians, Khalasis & contract workmen
+  type: concept
+  one_line: Named roles at risk including supervisory and contractor workers.
+  purpose_in_plant: Defines exposed populations.
+  where_in_plant: SMS crews
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Multiple trades may enter the job perimeter.
+- id: K15
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: Integrated steelworks
+  sources:
+  - *id003
+  - *id007
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+- id: K16
+  term: Junction boxes (JBs) and control panels
+  type: equipment
+  one_line: Enclosures where instrument/electrical cables terminate.
+  purpose_in_plant: Earthing and isolation apply here during maintenance.
+  where_in_plant: Near slag-detection sensors
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Terminals inside JBs connect field devices to power/signals; faulty earthing raises shock
+    risk.
+  hazards_to_people:
+  - Shock if live or poorly earthed.
+  usual_safeguards:
+  - Isolate, earth, insulated tools, rubber gloves.
+  why_humans_work_on_it: Cable landing, faults and inspections.
+glossary:
+- id: K17
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id003
+  expansion: Personal Protective Equipment
+- id: K18
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id003
+  expansion: Risk Acceptable Level
+- id: K19
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id003
+  expansion: Occupational Health and Safety
+- id: K20
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id003
+  expansion: Quality, Safety, Health and Environment
+- id: K21
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id003
+  expansion: Control and Instrumentation
+- id: K22
+  term: SMS
+  definition: Steelmaking area of an integrated works.
+  source: *id007
+  expansion: Steel Melting Shop
+- id: K23
+  term: JB
+  definition: Enclosure for cable terminations.
+  source: *id004
+  expansion: Junction Box

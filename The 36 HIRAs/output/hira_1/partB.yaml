@@ -1,0 +1,179 @@
+organisation_context:
+  identity:
+    doc_ref: missing  # hint: HIRA header.ref
+    title: missing  # hint: HIRA header.title
+    department: missing  # hint: HIRA header.department
+    issue_date: missing  # hint: HIRA header.issue_date
+    current_revision: missing  # hint: HIRA revision block (blank in extract)
+    is_current_version: missing  # hint: not stated in HIRA
+    approver: missing  # hint: not stated in HIRA
+    review_interval: missing  # hint: not stated in HIRA
+    linked_procedures:
+    - proc_id: missing
+      title: missing
+      acronym_expansions:
+      - missing
+      file_ref: missing
+  site:
+    zones:  # hint: HIRA 2.0 all zones of the plant
+    - zone_name: missing
+      units_inside:
+      - missing
+      gas_systems_present:
+      - missing
+      access_rules: missing
+    layout_refs:
+    - missing
+    equipment_tags:
+    - missing
+  job:
+    steps_in_order:  # hint: HIRA 1.0 activity + 6.0 control sequence
+    - missing
+    permit_process: missing  # hint: HIRA 6.0 control 2 Clearance/Permission
+    competent_authority: missing  # hint: HIRA 6.0 control 2 competent authority
+    team_and_duration: missing  # hint: HIRA 6.0 control 7 fifteen minutes
+    stop_work_triggers:  # hint: HIRA 6.0 controls 6–7 CO 50 ppm / 15 minutes
+    - missing
+  people:
+    roles_at_risk:  # hint: HIRA 3.0 Instrumentation employees & contract workmen
+    - missing
+    training_required:  # hint: HIRA 6.0 hazard 3 Training on safe practice
+    - missing
+    contractor_rules: missing  # hint: HIRA 3.0 contract workmen
+  substances_on_site:  # hint: HIRA 1.0 COG/BFG/converter/mixed gas + CO
+  - topic_id: missing
+    local_name: missing
+    actual_composition: missing
+    msds_ref: missing
+    where_found:
+    - missing
+  controls:  # hint: HIRA 6.0 Existing controls
+  - control_id: missing
+    hazard_ref: missing
+    text: missing
+    type: missing
+    owner: missing
+    how_verified: missing
+    frequency: missing
+    equipment_or_ppe:
+    - missing
+    parameters:
+    - value: missing
+      unit: missing
+      basis: missing
+      source:
+        url: missing
+        publisher: missing
+        date_read: missing
+  risk_method:
+    likelihood_scale:  # hint: HIRA 9.0 Un Likely / Very unlikely
+    - name: missing
+      definition: missing
+    severity_scale:  # hint: HIRA 9.0 Slight harm / Moderate harm
+    - name: missing
+      definition: missing
+    matrix: missing  # hint: HIRA 9.0 risk categories / RAL
+    category_definitions:  # hint: HIRA 9.0 Very Low risk
+    - name: missing
+      definition: missing
+    RAL_meaning: missing  # hint: HIRA 9.0 RAL - 4
+    acceptance_rule: missing  # hint: HIRA 8.0 risks considered acceptable
+    procedure_ref: missing  # hint: risk method procedure not cited
+    rated_by_and_date: missing  # hint: not stated in HIRA
+  incidents:
+    summary: missing  # hint: HIRA 4.0 blank incident counts
+    blank_means: missing  # hint: HIRA 4.0 blank fields (not parse '4.2')
+    causes_and_actions:
+    - missing
+    near_misses:
+    - missing
+  emergency:
+    arrangements: missing  # hint: not stated in HIRA
+    contacts:
+    - missing
+  legal_copies:  # hint: HIRA 7.0 Factories Act / SG-21 / SG-18
+  - instrument: missing
+    version: missing
+    clause_text_or_file: missing
+hira_to_partB_map:
+  mindmap: "```mermaid\nmindmap\n  root((QSHE-H-C&I-G-01))\n    Header\n      identity.doc_ref\n     \
+    \ identity.title\n      identity.department\n      identity.issue_date\n    Activity_1_0\n      job.steps_in_order\n\
+    \      substances_on_site\n      site.equipment_tags\n    Scope_2_0\n      site.zones\n    People_3_0\n\
+    \      people.roles_at_risk\n      people.contractor_rules\n    Incidents_4_0\n      incidents.summary\n\
+    \      incidents.blank_means\n    Hazards_5_0\n      controls\n      emergency.arrangements\n    Controls_6_0\n\
+    \      job.permit_process\n      job.competent_authority\n      job.stop_work_triggers\n      people.training_required\n\
+    \    Legal_7_0\n      legal_copies\n    Risk_8_9\n      risk_method\n```"
+  rows:
+  - hira_locus: header.ref
+    part_b_path: organisation_context.identity.doc_ref
+    note: Document reference
+  - hira_locus: header.title
+    part_b_path: organisation_context.identity.title
+    note: Full title
+  - hira_locus: header.department
+    part_b_path: organisation_context.identity.department
+    note: Owning department
+  - hira_locus: header.issue_date
+    part_b_path: organisation_context.identity.issue_date
+    note: Issue date on face
+  - hira_locus: 1.0 Activity
+    part_b_path: organisation_context.job.steps_in_order
+    note: Needs site procedure expansion
+  - hira_locus: 1.0 gases named
+    part_b_path: organisation_context.substances_on_site
+    note: COG/BFG/converter/mixed + CO
+  - hira_locus: 2.0 Scope
+    part_b_path: organisation_context.site.zones
+    note: all zones → concrete zone list
+  - hira_locus: 3.0 Personnel
+    part_b_path: organisation_context.people.roles_at_risk
+    note: employees & contract workmen
+  - hira_locus: 4.0 Incidents
+    part_b_path: organisation_context.incidents.blank_means
+    note: blank fields interpretation
+  - hira_locus: 5.0 Hazards 1-3
+    part_b_path: organisation_context.controls
+    note: hazard_ref linkage
+  - hira_locus: 6.0 control 2
+    part_b_path: organisation_context.job.competent_authority
+    note: permission grantor
+  - hira_locus: 6.0 control 2
+    part_b_path: organisation_context.job.permit_process
+    note: clearance process
+  - hira_locus: 6.0 controls 6-7
+    part_b_path: organisation_context.job.stop_work_triggers
+    note: CO and time limits
+  - hira_locus: 6.0 control 8 / SG-18
+    part_b_path: organisation_context.controls
+    note: PPE details in site_control
+  - hira_locus: 7.0 Legal
+    part_b_path: organisation_context.legal_copies
+    note: controlled copies of cited instruments
+  - hira_locus: 8.0 acceptance
+    part_b_path: organisation_context.risk_method.acceptance_rule
+    note: acceptable / maintain controls
+  - hira_locus: 9.0 ratings
+    part_b_path: organisation_context.risk_method
+    note: scales, matrix, RAL meaning
+  fields_not_informed_by_hira:
+  - organisation_context.identity.current_revision
+  - organisation_context.identity.is_current_version
+  - organisation_context.identity.approver
+  - organisation_context.identity.review_interval
+  - organisation_context.identity.linked_procedures
+  - organisation_context.site.layout_refs
+  - organisation_context.site.equipment_tags
+  - organisation_context.job.team_and_duration
+  - organisation_context.people.training_required
+  - organisation_context.people.contractor_rules
+  - organisation_context.risk_method.likelihood_scale
+  - organisation_context.risk_method.severity_scale
+  - organisation_context.risk_method.matrix
+  - organisation_context.risk_method.category_definitions
+  - organisation_context.risk_method.RAL_meaning
+  - organisation_context.risk_method.procedure_ref
+  - organisation_context.risk_method.rated_by_and_date
+  - organisation_context.incidents.causes_and_actions
+  - organisation_context.incidents.near_misses
+  - organisation_context.emergency.arrangements
+  - organisation_context.emergency.contacts

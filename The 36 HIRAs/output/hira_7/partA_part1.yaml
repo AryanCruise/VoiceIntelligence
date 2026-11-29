@@ -1,0 +1,621 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-07
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of field instruments in oil applications
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - furnace oil instrument maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of field instruments in Furnace Oil, High Speed
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Furnace Oil / High Speed Diesel services
+    type: substance
+    origin: in_hira
+    why_needed: Oil services named (title/activity truncated).
+    depth: detail
+    search_hints:
+    - furnace oil HSD hazards
+    found_in:
+      section: 1.0/title
+      quote: Furnace Oil, High Speed
+  - id: K03
+    term: Field instruments / impulse lines on oil
+    type: equipment
+    origin: in_hira
+    why_needed: Instruments maintained.
+    depth: detail
+    search_hints:
+    - oil service pressure transmitter
+    found_in:
+      section: '1.0'
+      quote: field instruments
+    prerequisites:
+    - K04
+  - id: K04
+    term: Impulse lines (oil)
+    type: equipment
+    origin: in_hira
+    why_needed: Cool/isolate before work.
+    depth: detail
+    search_hints:
+    - oil impulse line isolation
+    found_in:
+      section: 6.0 h1 c2
+      quote: Isolation of impulse lines to cool them
+  - id: K05
+    term: Heat / burns
+    type: hazard
+    origin: in_hira
+    why_needed: H1 burns.
+    depth: detail
+    search_hints:
+    - hot oil burns
+    found_in:
+      section: '5.0'
+      quote: Heat | Burns
+  - id: K06
+    term: High pressure oil release (implied H2)
+    type: hazard
+    origin: prerequisite
+    why_needed: H2 isolation/depressurisation.
+    depth: detail
+    search_hints:
+    - high pressure oil injection
+    needed_by:
+    - K13
+  - id: K07
+    term: Slip/housekeeping (implied H3)
+    type: hazard
+    origin: prerequisite
+    why_needed: H3 controls.
+    depth: explain
+    search_hints:
+    - oil slip fall
+    needed_by:
+    - K16
+  - id: K09
+    term: Pre-job talk
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects
+  - id: K10
+    term: Isolate impulse lines to cool
+    type: control
+    origin: in_hira
+    why_needed: Cool-down control.
+    depth: detail
+    search_hints:
+    - cool impulse oil
+    found_in:
+      section: 6.0 h1 c2
+      quote: Isolation of impulse lines to cool them
+  - id: K11
+    term: Gloves PPE
+    type: control
+    origin: in_hira
+    why_needed: Heat PPE.
+    depth: explain
+    search_hints:
+    - gloves
+    found_in:
+      section: 6.0 h1 c3
+      quote: gloves
+  - id: K13
+    term: Isolate high pressure line and depressurize
+    type: control
+    origin: in_hira
+    why_needed: H2 pressure control.
+    depth: detail
+    search_hints:
+    - depressurize oil line
+    found_in:
+      section: 6.0 h2
+      quote: Isolation from high pressure line and depressurization
+  - id: K16
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H3.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h3
+      quote: Housekeeping
+  - id: K20
+    term: AP Factories Rule 61E PPE
+    type: standard
+    origin: in_hira
+    why_needed: Legal verbatim.
+    depth: explain
+    search_hints:
+    - Rule 61E PPE
+    found_in:
+      section: verbatim
+      quote: Rule 61 E
+  - id: K21
+    term: SG-04
+    type: standard
+    origin: in_hira
+    why_needed: Other requirement.
+    depth: explain
+    search_hints:
+    - SG-04
+    found_in:
+      section: verbatim
+      quote: SG-04
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Oil-service field instrument maintenance
+  type: system
+  one_line: Maintain/replace field instruments on furnace oil and high-speed diesel (HSD) services.
+  purpose_in_plant: Keeps oil-system measurement/control devices working.
+  where_in_plant: FO/HSD tanks, heaters, pumps and burner supply lines.
+  sources:
+  - &id001
+    url: https://www.ispatguru.com/furnace-oil/
+    publisher: IspatGuru – Furnace oil
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.osha.gov/chemicaldata/101
+    publisher: OSHA – Fuel oil chemical data
+    date_read: '2026-11-29'
+  - &id003
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com – Impulse lines / accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Brief, isolate/cool impulse lines, depressurise high-pressure oil paths, use gloves/PPE,
+    restore.
+  hazards_to_people:
+  - Heat burns
+  - Pressure injection/spray
+  - Slips on oil
+  usual_safeguards:
+  - Isolation
+  - Cool-down
+  - PPE
+  - Housekeeping
+  why_humans_work_on_it: Instrument replacement and troubleshooting.
+  operating_conditions: []
+- id: K02
+  term: Furnace oil / HSD
+  type: substance
+  one_line: Liquid petroleum fuels used for heating; furnace oil is heavy and often heated; HSD is diesel-range
+    fuel.
+  purpose_in_plant: Fuel for burners/heaters in steel plants.
+  where_in_plant: Fuel storage, pumping and burner skids.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Pumped to burners; FO often heated to reduce viscosity.
+  hazards_to_people:
+  - Hot oil burns
+  - Skin irritation
+  - Fire if ignited
+  usual_safeguards:
+  - PPE
+  - Spill control
+  - Ignition control
+  substance_extras:
+    composition: Complex hydrocarbon mixture (FO/HSD grades vary).
+    toxic_limits: []
+    flammable_range: Flammable liquid — exact LEL/flash point grade-specific.
+    density_vs_air: Liquid; vapours may be heavier than air.
+    odour: Characteristic petroleum odour.
+    health_effects_by_dose: Irritation; burns if hot; inhalation of mist/vapour can irritate.
+    first_aid: Cool burns with water; remove contaminated clothing; seek medical care for significant
+      exposure.
+  operating_conditions: []
+- id: K03
+  term: Field instruments on oil services
+  type: equipment
+  one_line: Pressure/DP transmitters and related devices on oil lines.
+  purpose_in_plant: Measure oil pressure/flow for control.
+  where_in_plant: On FO/HSD piping and skids.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sense pressure via impulse tubing connected to oil process.
+  hazards_to_people:
+  - Hot/pressurized oil release when opened
+  failure_modes:
+  - Plugged impulse with cold FO
+  usual_safeguards:
+  - Isolate, depressurise, cool
+  why_humans_work_on_it: Calibration/replacement.
+  operating_conditions: []
+- id: K04
+  term: Oil impulse lines
+  type: equipment
+  one_line: Tubing carrying oil pressure to instruments.
+  purpose_in_plant: Allows remote instrument mounting.
+  where_in_plant: Between process tap and transmitter.
+  sources:
+  - *id003
+  - &id004
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Transmits pressure; may contain hot oil.
+  hazards_to_people:
+  - Spray of hot oil if opened live
+  failure_modes:
+  - Leak
+  - Blockage
+  usual_safeguards:
+  - Isolate and cool before opening
+  why_humans_work_on_it: Disconnected during instrument jobs.
+  operating_conditions: []
+- id: K05
+  term: Heat burns from hot oil/surfaces
+  type: hazard
+  one_line: Thermal burns from hot oil, hot lines or hot impulse contents.
+  purpose_in_plant: Primary listed injury for hazard 1.
+  where_in_plant: At oil heaters, traced lines and opened fittings.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Heat transfer from hot fluid/metal to skin.
+  hazards_to_people:
+  - Burns
+  usual_safeguards:
+  - Cool-down
+  - Gloves
+  - Face protection
+- id: K06
+  term: High-pressure oil release
+  type: hazard
+  one_line: Pressurized oil escaping can inject into tissue or spray onto skin/eyes.
+  purpose_in_plant: Explains H2 depressurisation control.
+  where_in_plant: At high-pressure oil instrument taps.
+  sources:
+  - *id004
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Injection injury
+  - Eye injury
+  - Burns if hot
+  usual_safeguards:
+  - Isolate and depressurise before break-in
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short talk covering hazards and expected behaviours before work.
+  purpose_in_plant: Aligns the crew on controls to be used.
+  where_in_plant: At the job site before starting.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards/PPE/isolation; crew confirms understanding.
+- id: K10
+  term: Isolate impulse lines to cool
+  type: control
+  one_line: Isolate impulse lines and allow them to cool before work.
+  purpose_in_plant: Removes heat energy that causes burns.
+  where_in_plant: At oil instrument impulse tubing.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, wait for temperature drop, then open.
+- id: K11
+  term: Gloves PPE
+  type: control
+  one_line: Wear gloves (and other PPE) against heat/oil contact.
+  purpose_in_plant: Reduces burn/irritation severity.
+  where_in_plant: At the worksite.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select chemical/heat-resistant gloves per task.
+- id: K13
+  term: Isolate and depressurise high-pressure line
+  type: control
+  one_line: Isolate from the high-pressure oil line and depressurise before work.
+  purpose_in_plant: Removes pressure energy.
+  where_in_plant: At process isolation valves and vents.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Block in, vent/drain safely, prove depressurised.
+- id: K16
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: AP Factories Rule 61E (PPE)
+  type: standard
+  one_line: AP Factories Rules provision on PPE as cited.
+  purpose_in_plant: Legal anchor for PPE use.
+  where_in_plant: Factories in AP rule framework.
+  sources:
+  - url: https://labour.ap.gov.in/
+    publisher: AP Labour Dept – Factories Rules context
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: AP Factories Rules 1950
+    version_or_date: Rule 61E as cited
+    who_it_applies_to: Factory PPE duties
+    clause_summary: PPE requirements as cited by HIRA.
+    link: https://labour.ap.gov.in/
+- id: K21
+  term: SG-04 Permit to work
+  type: standard
+  one_line: Ministry of Steel permit-to-work guideline for O&M.
+  purpose_in_plant: Backs clearance before intrusive maintenance.
+  where_in_plant: Where plant adopts Steel SG suite.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/04 in Steel guidelines PDF
+    who_it_applies_to: O&M PTW
+    clause_summary: Permit-to-work expectations.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id005
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id005
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id005
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id005
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id005
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id005
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source: *id004
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id005
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id005
+  expansion: missing

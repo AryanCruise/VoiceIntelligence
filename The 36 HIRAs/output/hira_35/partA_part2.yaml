@@ -1,0 +1,183 @@
+hira_ref: QSHE-H-C&I-G-35
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-35 | MAINTENANCE OF FIELD INSTRUMENTS IN FEEDER FLOOR AREA OF BOILER’S WITH
+    EXPOSURE TO DUST AND FLUE GAS
+  plain_meaning: HIRA for hot/cold air gates, dampers and limit switches on boiler feeder floors. Extract
+    has EMPTY hazard and control tables — best-effort from activity/title/other requirements.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K05.one_line
+  - K15.definition
+  does_not_say:
+  - Full hazard identification
+  - Existing controls list
+  - Risk ratings
+  implies:
+  - '[inference from K05.one_line, K06.one_line] Title and SG citations imply dust/flue-gas and PPE/fire/fuel-gas
+    themes even without a filled hazard table.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers,
+    Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s.
+  plain_meaning: Maintain/replace hot and cold air gates, dampers and limit switches on boiler feeder
+    floors.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K03.one_line
+  - K04.one_line
+  does_not_say:
+  - Boiler list
+- section: 2.0 Scope / applicability
+  as_written: all zones of the plant
+  plain_meaning: All zones of the plant.
+  topics_used:
+  - K08.one_line
+  - K10.one_line
+  does_not_say:
+  - Which boilers actually in scope
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation dept. employees & Contract workmen.
+  plain_meaning: Instrumentation employees and contract workmen.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Training
+- section: 4.0 Incident history
+  as_written: '4.1 with injury: missing; without injury: missing; total: missing
+
+    4.2 Nature of injuries: missing
+
+    4.3 Causes: missing'
+  plain_meaning: Incident fields missing/blank.
+  topics_used:
+  - K07.one_line
+  does_not_say:
+  - Blank meaning
+- section: 5.0 Hazard identification
+  as_written: missing
+  plain_meaning: No hazard rows extracted. Title indicates dust and flue gas exposure on feeder floors
+    of boilers.
+  topics_used:
+  - K05.hazards_to_people
+  - K11.hazards_to_people
+  - K12.one_line
+  does_not_say:
+  - Authoritative hazard table
+  implies:
+  - '[inference from K05.one_line] Using title as the only hazard cue is a deviation forced by empty extract.'
+- section: 6.0 Existing controls
+  as_written: missing
+  plain_meaning: No controls extracted. Other requirements cite SG-21, SG-18 and SG-16 as guidance backdrop
+    only — not a substitute for site controls (R6).
+  topics_used:
+  - K06.one_line
+  does_not_say:
+  - Actual control list
+- section: 7.0 Legal / other requirements
+  as_written: '[''a)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management
+    – SG 18,  Fire Safety – SG 16)'']'
+  plain_meaning: Cites Safety Guidelines SG-21 (fuel gases), SG-18 (PPE), SG-16 (fire safety).
+  topics_used:
+  - K06.one_line
+  - K06.standard_extras
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1 and 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very low, existing controls are adequate and monitored.
+
+    9.0OH & S Opportunities :
+
+    Nil'
+  plain_meaning: Narrative says hazards 1–3 acceptable and controls adequate, but hazard/control tables
+    are missing in extract — consistency cannot be fully checked.
+  topics_used:
+  - K07.one_line
+  - K14.definition
+  does_not_say:
+  - Completed tables
+  implies:
+  - '[inference from K07.one_line] Acceptance text without listed hazards is incomplete documentation
+    in the extract.'
+- section: 9.0 Risk ratings
+  as_written: missing
+  plain_meaning: No ratings extracted — not invented (R7).
+  topics_used:
+  - K07.one_line
+  does_not_say:
+  - Rating table
+- section: Overall analysis
+  as_written: Weak extract boiler feeder-floor instruments HIRA.
+  plain_meaning: Pack built from activity, title and SG citations. Hazards/controls/ratings missing —
+    logged deviation; continued.
+  topics_used:
+  - K01.one_line
+  - K05.one_line
+  - K06.one_line
+  does_not_say:
+  - Re-extract source document
+  implies:
+  - '[inference from K02.how_it_works, K05.one_line] Feeder-floor gate/damper work is credible dust/flue
+    exposure work even without a filled table.'
+cross_checks:
+- claim: Hazard table populated.
+  check: Extract empty.
+  result: cannot_tell
+- claim: SG citations present for fuel gas/PPE/fire.
+  check: other_requirements.
+  result: consistent
+- claim: Risk narrative vs missing hazards.
+  check: Section 8 vs 5.
+  result: questionable
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision and who approved it?
+  why_it_matters: Need currency before relying on controls.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning.
+  why_it_matters: Ratings lack scale definitions (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean?
+  why_it_matters: Interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact zones/units and equipment tags in scope.
+  why_it_matters: Scope text is coarse or missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority.
+  why_it_matters: Permission mentioned without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for this job?
+  why_it_matters: HIRA omits rescue details.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: Provide the missing hazard identification, existing controls and risk rating tables for this
+    HIRA.
+  why_it_matters: Extract has 0 hazards/controls/ratings; pack is best-effort only.
+  fills_part_b_field: organisation_context.controls
+  priority: 1

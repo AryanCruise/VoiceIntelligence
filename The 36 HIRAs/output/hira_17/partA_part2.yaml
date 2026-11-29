@@ -1,0 +1,227 @@
+hira_ref: QSHE-H-C&I-G-17
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-17 | MAINTENANCE / REPLACEMENT OF SENSORS  IN HIGH TEMPERATURE  PROCESS MEDIUM
+    | Instrumentation Department
+
+    1.0 Maintenance / replacement of thermocouples/Temperature sensors in different process lines with
+    high temperature of the medium.'
+  plain_meaning: Replace/maintain thermocouples and temperature sensors on high-temperature process media,
+    including furnace access.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K05.one_line
+  - K21.one_line
+  - K09.one_line
+  does_not_say:
+  - Live revision/approver
+  - Linked procedure IDs
+  implies:
+  - '[inference from K01.one_line, K02.one_line] The HIRA''s hazards and controls must be read together
+    with the activity''s energy/substance sources.'
+- section: 1.0 Activity
+  as_written: Maintenance / replacement of thermocouples/Temperature sensors in different process lines
+    with high temperature of the medium.
+  plain_meaning: Replace/maintain thermocouples and temperature sensors on high-temperature process media,
+    including furnace access.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K05.one_line
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: all the areas of the plant wherever   thermocouples are used for measuring high temperature
+  plain_meaning: all the areas of the plant wherever   thermocouples are used for measuring high temperature
+  topics_used:
+  - K21.one_line
+  does_not_say:
+  - Concrete zone inventory
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Named supervisory, trade and contract roles can be harmed.
+  topics_used:
+  - K22.definition
+  - K23.definition
+  - K24.definition
+  - K25.definition
+  - K26.definition
+  does_not_say:
+  - Headcounts
+  - Training requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------------
+
+    4.3 | Causes | ---------------'
+  plain_meaning: Incident fields appear blank in the extract; avoid mistaking section numbers for totals.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Blank means zero vs not recorded
+  implies:
+  - '[inference from K20.method_extras] Blank history cannot validate stored likelihood labels.'
+- section: 5.0 Hazard 1
+  as_written: Heat | Burns
+  plain_meaning: Hot surfaces/media can burn.
+  topics_used:
+  - K04.hazards_to_people
+  - K02.operating_conditions
+  does_not_say:
+  - Cool-down rules
+- section: 5.0 Hazard 2
+  as_written: Slip and Fall on furnace steps | Muscle pull/sprains/fracture/cuts
+  plain_meaning: Falling on furnace stairs can injure.
+  topics_used:
+  - K05.hazards_to_people
+  - K07.one_line
+  does_not_say:
+  - Stair condition
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: 'Control: Safety aspects including behavior aspects are discussed before start of the
+    job.'
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Use of PPEs
+  plain_meaning: 'Control: Use of PPEs'
+  topics_used:
+  - K06.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Use of hand rails while climbing and getting down the stairs
+  plain_meaning: 'Control: Use of hand rails while climbing and getting down the stairs'
+  topics_used:
+  - K07.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: 'Section 13 and 14 of factories act 1948.
+
+    Rule 61 E of AP factories rules 1950 for PPE.
+
+    Safety Guidelines for Iron & Steel Industry (Permit to work Operation and Maintenance SG-04, PPE Management-
+    SG 18).'
+  plain_meaning: Cites Factories Act s.13/14, Rule 61E, SG-04 and SG-18.
+  topics_used:
+  - K09.one_line
+  - K10.one_line
+  does_not_say:
+  - Controlled copy versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 and 2 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities:
+
+    Opportunity against Hazard No1: Compliance to legal and Other Requirements.
+
+    Opportunity against Hazard No2:  Safe Working Environment.
+
+    OH&S Opportunities: missing'
+  plain_meaning: Action plan text as extracted; acceptance/further-action statements are reported as written.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Who accepted risks and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Stored rating labels are reported exactly (R7) — not recalculated.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Plant scale definitions
+- section: Overall analysis
+  as_written: Synthesis for QSHE-H-C&I-G-17.
+  plain_meaning: 'High-temp sensor HIRA: heat burns and furnace-stair falls controlled by briefing, PPE
+    and handrails; ratings very low if controls maintained.'
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K05.one_line
+  - K21.one_line
+  - K09.one_line
+  does_not_say:
+  - Site procedure detail
+  - Scale definitions
+  implies:
+  - '[inference from K01.one_line, K20.method_extras] Acceptance depends on maintaining the listed controls
+    — not on re-rating.'
+cross_checks:
+- claim: PPE addresses heat burns.
+  check: K06 vs K04
+  result: consistent
+- claim: Handrails address furnace-stair falls.
+  check: K07 vs K05
+  result: consistent
+- claim: s.13/14 citation relevance to thermocouple burns is indirect.
+  check: K09 vs K04
+  result: questionable
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scale definitions, matrix and meaning of RAL used on this form.
+  why_it_matters: Required to explain stored ratings without re-rating (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for this activity including restore-to-service?
+  why_it_matters: HIRA names activity/controls but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Do blank incident fields mean zero incidents or not recorded, and for what period?
+  why_it_matters: Interpreting section 4 and likelihood claims.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q04
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Identity/currency often missing in extract.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q05
+  question: List mandatory PPE items for this job under local SG-18 rules.
+  why_it_matters: Controls often say 'PPE' without listing items.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled copies of legal/other instruments cited.
+  why_it_matters: Legal citations need plant-controlled texts.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q07
+  question: What emergency arrangements apply for the hazards in this HIRA?
+  why_it_matters: Emergency response is not described in the HIRA body.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q08
+  question: What training is required before this work for employees and contract workmen?
+  why_it_matters: Personnel section lists roles but not competency.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q09
+  question: Name concrete zones/units and equipment tags in scope.
+  why_it_matters: Scope text is often high-level or incomplete.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Who is the competent authority for any clearance/permit required?
+  why_it_matters: Permit/clearance controls need a named grantor.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 2

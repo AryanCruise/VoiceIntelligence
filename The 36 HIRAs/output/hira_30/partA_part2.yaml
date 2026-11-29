@@ -1,0 +1,241 @@
+hira_ref: QSHE-H-C&I-G-30
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-30 | MAINTENANCE OF MANUAL TEMPERATURE LANCES | Repair / Replacement of Manual
+    Temperature lances used for measuring the Liquid Iron/Liquid Steel Temperature.
+  plain_meaning: HIRA for repairing/replacing manual temperature lances used on liquid iron/steel in SMS1/SMS2.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K19.definition
+  - K20.definition
+  does_not_say:
+  - Issue date
+  - Approver
+  implies:
+  - '[inference from K02.how_it_works, K05.hazards_to_people] The maintenance hazard is residual heat
+    in equipment used near liquid metal.'
+- section: 1.0 Activity
+  as_written: Repair / Replacement of Manual Temperature lances used for measuring the Liquid Iron/Liquid
+    Steel Temperature.
+  plain_meaning: Repair or replace manual immersion temperature lances for liquid iron/steel.
+  topics_used:
+  - K01.how_it_works
+  - K02.purpose_in_plant
+  - K03.one_line
+  does_not_say:
+  - Exact restore-to-service steps
+  implies:
+  - '[inference from K02.why_humans_work_on_it] Work includes cables/holders/tips, not only the pole.'
+- section: 2.0 Scope / applicability
+  as_written: SMS1 and SMS2
+  plain_meaning: Applies in SMS1 and SMS2.
+  topics_used:
+  - K04.one_line
+  - K15.one_line
+  - K21.definition
+  does_not_say:
+  - Which vessels/stands inside each SMS
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation dept. employees & Contract workmen.
+  plain_meaning: Instrumentation employees and contract workmen are at risk.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Headcounts / contractor rules
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ---------------
+
+    4.3 | Causes | --------------'
+  plain_meaning: Incident fields blank in extract.
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K12.method_extras] Blank history cannot validate likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Contact with hot surfaces. | Burns to areas of contact'
+  plain_meaning: Touching a still-hot lance or related hot metal can burn skin at the contact area.
+  topics_used:
+  - K05.hazards_to_people
+  - K07.one_line
+  does_not_say:
+  - Measured cool-down temperature criterion
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: 'Hazard 2: Exposure to hot conditions. | Burn injuries'
+  plain_meaning: Working in high heat can cause burn injuries even without direct contact.
+  topics_used:
+  - K06.hazards_to_people
+  - K08.one_line
+  does_not_say:
+  - WBGT / work-rest rules if any
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: 'As written: Safety aspects including behavior aspects are discussed before the start
+    of the work.'
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Sufficient time is given for cooling of lance prior to commencement of job.
+  plain_meaning: 'As written: Sufficient time is given for cooling of lance prior to commencement of job.'
+  topics_used:
+  - K07.one_line
+  - K05.one_line
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Use of F.R. Coats, dust masks and leather gloves in addition to normal PPE's
+  plain_meaning: 'As written: Use of F.R. Coats, dust masks and leather gloves in addition to normal PPE''s'
+  topics_used:
+  - K08.one_line
+  - K16.definition
+  - K22.definition
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Use of F.R. Coats, dust masks and leather gloves in addition to normal PPE's
+  plain_meaning: 'As written: Use of F.R. Coats, dust masks and leather gloves in addition to normal PPE''s'
+  topics_used:
+  - K08.one_line
+  - K16.definition
+  - K22.definition
+  does_not_say:
+  - Verification method / owner
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements:
+
+    Section 36 of Factories act 1948 for dangerous gas and fumes.
+
+    Section 22 Factories act 1948 for work on or near machinery in motion
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)
+
+    Personal Protective Equipment (PPE) Management (SG-18)
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    For hazards 1 and, 2  :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities :
+
+    Nil.'
+  plain_meaning: Extract's structured legal list is empty; verbatim cites Factories Act ss.36 & 22 and
+    SG-04/SG-18.
+  topics_used:
+  - K10.one_line
+  - K11.one_line
+  does_not_say:
+  - Controlled copies
+  implies:
+  - '[inference from K10.one_line, K11.one_line] Legal citations live in the verbatim block even though
+    structured legal_requirements is empty.'
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1 and, 2  :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities :
+
+    Nil.'
+  plain_meaning: Hazards 1 and 2 called acceptable; existing controls adequate; OH&S opportunities Nil.
+  topics_used:
+  - K12.one_line
+  - K17.definition
+  does_not_say:
+  - Who accepted and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: 'Both hazards: Very unlikely / Slight harm / Very low risk / RAL-4. Unchanged (R7).'
+  topics_used:
+  - K12.one_line
+  - K17.definition
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Manual lance HIRA heat-focused.
+  plain_meaning: Controls emphasise cool-down and heat PPE. Ratings are very low / RAL-4. Do not re-rate.
+  topics_used:
+  - K01.one_line
+  - K07.one_line
+  - K08.one_line
+  - K12.one_line
+  does_not_say:
+  - Cool-down acceptance criteria
+  implies:
+  - '[inference from K05.hazards_to_people, K07.one_line] Cool-down directly targets contact-burn pathway
+    in hazard 1.'
+cross_checks:
+- claim: Cool-down control addresses hot-surface burns.
+  check: K07 vs K05.
+  result: consistent
+- claim: FR coat/gloves address hot-conditions burns.
+  check: K08 vs K06.
+  result: consistent
+- claim: Likelihood scale definitions.
+  check: Not in HIRA.
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision and who approved it?
+  why_it_matters: Need currency before relying on controls.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning.
+  why_it_matters: Ratings lack scale definitions (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean?
+  why_it_matters: Interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact zones/units and equipment tags in scope.
+  why_it_matters: Scope text is coarse or missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority.
+  why_it_matters: Permission mentioned without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for this job?
+  why_it_matters: HIRA omits rescue details.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: What cool-down time/temperature is mandatory before lance handling?
+  why_it_matters: Control states 'sufficient time' without a number.
+  fills_part_b_field: organisation_context.job.stop_work_triggers
+  priority: 1

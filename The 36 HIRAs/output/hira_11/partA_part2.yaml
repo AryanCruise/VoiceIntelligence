@@ -1,0 +1,300 @@
+hira_ref: QSHE-H-C&I-G-11
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-11 | MAINTENANCE OF INSTRUMENTS IN ACID AND ALKALI HANDLING SYSTEMS AND SERVICES
+    | Instrumentation Department
+
+    1.0 Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems.'
+  plain_meaning: HIRA for maintaining/replacing/calibrating instruments on acid and alkali systems in
+    COCCP and TPP.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K05.one_line
+  - K21.one_line
+  - K08.definition
+  - K09.definition
+  does_not_say:
+  - Live revision/approver
+  - Exact acids/alkalis on lines
+  implies:
+  - '[inference from K01.how_it_works, K07.how_it_works] Opening instrument connections can release corrosive
+    liquid or fumes unless isolated and drained.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems.
+  plain_meaning: People maintain, replace or calibrate instruments on acid and alkali handling systems.
+  topics_used:
+  - K01.how_it_works
+  - K03.purpose_in_plant
+  - K22.one_line
+  - K07.one_line
+  does_not_say:
+  - Step-by-step restore-to-service procedure
+  implies:
+  - '[inference from K01.how_it_works, K07.how_it_works] The work implies opening impulse/process connections
+    that may contain acid/alkali.'
+- section: 2.0 Scope / applicability
+  as_written: COCCP and TPP
+  plain_meaning: Applies in COCCP and TPP areas.
+  topics_used:
+  - K08.definition
+  - K09.definition
+  - K21.one_line
+  does_not_say:
+  - Official zone boundaries
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  plain_meaning: Officers, chargemen, technicians, khalasis and contract workmen can be harmed.
+  topics_used:
+  - K23.definition
+  - K24.definition
+  - K25.definition
+  - K26.definition
+  - K27.definition
+  does_not_say:
+  - Headcounts and training requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ------------------
+
+    4.3 | Causes | ------------------'
+  plain_meaning: Incident fields are blank in the extract; treat section-number parse noise carefully.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K20.method_extras] Blank history cannot cross-check ''Very unlikely'' labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Contact with acid fumes /vapors. | Injury/ill-health: Irritation of eyes, nose,
+    throat'
+  plain_meaning: Acid fumes/vapours can irritate eyes, nose and throat.
+  topics_used:
+  - K06.hazards_to_people
+  - K04.substance_extras
+  does_not_say:
+  - Which acids fume at job points
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: 'Hazard 2: Contact with acids. | Injury/ill-health: Burns to areas of contact.'
+  plain_meaning: Liquid acid contact can burn skin/contact areas.
+  topics_used:
+  - K10.hazards_to_people
+  - K04.hazards_to_people
+  - K05.hazards_to_people
+  does_not_say:
+  - Whether alkali burns are intended under this row
+  implies:
+  - '[inference from K05.hazards_to_people, K01.one_line] Activity includes alkali systems though hazard
+    2 wording says acids.'
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: 'Hazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury, Fracture'
+  plain_meaning: Loss of footing can cause sprain, cut or fracture.
+  topics_used:
+  - K11.hazards_to_people
+  - K16.one_line
+  does_not_say:
+  - Wet-floor hotspots
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: 'Control for hazard 1: Safety aspects including behavior aspects are discussed before
+    the start of the work.'
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Verification method and owner
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Isolation and draining of impulse line prior to commencement of job.
+  plain_meaning: 'Control for hazard 1: Isolation and draining of impulse line prior to commencement of
+    job.'
+  topics_used:
+  - K13.one_line
+  - K07.how_it_works
+  does_not_say:
+  - Verification method and owner
+  implies:
+  - '[inference from K13.one_line, K06.hazards_to_people] Isolation/drain reduces fume and splash release
+    when opening instruments.'
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs like nose mask, hand gloves, goggles, etc
+  plain_meaning: 'Control for hazard 1: Usage of PPEs like nose mask, hand gloves, goggles, etc'
+  topics_used:
+  - K14.one_line
+  - K14.how_it_works
+  does_not_say:
+  - Verification method and owner
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron etc
+  plain_meaning: 'Control for hazard 2: Usage of PPEs like nose mask, hand gloves, goggles, face shield,
+    Apron etc'
+  topics_used:
+  - K14.one_line
+  - K10.usual_safeguards
+  does_not_say:
+  - Verification method and owner
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: 'Control for hazard 3: Housekeeping, Caution boards , Training on safe practice'
+  topics_used:
+  - K16.one_line
+  - K11.usual_safeguards
+  does_not_say:
+  - Verification method and owner
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements:
+
+    Section 36of Factories act 1948 for dangerous gas and fumes.
+
+    Rul3 61 E of AP factories rules  1950 for PPE
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities :
+
+    Opportunity against Hazard No:1: Compliance to legal & other requirements.
+
+    Opportunity against Hazard No:2: Improvement of s'
+  plain_meaning: Dedicated legal field empty; verbatim cites Section 36, Rule 61E and SG-04.
+  topics_used:
+  - K17.one_line
+  - K18.one_line
+  - K19.one_line
+  does_not_say:
+  - Controlled copy versions
+  implies:
+  - '[inference from K17.standard_extras, K06.one_line] Section 36 citation aligns with controlling dangerous
+    fumes.'
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities :
+
+    Opportunity against Hazard No:1: Compliance to legal & other requirements.
+
+    Opportunity against Hazard No:2: Improvement of skills and competence.
+
+    Opportunity against Hazard No:3: Safe working Environment.
+
+    OH&S Opportunities: missing'
+  plain_meaning: Hazards 1–3 considered acceptable if controls are maintained; OH&S opportunities listed.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Who accepted and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Each hazard stored as Very unlikely / Slight harm / Very low risk / RAL-4. Reported as
+    stored (R7).
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Plant scale definitions
+- section: Overall analysis
+  as_written: Synthesis for acid/alkali instrument HIRA.
+  plain_meaning: Corrosive-service instrument work controlled mainly by isolation/drain, PPE and housekeeping;
+    stored ratings very low and accepted if controls maintained.
+  topics_used:
+  - K01.one_line
+  - K06.one_line
+  - K10.one_line
+  - K13.one_line
+  - K14.one_line
+  - K20.one_line
+  does_not_say:
+  - Plant procedure linking isolation to SG-04
+  implies:
+  - '[inference from K13.one_line, K06.hazards_to_people] If isolation fails, residual protection leans
+    on PPE alone.'
+cross_checks:
+- claim: Impulse isolation/drain addresses liquid contact before opening.
+  check: K13 vs K10
+  result: consistent
+- claim: PPE controls address fume irritation pathway.
+  check: K14 vs K06
+  result: consistent
+- claim: Activity includes alkali but hazard 2 text says acids.
+  check: K01/K05 vs hazard 2 wording
+  result: questionable
+- claim: Very unlikely matches blank incidents.
+  check: K20 vs section 4
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scale definitions, matrix and meaning of RAL used on this form.
+  why_it_matters: Required to explain stored ratings without re-rating (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for this activity including restore-to-service?
+  why_it_matters: HIRA names activity/controls but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Do blank incident fields mean zero incidents or not recorded, and for what period?
+  why_it_matters: Interpreting section 4 and likelihood claims.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q04
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Identity/currency often missing in extract.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q05
+  question: List mandatory PPE items for this job under local SG-18 rules.
+  why_it_matters: Controls often say 'PPE' without listing items.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled copies of legal/other instruments cited.
+  why_it_matters: Legal citations need plant-controlled texts.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q07
+  question: What emergency arrangements apply for the hazards in this HIRA?
+  why_it_matters: Emergency response is not described in the HIRA body.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q08
+  question: What training is required before this work for employees and contract workmen?
+  why_it_matters: Personnel section lists roles but not competency.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q09
+  question: Name concrete zones/units and equipment tags in scope.
+  why_it_matters: Scope text is often high-level or incomplete.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Who is the competent authority for any clearance/permit required?
+  why_it_matters: Permit/clearance controls need a named grantor.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 2
+- id: Q11
+  question: Which acids/alkalis and SDS refs apply on instrumented lines in COCCP/TPP?
+  why_it_matters: Substance controls depend on actual chemicals.
+  fills_part_b_field: organisation_context.substances_on_site
+  priority: 1

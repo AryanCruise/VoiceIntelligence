@@ -1,0 +1,593 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-20
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of hook reading system
+    type: system
+    origin: in_hira
+    why_needed: This is the whole activity the HIRA assesses.
+    depth: detail
+    search_hints:
+    - hook reading system crane load display maintenance
+    - rolling mill hook instrumentation
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance of hook reading system.
+    prerequisites:
+    - K02
+    - K03
+    - K04
+    - K16
+  - id: K02
+    term: hook reading system
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment being maintained; access method drives slip/fall risk.
+    depth: detail
+    search_hints:
+    - hook load cell crane scale display
+    - hook reading instrumentation steel mill
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance of hook reading system.
+    prerequisites:
+    - K03
+  - id: K03
+    term: Rolling mill / wire rod / structural mill context (WRM, MMSM, STM)
+    type: system
+    origin: prerequisite
+    why_needed: Source document places the activity in WRM 1 & 2, MMSM and STM; reader needs plant context.
+    depth: explain
+    search_hints:
+    - wire rod mill rolling mill steel plant
+    - merchant mill structural mill instrumentation
+    needed_by:
+    - K01
+    - K02
+    stop_reason: one_sentence_explainable
+  - id: K04
+    term: Slip and fall
+    type: hazard
+    origin: in_hira
+    why_needed: Sole hazard identified; injuries are cuts, muscle pull, fracture and sprains.
+    depth: detail
+    search_hints:
+    - slip trip fall industrial workplace
+    - ladder fall sprain fracture
+    found_in:
+      section: 5.0 Hazard identification, Hazard 1
+      quote: 'Hazard 1: Slip and fall. | Injury/ill-health: Cuts, muscle pull, fracture and sprains'
+    prerequisites:
+    - K05
+    - K06
+    - K07
+  - id: K05
+    term: Hand rails
+    type: control
+    origin: in_hira
+    why_needed: Existing control against slip/fall during access.
+    depth: explain
+    search_hints:
+    - handrail stair access factory safety
+    - Factories Act section 32 handrails
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 2
+      quote: Hand rails to be used.
+    prerequisites:
+    - K12
+  - id: K06
+    term: Good housekeeping
+    type: control
+    origin: in_hira
+    why_needed: Administrative/workplace control reducing slip/trip sources.
+    depth: explain
+    search_hints:
+    - industrial housekeeping slip prevention
+    - clear floors gangways factory
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 3
+      quote: Good housekeeping.
+  - id: K07
+    term: Use of proper Ladder
+    type: control
+    origin: in_hira
+    why_needed: Access equipment control for work that may be above floor level.
+    depth: detail
+    search_hints:
+    - portable ladder safe use industrial
+    - ladder three points of contact
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 5
+      quote: Use of proper Ladder
+    prerequisites:
+    - K13
+  - id: K08
+    term: Usage of PPEs
+    type: control
+    origin: in_hira
+    why_needed: PPE control listed for the slip/fall hazard.
+    depth: explain
+    search_hints:
+    - PPE footwear gloves industrial maintenance
+    - SG-18 PPE management
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 4
+      quote: Usage of PPEs
+    prerequisites:
+    - K14
+  - id: K09
+    term: Safety aspects including behavior aspects are discussed before start of the job
+    type: control
+    origin: in_hira
+    why_needed: Pre-job briefing / behavioural safety discussion control.
+    depth: explain
+    search_hints:
+    - toolbox talk pre-job briefing
+    - behavioural safety discussion industrial
+    found_in:
+      section: 6.0 Existing controls, hazard 1, control 1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K10
+    term: Section 32 of Factories act 1948 for access/approach
+    type: standard
+    origin: in_hira
+    why_needed: Cited legal requirement for floors, stairs and means of access.
+    depth: detail
+    search_hints:
+    - Factories Act 1948 section 32
+    - floors stairs means of access India
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: Section 32 of Factories act 1948 for access/approach.
+    prerequisites:
+    - K12
+  - id: K11
+    term: SG-04 Permit to Work / SG-18 PPE Management
+    type: standard
+    origin: in_hira
+    why_needed: Cited Ministry of Steel safety guidelines for PTW and PPE.
+    depth: explain
+    search_hints:
+    - SG-04 permit to work steel
+    - SG-18 PPE management Ministry of Steel
+    found_in:
+      section: 7.0 Legal / other requirements
+      quote: Permit to Work operation and Maintenance SG-04, PPE Management- SG 18
+    prerequisites:
+    - K14
+  - id: K12
+    term: Factories Act 1948 Section 32 (floors, stairs, means of access)
+    type: standard
+    origin: prerequisite
+    why_needed: Needed to explain the legal citation and handrail/access controls.
+    depth: detail
+    search_hints:
+    - Factories Act section 32 handrails
+    - safe means of access factory India
+    needed_by:
+    - K10
+    - K05
+  - id: K13
+    term: portable ladder
+    type: equipment
+    origin: prerequisite
+    why_needed: Required to understand the 'proper Ladder' control.
+    depth: explain
+    search_hints:
+    - industrial portable ladder types
+    - ladder inspection before use
+    needed_by:
+    - K07
+    stop_reason: one_sentence_explainable
+  - id: K14
+    term: PPE (personal protective equipment)
+    type: concept
+    origin: prerequisite
+    why_needed: Needed for PPE usage and SG-18 references.
+    depth: define
+    search_hints:
+    - personal protective equipment hierarchy of controls
+    needed_by:
+    - K08
+    - K11
+  - id: K15
+    term: RAL / risk ratings method (Very unlikely, Slight harm, Very low risk, RAL-4)
+    type: method
+    origin: in_hira
+    why_needed: Reader must understand how the stored rating labels relate without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA risk matrix likelihood severity RAL
+    - risk acceptable level industrial HIRA
+    found_in:
+      section: 9.0 Risk ratings
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4'
+  - id: K16
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and owning-department root context.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I instrumentation
+    - instrumentation department steel plant
+    found_in:
+      section: header / 3.0 Personnel
+      quote: Instrumentation Department | Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K17
+    term: Officers / Chargemen / Technicians / Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Roles named as personnel at risk.
+    depth: define
+    search_hints:
+    - chargeman technician khalasi steel plant roles India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K18
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers are listed among people at risk.
+    depth: define
+    search_hints:
+    - contract workmen factory India
+    - contractor workers industrial site
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K19
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type acronym.
+    depth: define
+    search_hints:
+    - hazard identification and risk assessment HIRA
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K20
+    term: MSDS / SDS (general workplace document type)
+    type: method
+    origin: prerequisite
+    why_needed: Not cited in this HIRA but PPE/chemical literacy often pairs with SDS; kept minimal stop.
+    depth: define
+    search_hints:
+    - material safety data sheet SDS
+    needed_by:
+    - K14
+    stop_reason: out_of_scope
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance of hook reading system
+  type: system
+  one_line: Scheduled or breakdown work to keep a crane/hook load or position reading system working in
+    rolling-mill areas.
+  purpose_in_plant: Keeps hook/load indication available for safe material handling and process visibility.
+  where_in_plant: Typically on or near crane hooks, load cells, or associated local panels in mills such
+    as wire-rod or structural mills.
+  sources:
+  - &id001
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - url: https://www.isa.org/intech-home/2018/november-december/features/weighing-in-on-crane-scales
+    publisher: ISA InTech – crane/hook weighing context
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Exact hook-reading technology and tag list
+  - Which mill stands/cranes are in scope
+  - Permit/isolation rules before climbing
+  how_it_works: Sensors on or linked to the hook/crane convert force or position to a display or control
+    signal; maintainers check, calibrate, replace sensors/cables/displays and restore the reading path.
+  operating_conditions: []
+  failure_modes:
+  - Loss of reading or false reading.
+  - Damaged cable/connector after mechanical impact.
+  - Access route blocked or slippery during attendance.
+  hazards_to_people:
+  - Falls or slips while accessing elevated or awkward hook/crane instrumentation.
+  - Cuts/sprains if footing fails near mill equipment.
+  usual_safeguards:
+  - Pre-job safety discussion.
+  - Use handrails and proper ladders.
+  - Housekeeping and PPE as typical practice (plant-specific rules belong in Part B).
+  why_humans_work_on_it: Sensors, displays and wiring need periodic check, repair after damage, and calibration;
+    humans must reach the device.
+  related:
+  - K02
+  - K04
+- id: K02
+  term: hook reading system (crane/hook instrumentation)
+  type: equipment
+  one_line: Instrumentation that displays or transmits crane hook load or related hook status to operators.
+  purpose_in_plant: Gives operators/maintainers a readable hook/load indication used in mill material
+    handling.
+  where_in_plant: Usually at the crane hook, trolley, or a nearby local indicator/panel in mill bays.
+  sources:
+  - url: https://www.isa.org/intech-home/2018/november-december/features/weighing-in-on-crane-scales
+    publisher: ISA InTech – crane/hook weighing context
+    date_read: '2026-11-29'
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Sensor type (load cell vs other)
+  - Interface to crane PLC
+  how_it_works: A load cell, sensor or encoder measures hook load/position; electronics condition the
+    signal for a display or control system.
+  operating_conditions: []
+  failure_modes:
+  - Open circuit, zero drift, mechanical overload of sensor.
+  - Display freeze or communication loss.
+  hazards_to_people:
+  - Work often needs access beside moving-crane zones or elevated structures; slip/fall is the HIRA focus.
+  usual_safeguards:
+  - Stop/isolate crane motion per site rules before approach (typical).
+  - Use designated access and fall-prevention practice.
+  why_humans_work_on_it: Calibration, cable repair, sensor replacement and cleaning require human attendance.
+  related:
+  - K01
+- id: K03
+  term: Rolling mill areas (WRM / MMSM / STM context)
+  type: system
+  one_line: Mill shops that roll steel into wire rod, merchant or structural products; they use cranes
+    and hook instrumentation.
+  purpose_in_plant: Provide the production environment where hook reading devices are installed.
+  where_in_plant: Typically long mill bays with stands, conveyors and overhead cranes in an integrated
+    steel plant.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm:
+  - Exact zone list for this HIRA
+  how_it_works: Billets/blooms are reheated and rolled through stands; cranes move product and tooling;
+    instrumentation supports safe handling.
+  hazards_to_people:
+  - Congested floors, oil/scale, elevated access and moving plant increase slip/trip/fall potential.
+- id: K04
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance leading to a fall on the same level or from access equipment.
+  purpose_in_plant: Explains the injury pathway named in the HIRA (cuts, muscle pull, fracture, sprains).
+  where_in_plant: Anywhere floors, stairs, ladders or platforms are used to reach instruments.
+  sources:
+  - &id002
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.hse.gov.uk/work-at-height/ladders.htm
+    publisher: UK HSE – Safe use of ladders and stepladders
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - 'Same-level slip/trip: sprains, cuts, fractures.'
+  - 'Fall from ladder/platform: fractures or worse depending on height (severity in this HIRA is rated
+    Slight harm—do not re-rate).'
+  usual_safeguards:
+  - Housekeeping, handrails, correct ladder, suitable PPE footwear, pre-job briefing (typical).
+  related:
+  - K05
+  - K06
+  - K07
+- id: K05
+  term: Hand rails
+  type: control
+  one_line: Fixed rails along stairs, platforms or gangways that a person can hold for support.
+  purpose_in_plant: Reduces fall risk when climbing or walking beside elevated routes.
+  where_in_plant: On stairs, platforms and gangways approaching equipment.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Provide a continuous graspable member; Factories Act s.32 expects substantial handrails
+    where needed for safety.
+- id: K06
+  term: Good housekeeping
+  type: control
+  one_line: Keeping floors and routes clear of debris, spills and obstacles that cause slips and trips.
+  purpose_in_plant: Removes common slip/trip sources before and during the job.
+  where_in_plant: Work area and access routes to the hook reading equipment.
+  sources:
+  - *id002
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+- id: K07
+  term: Use of proper Ladder
+  type: control
+  one_line: Selecting and using a ladder that is suitable for the height, load and surface instead of
+    improvised climbing.
+  purpose_in_plant: Provides temporary access when fixed platforms are not enough.
+  where_in_plant: Between floor level and the instrument location.
+  sources:
+  - *id004
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Choose correct type/length, set on firm level base, maintain three points of contact,
+    avoid overreaching; inspect before use.
+  failure_modes:
+  - Wrong ladder length, unstable footing, climbing with tools in hands leading to fall.
+  hazards_to_people:
+  - Falls from ladder causing sprain/fracture.
+  usual_safeguards:
+  - Inspection, correct angle/footing, spotter where practice requires (typical).
+  related:
+  - K13
+- id: K08
+  term: Usage of PPEs
+  type: control
+  one_line: Wearing the personal protective equipment required for the task (e.g. safety shoes, helmet,
+    gloves as applicable).
+  purpose_in_plant: Limits injury severity if a slip/contact occurs; does not remove the fall hazard itself.
+  where_in_plant: On the person during the job.
+  sources:
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Exact PPE matrix for hook-reading jobs
+- id: K09
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short talk before work covering hazards, controls and expected safe behaviours.
+  purpose_in_plant: Aligns the team on slip/fall risks and required controls before starting.
+  where_in_plant: At the job site or assembly point before work begins.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+- id: K10
+  term: Section 32 of Factories Act 1948 (as cited)
+  type: standard
+  one_line: Indian factory law clause on floors, stairs and means of access, cited here for access/approach.
+  purpose_in_plant: Legal backbone for keeping access routes safe and provided with handrails where needed.
+  where_in_plant: Applies to factories generally; plant keeps its controlled copy (Part B).
+  sources:
+  - *id002
+  - &id006
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Government of India – Factories Act 1948
+    version_or_date: Act 63 of 1948 (as amended)
+    applies_to: Factories; floors, stairs, passages, gangways and access to workplaces
+    clause_summary: Floors/stairs/passages/gangways must be sound, maintained, free of slip hazards, with
+      substantial handrails where necessary; safe means of access so far as reasonably practicable; fencing/other
+      protection for work at height with fall risk.
+    link: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+- id: K11
+  term: SG-04 Permit to Work and SG-18 PPE Management
+  type: standard
+  one_line: Ministry of Steel iron & steel sector guidelines on permit-to-work and PPE management.
+  purpose_in_plant: Industry guidance the HIRA cites alongside legal requirements.
+  where_in_plant: Referenced for operation/maintenance permits and PPE programmes in steel plants.
+  sources:
+  - *id005
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel, Government of India
+    version_or_date: as published in Safety Guidelines for Iron & Steel Sector compilations
+    applies_to: Iron & steel sector workplaces using MoS safety guidelines
+    clause_summary: SG-04 addresses permit-to-work for operation & maintenance; SG-18 addresses PPE selection,
+      use and care as part of the control hierarchy.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K12
+  term: Factories Act 1948 Section 32 – floors, stairs, means of access
+  type: standard
+  one_line: Statutory duties for safe floors, stairs, gangways, handrails and access, including height
+    work fencing where practicable.
+  purpose_in_plant: Explains why handrails and safe approach are not optional extras in Indian factories.
+  where_in_plant: Factory buildings, platforms and approaches to equipment.
+  sources:
+  - *id002
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Government of India
+    version_or_date: Factories Act 1948
+    applies_to: Every factory
+    clause_summary: See K10; full clause text in cited sources.
+    link: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+- id: K13
+  term: portable ladder
+  type: equipment
+  one_line: A movable climbing device (leaning or stepladder) used for temporary access.
+  purpose_in_plant: Lets workers reach instruments when fixed stairs are unavailable.
+  where_in_plant: Brought to the work location as needed.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Rails and rungs/steps support the climber; stability depends on set-up angle, base and
+    securing.
+  hazards_to_people:
+  - Falls from height if misused.
+- id: K15
+  term: HIRA risk rating labels (likelihood, severity, category, RAL)
+  type: method
+  one_line: The HIRA records likelihood, severity, risk category and a Risk Acceptable Level (RAL) number
+    for each hazard.
+  purpose_in_plant: Communicates the organisation's assessed risk and acceptance decision; agents must
+    not change the stored rating (R7).
+  where_in_plant: In the risk assessment / ratings section of the HIRA form.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read likelihood and severity labels exactly as written.
+    - Read estimated risk category and RAL exactly as written.
+    - Do not recompute or alter ratings; organisation scales belong in Part B.
+    scales: Plant-specific definitions of Very unlikely / Slight harm / Very low risk / RAL-4 are not
+      defined in Part A.
+    how_results_read: This HIRA states Hazard 1 is Very unlikely, Slight harm, Very low risk, RAL-4 and
+      treats the risk as acceptable if controls are maintained.
+- id: K16
+  term: integrated steel plant Instrumentation Department context
+  type: system
+  one_line: An integrated steelworks with a Control & Instrumentation function that maintains field and
+    process instruments.
+  purpose_in_plant: Places who owns the HIRA and where mill instrumentation work sits.
+  where_in_plant: Across process units; this activity is documented for mill hook-reading systems.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams maintain sensors, transmitters, displays and related panels supporting production
+    and safety.
+glossary:
+- id: K14
+  term: PPE
+  definition: Personal protective equipment worn by a person (helmet, shoes, gloves, etc.) as a last line
+    of defence.
+  source: *id005
+  expansion: Personal Protective Equipment
+- id: K17
+  term: Officers, Chargemen, Technicians, Khalasis
+  definition: Supervisory and trade roles commonly used in Indian steel plants; Chargemen supervise crews;
+    Technicians/Khalasis perform hands-on work.
+  source: *id001
+- id: K18
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees; still exposed to the
+    same workplace hazards when on the job.
+  source: *id001
+- id: K19
+  term: HIRA
+  definition: A documented Hazard Identification and Risk Assessment for an activity.
+  source: *id005
+  expansion: Hazard Identification and Risk Assessment
+- id: K20
+  term: MSDS
+  definition: 'Material Safety Data Sheet (now often called SDS): manufacturer document describing substance
+    hazards and controls.'
+  source:
+    url: https://www.cdc.gov/niosh/npg/npgd0049.html
+    publisher: NIOSH Pocket Guide – Benzene (benzol)
+    date_read: '2026-11-29'
+  expansion: Material Safety Data Sheet

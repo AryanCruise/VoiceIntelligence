@@ -1,0 +1,371 @@
+hira_ref: QSHE-H-C&I-G-08
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-08 | MAINTENANCE OF FIELD INSTRUMENTS IN OXYGEN SYSTEMS AND SERVICES | Instrumentation
+    Department
+
+    1.0: Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters,
+    switches and other instruments which are used in oxygen service applications like oxygen compressors,
+    pressurized headers, pressure reducing stations, LD convertors etc.'
+  plain_meaning: 'Controlled HIRA for: Maintenance / Replacement of instruments like pressure transmitters,
+    differential pressure transmitters, switches and other instruments which are used in oxygen service
+    applications like oxygen compressors, pressurized headers, pressure reducing stations, LD convertors
+    etc.'
+  topics_used:
+  - K01.one_line
+  - K26.one_line
+  - K43.definition
+  - K44.definition
+  does_not_say:
+  - Live revision confirmation
+  - Approver / review interval
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+    transmitters, switches and other instruments which are used in oxygen service applications like oxygen
+    compressors, pressurized headers, pressure reducing stations, LD convertors etc.
+  plain_meaning: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+    transmitters, switches and other instruments which are used in oxygen service applications like oxygen
+    compressors, pressurized headers, pressure reducing stations, LD convertors etc.
+  topics_used:
+  - K01.how_it_works
+  - K01.purpose_in_plant
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: the entire plant, and laboratories, where oxygen service instruments are used repaired or
+    calibrated
+  plain_meaning: the entire plant, and laboratories, where oxygen service instruments are used repaired
+    or calibrated
+  topics_used:
+  - K26.where_in_plant
+  does_not_say:
+  - Concrete zone/unit list
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation Dept. employees & Contract workmen.
+  plain_meaning: Instrumentation Dept. employees & Contract workmen.
+  topics_used:
+  - K48.definition
+  - K47.definition
+  does_not_say:
+  - Training/competency requirements
+- section: 4.0 Incident history
+  as_written: '4.1 with injury: missing; without injury: missing; total: missing
+
+    4.2 Nature of injuries: missing
+
+    4.3 Causes: missing'
+  plain_meaning: Incident fields are blank or missing in the extract; heading numbers in totals are parse
+    noise.
+  topics_used:
+  - K30.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K30.method_extras] Blank history cannot cross-check likelihood ratings.'
+- section: 5.0 Hazard identification
+  as_written: missing
+  plain_meaning: No hazard identification rows were extracted (0 hazards). Controls for hazards 1–3 and
+    an acceptance statement still exist; hazards are inferred as O2 fire/contamination (H1), electrical
+    ignition (H2), and slip/housekeeping (H3).
+  topics_used:
+  - K05.hazards_to_people
+  - K06.hazards_to_people
+  - K07.one_line
+  does_not_say:
+  - Authoritative hazard statements and ratings
+  implies:
+  - '[inference from K10.how_it_works, K05.hazards_to_people] Oil-free/non-sparking controls indicate
+    oxygen fire hazard.'
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: a.Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Pre-job safety discussion.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Checklist
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Shut down to be taken to work on instruments, and impulse lines.
+  plain_meaning: Shutdown to work on instruments and impulse lines.
+  topics_used:
+  - K10.how_it_works
+  - K04.how_it_works
+  does_not_say:
+  - Shutdown boundary
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: All the first isolation valves are closed before removing the instrument from line.
+  plain_meaning: Close all first isolation valves before removing instrument.
+  topics_used:
+  - K10.how_it_works
+  - K04.how_it_works
+  does_not_say:
+  - Which valves
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Non-Sparking tools are used for the job.
+  plain_meaning: Use non-sparking tools.
+  topics_used:
+  - K10.how_it_works
+  - K05.usual_safeguards
+  does_not_say:
+  - Tool standard
+- section: 6.0 Existing controls, hazard 1, control 5
+  as_written: Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.
+  plain_meaning: No heat/spark maintenance nearby.
+  topics_used:
+  - K10.how_it_works
+  does_not_say:
+  - Hot-work boundary
+- section: 6.0 Existing controls, hazard 1, control 6
+  as_written: Ensuring the hands of persons, and tools, equipments used for the job are clean and oil
+    free.
+  plain_meaning: Hands/tools/equipment clean and oil-free.
+  topics_used:
+  - K10.how_it_works
+  - K02.hazards_to_people
+  does_not_say:
+  - Cleaning standard
+- section: 6.0 Existing controls, hazard 1, control 7
+  as_written: Usage of cleaning agent after the job to clean any traces of oil/grease, if required.
+  plain_meaning: Use cleaning agent for oil/grease traces after job.
+  topics_used:
+  - K10.how_it_works
+  does_not_say:
+  - Approved cleaner
+- section: 6.0 Existing controls, hazard 1, control 8
+  as_written: Usage of all applicable PPEs.
+  plain_meaning: Use all applicable PPEs.
+  topics_used:
+  - K10.how_it_works
+  - K40.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 1, control 9
+  as_written: Before replacement we have to ensure that the instruments used for oxygen service are oxygen
+    compatible.
+  plain_meaning: Ensure replacement instruments are oxygen compatible.
+  topics_used:
+  - K10.how_it_works
+  - K03.how_it_works
+  does_not_say:
+  - Compatibility standard
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Pre-job safety discussion.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Checklist
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Before removing the instrument, the instrument is to be electrically isolated at PLC panel.
+  plain_meaning: Electrically isolate at PLC panel before removing instrument.
+  topics_used:
+  - K14.how_it_works
+  does_not_say:
+  - PLC isolator
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: The power levels of the oxygen service instruments are ensured to be low (intrinsically
+    safe).
+  plain_meaning: Ensure power levels intrinsically safe.
+  topics_used:
+  - K14.how_it_works
+  - K06.usual_safeguards
+  does_not_say:
+  - IS certification
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Usage of all applicable PPEs
+  plain_meaning: Use all applicable PPEs.
+  topics_used:
+  - K14.how_it_works
+  - K40.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: a)Housekeeping, Caution boards , Training on safe practices
+  plain_meaning: Housekeeping, caution boards, training.
+  topics_used:
+  - K16.how_it_works
+  - K07.usual_safeguards
+  does_not_say:
+  - Owner
+- section: 7.0 Legal / other requirements
+  as_written: '6.0    Applicable legal and other requirements:
+
+    Rule 61E of AP factories Rules 1950 for PPE.
+
+    Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41
+    of chapter III
+
+    Other Requirement:
+
+    Safety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20
+
+    Management and the use of PPEs. (SG-18)
+
+    7.0Risk Assessment:
+
+    8.0          Risk Control Action Plan :
+
+    For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    9.0         OH & S Opportunities :
+
+    Nil.'
+  plain_meaning: '6.0    Applicable legal and other requirements:
+
+    Rule 61E of AP factories Rules 1950 for PPE.
+
+    Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41
+    of chapter III
+
+    Other Requirement:
+
+    Safety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20
+
+    Management and the use of PPEs. (SG-18)
+
+    7.0Risk Assessment:
+
+    8.0          Risk Control Action Plan :
+
+    For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    9.0         OH & S Opportunities :
+
+    Nil.'
+  topics_used:
+  - K20.standard_extras
+  does_not_say:
+  - Plant-controlled copies and versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    9.0         OH & S Opportunities :
+
+    Nil.
+
+    OH&S Opportunities: missing'
+  plain_meaning: 'Risk Control Action Plan: For hazards 1 , 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    9.0         OH & S Opportunities :
+
+    Nil.
+
+    OH&S Opportunities: missing'
+  topics_used:
+  - K30.how_it_works
+  - K42.definition
+  does_not_say:
+  - Written acceptance rule / signer
+  implies:
+  - '[inference from K30.method_extras] Part A reports acceptance as written and does not re-rate (R7).'
+- section: 9.0 Risk ratings
+  as_written: missing
+  plain_meaning: Stored ratings reported unchanged from the extract.
+  topics_used:
+  - K30.method_extras
+  - K41.definition
+  does_not_say:
+  - Scale definitions and matrix
+- section: Overall analysis
+  as_written: (reading-guide synthesis; not a HIRA section)
+  plain_meaning: 'O2 instrument work with weak extract (0 hazard rows, no ratings). Controls strongly
+    target oxygen fire (clean/oil-free/compatible/non-sparking) and electrical ignition (isolate/IS),
+    plus housekeeping. Legal/other from verbatim: Rule 61E, CEA, SG-20, SG-18. Risks called acceptable/very
+    low without stored numeric ratings — not re-rated.'
+  topics_used:
+  - K01.how_it_works
+  - K05.hazards_to_people
+  - K10.how_it_works
+  - K30.how_it_works
+  does_not_say:
+  - End-to-end verified procedure
+  - Emergency arrangements
+  implies:
+  - '[inference from K05.hazards_to_people, K10.how_it_works] Cleanliness is a primary safety control,
+    not cosmetics.'
+  - '[inference from K05.one_line, K30.one_line] Extract deviation: hazard_identification and risk_ratings
+    empty.'
+cross_checks:
+- claim: Oil-free controls address O2 fire
+  check: K10 vs K05/K02
+  result: consistent
+- claim: Hazard list present
+  check: 0 hazards extracted
+  result: questionable
+- claim: Ratings support acceptance
+  check: Ratings missing
+  result: cannot_tell
+- claim: SG-20 citation supports O2 line controls
+  check: K20 vs H1 controls
+  result: consistent
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scales, matrix and RAL meaning used in section 9.0.
+  why_it_matters: Ratings cannot be explained or checked without plant scales (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: Who is the competent authority and what permit/clearance form is used?
+  why_it_matters: Permission controls name an unnamed role.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 1
+- id: Q03
+  question: Provide step-by-step site procedure including isolation and restore-to-service.
+  why_it_matters: Needed to verify how controls are performed.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q04
+  question: Does blank incident history mean zero or not recorded?
+  why_it_matters: Section 4 interpretation.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q05
+  question: List mandatory PPE for this activity.
+  why_it_matters: PPE controls often say 'applicable' without listing.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Currency of the HIRA.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q07
+  question: Name zones/units where this HIRA applies.
+  why_it_matters: Scope needs concrete inventory.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q08
+  question: Provide controlled copies of cited legal/other instruments.
+  why_it_matters: Plant must confirm texts in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q09
+  question: What emergency arrangements apply for the main hazard?
+  why_it_matters: HIRA omits rescue/first aid detail.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q10
+  question: What training is required for employees and contractors?
+  why_it_matters: Competency not stated.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q11
+  question: Provide the missing hazard identification and risk rating table for this O2 HIRA.
+  why_it_matters: Extract has controls without hazards/ratings.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1

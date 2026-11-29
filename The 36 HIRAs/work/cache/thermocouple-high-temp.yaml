@@ -1,0 +1,13 @@
+term: Thermocouples / temperature sensors
+key_facts:
+- Thermocouples generate EMF from temperature difference of dissimilar metals; used
+  in high-temperature process lines and furnaces.
+- Replacement can expose workers to hot surfaces and process media.
+sources:
+- url: https://www.omega.com/en-us/resources/thermocouples-intro
+  publisher: Omega Engineering – Thermocouples intro
+  date_read: '2026-11-29'
+- url: https://www.aaptaxlaw.com/factories-act/13-factories-act-ventilation-and-temperature-section-13-of-factories-act-1948.html
+  publisher: AapTaxLaw – Factories Act s.13
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

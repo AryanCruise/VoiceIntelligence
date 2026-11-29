@@ -1,0 +1,524 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-21
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of panel secondary instruments / PLC/DCS cards
+    type: system
+    origin: in_hira
+    why_needed: Whole activity assessed.
+    depth: detail
+    search_hints:
+    - PLC DCS card replacement panel instruments
+    - secondary instrument maintenance control panel
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance / Replacement of different secondary instruments which are installed in panels,
+        different type  of cards and modules of PLC/DCS.
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: PLC / DCS panels and modules
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment containing cards/modules that may be live.
+    depth: detail
+    search_hints:
+    - PLC DCS I/O module replacement hazards
+    - control panel live terminals
+    found_in:
+      section: 1.0 Activity
+      quote: cards and modules of PLC/DCS
+    prerequisites:
+    - K05
+  - id: K03
+    term: secondary instruments in panels
+    type: equipment
+    origin: in_hira
+    why_needed: Panel-mounted indicators/recorders/controllers being maintained.
+    depth: explain
+    search_hints:
+    - panel mounted secondary instruments
+    - control room instrument maintenance
+    found_in:
+      section: 1.0 Activity
+      quote: secondary instruments which are installed in panels
+  - id: K04
+    term: Contact with live wires / equipment
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 – electrical shock and burns.
+    depth: detail
+    search_hints:
+    - electrical shock live panel work
+    - insulated tools electrical maintenance
+    found_in:
+      section: 5.0 Hazard 1
+      quote: Contact with live wires / equipment | Shock, burns
+    prerequisites:
+    - K05
+    - K10
+  - id: K05
+    term: electrical energy / live conductors
+    type: concept
+    origin: prerequisite
+    why_needed: Needed to understand shock/burn mechanism.
+    depth: explain
+    search_hints:
+    - live electrical conductor shock mechanism
+    needed_by:
+    - K04
+    - K02
+  - id: K06
+    term: Material handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 recovered from source table (extract listed only hazard 1).
+    depth: detail
+    search_hints:
+    - manual material handling cuts crush sprain
+    found_in:
+      section: 5.0 Hazard 2 (from source nested table)
+      quote: Material handling | Cuts, Crush injury, Sprains
+    prerequisites:
+    - K11
+  - id: K07
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3 recovered from source table.
+    depth: detail
+    search_hints:
+    - slip trip fall panel room
+    found_in:
+      section: 5.0 Hazard 3 (from source nested table)
+      quote: Slip & Fall | Sprain, Cut injury, Fracture
+  - id: K08
+    term: properly insulated tools
+    type: control
+    origin: in_hira
+    why_needed: Engineering/PPE-tool control for live work risk.
+    depth: explain
+    search_hints:
+    - insulated hand tools electrical IEC
+    found_in:
+      section: 6.0 hazard 1 control 2
+      quote: Usage of properly insulated tools.
+  - id: K09
+    term: proper tools/tackles / PPE / material handling training
+    type: control
+    origin: in_hira
+    why_needed: Controls for hazard 2 material handling.
+    depth: explain
+    search_hints:
+    - material handling tools tackles training
+    found_in:
+      section: 6.0 hazard 2
+      quote: Use of proper tools/ tackles for the required job.; Use of proper PPEs.; Safety training
+        on material handling
+  - id: K10
+    term: CEA Regulations / SG-15 Electrical Safety
+    type: standard
+    origin: in_hira
+    why_needed: Cited electrical legal/other requirements.
+    depth: detail
+    search_hints:
+    - CEA safety electric supply regulations
+    - SG-15 electrical safety steel
+    found_in:
+      section: 7.0 Legal (from risk verbatim)
+      quote: 'Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6)
+        ,28,37,41of chapter III)
+
+        Safety'
+  - id: K11
+    term: material handling tools and tackles
+    type: equipment
+    origin: prerequisite
+    why_needed: Needed for hazard 2 controls.
+    depth: explain
+    search_hints:
+    - lifting tackle hand tools instrument modules
+    needed_by:
+    - K06
+    - K09
+    stop_reason: one_sentence_explainable
+  - id: K12
+    term: Housekeeping, Caution boards, Training on safe practice
+    type: control
+    origin: in_hira
+    why_needed: Controls for slip/fall hazard 3.
+    depth: explain
+    search_hints:
+    - housekeeping caution board slip prevention
+    found_in:
+      section: 6.0 hazard 3
+      quote: Housekeeping, Caution boards , Training on safe practice
+  - id: K13
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Administrative control before work.
+    depth: explain
+    search_hints:
+    - toolbox talk electrical panel work
+    found_in:
+      section: 6.0 hazard 1 control 1
+      quote: Safety aspects including behavior aspects are discussed before the start of the work.
+  - id: K14
+    term: PPE
+    type: concept
+    origin: prerequisite
+    why_needed: Referenced in hazard 2 controls.
+    depth: define
+    search_hints:
+    - personal protective equipment
+    needed_by:
+    - K09
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored ratings must be reported not changed.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: 9.0 Risk ratings
+      quote: 'Hazard 1: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  - id: K16
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department.
+    depth: explain
+    search_hints:
+    - C&I instrumentation department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K17
+    term: Officers, Chargemen, Technicians, Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Roles at risk.
+    depth: define
+    search_hints:
+    - chargeman technician khalasi
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K18
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K19
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - hazard identification risk assessment
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K20
+    term: integrated steel plant zones
+    type: system
+    origin: in_hira
+    why_needed: Scope says all zones of plant.
+    depth: explain
+    search_hints:
+    - integrated steel plant zones
+    found_in:
+      section: 2.0 Scope
+      quote: 'all the zones of Plant '
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance/replacement of panel instruments and PLC/DCS modules
+  type: system
+  one_line: Work inside control/instrument panels to maintain or replace secondary instruments and PLC/DCS
+    cards.
+  purpose_in_plant: Keeps control and indication systems functioning.
+  where_in_plant: Control rooms, MCC/instrument panels across plant zones.
+  sources:
+  - &id001
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Isolation/LOTO procedure
+  - panel lists
+  how_it_works: Modules and panel instruments are diagnosed, isolated where required, removed/replaced,
+    and recommissioned.
+  failure_modes:
+  - Wrong card insertion
+  - energised terminal contact
+  - dropped module
+  hazards_to_people:
+  - Shock/burns from live parts
+  - cuts/crush from handling
+  - slips in panel areas
+  usual_safeguards:
+  - Pre-job briefing
+  - insulated tools
+  - proper tackles/PPE
+  - housekeeping (typical)
+  why_humans_work_on_it: Cards and instruments fail, need firmware/hardware swaps and terminal checks.
+- id: K02
+  term: PLC/DCS panels and modules
+  type: equipment
+  one_line: Programmable logic controller or distributed control system cabinets holding I/O and CPU modules.
+  purpose_in_plant: Run automated control and interlocking for plant equipment.
+  where_in_plant: Control rooms and local equipment rooms.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Field signals terminate on I/O cards; processors execute control logic; modules are hot-swappable
+    only if design allows—assume de-energise unless plant proves otherwise.
+  failure_modes:
+  - card fault
+  - backplane power issues
+  hazards_to_people:
+  - Live backplane/terminals cause shock/arc burns
+  usual_safeguards:
+  - De-energise/isolate when required
+  - insulated tools
+  - trained persons
+  why_humans_work_on_it: Faulty modules must be replaced and terminals tightened.
+- id: K03
+  term: secondary instruments in panels
+  type: equipment
+  one_line: Panel-mounted indicators, recorders, controllers and similar secondary instruments.
+  purpose_in_plant: Display or control process variables for operators.
+  where_in_plant: Instrument panels and control desks.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Receive transmitted signals and display/control setpoints.
+  hazards_to_people:
+  - Contact with energised wiring behind panels
+- id: K04
+  term: Contact with live wires / equipment
+  type: hazard
+  one_line: Touching energised conductors or equipment parts leading to electric shock or burns.
+  purpose_in_plant: Primary electrical hazard for panel instrument work.
+  where_in_plant: Inside panels and at terminals.
+  sources:
+  - *id001
+  - &id003
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+    publisher: CEA – Measures relating to Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Shock, electrocution pathway, thermal burns from arcing
+  usual_safeguards:
+  - Isolation
+  - insulated tools
+  - test-before-touch (typical)
+- id: K05
+  term: electrical energy / live conductors
+  type: concept
+  one_line: Electric potential that can drive current through the body if contacted.
+  purpose_in_plant: Explains why panel work needs isolation and insulated tools.
+  where_in_plant: Any energised circuit in panels.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+- id: K06
+  term: Material handling
+  type: hazard
+  one_line: Moving instruments, cards, tools or panels by hand or with tackles leading to cuts, crush
+    or sprains.
+  purpose_in_plant: Second hazard in source table.
+  where_in_plant: During remove/install of modules and instruments.
+  sources:
+  - &id004
+    url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Cuts, crush injury, sprains from dropped or awkward loads
+  usual_safeguards:
+  - Proper tools/tackles
+  - PPE
+  - training
+- id: K07
+  term: Slip & Fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Third hazard in source table for panel areas.
+  where_in_plant: Floors around panels and cable trenches.
+  sources:
+  - &id006
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut injury, fracture
+  usual_safeguards:
+  - Housekeeping
+  - caution boards
+  - training
+- id: K08
+  term: properly insulated tools
+  type: control
+  one_line: Hand tools with insulation rated for electrical work to reduce shock if accidental contact
+    occurs.
+  purpose_in_plant: Reduces shock severity during terminal work.
+  where_in_plant: Used by the technician at the panel.
+  sources:
+  - *id001
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+- id: K09
+  term: tools/tackles, PPE and material-handling training
+  type: control
+  one_line: Correct handling equipment, PPE and training to prevent handling injuries.
+  purpose_in_plant: Addresses hazard 2.
+  where_in_plant: At the job site.
+  sources:
+  - *id004
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+- id: K10
+  term: CEA Regulations and SG-15 Electrical Safety
+  type: standard
+  one_line: Indian CEA safety-of-electric-supply style duties and Ministry of Steel SG-15 electrical safety
+    guideline.
+  purpose_in_plant: Legal/other requirements cited for this HIRA.
+  where_in_plant: Electrical work in factories/steel plants.
+  sources:
+  - *id003
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: CEA / Ministry of Steel
+    version_or_date: as cited in HIRA (clause list 3,19,28,37,41 chapter III) / SG-15
+    applies_to: Handling of electric supply lines and apparatus; steel plant electrical work
+    clause_summary: HIRA cites CEA regulation clauses for handling electric supply lines/apparatus and
+      SG-15 for electrical safety practice.
+    link: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+- id: K11
+  term: material handling tools and tackles
+  type: equipment
+  one_line: Hand tools, carriers or light lifting tackles used to move instruments and modules.
+  purpose_in_plant: Reduce strain and drop injuries.
+  where_in_plant: Brought to the panel job.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+- id: K12
+  term: Housekeeping, caution boards, safe-practice training
+  type: control
+  one_line: Keep floors clear, warn of hazards, and train people on safe behaviour.
+  purpose_in_plant: Addresses slip/fall hazard 3.
+  where_in_plant: Panel rooms and approaches.
+  sources:
+  - *id006
+  confidence: medium
+  plant_to_confirm: []
+- id: K13
+  term: Pre-job safety discussion
+  type: control
+  one_line: Briefing on hazards and behaviours before starting.
+  purpose_in_plant: Administrative control for hazard 1.
+  where_in_plant: Before opening panels.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood/severity/category/RAL labels for each hazard.
+  purpose_in_plant: Communicate acceptance without agent re-rating (R7).
+  where_in_plant: Risk ratings section.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions belong in Part B
+    how_results_read: All three hazards recorded as very low risk / RAL-4 and accepted if controls maintained.
+- id: K16
+  term: Instrumentation Department
+  type: concept
+  one_line: C&I function owning panel/PLC instrument maintenance.
+  purpose_in_plant: Identifies who the HIRA applies to organisationally.
+  where_in_plant: Across plant control facilities.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+- id: K20
+  term: integrated steel plant zones
+  type: system
+  one_line: All production and utility zones of an integrated steelworks.
+  purpose_in_plant: Scope claims applicability across the plant.
+  where_in_plant: Entire plant.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K14
+  term: PPE
+  definition: Personal protective equipment worn to reduce injury severity.
+  source: *id005
+  expansion: Personal Protective Equipment
+- id: K17
+  term: Officers, Chargemen, Technicians, Khalasis
+  definition: Supervisory and trade roles named as at risk.
+  source: *id002
+- id: K18
+  term: Contract workmen
+  definition: Contractor-engaged workers on site.
+  source: *id002
+- id: K19
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id005
+  expansion: Hazard Identification and Risk Assessment

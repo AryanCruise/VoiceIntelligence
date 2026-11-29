@@ -1,0 +1,622 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-05
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of radioactive sources and detectors
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - radioactive source detector maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of radioactive sources and detectors.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Radioactive source
+    type: equipment
+    origin: in_hira
+    why_needed: Source device maintained.
+    depth: detail
+    search_hints:
+    - sealed radioactive source gauge
+    found_in:
+      section: '1.0'
+      quote: radioactive sources
+  - id: K03
+    term: Radiation detector
+    type: equipment
+    origin: in_hira
+    why_needed: Detector paired with source.
+    depth: explain
+    search_hints:
+    - radiation detector industrial gauge
+    found_in:
+      section: '1.0'
+      quote: detectors
+  - id: K04
+    term: Radiation survey meter (opportunity)
+    type: equipment
+    origin: in_hira
+    why_needed: OH&S opportunity.
+    depth: explain
+    search_hints:
+    - radiation survey meter
+    found_in:
+      section: '8.0'
+      quote: Radiation survey meter
+  - id: K05
+    term: Radiation hazard
+    type: hazard
+    origin: in_hira
+    why_needed: H1 nausea.
+    depth: detail
+    search_hints:
+    - ionising radiation nausea
+    found_in:
+      section: '5.0'
+      quote: Radiation hazard | Nausea
+  - id: K06
+    term: Manual handling / lifting
+    type: hazard
+    origin: in_hira
+    why_needed: Extract mixes controls into hazard rows.
+    depth: detail
+    search_hints:
+    - manual handling 50 kg
+    found_in:
+      section: '5.0'
+      quote: Weight for lifting should not be more than 50 Kgs
+  - id: K09
+    term: PPE usage (mis-parsed as hazard)
+    type: control
+    origin: in_hira
+    why_needed: Appears in hazard extract noise.
+    depth: explain
+    search_hints:
+    - PPE radiation
+    found_in:
+      section: '5.0'
+      quote: Usage of PPEs
+  - id: K10
+    term: Proper tools/tackles
+    type: control
+    origin: in_hira
+    why_needed: Material handling control.
+    depth: explain
+    search_hints:
+    - lifting tackle
+    found_in:
+      section: '5.0'
+      quote: proper tools/ tackles
+  - id: K11
+    term: 50 kg lifting limit
+    type: control
+    origin: in_hira
+    why_needed: Numeric lift limit.
+    depth: detail
+    search_hints:
+    - 50 kg lift limit factories
+    found_in:
+      section: '5.0'
+      quote: 50 Kgs per man
+  - id: K12
+    term: Training on material handling
+    type: control
+    origin: in_hira
+    why_needed: Training control.
+    depth: explain
+    search_hints:
+    - material handling training
+    found_in:
+      section: '5.0'
+      quote: Training on Material Handling
+  - id: K20
+    term: ICRP dose-rate citation
+    type: standard
+    origin: in_hira
+    why_needed: Legal radiation limits cited.
+    depth: detail
+    search_hints:
+    - ICRP 2 mR/hr
+    found_in:
+      section: verbatim
+      quote: 2 mR/hr at 1m
+  - id: K21
+    term: Factories Act / AP Rules excessive weights
+    type: standard
+    origin: in_hira
+    why_needed: Lift limits cited.
+    depth: detail
+    search_hints:
+    - Factories Act section 34
+    - AP Rule 57
+    found_in:
+      section: verbatim
+      quote: 50kg
+  - id: K22
+    term: SG-16 radiation (cited)
+    type: standard
+    origin: in_hira
+    why_needed: Other requirement SG-16.
+    depth: explain
+    search_hints:
+    - SG-16 steel radiation
+    found_in:
+      section: verbatim
+      quote: SG-16
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings present.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL-4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Radioactive source and detector maintenance
+  type: system
+  one_line: Maintain or replace industrial sealed radioactive sources and their detectors.
+  purpose_in_plant: Keeps nucleonic gauges working for level/density measurement.
+  where_in_plant: Process vessels/lines fitted with nucleonic gauges (plant-specific).
+  sources:
+  - &id001
+    url: https://www.icrp.org/publication.asp?id=ICRP%20Publication%2060
+    publisher: ICRP Publication 60
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.aerb.gov.in/english/acts-regulations
+    publisher: AERB India – Acts & Regulations
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: 'Work under radiation procedures: survey, control access, handle sources with approved
+    methods, use survey meter, restore shielding.'
+  hazards_to_people:
+  - External ionising radiation dose (nausea and worse at high dose)
+  - Handling injuries
+  usual_safeguards:
+  - Survey meter
+  - Time/distance/shielding
+  - Authorised workers
+  - PPE
+  why_humans_work_on_it: Source/detector replacement and calibration.
+  failure_modes:
+  - Unshielded source exposure
+  operating_conditions:
+  - value: '2'
+    unit: mR/hr
+    basis: HIRA-cited limit at 1 m (ICRP 1990 reference as written)
+    source: *id001
+  - value: '20'
+    unit: mR/hr
+    basis: HIRA-cited limit within 5 cm of source
+    source: *id001
+- id: K02
+  term: Radioactive source (sealed industrial)
+  type: equipment
+  one_line: Sealed capsule of radioactive material used in industrial gauges.
+  purpose_in_plant: Provides ionising radiation for measurement through vessels/pipes.
+  where_in_plant: In source holders on process equipment.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Source emits radiation; detector measures attenuation related to level/density.
+  hazards_to_people:
+  - External dose if shutter/shielding defeated
+  failure_modes:
+  - Shutter failure
+  - Loss of shielding
+  usual_safeguards:
+  - Shielding
+  - Interlocks
+  - Survey
+  why_humans_work_on_it: Replacement under licence conditions.
+  operating_conditions: []
+- id: K03
+  term: Radiation detector
+  type: equipment
+  one_line: Sensor that measures radiation transmitted or scattered from the source path.
+  purpose_in_plant: Converts radiation intensity to a process signal.
+  where_in_plant: Opposite or adjacent to the source holder.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Detector output tracks radiation reaching it; electronics scale to level/density.
+  hazards_to_people:
+  - Work near source holder still involves dose potential
+  failure_modes:
+  - Detector failure false reading
+  usual_safeguards:
+  - Survey during maintenance
+  why_humans_work_on_it: Replacement/calibration.
+  operating_conditions: []
+- id: K04
+  term: Radiation survey meter
+  type: equipment
+  one_line: Portable instrument measuring dose rate around sources.
+  purpose_in_plant: Verifies dose rates before/during source work.
+  where_in_plant: Carried by radiation workers.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Detector + electronics display dose rate; used to map fields.
+  hazards_to_people:
+  - Relying on uncalibrated meter understates risk
+  failure_modes:
+  - Out of calibration
+  usual_safeguards:
+  - Calibration
+  - Functional check
+  why_humans_work_on_it: Periodic calibration.
+  operating_conditions: []
+- id: K05
+  term: Ionising radiation hazard
+  type: hazard
+  one_line: Exposure to ionising radiation that can cause acute symptoms (e.g. nausea) at sufficient dose.
+  purpose_in_plant: Primary health hazard of source work.
+  where_in_plant: Near unshielded or open source holders.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Energy deposited in tissue damages cells; high acute dose can cause radiation sickness
+    symptoms.
+  hazards_to_people:
+  - Nausea and more severe deterministic effects at high dose; stochastic risk at lower doses
+  usual_safeguards:
+  - Time/distance/shielding
+  - Survey meter
+  - Access control
+- id: K06
+  term: Manual handling / excessive weight
+  type: hazard
+  one_line: Injury from lifting loads that are too heavy for unaided handling.
+  purpose_in_plant: Explains 50 kg limit and tackle/training controls in the extract.
+  where_in_plant: When moving sources, detectors, shields or weights.
+  sources:
+  - &id005
+    url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  - &id003
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, strain, crush
+  usual_safeguards:
+  - Team lift
+  - Tackles
+  - Stay under legal unaided limits
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Unaided male lift limit as cited (AP Rule 57 / HIRA text)
+    source: *id003
+  - value: '30'
+    unit: kg
+    basis: Unaided female lift limit as cited
+    source: *id003
+- id: K09
+  term: Usage of applicable PPE
+  type: control
+  one_line: Wear the personal protective equipment required for the hazards present.
+  purpose_in_plant: Last line of defence after isolation/engineering controls.
+  where_in_plant: At the worksite for the task duration.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select per SG-18/site matrix; inspect; wear correctly.
+- id: K10
+  term: Proper tools and tackles
+  type: control
+  one_line: Use suitable tools and lifting tackles for the job.
+  purpose_in_plant: Prevents improvised lifts and tool injuries.
+  where_in_plant: At the worksite.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select rated tackle; inspect before use.
+- id: K11
+  term: 50 kg per man lifting limit
+  type: control
+  one_line: Do not lift more than 50 kg per man unaided (as written).
+  purpose_in_plant: Keeps lifts within cited legal/administrative limit.
+  where_in_plant: During material moves.
+  sources:
+  - *id003
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Split loads, use aids, or add people so unaided share stays within limit.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: HIRA control text / AP Rule 57 citation
+    source: *id003
+- id: K12
+  term: Material handling training
+  type: control
+  one_line: Train workers on safe material handling.
+  purpose_in_plant: Improves competence for lifts around source work.
+  where_in_plant: Before assigning handling tasks.
+  sources:
+  - *id005
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Deliver and record training.
+- id: K20
+  term: ICRP-referenced dose-rate limits (as cited)
+  type: standard
+  one_line: HIRA cites ICRP 1990 recommendations for dose-rate values at 1 m and 5 cm.
+  purpose_in_plant: Numeric acceptance criteria for radiation fields near sources.
+  where_in_plant: Around installed industrial sources.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: ICRP (as cited by HIRA)
+    version_or_date: 1990 recommendations, page 72 clause S72 as written in HIRA
+    who_it_applies_to: Radiation practices referencing those recommendations
+    clause_summary: HIRA states <2 mR/hr at 1 m or <20 mR/hr within 5 cm.
+    link: https://www.icrp.org/publication.asp?id=ICRP%20Publication%2060
+  operating_conditions:
+  - value: '2'
+    unit: mR/hr
+    basis: at 1 m as cited
+    source: *id001
+  - value: '20'
+    unit: mR/hr
+    basis: within 5 cm as cited
+    source: *id001
+- id: K21
+  term: Excessive weights – Factories Act / AP Rules
+  type: standard
+  one_line: Legal limits on unaided manual lifting.
+  purpose_in_plant: Anchors the 50 kg control.
+  where_in_plant: Factory manual handling.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Factories Act 1948 / AP Factories Rules 1950
+    version_or_date: s.34 / Rule 57 as cited
+    who_it_applies_to: Factory workers
+    clause_summary: No unaided lift above cited mass limits; no load likely to cause injury.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+- id: K22
+  term: SG-16 (radiation-related steel guideline as cited)
+  type: standard
+  one_line: Ministry of Steel safety guideline SG-16 cited for radiation topics in the extract verbatim.
+  purpose_in_plant: Other-requirement anchor for source work.
+  where_in_plant: Steel plants adopting SG suite.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG-16 as cited (confirm plant copy)
+    who_it_applies_to: Iron & steel sector
+    clause_summary: Radiation-related safety guideline entry in Steel SG compilation.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id004
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id004
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id004
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id004
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id004
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id004
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source:
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id004
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id004
+  expansion: missing

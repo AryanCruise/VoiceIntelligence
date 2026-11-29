@@ -1,0 +1,135 @@
+{
+  "source_file": "QSHE-H-C&I-G-36.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-36",
+    "title": "MAINTENANCE OF WEIGHING SYSTEM OF COAL CONVEYOR CC63 AND CC64 (TPP)",
+    "department": "Instrumentation Department",
+    "issue_date": "missing",
+    "revision_rows": []
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which includes handling and of calibration of Load cells, and Tachometer. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all areas of plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | ---------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Exposure to dust | Injury/ill-health: Irritation of eyes, nose and throat"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Shutdown / Work permit as applicable is to be taken\nHazard 1, control 3: Usage of PPE’s like dust mask’s, safety goggles etc.\nHazard 2, control 1: Usage of proper tools / tackles for the required job.\nHazard 2, control 2: Usage of proper tools / tackles for lifting of equipment, Instruments etc.\nHazard 2, control 3: Safety training on material handling.\nHazard 3, control 1: a.  Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "missing"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 , 2 , 3 and 4:\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0 OH & S Opportunities:\nNil.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 4: likelihood=Very Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which includes handling and of calibration of Load cells, and Tachometer. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.",
+  "scope": "all areas of plant",
+  "personnel_at_risk": "Instrumentation employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | ---------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Exposure to dust",
+      "ill_health_injury": "Irritation of eyes, nose and throat"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Shutdown / Work permit as applicable is to be taken",
+        "Usage of PPE’s like dust mask’s, safety goggles etc."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Usage of proper tools / tackles for the required job.",
+        "Usage of proper tools / tackles for lifting of equipment, Instruments etc.",
+        "Safety training on material handling."
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "a.  Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [],
+  "other_requirements": [],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 , 2 , 3 and 4:\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0 OH & S Opportunities:\nNil.",
+    "ohs_opportunities": "missing",
+    "verbatim": "6.0Applicable legal and other requirements:\na)   No adult male unaided by other person, lift, carry or move by hand any material more than\n50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a), The Factories Act–1948.\nd)    Section 32 of Factories act 1948 for means to access.\nOther Requirements:\nSafety Guidelines for Iron & Steel Industry(Permit to work Operation and Maintenance SG-04)\nManagement  and use of PPEs (SG- 18)\n7.0Risk Assessment:\nHAZARD(1)(2)(3)(4)7.1Likely hood of harm  Very Unlikely Very UnlikelyVery Unlikely Very Unlikely7.2Severity of harmSlight harmSlight harmSlight harm    Slight harm7.3Estimated risk category  Very low riskVery low riskVery low risk             Very low risk7.4Risk Acceptable Level (RAL)RAL - 4RAL - 4RAL - 4       RAL - 4\n8.0  Risk Control Action Plan :\nFor hazards 1 , 2 , 3 and 4:\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0 OH & S Opportunities:\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Very Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: legal_or_other",
+    "Controls row for hazard 2 has no matching hazard identification row",
+    "Controls row for hazard 3 has no matching hazard identification row"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29"
+}

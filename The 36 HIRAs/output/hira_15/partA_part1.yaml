@@ -1,0 +1,684 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-15
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of instruments in Benzol products systems
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - benzol instrument maintenance
+    - benzene byproduct instrumentation
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement / Calibration of instruments in Benzol products systems.
+    prerequisites:
+    - K02
+    - K03
+    - K07
+  - id: K02
+    term: Benzol products systems
+    type: system
+    origin: in_hira
+    why_needed: Process context.
+    depth: detail
+    search_hints:
+    - benzol recovery plant coke oven
+    found_in:
+      section: '1.0'
+      quote: Benzol products systems
+    prerequisites:
+    - K04
+  - id: K03
+    term: field instruments on benzol service
+    type: equipment
+    origin: in_hira
+    why_needed: Equipment maintained.
+    depth: detail
+    search_hints:
+    - instrument calibration benzol
+    found_in:
+      section: '1.0'
+      quote: instruments in Benzol products systems
+    prerequisites:
+    - K07
+  - id: K04
+    term: Benzene / benzol products
+    type: substance
+    origin: in_hira
+    why_needed: Primary toxic substance.
+    depth: detail
+    search_hints:
+    - benzene SDS carcinogen
+    - benzol coke oven byproduct
+    found_in:
+      section: 1.0 / legal
+      quote: Benzol products / benzene
+  - id: K05
+    term: Contact with fumes / vapors
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - benzene vapour inhalation
+    found_in:
+      section: 5.0 H1
+      quote: Contact with fumes /vapors.
+    prerequisites:
+    - K04
+  - id: K06
+    term: Contact with hazardous Liquid
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - benzene liquid skin contact
+    found_in:
+      section: 5.0 H2
+      quote: Contact with hazardous Liquid.
+    prerequisites:
+    - K04
+  - id: K07
+    term: impulse line
+    type: equipment
+    origin: in_hira
+    why_needed: Isolation/drain target.
+    depth: detail
+    search_hints:
+    - impulse line benzol
+    found_in:
+      section: 6.0 H1 C2
+      quote: Isolation and draining of impulse line prior to commencement of job.
+  - id: K08
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H3
+      quote: Slip & Fall
+  - id: K09
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: H1 C1.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before the start of the work.
+  - id: K10
+    term: Isolation and draining of impulse line
+    type: control
+    origin: in_hira
+    why_needed: H1 C2.
+    depth: detail
+    search_hints:
+    - isolate drain benzol
+    found_in:
+      section: 6.0 H1 C2
+      quote: Isolation and draining of impulse line prior to commencement of job.
+    prerequisites:
+    - K07
+  - id: K11
+    term: PPE + MSDS guidelines
+    type: control
+    origin: in_hira
+    why_needed: PPE and SDS controls.
+    depth: detail
+    search_hints:
+    - PPE benzene
+    - MSDS benzol
+    found_in:
+      section: 6.0 H2
+      quote: Following Guidelines of MSDS for relevant material while working
+  - id: K12
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: Slip control.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H3
+      quote: Housekeeping, Caution boards , Training on safe practice
+  - id: K13
+    term: Factories Act Second Schedule benzene limit
+    type: standard
+    origin: in_hira
+    why_needed: Cited exposure limit.
+    depth: detail
+    search_hints:
+    - Factories Act schedule II benzene
+    found_in:
+      section: legal verbatim
+      quote: Exposure to benzene maximum 10 ppm TWA. Second schedule of factories Act.
+  - id: K14
+    term: SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Cited guidelines.
+    depth: explain
+    search_hints:
+    - SG-04 SG-18
+    found_in:
+      section: legal verbatim
+      quote: SG-04, PPE Management- SG 18
+  - id: K15
+    term: COCCP
+    type: acronym
+    origin: in_hira
+    why_needed: Scope.
+    depth: define
+    search_hints:
+    - COCCP
+    found_in:
+      section: '2.0'
+      quote: COCCP
+  - id: K16
+    term: MSDS
+    type: method
+    origin: in_hira
+    why_needed: Cited control method.
+    depth: explain
+    search_hints:
+    - SDS sections workplace
+    found_in:
+      section: 6.0 H2
+      quote: Following Guidelines of MSDS
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4
+
+        Hazard 2: likelihood=Very '
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Instrument work on benzol product systems
+  type: system
+  one_line: Maintain/replace/calibrate instruments on benzol product services.
+  purpose_in_plant: Keeps by-product chemical instrumentation functioning.
+  where_in_plant: COCCP benzol systems.
+  sources:
+  - &id001
+    url: https://www.cdc.gov/niosh/npg/npgd0049.html
+    publisher: NIOSH Pocket Guide – Benzene (benzol)
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate/drain impulse lines, service instruments, follow SDS, restore.
+  failure_modes:
+  - Opening live benzol connections
+  hazards_to_people:
+  - Vapour inhalation
+  - Liquid contact burns/irritation
+  - Slip/fall
+  usual_safeguards:
+  - Isolation/drain, PPE, SDS, housekeeping.
+  why_humans_work_on_it: Calibration and replacement.
+- id: K02
+  term: Benzol products systems
+  type: system
+  one_line: Process systems recovering/handling benzol (BTX) products from coke-oven by-products.
+  purpose_in_plant: Produce/handle aromatic chemical products.
+  where_in_plant: COCCP by-product area.
+  sources:
+  - *id001
+  - &id006
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Absorption/distillation and storage/transfer of benzol products with instruments on lines.
+  failure_modes:
+  - Leaks at seals/instruments
+  hazards_to_people:
+  - Benzene exposure
+  - Flammability
+  usual_safeguards:
+  - Closed systems, ventilation, PPE, exposure monitoring.
+- id: K03
+  term: Instruments on benzol service
+  type: equipment
+  one_line: Field instruments connected to benzol product lines.
+  purpose_in_plant: Measure/control the process.
+  where_in_plant: On benzol piping/vessels in COCCP.
+  sources:
+  - &id002
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Impulse/process connection to sensor; service requires break-in.
+  operating_conditions:
+  - value: process
+    unit: bar
+    basis: design of benzol service
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak on opening
+  hazards_to_people:
+  - Release of benzene-containing fluid/vapour
+  usual_safeguards:
+  - Isolate/drain; PPE; SDS.
+  why_humans_work_on_it: Maintenance/calibration.
+- id: K04
+  term: Benzene / benzol products
+  type: substance
+  one_line: Aromatic hydrocarbon products containing benzene; carcinogenic and flammable.
+  purpose_in_plant: By-product chemical stream in coke-oven plants.
+  where_in_plant: Benzol product systems in COCCP.
+  sources:
+  - *id001
+  - url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1028
+    publisher: eCFR – OSHA 29 CFR 1910.1028 Benzene
+    date_read: '2026-11-29'
+  - &id005
+    url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act 1948 Schedule II
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '0.5'
+    unit: ppm
+    basis: Factories Act Sch II benzene TWA (current published mirrors)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II
+      date_read: '2026-11-29'
+  - value: '0.1'
+    unit: ppm
+    basis: NIOSH REL benzene TWA
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0049.html
+      publisher: NIOSH Pocket Guide – Benzene (benzol)
+      date_read: '2026-11-29'
+  - value: '1'
+    unit: ppm
+    basis: OSHA PEL benzene TWA
+    source:
+      url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1028
+      publisher: eCFR – OSHA 29 CFR 1910.1028 Benzene
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Inhalation systemic toxicity/carcinogenicity
+  - Skin absorption
+  - Eye/airway irritation
+  - Fire
+  usual_safeguards:
+  - Exposure control, PPE, medical surveillance as required.
+  substance_extras:
+    composition: Benzol products are BTX-rich mixtures — confirm plant composition/SDS.
+    toxic_limits:
+    - value: '0.5'
+      unit: ppm
+      basis: Factories Act Sch II TWA (published mirrors)
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II
+        date_read: '2026-11-29'
+    - value: '25'
+      unit: ppm
+      basis: Factories Act Sch II STEL (published mirrors)
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II
+        date_read: '2026-11-29'
+    flammable_range: Benzene LEL ~1.2% UEL ~7.8% (NIOSH) — confirm SDS.
+    density_vs_air: Vapour denser than air near spills.
+    odour: Sweet aromatic — not a safe warning for chronic exposure.
+    health_effects: Acute irritation/CNS effects; chronic haematological cancer risk.
+    first_aid: Fresh air; remove contaminated clothing; medical care per SDS.
+  common_confusions:
+  - HIRA cites 10 ppm TWA; current Sch II mirrors list 0.5 ppm TWA — plant must confirm which controlled
+    text applies (do not re-rate).
+- id: K05
+  term: Fume/vapour contact (benzol)
+  type: hazard
+  one_line: Airborne benzol/benzene vapours irritating eyes/airways and posing systemic risk.
+  purpose_in_plant: Unwanted exposure during instrument opening.
+  where_in_plant: Near opened connections and vents.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation of eyes, nose, throat
+  - Systemic benzene exposure
+  usual_safeguards:
+  - Isolate/drain; respiratory PPE per SDS; ventilation.
+- id: K06
+  term: Hazardous liquid contact (benzol)
+  type: hazard
+  one_line: Skin/eye contact with benzol liquids causing irritation/burns pathway as listed.
+  purpose_in_plant: Unwanted splash/contact during break-in.
+  where_in_plant: At manifolds and drains.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns/irritation to contact areas
+  - Skin absorption
+  usual_safeguards:
+  - Gloves, face shield, apron; SDS first aid.
+- id: K07
+  term: impulse lines (impulse tubing)
+  type: equipment
+  one_line: Small-bore tubing connecting a process tap to a pressure or DP instrument.
+  purpose_in_plant: Transmit process pressure to instruments without placing the full device in the main
+    line.
+  where_in_plant: Alongside process piping wherever pressure/DP instruments are installed.
+  sources:
+  - *id002
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Root valve feeds tubing/manifold to the transmitter; isolation and drain/vent allow safe
+    opening.
+  operating_conditions:
+  - value: service-specific
+    unit: bar
+    basis: set by process design
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak at fittings releasing process fluid.
+  - Opening without drain releasing trapped fluid.
+  hazards_to_people:
+  - Release of toxic, corrosive or flammable fluid when tubing is opened.
+  usual_safeguards:
+  - 'Typical practice: isolate, depressurise, drain/vent, verify, then open; PPE per SDS.'
+  why_humans_work_on_it: Calibration, replacement and leak repair require opening impulse connections.
+- id: K08
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id004
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K09
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K10
+  term: Isolation and draining of impulse line
+  type: control
+  one_line: Empty and isolate tubing before opening.
+  purpose_in_plant: Prevents vapour/liquid release.
+  where_in_plant: At benzol instrument manifolds.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, drain to safe collection, verify, open.
+- id: K11
+  term: PPE and MSDS follow-through
+  type: control
+  one_line: Wear listed PPE and follow the material SDS.
+  purpose_in_plant: Controls residual exposure after isolation.
+  where_in_plant: At the job point.
+  sources:
+  - *id001
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select PPE from SDS; follow handling/first-aid guidance.
+- id: K12
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id004
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K13
+  term: Factories Act Second Schedule – benzene
+  type: standard
+  one_line: Statutory workplace exposure schedule including benzene.
+  purpose_in_plant: Cited exposure limit instrument.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id005
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Factories Act 1948 Sch II
+    version_or_date: Confirm plant controlled text — HIRA says 10 ppm TWA; published mirrors show 0.5
+      ppm TWA
+    who_applies: Factories
+    clause_summary: Permissible levels of chemical substances; benzene listed with TWA/STEL.
+    link: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+- id: K14
+  term: SG-04 / SG-18
+  type: standard
+  one_line: MoS PTW and PPE guidelines.
+  purpose_in_plant: Cited other requirements.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: Part B
+    who_applies: Steel plants
+    clause_summary: PTW for O&M; PPE management.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K16
+  term: MSDS / SDS method
+  type: method
+  one_line: Manufacturer document describing substance hazards and controls.
+  purpose_in_plant: Informs PPE and handling during benzol work.
+  where_in_plant: Referenced at the job via plant SDS library.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Read hazards, PPE, first aid and spill guidance before break-in.
+  method_extras:
+    steps:
+    - Obtain current SDS
+    - Identify PPE/controls
+    - Apply during job
+    - Use first-aid guidance if exposure
+    scales: Exposure limits on SDS may differ from Factories Act — plant legal register decides.
+    how_results_read: SDS is guidance for the substance; plant procedures still govern the job.
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id006
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K15
+  term: COCCP
+  definition: Coke-oven by-product / coal-chemical plant area (confirm official expansion).
+  source: *id003
+  expansion: missing
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id006
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id006
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id006
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id006
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id006

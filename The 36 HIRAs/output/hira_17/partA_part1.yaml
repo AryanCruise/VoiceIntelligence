@@ -1,0 +1,469 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-17
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance/replacement of thermocouples in high-temperature process medium
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - thermocouple replacement high temperature
+    - furnace temperature sensor maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / replacement of thermocouples/Temperature sensors in different process lines
+        with high temperature of the medium.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: thermocouples / temperature sensors
+    type: equipment
+    origin: in_hira
+    why_needed: Equipment replaced.
+    depth: detail
+    search_hints:
+    - thermocouple working principle
+    found_in:
+      section: '1.0'
+      quote: thermocouples/Temperature sensors
+  - id: K03
+    term: high temperature process medium / furnace
+    type: system
+    origin: in_hira
+    why_needed: Energy source for heat hazard.
+    depth: detail
+    search_hints:
+    - high temperature process line furnace
+    found_in:
+      section: 1.0 / H2
+      quote: high temperature of the medium / steps of Furnace
+  - id: K04
+    term: Heat
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 burns.
+    depth: detail
+    search_hints:
+    - thermal burn hot surface
+    found_in:
+      section: 5.0 H1
+      quote: Heat | Burns
+  - id: K05
+    term: Slip and Fall while climbing furnace steps
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - furnace stair slip fall
+    found_in:
+      section: 5.0 H2
+      quote: Slip and Fall while climbing steps of Furnace
+  - id: K06
+    term: PPE
+    type: control
+    origin: in_hira
+    why_needed: Heat PPE.
+    depth: explain
+    search_hints:
+    - heat resistant PPE
+    found_in:
+      section: 6.0 H1 C2
+      quote: Use of PPEs
+  - id: K07
+    term: Hand rails on furnace stairs
+    type: control
+    origin: in_hira
+    why_needed: Fall control.
+    depth: explain
+    search_hints:
+    - handrail furnace stairs
+    found_in:
+      section: 6.0 H2
+      quote: Use of hand rails while climbing and getting down the stairs
+  - id: K08
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K09
+    term: Factories Act sections 13 and 14
+    type: standard
+    origin: in_hira
+    why_needed: Cited legal.
+    depth: detail
+    search_hints:
+    - Factories Act section 13 temperature
+    - section 14 dust fume
+    found_in:
+      section: '7.0'
+      quote: Section 13 and 14 of factories act 1948.
+  - id: K10
+    term: Rule 61E / SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: PPE and PTW citations.
+    depth: explain
+    search_hints:
+    - Rule 61E
+    - SG-04
+    - SG-18
+    found_in:
+      section: '7.0'
+      quote: Rule 61 E of AP factories rules 1950 for PPE.
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4
+
+        Hazard 2: likelihood=Very '
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: High-temperature thermocouple maintenance
+  type: system
+  one_line: Replace/maintain temperature sensors on hot process lines and furnaces.
+  purpose_in_plant: Keeps temperature measurement available for process control.
+  where_in_plant: Plant areas with high-temperature thermocouples.
+  sources:
+  - &id001
+    url: https://www.omega.com/en-us/resources/thermocouples-intro
+    publisher: Omega Engineering – Thermocouples intro
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.aaptaxlaw.com/factories-act/13-factories-act-ventilation-and-temperature-section-13-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act s.13
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Access sensor location (often via furnace stairs), cool/isolate as required, withdraw/replace
+    thermocouple, restore.
+  failure_modes:
+  - Contact with hot surfaces
+  - Missed footing on stairs
+  hazards_to_people:
+  - Thermal burns
+  - Slip/fall on furnace steps
+  usual_safeguards:
+  - PPE, handrails, briefing, permits as required.
+  why_humans_work_on_it: Thermocouples age, drift or fail in hot service.
+- id: K02
+  term: Thermocouples / temperature sensors
+  type: equipment
+  one_line: Sensors that measure temperature, commonly via thermoelectric EMF of dissimilar metals.
+  purpose_in_plant: Provide temperature signals for control and protection.
+  where_in_plant: In wells/thermowells on hot process lines and furnaces.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Hot junction sees process temperature; extension leads carry signal to instruments.
+  operating_conditions:
+  - value: high
+    unit: deg C
+    basis: process-specific — often hundreds of deg C
+    source:
+      url: https://www.omega.com/en-us/resources/thermocouples-intro
+      publisher: Omega Engineering – Thermocouples intro
+      date_read: '2026-11-29'
+  failure_modes:
+  - Open circuit
+  - Well leak
+  hazards_to_people:
+  - Hot metal contact when withdrawing
+  - Process fluid release if well fails
+  usual_safeguards:
+  - Allow cool-down where possible; PPE; follow isolation rules.
+  why_humans_work_on_it: Periodic replacement.
+- id: K03
+  term: High-temperature process / furnace context
+  type: system
+  one_line: Process lines and furnaces containing hot media requiring temperature measurement.
+  purpose_in_plant: Produce/process hot materials in steelmaking and related units.
+  where_in_plant: Wherever high-temperature thermocouples are installed.
+  sources:
+  - *id002
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Hot media flow in lines/furnaces; sensors penetrate via wells; access often via stairs/platforms.
+  failure_modes:
+  - Unexpected hot discharge
+  hazards_to_people:
+  - Radiant/conductive heat burns
+  - Falls on access stairs
+  usual_safeguards:
+  - Heat PPE, handrails, cool-down, PTW.
+- id: K04
+  term: Heat burns
+  type: hazard
+  one_line: Tissue burns from hot surfaces or media.
+  purpose_in_plant: Unwanted outcome when contacting hot equipment during sensor work.
+  where_in_plant: At thermocouple locations on hot lines/furnaces.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns
+  usual_safeguards:
+  - PPE, cool-down, barriers.
+- id: K05
+  term: Slip/fall on furnace steps
+  type: hazard
+  one_line: Falling while climbing furnace stairs during the job.
+  purpose_in_plant: Unwanted access incident.
+  where_in_plant: Furnace stairways.
+  sources:
+  - &id004
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Muscle pull, sprains, fracture, cuts
+  usual_safeguards:
+  - Handrails, suitable footwear, housekeeping.
+- id: K06
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K07
+  term: Use of hand rails on stairs
+  type: control
+  one_line: Hold handrails when climbing/descending furnace stairs.
+  purpose_in_plant: Reduces fall likelihood.
+  where_in_plant: Furnace steps.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Maintain handrail contact while moving.
+- id: K08
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K09
+  term: Factories Act sections 13 and 14
+  type: standard
+  one_line: s.13 ventilation/temperature; s.14 dust/fume.
+  purpose_in_plant: Cited legal backdrop for thermal/environmental conditions.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id003
+  - url: https://www.aaptaxlaw.com/factories-act/14-factories-act-dust-and-fume-section-14-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act s.14
+    date_read: '2026-11-29'
+  - &id006
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Government of India
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: Maintain reasonable temperature/ventilation; prevent inhalation of dust/fume where
+      practicable.
+    link: https://www.aaptaxlaw.com/factories-act/13-factories-act-ventilation-and-temperature-section-13-of-factories-act-1948.html
+- id: K10
+  term: Rule 61E / SG-04 / SG-18
+  type: standard
+  one_line: PPE rule and MoS PTW/PPE guidelines.
+  purpose_in_plant: Cited other requirements.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id005
+  - *id006
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: AP Rules / Ministry of Steel
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: PPE required; PTW for O&M; PPE management.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id002
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id002
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id002
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id002
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id002
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id002

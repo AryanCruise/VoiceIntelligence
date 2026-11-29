@@ -1,0 +1,291 @@
+hira_ref: QSHE-H-C&I-G-15
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-15 | MAINTENANCE OF INSTRUMENTS IN BENZOL PRODUCTS  SYSTEMS AND SERVICES |
+    Instrumentation Department
+
+    1.0 Maintenance / Replacement / Calibration of instruments in Benzol products systems.'
+  plain_meaning: Maintain/replace/calibrate instruments on benzol product systems in COCCP.
+  topics_used:
+  - K01.one_line
+  - K04.one_line
+  - K05.one_line
+  - K10.one_line
+  - K15.definition
+  - K21.one_line
+  does_not_say:
+  - Live revision/approver
+  - Linked procedure IDs
+  implies:
+  - '[inference from K01.one_line, K04.one_line] The HIRA''s hazards and controls must be read together
+    with the activity''s energy/substance sources.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement / Calibration of instruments in Benzol products systems.
+  plain_meaning: Maintain/replace/calibrate instruments on benzol product systems in COCCP.
+  topics_used:
+  - K01.one_line
+  - K04.one_line
+  - K05.one_line
+  - K10.one_line
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: COCCP
+  plain_meaning: COCCP.
+  topics_used:
+  - K21.one_line
+  does_not_say:
+  - Concrete zone inventory
+- section: 3.0 Personnel at risk
+  as_written: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+  plain_meaning: Named supervisory, trade and contract roles can be harmed.
+  topics_used:
+  - K22.definition
+  - K23.definition
+  - K24.definition
+  - K25.definition
+  - K26.definition
+  does_not_say:
+  - Headcounts
+  - Training requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -------------------
+
+    4.3 | Causes | -------------------'
+  plain_meaning: Incident fields appear blank in the extract; avoid mistaking section numbers for totals.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Blank means zero vs not recorded
+  implies:
+  - '[inference from K20.method_extras] Blank history cannot validate stored likelihood labels.'
+- section: 5.0 Hazard 1
+  as_written: Contact with fumes /vapors | Irritation of eyes, nose, throat
+  plain_meaning: Benzol vapours can irritate eyes/airways.
+  topics_used:
+  - K05.hazards_to_people
+  - K04.substance_extras
+  does_not_say:
+  - Monitoring methods
+- section: 5.0 Hazard 2
+  as_written: Contact with hazardous Liquid | Burns/Irritation
+  plain_meaning: Liquid contact can irritate/burn skin areas.
+  topics_used:
+  - K06.hazards_to_people
+  - K04.hazards_to_people
+  does_not_say:
+  - Which liquids
+- section: 5.0 Hazard 3
+  as_written: Slip & Fall | Sprain, Cut, Fracture
+  plain_meaning: Footing failures cause injuries.
+  topics_used:
+  - K08.hazards_to_people
+  - K12.one_line
+  does_not_say:
+  - Floor conditions
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: 'Control: Safety aspects including behavior aspects are discussed before the start of
+    the work.'
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Isolation and draining of impulse line prior to commencement of job.
+  plain_meaning: 'Control: Isolation and draining of impulse line prior to commencement of job.'
+  topics_used:
+  - K10.one_line
+  - K07.how_it_works
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K10.one_line, K05.hazards_to_people] Isolation/drain reduces vapour release before
+    PPE is relied on.'
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs like nose mask, hand gloves, goggles, face shield etc
+  plain_meaning: 'Control: Usage of PPEs like nose mask, hand gloves, goggles, face shield etc'
+  topics_used:
+  - K11.one_line
+  - K16.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron.
+  plain_meaning: 'Control: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron.'
+  topics_used:
+  - K11.one_line
+  - K16.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Following Guidelines of MSDS for relevant material while working
+  plain_meaning: 'Control: Following Guidelines of MSDS for relevant material while working'
+  topics_used:
+  - K11.one_line
+  - K16.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: 'Control: Housekeeping, Caution boards , Training on safe practice'
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements:
+
+    Exposure to benzene maximum 10 ppm TWA. Second schedule of factories Act.
+
+    Other Requirements:
+
+    Safety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance
+
+    SG-04, PPE Management- SG 18).
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    For hazards 1 ,  2 and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities :
+
+    Opportunity against Hazard No1: Compliance to legal and Other Requirements.
+
+    Opportunity against Hazard No2:  Compliance to legal and Other Requirements.
+
+    Opportunity against Hazard No3:  Safe Working Environment.'
+  plain_meaning: Cites benzene exposure (HIRA text 10 ppm TWA) under Factories Act Second Schedule, plus
+    SG-04 and SG-18.
+  topics_used:
+  - K13.one_line
+  - K14.one_line
+  does_not_say:
+  - Controlled copy versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 ,  2 and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities :
+
+    Opportunity against Hazard No1: Compliance to legal and Other Requirements.
+
+    Opportunity against Hazard No2:  Compliance to legal and Other Requirements.
+
+    Opportunity against Hazard No3:  Safe Working Environment.
+
+    OH&S Opportunities: missing'
+  plain_meaning: Action plan text as extracted; acceptance/further-action statements are reported as written.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Who accepted risks and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Stored rating labels are reported exactly (R7) — not recalculated.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Plant scale definitions
+- section: Overall analysis
+  as_written: Synthesis for QSHE-H-C&I-G-15.
+  plain_meaning: Benzol instrument HIRA focuses on vapour/liquid exposure and slip/fall; isolation/drain,
+    PPE/SDS and housekeeping are key; benzene limit citation needs plant confirmation vs current Sch II.
+  topics_used:
+  - K01.one_line
+  - K04.one_line
+  - K05.one_line
+  - K10.one_line
+  - K15.definition
+  - K21.one_line
+  does_not_say:
+  - Site procedure detail
+  - Scale definitions
+  implies:
+  - '[inference from K01.one_line, K20.method_extras] Acceptance depends on maintaining the listed controls
+    — not on re-rating.'
+cross_checks:
+- claim: Isolation/drain addresses vapour/liquid release.
+  check: K10 vs K05/K06
+  result: consistent
+- claim: HIRA 10 ppm TWA vs current Sch II 0.5 ppm TWA mirrors.
+  check: K13 extras vs HIRA quote
+  result: questionable
+- claim: Blank incidents vs Very unlikely.
+  check: section 4 vs K20
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scale definitions, matrix and meaning of RAL used on this form.
+  why_it_matters: Required to explain stored ratings without re-rating (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for this activity including restore-to-service?
+  why_it_matters: HIRA names activity/controls but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Do blank incident fields mean zero incidents or not recorded, and for what period?
+  why_it_matters: Interpreting section 4 and likelihood claims.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q04
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Identity/currency often missing in extract.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q05
+  question: List mandatory PPE items for this job under local SG-18 rules.
+  why_it_matters: Controls often say 'PPE' without listing items.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled copies of legal/other instruments cited.
+  why_it_matters: Legal citations need plant-controlled texts.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q07
+  question: What emergency arrangements apply for the hazards in this HIRA?
+  why_it_matters: Emergency response is not described in the HIRA body.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q08
+  question: What training is required before this work for employees and contract workmen?
+  why_it_matters: Personnel section lists roles but not competency.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q09
+  question: Name concrete zones/units and equipment tags in scope.
+  why_it_matters: Scope text is often high-level or incomplete.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Who is the competent authority for any clearance/permit required?
+  why_it_matters: Permit/clearance controls need a named grantor.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 2
+- id: Q11
+  question: Which benzene TWA does the plant apply (HIRA 10 ppm vs current Sch II 0.5 ppm) and where is
+    the controlled text?
+  why_it_matters: Cross-check found a questionable limit mismatch.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 1

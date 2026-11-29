@@ -1,0 +1,21 @@
+term: Amanoscope / tuyere peep-sight
+key_facts:
+- Plant term 'amanoscope' aligns with tuyere peep-sight / tuyere camera assemblies
+  used to view blast-furnace raceways.
+- Peep housings may use sealed windows, fibre optics or cameras; utility nitrogen
+  and electrical power are often present.
+- Opening while gas path is live can release CO-bearing blast-furnace gas.
+sources:
+- url: https://www.tipl.com/product/furnace-monitoring-cameras/tuyere-camera-monitoring-system-stv4800-series/
+  publisher: TIPL – Tuyere camera / peephole monitoring system
+  date_read: '2026-11-29'
+- url: https://www.freepatentsonline.com/5397108.html
+  publisher: US Patent 5397108 – Peepsight for blast furnace tuyere sensor system
+  date_read: '2026-11-29'
+- url: https://www.sms-group.com/en-us/insights/all-insights/tuyere-phenomena-detection-system
+  publisher: SMS group – Tuyere Phenomena Detection System
+  date_read: '2026-11-29'
+- url: https://pyrosens.com/wp-content/uploads/2025/01/TU-100BF.pdf
+  publisher: PyroSens / AST – Blast furnace tuyere monitoring camera brochure
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

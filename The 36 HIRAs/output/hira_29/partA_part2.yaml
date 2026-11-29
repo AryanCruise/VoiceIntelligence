@@ -1,0 +1,325 @@
+hira_ref: QSHE-H-C&I-G-29
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-29 | extract title noise (revision page) | Instrumentation Department
+
+    1.0: Maintenance / Replacement of AMANOSCOPE  Blast furnace .'
+  plain_meaning: HIRA for maintaining/replacing an amanoscope on the blast furnace, with gas, handling
+    and slip hazards, owned by instrumentation.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K03.one_line
+  - K05.one_line
+  - K21.one_line
+  - K33.definition
+  - K34.definition
+  does_not_say:
+  - True document title (extract shows revision-page noise)
+  - Approver / review interval
+  implies:
+  - '[inference from K01.how_it_works, K02.how_it_works] Opening the device can create a gas path unless
+    utilities are isolated.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of AMANOSCOPE  Blast furnace .
+  plain_meaning: People maintain or replace the blast-furnace amanoscope assembly.
+  topics_used:
+  - K01.how_it_works
+  - K02.purpose_in_plant
+  - K03.one_line
+  - K09.one_line
+  does_not_say:
+  - Step-by-step restore-to-service
+  - OEM model
+  implies:
+  - '[inference from K02.how_it_works, K04.hazards_to_people] This is gas-risk field work, not a cold
+    workshop repair.'
+- section: 2.0 Scope / applicability
+  as_written: Blast Furnace zone
+  plain_meaning: Applies in the blast-furnace zone.
+  topics_used:
+  - K03.where_in_plant
+  - K20.one_line
+  does_not_say:
+  - Furnace numbers / tuyere rows included
+  implies:
+  - '[inference from K03.where_in_plant] Workers will be on or near the tuyere floor.'
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation Employees & Contract workmen.
+  plain_meaning: Instrumentation employees and contract workmen can be harmed.
+  topics_used:
+  - K21.one_line
+  - K36.definition
+  - K35.definition
+  does_not_say:
+  - Headcounts, contractor limits, training IDs
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -----------
+
+    4.3 | Causes | -----------'
+  plain_meaning: Incident fields are blank in the extract (do not treat section numbers as totals).
+  topics_used:
+  - K26.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K26.method_extras] Blank history cannot support or refute likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Exposure to leakage of gases | Injury/ill-health: Gas poisoning, Irritation of
+    eyes, nose, throat'
+  plain_meaning: Gas leaks can poison people and irritate eyes/nose/throat—mainly CO-bearing furnace gas.
+  topics_used:
+  - K06.hazards_to_people
+  - K05.hazards_to_people
+  - K04.hazards_to_people
+  does_not_say:
+  - Which gas stream connects to the amanoscope
+  implies:
+  - '[inference from K05.how_it_works, K10.one_line] Because CO is odorless, portable monitoring is central.'
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: 'Hazard 2: Equipment Handling. | Injury/ill-health: Cuts. Fracture, sprain'
+  plain_meaning: Handling the device/tools can cut people or cause fractures and sprains.
+  topics_used:
+  - K07.hazards_to_people
+  - K02.why_humans_work_on_it
+  does_not_say:
+  - Assembly mass / lifting aids
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: 'Hazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture'
+  plain_meaning: Loss of footing can cause sprains, cuts or fractures.
+  topics_used:
+  - K08.hazards_to_people
+  - K16.one_line
+  does_not_say:
+  - Harness rules at tuyere floor
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Pre-job safety/behaviour talk before starting.
+  topics_used:
+  - K17.one_line
+  does_not_say:
+  - Checklist contents
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Clearance /Permission to be taken from competent authority.
+  plain_meaning: Work starts only after authorised clearance.
+  topics_used:
+  - K18.one_line
+  - K35.definition
+  does_not_say:
+  - Who holds authority
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Isolate the Nitrogen before start of the job.
+  plain_meaning: Nitrogen utility isolated before break-in.
+  topics_used:
+  - K11.one_line
+  - K11.hazards_to_people
+  does_not_say:
+  - Isolation point ID
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Isolate Power supply from Mains.
+  plain_meaning: Electrical supply isolated from mains.
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - LOTO device IDs
+- section: 6.0 Existing controls, hazard 1, control 5
+  as_written: Disconnect the impulse lines prior to commencement of job.
+  plain_meaning: Impulse lines disconnected before main steps.
+  topics_used:
+  - K09.how_it_works
+  - K09.hazards_to_people
+  does_not_say:
+  - Prove-zero method
+- section: 6.0 Existing controls, hazard 1, control 6
+  as_written: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor
+    before and after isolating impulse lines.
+  plain_meaning: Calibrated portable CO monitor used before and after impulse isolation.
+  topics_used:
+  - K10.how_it_works
+  - K05.one_line
+  does_not_say:
+  - Monitor model / calibration due
+  implies:
+  - '[inference from K10.how_it_works, K13.operating_conditions] Monitoring needs a numeric acceptance
+    limit; 50 ppm is the stated criterion.'
+- section: 6.0 Existing controls, hazard 1, control 7
+  as_written: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+  plain_meaning: Atmosphere should show CO below 50 ppm on an 8-hour TWA basis.
+  topics_used:
+  - K13.operating_conditions
+  - K22.standard_extras
+  - K27.definition
+  does_not_say:
+  - Stop-work setpoint if different
+- section: 6.0 Existing controls, hazard 1, control 8
+  as_written: Limiting the time of exposure to 15 minutes
+  plain_meaning: Time in the exposure situation is limited to 15 minutes (plant rule; Part B confirms
+    enforcement).
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Rotation rules
+- section: 6.0 Existing controls, hazard 1, control 9
+  as_written: Usage of all applicable PPEs.
+  plain_meaning: Workers wear all required PPE.
+  topics_used:
+  - K19.one_line
+  - K28.definition
+  - K25.one_line
+  does_not_say:
+  - Exact PPE list
+- section: 6.0 Existing controls, hazard 1, control 10
+  as_written: Following guidelines of MSDS for related gas.
+  plain_meaning: Workers follow the related-gas MSDS/SDS.
+  topics_used:
+  - K19.one_line
+  - K30.definition
+  - K04.substance_extras
+  does_not_say:
+  - Controlled SDS ref
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+  plain_meaning: Use non-sparking or grease-applied tools.
+  topics_used:
+  - K15.one_line
+  - K24.one_line
+  does_not_say:
+  - Approved tool list
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice, hand rails
+  plain_meaning: Housekeeping, cautions, trained people and handrails against falls.
+  topics_used:
+  - K16.one_line
+  - K08.one_line
+  does_not_say:
+  - Training module IDs
+- section: 7.0 Legal / other requirements
+  as_written: 'The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.
+
+    Section 36 of factories act 1948 for dangerous fumes and gases.
+
+    OtherRequirements:
+
+    Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)'
+  plain_meaning: Cites Factories Act Schedule II CO 50 ppm TWA, Section 36 dangerous fumes, and SG-21
+    fuel-gas guidelines.
+  topics_used:
+  - K22.one_line
+  - K23.one_line
+  - K24.one_line
+  - K05.substance_extras
+  does_not_say:
+  - Controlled copy locations / adopted revisions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Assessment:
+
+    Risk Control Action Plan :
+
+    For hazards 1 and 2 and 3 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    .
+
+    OH&S  Opportunities :
+
+    Nil.'
+  plain_meaning: For hazards 1–3 risks are called acceptable because level is very low and existing controls
+    are adequate and monitored; OH&S opportunities Nil.
+  topics_used:
+  - K26.one_line
+  - K31.definition
+  does_not_say:
+  - Who signed acceptance and when
+  implies:
+  - '[inference from K26.method_extras] ''Acceptable'' is a plant decision rule, not a public constant.'
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Un Likely; severity=Slight harm; category=Very Low risk; RAL=RAL -
+    4
+
+    Hazard 2: likelihood=Very unlikely; severity=Moderate harm; category=low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: 'Hazard 1: Un Likely / Slight harm / Very Low / RAL-4; Hazard 2: Very unlikely / Moderate
+    / low / RAL-4; Hazard 3: Very unlikely / Slight / Very low / RAL-4. Reported unchanged (R7).'
+  topics_used:
+  - K26.one_line
+  - K31.definition
+  does_not_say:
+  - Definitions of likelihood/severity labels and matrix
+- section: Overall analysis
+  as_written: Cross-reading activity, hazards, controls, legal citations and ratings.
+  plain_meaning: 'Gas-side instrument job on the blast furnace: isolate N2/power, disconnect impulse lines
+    after CO checks, keep CO below 50 ppm with a time cap, use non-sparking tools and slip controls. Legal
+    text aligns with the 50 ppm CO number. All ratings RAL-4; do not re-rate.'
+  topics_used:
+  - K01.one_line
+  - K13.operating_conditions
+  - K22.one_line
+  - K24.one_line
+  - K26.one_line
+  does_not_say:
+  - Live procedure IDs linking HIRA to permits/SDS
+  implies:
+  - '[inference from K05.substance_extras, K13.operating_conditions] 50 ppm matches Schedule II TWA for
+    CO, supporting consistency of the numeric control with the legal citation.'
+cross_checks:
+- claim: CO < 50 ppm control matches Factories Act Schedule II citation.
+  check: Compared K13 operating_conditions with K22 standard_extras.
+  result: consistent
+- claim: Hazard 1 injuries addressed by isolation + CO monitoring + PPE + MSDS.
+  check: Mapped hazard 1 controls 3–10 to K06/K05 pathways.
+  result: consistent
+- claim: Likelihood labels are defined in a plant matrix.
+  check: HIRA states labels but no scale text; K26 says scales are Part B.
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision, and who approved it?
+  why_it_matters: Without currency/approval, controls may not be the ones enforced.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning used in 9.0.
+  why_it_matters: Ratings are stored without scale definitions; agents must not invent them (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean (zero vs not recorded)?
+  why_it_matters: Needed to interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact furnace/tuyere tags and zones for this activity.
+  why_it_matters: Scope is coarse.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority role holder.
+  why_it_matters: Controls mention permission without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for gas exposure or injury?
+  why_it_matters: HIRA omits rescue/first-aid steps.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Plant must confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed; competency is organisation-specific.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: What OEM model is 'amanoscope' and which utilities (N2, power, impulse) does it use?
+  why_it_matters: Part A can only treat it as a tuyere peep/optical device generally.
+  fills_part_b_field: organisation_context.site.equipment_tags
+  priority: 1

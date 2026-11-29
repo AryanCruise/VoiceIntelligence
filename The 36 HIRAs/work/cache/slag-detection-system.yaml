@@ -1,0 +1,14 @@
+term: Slag detection system
+key_facts:
+- Slag detection systems (electromagnetic or optical) detect slag in ladle-to-tundish
+  transfer to limit carry-over.
+- Sensors/electronics near SMS require isolation and dust/electrical precautions during
+  maintenance.
+sources:
+- url: https://amepa.com/produkte/esd/
+  publisher: AMEPA – Electromagnetic Slag Detection
+  date_read: '2026-11-29'
+- url: https://dbmsteel.com/ladle-slag-detection-methods/
+  publisher: DBM Steel – Ladle slag detection methods
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,601 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-10
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of instruments in cryogenic ASP services
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - cryogenic instrument maintenance ASP
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+        transmitters, switches and other instruments which are used in cryogenic systems and services
+        of Air Separation Plant (ASP).
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Air Separation Plant (ASP)
+    type: system
+    origin: in_hira
+    why_needed: Named scope.
+    depth: detail
+    search_hints:
+    - air separation plant cryogenic
+    found_in:
+      section: '2.0'
+      quote: Air Separation Plant
+  - id: K03
+    term: Pressure/DP transmitters and switches (cryogenic)
+    type: equipment
+    origin: in_hira
+    why_needed: Devices maintained.
+    depth: detail
+    search_hints:
+    - cryogenic pressure transmitter
+    found_in:
+      section: '1.0'
+      quote: pressure transmitters
+    prerequisites:
+    - K04
+  - id: K04
+    term: Impulse lines (cryogenic)
+    type: equipment
+    origin: in_hira
+    why_needed: Isolate/drain required.
+    depth: detail
+    search_hints:
+    - cryogenic impulse drain
+    found_in:
+      section: 6.0 h2 c3
+      quote: Isolation and draining of impulse line
+  - id: K05
+    term: High noise
+    type: hazard
+    origin: in_hira
+    why_needed: H1 hearing loss.
+    depth: detail
+    search_hints:
+    - ASP noise
+    found_in:
+      section: 5.0 H1
+      quote: high level of noise
+  - id: K06
+    term: Cryogenic liquids/gases cold burns
+    type: hazard
+    origin: in_hira
+    why_needed: H2 cold burns.
+    depth: detail
+    search_hints:
+    - cryogenic cold burn
+    found_in:
+      section: 5.0 H2
+      quote: cryogenic liquids / gases
+  - id: K07
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: H3.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H3
+      quote: Slip & Fall
+  - id: K09
+    term: Pre-job talk / PPE (noise)
+    type: control
+    origin: in_hira
+    why_needed: H1 controls.
+    depth: explain
+    search_hints:
+    - PPE noise
+    found_in:
+      section: 6.0 h1
+      quote: applicable PPEs
+  - id: K10
+    term: Shutdown / isolate-drain / no cryo leaks / PPE
+    type: control
+    origin: in_hira
+    why_needed: H2 controls.
+    depth: detail
+    search_hints:
+    - cryogenic isolation PPE
+    found_in:
+      section: 6.0 h2
+      quote: cryogenic liquid leakages
+  - id: K12
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H3.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h3
+      quote: Housekeeping
+  - id: K20
+    term: Noise 90 dB / Rule 61E / Sec36
+    type: standard
+    origin: in_hira
+    why_needed: Legal list.
+    depth: detail
+    search_hints:
+    - 90 dB TWA Rule 95
+    found_in:
+      section: '7.0'
+      quote: 90 dB TWA
+  - id: K21
+    term: SG-04
+    type: standard
+    origin: in_hira
+    why_needed: Other requirement.
+    depth: explain
+    search_hints:
+    - SG-04
+    found_in:
+      section: verbatim
+      quote: SG-04
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Cryogenic ASP instrument maintenance
+  type: system
+  one_line: Maintain/replace pressure/DP transmitters, switches and related instruments on ASP cryogenic
+    services.
+  purpose_in_plant: Keeps ASP measurement/control devices working.
+  where_in_plant: Air Separation Plant cold box, lines and skids.
+  sources:
+  - &id001
+    url: https://www.boconline.co.uk/en/images/Cryogenic-Liquids-Safe-Handling_tcm410-397842.pdf
+    publisher: BOC – Safe handling of cryogenic liquids
+    date_read: '2026-11-29'
+  - &id002
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com – Impulse lines / accessories
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Brief, PPE, shutdown as required, isolate/drain impulse lines, confirm no cryogen leaks,
+    restore.
+  hazards_to_people:
+  - Noise-induced hearing loss
+  - Cold burns
+  - Slips
+  usual_safeguards:
+  - Hearing PPE
+  - Cryogen PPE
+  - Isolation/drain
+  - Housekeeping
+  why_humans_work_on_it: Calibration and replacement in cold service.
+  operating_conditions: []
+- id: K02
+  term: Air Separation Plant
+  type: system
+  one_line: Plant that separates air into oxygen, nitrogen and argon, often using cryogenic distillation.
+  purpose_in_plant: Supplies industrial gases to the steelworks.
+  where_in_plant: Dedicated ASP area of an integrated plant.
+  sources:
+  - *id001
+  - url: https://encyclopedia.airliquide.com/oxygen
+    publisher: Air Liquide – Oxygen encyclopedia
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Air compressed, purified, liquefied/distilled into products stored and piped out.
+  hazards_to_people:
+  - Cryogen cold burns
+  - O2 enrichment/deficiency atmospheres
+  - Noise
+  usual_safeguards:
+  - Area monitoring
+  - PPE
+  - Permits
+  why_humans_work_on_it: Continuous operation needs instrument upkeep.
+  operating_conditions: []
+- id: K03
+  term: Cryogenic-service field instruments
+  type: equipment
+  one_line: Transmitters/switches connected to very cold process fluids/gases.
+  purpose_in_plant: Measure pressures for ASP control and protection.
+  where_in_plant: On cryogenic lines and vessels in ASP.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sense pressure via impulse tubing that may contain cryogen.
+  hazards_to_people:
+  - Cold burns if cryogen released
+  - Brittle fittings if mishandled
+  failure_modes:
+  - Ice blockage
+  - Seal failure
+  usual_safeguards:
+  - Isolate/drain
+  - Cryogen PPE
+  why_humans_work_on_it: Replacement/calibration.
+  operating_conditions: []
+- id: K04
+  term: Cryogenic impulse lines
+  type: equipment
+  one_line: Small tubing that may contain liquefied or cold gases under pressure.
+  purpose_in_plant: Connects process taps to instruments.
+  where_in_plant: Between isolation valves and transmitters.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Transmits pressure; contents can be extremely cold.
+  hazards_to_people:
+  - Cold burns from release
+  - Asphyxiation if inert gas accumulates
+  failure_modes:
+  - Leak
+  - Ice plug
+  usual_safeguards:
+  - Isolate and drain
+  - Check for leaks before work
+  why_humans_work_on_it: Opened during instrument removal.
+  operating_conditions: []
+- id: K05
+  term: Occupational noise / hearing loss
+  type: hazard
+  one_line: Workplace sound that can permanently damage hearing.
+  purpose_in_plant: Explains ear-plug and noise controls in actuator/cryogenic HIRAs.
+  where_in_plant: Near valves, vents, compressors and process noise sources.
+  sources:
+  - &id004
+    url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH – Noise and hearing loss
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/noise
+    publisher: OSHA – Noise
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sound energy damages cochlear hair cells with sufficient dose.
+  hazards_to_people:
+  - Noise-induced hearing loss (deafness)
+  usual_safeguards:
+  - Ear plugs/muffs
+  - Time limits
+  - Engineering noise control
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Commonly cited TWA-style limit in AP Factories Rules Rule 95 references
+    source: &id005
+      url: https://labour.ap.gov.in/
+      publisher: AP Labour Dept – Factories Rules context
+      date_read: '2026-11-29'
+- id: K06
+  term: Cryogenic cold burns
+  type: hazard
+  one_line: Tissue damage from contact with extremely cold liquids/gases or cold surfaces.
+  purpose_in_plant: 'Hazard 2 listed injury: cold burns.'
+  where_in_plant: At cryogen leaks, vents and opened impulse lines.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Rapid heat loss freezes tissue similarly to a thermal burn.
+  hazards_to_people:
+  - Cold burns to skin/eyes
+  usual_safeguards:
+  - Cryogen-rated PPE
+  - No trapped liquid in lines
+  - Vent away from body
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - *id003
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job talk and applicable PPE (noise)
+  type: control
+  one_line: Discuss safety and wear all applicable PPE including hearing protection as needed.
+  purpose_in_plant: Addresses noise hazard.
+  where_in_plant: At ASP job start.
+  sources:
+  - *id004
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Brief; don hearing and other PPE.
+- id: K10
+  term: Cryogen work control set
+  type: control
+  one_line: Shutdown; isolate/drain impulse lines; ensure no cryogenic liquid leakages; use applicable
+    PPE.
+  purpose_in_plant: Prevents cold burns during break-in.
+  where_in_plant: At cryogenic instrument points.
+  sources:
+  - *id001
+  - &id006
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove energy, prove no leaks, wear cryogen PPE, then open.
+- id: K12
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: Noise 90 dB TWA, Rule 61E, Section 36
+  type: standard
+  one_line: Legal citations for noise limit, PPE rule and dangerous fumes/gases section.
+  purpose_in_plant: Anchors H1 PPE and general gas precautions.
+  where_in_plant: ASP and factory workplaces.
+  sources:
+  - *id005
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI – Factories Act 1948
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act Section 36
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: AP Factories Rules / Factories Act
+    version_or_date: as cited in HIRA 7.0
+    who_it_applies_to: Factory noise/PPE/fume controls
+    clause_summary: Noise <90 dB TWA; Rule 61E PPE; Sec 36 dangerous fumes/gases.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Permissible noise level less than 90 dB TWA as cited
+    source: *id005
+- id: K21
+  term: SG-04 Permit to work
+  type: standard
+  one_line: Ministry of Steel permit-to-work guideline for O&M.
+  purpose_in_plant: Backs clearance before intrusive maintenance.
+  where_in_plant: Where plant adopts Steel SG suite.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/04 in Steel guidelines PDF
+    who_it_applies_to: O&M PTW
+    clause_summary: Permit-to-work expectations.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id003
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id003
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id003
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id003
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id003
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id003
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source: *id006
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id003
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id003
+  expansion: missing

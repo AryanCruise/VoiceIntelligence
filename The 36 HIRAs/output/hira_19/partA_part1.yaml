@@ -1,0 +1,439 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-19
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of Hot Metal Detectors (HMDs)
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - hot metal detector maintenance rolling mill
+    found_in:
+      section: '1.0'
+      quote: Maintenance of Hot Metal Detectors (HMDs).
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Hot Metal Detector (HMD)
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - hot metal detector infrared rolling
+    found_in:
+      section: '1.0'
+      quote: Hot Metal Detectors (HMDs)
+  - id: K03
+    term: rolling line / hot metal product context
+    type: system
+    origin: prerequisite
+    why_needed: Where HMDs are used.
+    depth: explain
+    search_hints:
+    - rolling mill hot metal detection
+    needed_by:
+    - K01
+    - K02
+  - id: K04
+    term: Slip and fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 (only hazard row).
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H1
+      quote: Slip and fall.
+  - id: K05
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: H1 C1.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before start of the job..
+  - id: K06
+    term: Good housekeeping
+    type: control
+    origin: in_hira
+    why_needed: H1 C2.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H1 C2
+      quote: Good housekeeping.
+  - id: K07
+    term: Usage of PPEs
+    type: control
+    origin: in_hira
+    why_needed: H1 C3 / H2 C2.
+    depth: explain
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: Usage of PPEs
+  - id: K08
+    term: HMD box support / stoppage of rolling / clearance / material handling training
+    type: control
+    origin: in_hira
+    why_needed: Controls listed under hazard 2 without matching hazard row.
+    depth: detail
+    search_hints:
+    - rolling stoppage hot metal detector maintenance
+    found_in:
+      section: 6.0 H2
+      quote: Stoppage  of rolling to be ensured.
+  - id: K09
+    term: Section 32 / Rule 61E / SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Legal citations.
+    depth: detail
+    search_hints:
+    - Factories Act section 32
+    - SG-04
+    - SG-18
+    found_in:
+      section: legal verbatim
+      quote: Section 32 of Factories act 1948 for access/approach.
+  - id: K10
+    term: Operation in-charge clearance
+    type: control
+    origin: in_hira
+    why_needed: Permission control.
+    depth: explain
+    search_hints:
+    - operations clearance rolling mill
+    found_in:
+      section: 6.0 H2 C4
+      quote: Clearance is to be taken from Operation in-charge of respective area before start of work.
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4
+
+        Hazard 2: likelihood=Very '
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: HMD maintenance
+  type: system
+  one_line: Maintain hot metal detectors used on rolling/process lines.
+  purpose_in_plant: Keeps product-presence detection working for mill automation/safety interlocks.
+  where_in_plant: Rolling/process areas where HMDs are installed (scope missing in extract).
+  sources:
+  - &id001
+    url: https://www.ametekland.com/product/hot-metal-detectors
+    publisher: AMETEK Land – Hot metal detectors
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Obtain operations clearance, stop rolling as required, secure HMD housing, maintain sensor/box,
+    restore.
+  failure_modes:
+  - Working over live rolling
+  hazards_to_people:
+  - Slip/fall during access
+  - Contact with moving/hot product if rolling not stopped
+  usual_safeguards:
+  - Clearance, stoppage of rolling, housekeeping, PPE, secure mounting.
+  why_humans_work_on_it: Sensors/housings need inspection and repair.
+- id: K02
+  term: Hot Metal Detector (HMD)
+  type: equipment
+  one_line: Device that senses hot metal product using infrared/optical methods in a protective housing.
+  purpose_in_plant: Detects presence/passage of hot product on a line.
+  where_in_plant: Along rolling mills and hot product conveyors.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sensor views hot product; signal goes to control system; housing protects optics/electronics.
+  failure_modes:
+  - Misalignment
+  - Housing insecure
+  hazards_to_people:
+  - Access near moving hot product
+  - Handling of HMD box
+  usual_safeguards:
+  - Stop line; support box; PPE.
+  why_humans_work_on_it: Cleaning, alignment, repair.
+- id: K03
+  term: Rolling / hot product line context
+  type: system
+  one_line: Lines that move hot steel product where HMDs are mounted.
+  purpose_in_plant: Produce rolled/processed steel products.
+  where_in_plant: Mill stands and run-out areas.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Hot product travels on tables/lines; detectors signal presence to automation.
+- id: K04
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id003
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K05
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K06
+  term: Good housekeeping
+  type: control
+  one_line: Keep the work area tidy to reduce slip/trip sources.
+  purpose_in_plant: Supports slip/fall control.
+  where_in_plant: Around HMD work spots.
+  sources:
+  - *id003
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills before and during work.
+- id: K07
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K08
+  term: HMD box support, rolling stoppage, MH training
+  type: control
+  one_line: Keep HMD box supported; stop rolling; train on material handling.
+  purpose_in_plant: Prevents equipment drop and exposure to moving product during maintenance.
+  where_in_plant: At the HMD installation.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Secure housing, ensure rolling stopped, use handling training practices.
+- id: K09
+  term: Section 32 / Rule 61E / SG-04 / SG-18
+  type: standard
+  one_line: Access, PPE and PTW citations.
+  purpose_in_plant: Legal/other backdrop.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id003
+  - *id004
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Factories Act / AP Rules / MoS
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: Safe access; PPE; permit to work O&M; PPE management.
+    link: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+- id: K10
+  term: Clearance from Operation in-charge
+  type: control
+  one_line: Get operations clearance before starting HMD work.
+  purpose_in_plant: Coordinates maintenance with line running state.
+  where_in_plant: Before work in the respective area.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Request and receive clearance from named operations authority.
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id002
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K02
+  term: HMD
+  definition: Hot Metal Detector — sensor detecting hot product presence/passage.
+  source: *id001
+  expansion: Hot Metal Detector
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id002
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id002
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id002
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id002
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id002

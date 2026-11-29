@@ -1,0 +1,229 @@
+hira_ref: QSHE-H-C&I-G-27
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-27 | Maintenance / Replacement of field instruments in Moving Equipments like
+    Stackers and Reclaimers in RMHP and Sinter Plant
+  plain_meaning: Instrument maintenance on moving stackers/reclaimers in RMHP and sinter plant.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K18.definition
+  does_not_say:
+  - Approver/revision
+  implies:
+  - '[inference from K01.how_it_works] Job context implies the named hazards unless controls hold.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of field instruments in Moving Equipments like Stackers and Reclaimers
+    in RMHP and Sinter Plant
+  plain_meaning: Maintenance / Replacement of field instruments in Moving Equipments like Stackers and
+    Reclaimers in RMHP and Sinter Plant
+  topics_used:
+  - K01.one_line
+  - K01.how_it_works
+  does_not_say:
+  - Full procedure
+- section: 2.0 Scope / applicability
+  as_written: RMHP and Sinter Plant stackers/reclaimers (extract scope missing)
+  plain_meaning: RMHP and Sinter Plant stackers/reclaimers (extract scope missing)
+  topics_used:
+  - K01.where_in_plant
+  does_not_say:
+  - Zone list
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation Employees & Contract workmen.
+  plain_meaning: Named employees/roles and contract workmen as written.
+  topics_used:
+  - K18.definition
+  does_not_say:
+  - Headcounts
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------
+
+    4.3 | Causes | ---------'
+  plain_meaning: Incident fields blank in extract (Total '4.2' often parse noise).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot validate likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: Surrounding rotating / running equipment/Machinery | Fatal / Fracture / Cut or other physical
+    injury
+  plain_meaning: Running machinery can fatally injure or fracture/cut.
+  topics_used:
+  - K04.one_line
+  - K08.one_line
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: Heat Due to Lubrication Oil | Burns
+  plain_meaning: Hot lube oil can burn.
+  topics_used:
+  - K05.one_line
+  - K09.one_line
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: Exposure to High pressure liquid | Physical injury to body parts
+  plain_meaning: HP liquid can injure body parts.
+  topics_used:
+  - K06.one_line
+  - K10.one_line
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 4
+  as_written: Slip & Fall | Muscle Pull, Sprain, cut injury, fracture
+  plain_meaning: Slips/falls on access ways.
+  topics_used:
+  - K07.one_line
+  - K11.one_line
+  does_not_say:
+  - Site specifics
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Safety aspects including behavior aspects are discussed before start of the job.
+  topics_used: &id001
+  - K08.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 2
+  as_written: Use of PPEs
+  plain_meaning: Use of PPEs
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 3
+  as_written: Hand rails to be held while climbing up/down staircases/ ladders.
+  plain_meaning: Hand rails to be held while climbing up/down staircases/ ladders.
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 4
+  as_written: Observe the surroundings for running equipment before climbing up and down the equipment.
+  plain_meaning: Observe the surroundings for running equipment before climbing up and down the equipment.
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 1
+  as_written: a.   Usage of PPEs like gloves, Safety Shoes etc
+  plain_meaning: a.   Usage of PPEs like gloves, Safety Shoes etc
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 3, item 1
+  as_written: Isolation from high pressure line and depressurization before work.
+  plain_meaning: Isolation from high pressure line and depressurization before work.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 4, item 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K11.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: 'Rule 61 E of AP factories rule 1950 for PPE.
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)'
+  plain_meaning: 'Rule 61 E of AP factories rule 1950 for PPE.
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)'
+  topics_used:
+  - K11.one_line
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1, 2 ,3 and 4 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities :
+
+    Nil.'
+  plain_meaning: 'For hazards 1, 2 ,3 and 4 :
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities :
+
+    Nil.'
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Acceptance authority
+- section: 9.0 Risk ratings
+  as_written: H1 Very unlikely/Moderate/low/RAL-4; H2 Very unlikely/Slight/Very low/RAL-4; H3 Very unlikely/Slight/Very
+    low/RAL-4; H4 Very unlikely/Moderate/low/RAL-4
+  plain_meaning: H1 Very unlikely/Moderate/low/RAL-4; H2 Very unlikely/Slight/Very low/RAL-4; H3 Very
+    unlikely/Slight/Very low/RAL-4; H4 Very unlikely/Moderate/low/RAL-4 Do not re-rate (R7).
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Synthesis
+  plain_meaning: Motion awareness/PPE/handrails for machinery; PPE for hot oil; depressurise HP lines;
+    housekeeping for slips; residual risk stored low/very low with RAL-4.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K18.definition
+  - K15.method_extras
+  does_not_say:
+  - Site procedure detail
+  implies:
+  - '[inference from K01.one_line] Maintaining listed controls is the acceptance condition stated in the
+    form where present.'
+cross_checks:
+- claim: Controls address listed hazards
+  check: hazard vs control topics
+  result: consistent
+- claim: Extract completeness
+  check: JSON vs docx nested tables
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL on this form?
+  why_it_matters: Needed to interpret stored ratings without guessing scales.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for Maintenance / Replacement of field instr including
+    isolation/permit steps?
+  why_it_matters: HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: What PPE and tools are mandatory for each hazard control locally?
+  why_it_matters: Control text is generic without models/types.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm zones/equipment tags in scope.
+  why_it_matters: Scope text is coarse or was missing in extract.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of cited legal/other requirements kept?
+  why_it_matters: Part B legal_copies must be filled by the plant.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3

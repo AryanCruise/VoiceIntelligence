@@ -1,0 +1,16 @@
+term: Boiler hot/cold air gates and dampers
+key_facts:
+- Hot/cold air gates and dampers on pulveriser/feeder floors control primary-air temperature
+  and isolate mills.
+- Limit switches confirm gate/damper position; feeder floors have dust and flue-gas
+  exposure.
+sources:
+- url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+  publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel
+    Sector
+  date_read: '2026-11-29'
+- url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron &
+    Steel Sector
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

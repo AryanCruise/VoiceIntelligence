@@ -1,0 +1,13 @@
+term: COVID-19 workplace transmission
+key_facts:
+- SARS-CoV-2 spreads mainly via respiratory droplets/aerosols; close contact and gatherings
+  raise transmission risk.
+- Symptoms can include fever, cough, breathlessness; severe disease can be fatal.
+sources:
+- url: https://www.cdc.gov/covid/index.html
+  publisher: CDC – COVID-19
+  date_read: '2026-11-29'
+- url: https://www.who.int/health-topics/coronavirus
+  publisher: WHO – Coronavirus disease (COVID-19)
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

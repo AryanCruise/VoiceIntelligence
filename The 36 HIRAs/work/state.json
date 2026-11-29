@@ -1,0 +1,402 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-11-29",
+  "hiras": {
+    "hira_1": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-01.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_2": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-02.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_3": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-03.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_4": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-04.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_5": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-05.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_6": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-06.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_7": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-07.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_8": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-08.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_9": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-09.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_10": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-10.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_11": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-11.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_12": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-12.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_13": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-13.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_14": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-14.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_15": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-15.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_16": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-16.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_17": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-17.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_18": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-18.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_19": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-19.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_20": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-20.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_21": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-21.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_22": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-22.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_23": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-23.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_24": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-24.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_25": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-25.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_26": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-26.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_27": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-27.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_28": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-28.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_29": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-29.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_30": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-30.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_31": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-31.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_32": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-32.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_33": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-33.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_34": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-34.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_35": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-35.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    },
+    "hira_36": {
+      "status": "done",
+      "source": "QSHE-H-C&I-G-36.doc",
+      "stages_done": [
+        "ingest",
+        "partA_part1",
+        "partA_part2",
+        "partB",
+        "validate"
+      ]
+    }
+  }
+}

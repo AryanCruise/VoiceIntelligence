@@ -1,0 +1,810 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-11
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems
+    type: system
+    origin: in_hira
+    why_needed: Whole activity assessed.
+    depth: detail
+    search_hints:
+    - instrument maintenance acid alkali
+    - calibration corrosive service
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems.
+    prerequisites:
+    - K02
+    - K03
+    - K07
+  - id: K02
+    term: acid and alkali handling systems
+    type: system
+    origin: in_hira
+    why_needed: Process context for corrosive services.
+    depth: detail
+    search_hints:
+    - acid alkali handling steel plant
+    found_in:
+      section: 1.0 Activity
+      quote: acid and alkali handling systems
+    prerequisites:
+    - K04
+    - K05
+  - id: K03
+    term: field instruments on chemical services
+    type: equipment
+    origin: in_hira
+    why_needed: Equipment maintained/calibrated.
+    depth: detail
+    search_hints:
+    - pressure transmitter chemical service
+    found_in:
+      section: 1.0 Activity
+      quote: instruments in acid and alkali handling systems
+    prerequisites:
+    - K07
+  - id: K04
+    term: acids
+    type: substance
+    origin: in_hira
+    why_needed: Hazard 2 contact substance.
+    depth: detail
+    search_hints:
+    - sulfuric hydrochloric acid hazards
+    found_in:
+      section: 5.0 Hazard 2
+      quote: Contact with acids.
+  - id: K05
+    term: alkali
+    type: substance
+    origin: in_hira
+    why_needed: Activity covers alkali systems.
+    depth: detail
+    search_hints:
+    - sodium hydroxide caustic hazards
+    found_in:
+      section: 1.0 Activity
+      quote: acid and alkali handling systems
+  - id: K06
+    term: acid fumes / vapors
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 pathway.
+    depth: detail
+    search_hints:
+    - acid vapour inhalation irritation
+    found_in:
+      section: 5.0 Hazard 1
+      quote: Contact with acid fumes /vapors.
+    prerequisites:
+    - K04
+  - id: K07
+    term: impulse line
+    type: equipment
+    origin: in_hira
+    why_needed: Isolation/drain control targets this.
+    depth: detail
+    search_hints:
+    - impulse line isolation drain chemical
+    found_in:
+      section: 6.0 controls hazard 1 control 2
+      quote: Isolation and draining of impulse line prior to commencement of job.
+  - id: K08
+    term: COCCP
+    type: acronym
+    origin: in_hira
+    why_needed: Scope area acronym.
+    depth: define
+    search_hints:
+    - COCCP coke oven coal chemical plant
+    found_in:
+      section: 2.0 Scope
+      quote: COCCP and TPP
+  - id: K09
+    term: TPP
+    type: acronym
+    origin: in_hira
+    why_needed: Scope area acronym.
+    depth: define
+    search_hints:
+    - TPP thermal power plant
+    found_in:
+      section: 2.0 Scope
+      quote: COCCP and TPP
+  - id: K10
+    term: Contact burns from corrosives
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 outcome.
+    depth: detail
+    search_hints:
+    - chemical burn acid alkali
+    found_in:
+      section: 5.0 Hazard 2
+      quote: Burns to areas of contact.
+    prerequisites:
+    - K04
+    - K05
+  - id: K11
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - slip fall industrial
+    found_in:
+      section: 5.0 Hazard 3
+      quote: Slip & Fall
+  - id: K12
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Hazard 1 control 1.
+    depth: explain
+    search_hints:
+    - toolbox talk chemical
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before the start of the work.
+  - id: K13
+    term: Isolation and draining of impulse line
+    type: control
+    origin: in_hira
+    why_needed: Key engineering control.
+    depth: detail
+    search_hints:
+    - isolate drain impulse line
+    found_in:
+      section: 6.0 H1 C2
+      quote: Isolation and draining of impulse line prior to commencement of job.
+    prerequisites:
+    - K07
+  - id: K14
+    term: PPE (mask, gloves, goggles, face shield, apron)
+    type: control
+    origin: in_hira
+    why_needed: PPE for fumes and splash.
+    depth: detail
+    search_hints:
+    - PPE acid alkali splash
+    found_in:
+      section: 6.0 H1/H2 PPE
+      quote: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron etc
+    prerequisites:
+    - K15
+  - id: K15
+    term: PPE concept / Rule 61E / SG-18
+    type: standard
+    origin: prerequisite
+    why_needed: Explains PPE controls and citations.
+    depth: explain
+    search_hints:
+    - Rule 61E PPE
+    - SG-18 PPE
+    needed_by:
+    - K14
+    - K18
+  - id: K16
+    term: Housekeeping, caution boards, training
+    type: control
+    origin: in_hira
+    why_needed: Slip controls.
+    depth: explain
+    search_hints:
+    - housekeeping slip prevention
+    found_in:
+      section: 6.0 H3
+      quote: Housekeeping, Caution boards , Training on safe practice
+  - id: K17
+    term: Section 36 Factories Act 1948
+    type: standard
+    origin: in_hira
+    why_needed: Cited for dangerous fumes.
+    depth: detail
+    search_hints:
+    - Factories Act section 36
+    found_in:
+      section: risk_assessment verbatim
+      quote: Section 36of Factories act 1948 for dangerous gas and fumes.
+  - id: K18
+    term: Rule 61E AP Factories Rules 1950
+    type: standard
+    origin: in_hira
+    why_needed: Cited for PPE.
+    depth: explain
+    search_hints:
+    - AP factories rules 61E
+    found_in:
+      section: risk_assessment verbatim
+      quote: Rul3 61 E of AP factories rules  1950 for PPE
+  - id: K19
+    term: SG-04 Permit to Work
+    type: standard
+    origin: in_hira
+    why_needed: Cited other requirement.
+    depth: explain
+    search_hints:
+    - SG-04 permit to work
+    found_in:
+      section: risk_assessment verbatim
+      quote: Permit to Work Operation & Maintenance SG-04
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read section 9 without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA likelihood severity RAL
+    found_in:
+      section: '9.0'
+      quote: Very unlikely; Slight harm; Very low risk; RAL - 4
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant + dept root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Calibration of instruments
+    type: method
+    origin: in_hira
+    why_needed: Activity includes calibration.
+    depth: explain
+    search_hints:
+    - field instrument calibration
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement / Calibration
+    prerequisites:
+    - K03
+  - id: K23
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K24
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K25
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K26
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K27
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Instrument work on acid/alkali systems
+  type: system
+  one_line: Maintain, replace or calibrate instruments on piping/vessels handling acids or alkalis.
+  purpose_in_plant: Keeps chemical-service instruments functioning for process control.
+  where_in_plant: Chemical dosing/treatment packages in COCCP and TPP.
+  sources:
+  - &id001
+    url: https://www.cdc.gov/niosh/npg/npgd0577.html
+    publisher: NIOSH Pocket Guide – Sulfuric acid
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.cdc.gov/niosh/npg/npgd0565.html
+    publisher: NIOSH Pocket Guide – Sodium hydroxide
+    date_read: '2026-11-29'
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate/drain connections, service the device, restore and leak-check while managing corrosive
+    exposure.
+  operating_conditions:
+  - value: corrosive service
+    unit: n/a
+    basis: acids/alkalis by activity definition
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0577.html
+      publisher: NIOSH Pocket Guide – Sulfuric acid
+      date_read: '2026-11-29'
+  failure_modes:
+  - Opening live impulse line releases spray/fumes.
+  - Incomplete drain leaves residual corrosive liquid.
+  hazards_to_people:
+  - Fume irritation; liquid burns; slip on residues.
+  usual_safeguards:
+  - 'Typical: isolation/drain, PPE per SDS, eyewash/shower access.'
+  why_humans_work_on_it: Periodic calibration, repair and replacement.
+- id: K02
+  term: Acid and alkali handling systems
+  type: system
+  one_line: Tanks, piping and dosing equipment that store/transfer strong acids and alkalis.
+  purpose_in_plant: Supply chemicals for treatment, cleaning or process use.
+  where_in_plant: Chemical houses and process interfaces in by-product and power areas.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Storage and transfer feed users; instruments monitor pressure/level/flow.
+  failure_modes:
+  - Flange leaks
+  - Vent releases
+  - Spills creating slip hazards
+  hazards_to_people:
+  - Corrosive burns; respiratory irritation from fumes.
+  usual_safeguards:
+  - 'Typical: containment, ventilation, PPE, emergency showers.'
+- id: K03
+  term: Field instruments on chemical services
+  type: equipment
+  one_line: Transmitters/switches connected to chemical process lines.
+  purpose_in_plant: Provide measurement/alarm/control signals.
+  where_in_plant: On acid/alkali piping and tanks.
+  sources:
+  - &id004
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sensor sees process via impulse/direct connection; electronics convert to a signal.
+  operating_conditions:
+  - value: service-specific
+    unit: bar
+    basis: process design pressure
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Corrosive attack of wetted parts
+  - Leak at process connection
+  hazards_to_people:
+  - Opening device/manifold can release corrosive fluid/fumes.
+  usual_safeguards:
+  - Compatible materials, manifolds, drain/vent, PPE.
+  why_humans_work_on_it: Calibration and replacement.
+- id: K04
+  term: Acids (mineral acids)
+  type: substance
+  one_line: Strong corrosive liquids that can burn tissue and evolve irritating fumes.
+  purpose_in_plant: Used in chemical handling systems served by these instruments.
+  where_in_plant: Acid storage/transfer/dosing lines.
+  sources:
+  - *id001
+  - &id003
+    url: https://www.cdc.gov/niosh/npg/npgd0332.html
+    publisher: NIOSH Pocket Guide – Hydrochloric acid
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '5'
+    unit: ppm
+    basis: NIOSH ceiling hydrogen chloride
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0332.html
+      publisher: NIOSH Pocket Guide – Hydrochloric acid
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Skin/eye burns
+  - Eye/nose/throat irritation from fumes
+  usual_safeguards:
+  - Closed systems, PPE, eyewash/shower.
+  substance_extras:
+    composition: Plant-specific (often H2SO4/HCl solutions) — confirm in Part B.
+    toxic_limits:
+    - value: '5'
+      unit: ppm
+      basis: NIOSH ceiling HCl
+      source:
+        url: https://www.cdc.gov/niosh/npg/npgd0332.html
+        publisher: NIOSH Pocket Guide – Hydrochloric acid
+        date_read: '2026-11-29'
+    flammable_range: Mineral acids are not fuel gases; see SDS for reactive hazards.
+    density_vs_air: Varies by species; see SDS.
+    odour: Pungent/irritating for HCl — not a reliable warning.
+    health_effects: Corrosive injury; respiratory irritation.
+    first_aid: Flush with water; seek medical care per SDS.
+- id: K05
+  term: Alkali (caustic class)
+  type: substance
+  one_line: Strong bases such as sodium hydroxide that are highly corrosive to skin and eyes.
+  purpose_in_plant: Used for pH control/cleaning/process reactions.
+  where_in_plant: Alkali storage and dosing systems.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '2'
+    unit: mg/m3
+    basis: NIOSH ceiling NaOH
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0565.html
+      publisher: NIOSH Pocket Guide – Sodium hydroxide
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Severe skin/eye burns
+  - Airway irritation from mist
+  usual_safeguards:
+  - Face shield, chemical gloves, apron, emergency washing.
+  substance_extras:
+    composition: Often NaOH solutions — confirm SDS in Part B.
+    toxic_limits:
+    - value: '2'
+      unit: mg/m3
+      basis: NIOSH ceiling NaOH
+      source:
+        url: https://www.cdc.gov/niosh/npg/npgd0565.html
+        publisher: NIOSH Pocket Guide – Sodium hydroxide
+        date_read: '2026-11-29'
+    flammable_range: Not a flammable fuel; see SDS for reactivity.
+    density_vs_air: Liquid; mists are aerosols.
+    odour: Little odour — not a warning property.
+    health_effects: Deep corrosive injury; eye damage risk.
+    first_aid: Immediate prolonged water flush; urgent care for eyes.
+- id: K06
+  term: Contact with acid fumes/vapours
+  type: hazard
+  one_line: Airborne acid mist/vapour irritating eyes and airways.
+  purpose_in_plant: Unwanted exposure when chemical instrument connections are opened.
+  where_in_plant: Near opened impulse lines and poorly ventilated points.
+  sources:
+  - *id003
+  - &id007
+    url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation of eyes, nose, throat as listed.
+  - Higher exposures can worsen respiratory injury.
+  usual_safeguards:
+  - Isolate/drain before opening; ventilate; PPE per SDS.
+- id: K07
+  term: impulse lines (impulse tubing)
+  type: equipment
+  one_line: Small-bore tubing connecting a process tap to a pressure or DP instrument.
+  purpose_in_plant: Transmit process pressure to instruments without placing the full device in the main
+    line.
+  where_in_plant: Alongside process piping wherever pressure/DP instruments are installed.
+  sources:
+  - *id004
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Root valve feeds tubing/manifold to the transmitter; isolation and drain/vent allow safe
+    opening.
+  operating_conditions:
+  - value: service-specific
+    unit: bar
+    basis: set by process design
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak at fittings releasing process fluid.
+  - Opening without drain releasing trapped fluid.
+  hazards_to_people:
+  - Release of toxic, corrosive or flammable fluid when tubing is opened.
+  usual_safeguards:
+  - 'Typical practice: isolate, depressurise, drain/vent, verify, then open; PPE per SDS.'
+  why_humans_work_on_it: Calibration, replacement and leak repair require opening impulse connections.
+- id: K10
+  term: Contact burns from acids/alkalis
+  type: hazard
+  one_line: Tissue injury where corrosive liquid touches skin or eyes.
+  purpose_in_plant: Unwanted outcome of liquid release during instrument work.
+  where_in_plant: At flanges, manifolds and drains on corrosive services.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns to contact areas
+  - Eye damage risk
+  usual_safeguards:
+  - Drain before break-in; splash PPE; eyewash/shower.
+- id: K11
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id006
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K12
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K13
+  term: Isolation and draining of impulse line
+  type: control
+  one_line: Close process/root valves and empty tubing before opening the instrument.
+  purpose_in_plant: Prevents spray and fume release at start of work.
+  where_in_plant: At the instrument manifold on acid/alkali services.
+  sources:
+  - *id004
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, drain/vent to safe collection, verify empty, then break connections.
+  usual_safeguards:
+  - Lock/tag isolation; contain drained fluid as hazardous waste.
+- id: K14
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K15
+  term: PPE framework (Rule 61E / SG-18)
+  type: standard
+  one_line: Rules/guidelines requiring suitable PPE for hazardous work.
+  purpose_in_plant: Supports PPE controls in this HIRA.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id005
+  - &id008
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: AP Factories Rules / Ministry of Steel
+    version_or_date: Plant copy in Part B
+    who_applies: Factory management and workers
+    clause_summary: Provide and use PPE appropriate to risk; SG-18 details PPE management.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K16
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id006
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K17
+  term: Factories Act 1948 Section 36
+  type: standard
+  one_line: Indian law on precautions against dangerous fumes and gases.
+  purpose_in_plant: Cited legal basis for fume controls.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id007
+  - *id008
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Government of India
+    version_or_date: Act as amended; plant register in Part B
+    who_applies: Factory occupier
+    clause_summary: Precautions so people are not exposed to dangerous fumes/gases; includes breathing
+      apparatus/entry controls where applicable.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+- id: K18
+  term: AP Factories Rules 1950 Rule 61E
+  type: standard
+  one_line: State rule commonly cited for PPE.
+  purpose_in_plant: Supports PPE requirements.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id008
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: AP Factories Rules 1950 (as cited)
+    version_or_date: Plant legal register
+    who_applies: Factory management/workers
+    clause_summary: PPE to be provided/used as required for process hazards.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+- id: K19
+  term: SG-04 Permit to Work O&M
+  type: standard
+  one_line: Iron & steel guideline on permit-to-work for O&M.
+  purpose_in_plant: Industry reference for authorizing hazardous maintenance.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: Plant-controlled SG-04
+    who_applies: Steel plants following the guidelines
+    clause_summary: PTW expectations for O&M; exact clauses from plant copy.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - &id009
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+- id: K22
+  term: Calibration of field instruments
+  type: method
+  one_line: Checking/adjusting an instrument against a known reference within tolerance.
+  purpose_in_plant: Keeps measurements trustworthy.
+  where_in_plant: At installed instrument or workshop.
+  sources:
+  - *id004
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Isolate/apply standard, compare, adjust/replace, document, restore.
+  method_extras:
+    steps:
+    - Safe isolation
+    - Apply standard
+    - Adjust/verify
+    - Restore
+    - Record
+    scales: Tolerance bands are instrument-specific (Part B).
+    how_results_read: Calibration does not remove chemical hazards of the service fluid.
+glossary:
+- id: K08
+  term: COCCP
+  definition: In steelworks, commonly the coke-oven by-product / coal-chemical plant area. Confirm official
+    expansion in Part B.
+  source: *id005
+  expansion: missing
+- id: K09
+  term: TPP
+  definition: Thermal Power Plant — captive/associated power area. Confirm plant expansion in Part B.
+  source: *id005
+  expansion: Thermal Power Plant
+- id: K23
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id009
+- id: K24
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id009
+- id: K25
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id009
+- id: K26
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id009
+- id: K27
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id009

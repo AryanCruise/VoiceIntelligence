@@ -1,0 +1,381 @@
+# HIRA context template, v1.0
+# ---------------------------------------------------------------------------------------
+# PURPOSE
+#   Turn a short HIRA (hazard identification and risk assessment) into a complete context
+#   pack so that small AI agents can read, explain and check it.
+#
+# STRUCTURE
+#   PART A  - written by a smart research agent from public sources. General knowledge only.
+#     Stage 1: knowledge_map        what must be understood before reading the HIRA
+#     Stage 2: topic_doc, glossary_entry, hira_reading_guide
+#   PART B  - written by employees of the organisation. Agents NEVER fill Part B.
+#
+# FIELD FORMAT
+#   Each field is described as:  type | required (yes/no) | description | example
+#   "list[x]" = list of x.  "enum" lists the only allowed values.
+#
+# GLOBAL RULES (apply to every agent that reads or writes this template)
+#   R1 Provenance   Every factual statement from the web carries a source (url, publisher,
+#                   date_read). No source means it cannot be written as fact.
+#   R2 Missing      If a value is not known, write the string "missing". Never leave a field
+#                   blank and never guess.
+#   R3 Inference    Anything the agent concludes rather than reads is labelled inference and
+#                   kept in fields named implies, cross_checks or similar. Small agents must
+#                   never quote an inference as a plant fact.
+#   R4 Boundary     Part A = true for any plant. Part B = true for this organisation.
+#                   A research agent must not write organisation facts. If Part A and Part B
+#                   disagree, Part B wins and the answer says so.
+#   R5 Safety       Limits, steps and numbers that affect safety are quoted verbatim with
+#                   their source and unit. Never round or restate from memory.
+#   R6 Not in docs  If Part B has no answer, say "the plant has not provided this". Do not
+#                   fill the gap with Part A.
+#   R7 No re-rating A research or reading agent never changes a risk rating. It reports the
+#                   stored rating and the scale behind it.
+
+enums:
+  topic_type: [system, equipment, substance, hazard, control, standard, method, role, acronym, concept]
+  depth: [define, explain, detail]
+  confidence: [high, medium, low]
+  cross_check_result: [consistent, questionable, cannot_tell]
+  control_type: [elimination, substitution, isolation, engineering, administrative, ppe, monitoring]
+  origin: [in_hira, prerequisite]
+
+# =======================================================================================
+# PART A, STAGE 1: ELICITATION
+# Goal: list everything a reader must know in order to understand the HIRA. Read the HIRA
+# line by line, ask "what would a newcomer need to know to understand this?", write the
+# answer as an item, then ask the same question of each new item until nothing is left.
+# =======================================================================================
+knowledge_map:
+  description: "Output of Stage 1. One per HIRA. Reviewed by a human before Stage 2 starts."
+  fields:
+    hira_ref:
+      type: string
+      required: yes
+      description: "Document reference of the HIRA this map was built from."
+      example: "QSHE-H-C&I-G-01"
+    assumed_reader:
+      type: string
+      required: yes
+      description: "Who the explanations are written for. Sets how much to explain."
+      example: "engineer with general science and no steel, gas or plant-safety knowledge"
+    max_depth:
+      type: integer
+      required: yes
+      description: "How many prerequisite levels to follow from a term that appears in the HIRA. Level 0 = term in HIRA, level 1 = what that term needs, and so on."
+      example: 3
+    items:
+      type: list[knowledge_item]
+      required: yes
+      description: "Every topic to be explained. No duplicates: one item per concept."
+    completeness_check:
+      type: object
+      required: yes
+      description: "Result of re-reading the HIRA once after the map is built."
+      fields:
+        uncovered_terms: {type: "list[string]", description: "HIRA terms with no item. Must be empty before Stage 2 starts."}
+        checked_on: {type: date, description: "Date of the check."}
+
+knowledge_item:
+  fields:
+    id:
+      type: string
+      required: yes
+      description: "Unique id, K01, K02, and so on. Stage 2 documents reuse it."
+    term:
+      type: string
+      required: yes
+      description: "The term exactly as written in the HIRA, or the standard name for a prerequisite topic."
+      example: "UV flame scanner"
+    type:
+      type: enum(topic_type)
+      required: yes
+      description: "What kind of thing the term is. Decides which Stage 2 extras apply."
+    origin:
+      type: enum(origin)
+      required: yes
+      description: "in_hira = the term appears in the HIRA. prerequisite = added because another item depends on it."
+    found_in:
+      type: object
+      required: "yes when origin = in_hira"
+      description: "Where the term appears."
+      fields:
+        section: {type: string, description: "HIRA section number and name.", example: "5.0 Existing controls, hazard 1, item e"}
+        quote: {type: string, description: "Verbatim text containing the term."}
+    needed_by:
+      type: list[string]
+      required: "yes when origin = prerequisite"
+      description: "Ids of the items that depend on this one."
+    why_needed:
+      type: string
+      required: yes
+      description: "One sentence: what part of the HIRA cannot be understood without this topic."
+    depth:
+      type: enum(depth)
+      required: yes
+      description: >
+        How much to write in Stage 2.
+        detail  = anything that affects the safety conclusion: the system, equipment, substances,
+                  hazards, controls that carry numbers, and cited standards. Full topic_doc.
+        explain = supporting equipment, processes and methods. Short topic_doc.
+        define  = acronyms, roles and generic terms. glossary_entry only.
+    prerequisites:
+      type: list[string]
+      required: no
+      description: "Ids of topics this one depends on. Follow them up to max_depth."
+    search_hints:
+      type: list[string]
+      required: yes
+      description: "Queries the research agent should run. Include the common alternative names."
+      example: ["UV flame scanner working principle", "flame detector burner safety interlock"]
+    stop_reason:
+      type: string
+      required: no
+      description: "Why expansion stopped here: one_sentence_explainable, max_depth_reached, or out_of_scope."
+
+# =======================================================================================
+# PART A, STAGE 2: DESCRIPTION
+# Goal: write a reference document for each knowledge_item (matching its depth), then write
+# an annotated reading guide for the HIRA itself.
+# =======================================================================================
+topic_doc:
+  description: "One per knowledge_item with depth = explain or detail. General knowledge only. No organisation facts (R4). For depth = explain, fields marked 'detail only' may be omitted."
+  fields:
+    id: {type: string, required: yes, description: "Same K-id as the knowledge_item."}
+    term: {type: string, required: yes, description: "Standard name, plus common alternative names in brackets."}
+    type: {type: enum(topic_type), required: yes, description: "Copied from the knowledge_item."}
+    one_line:
+      type: string
+      required: yes
+      description: "A definition a newcomer understands in one sentence. Must not use terms that have no item of their own."
+    purpose_in_plant:
+      type: string
+      required: yes
+      description: "Why this exists and what it does for the process or for safety."
+    how_it_works:
+      type: string
+      required: "yes for system, equipment, method"
+      description: "The principle first, then the main parts and what each does. Plain language."
+    where_in_plant:
+      type: string
+      required: yes
+      description: "Where it is typically found and what it is connected to. Typical, not specific to this plant."
+    operating_conditions:
+      type: list[number_fact]
+      required: "detail only"
+      description: "Typical ranges: temperature, pressure, flow, concentration, voltage. Each with unit, basis and source."
+    failure_modes:
+      type: list[string]
+      required: "detail only"
+      description: "How it commonly fails and what the failure looks like. Include fail-safe or fail-dangerous direction where known."
+    hazards_to_people:
+      type: list[string]
+      required: "yes for system, equipment, substance, hazard"
+      description: "How a person gets hurt around it: mechanism, route of exposure, and the worst credible outcome."
+    usual_safeguards:
+      type: list[string]
+      required: "detail only"
+      description: "Controls normally used, as common practice. State that they are typical, not what this plant has."
+    why_humans_work_on_it:
+      type: string
+      required: "detail only, for system and equipment"
+      description: "Why maintenance or operation is needed, how often in general, and what the job generally involves."
+    substance_extras:
+      type: object
+      required: "type = substance"
+      description: "Composition, toxic exposure limits (value, unit, basis), flammable range, density versus air, odour, health effects by dose, first aid. Every number is a number_fact."
+    standard_extras:
+      type: object
+      required: "type = standard"
+      description: "Issuer, version or date, who it applies to, clause text or a faithful summary, and the link to the original."
+    method_extras:
+      type: object
+      required: "type = method"
+      description: "Steps, scales and how results are read. For a risk method, describe the general logic only; the organisation's own scales belong in Part B."
+    common_confusions:
+      type: list[string]
+      required: no
+      description: "Lookalike terms, unit mix-ups and misreadings a newcomer would make."
+    related: {type: "list[string]", required: no, description: "K-ids of related topics."}
+    sources:
+      type: list[source]
+      required: yes
+      description: "Pages actually opened. Prefer standards, regulators, safety data sheets and manufacturer documents over blogs."
+    confidence:
+      type: enum(confidence)
+      required: yes
+      description: "high = from a standard, law or manufacturer document. medium = reputable secondary source. low = single or weak source."
+    plant_to_confirm:
+      type: list[string]
+      required: yes
+      description: "Facts that vary between plants and must be confirmed in Part B. If none, write an empty list."
+
+number_fact:
+  fields:
+    value: {type: string, required: yes, description: "The number or range as a string, e.g. '50' or '2 to 10'."}
+    unit: {type: string, required: yes, description: "Unit, e.g. ppm, bar, deg C."}
+    basis: {type: string, required: yes, description: "What the number means: 8-hour TWA, design pressure, lower explosive limit, and so on."}
+    source: {type: source, required: yes, description: "Where it came from."}
+
+source:
+  fields:
+    url: {type: string, required: yes, description: "Page opened."}
+    publisher: {type: string, required: yes, description: "Organisation that published it."}
+    date_read: {type: date, required: yes, description: "Date the agent read it."}
+
+glossary_entry:
+  description: "One per knowledge_item with depth = define."
+  fields:
+    id: {type: string, required: yes, description: "Same K-id."}
+    term: {type: string, required: yes, description: "Term as written in the HIRA."}
+    expansion: {type: string, required: no, description: "Full form if the term is an acronym. Write 'missing' if the full form is not public."}
+    definition: {type: string, required: yes, description: "One or two sentences."}
+    source: {type: source, required: yes, description: "Where the definition came from."}
+
+hira_reading_guide:
+  description: "The HIRA rewritten for understanding. One per HIRA. Built after all topic docs exist."
+  fields:
+    hira_ref: {type: string, required: yes, description: "Document reference."}
+    sections:
+      type: list[section_note]
+      required: yes
+      description: "One entry per HIRA section or per control, in HIRA order."
+    cross_checks:
+      type: list[cross_check]
+      required: yes
+      description: "Internal consistency checks. Labelled inference (R3)."
+    employee_questions:
+      type: list[employee_question]
+      required: yes
+      description: "Hand-off to Part B. Everything the HIRA does not say that a reader needs."
+
+section_note:
+  fields:
+    section: {type: string, required: yes, description: "Section number and name, e.g. '5.0 Existing controls, hazard 1, item e'."}
+    as_written: {type: string, required: yes, description: "Verbatim text of the section or item."}
+    plain_meaning: {type: string, required: yes, description: "The same content in plain language, using only topics that have an item. No new facts."}
+    topics_used: {type: "list[string]", required: yes, description: "K-ids needed to understand this section."}
+    implies: {type: "list[string]", required: no, description: "What follows from general knowledge. Always labelled inference (R3)."}
+    does_not_say: {type: "list[string]", required: yes, description: "Things a reader would expect here and cannot find. Feeds employee_questions."}
+
+cross_check:
+  fields:
+    claim: {type: string, required: yes, description: "Statement being tested, e.g. 'control 2a addresses the injuries listed for hazard 2'."}
+    check: {type: string, required: yes, description: "What was compared and against which topic doc."}
+    result: {type: enum(cross_check_result), required: yes, description: "consistent, questionable or cannot_tell. questionable is a prompt for a human, never a verdict."}
+
+employee_question:
+  fields:
+    id: {type: string, required: yes, description: "Q01, Q02, and so on."}
+    question: {type: string, required: yes, description: "A specific question an employee can answer with a document or a fact."}
+    why_it_matters: {type: string, required: yes, description: "What the reading agent cannot do without the answer."}
+    fills_part_b_field: {type: string, required: yes, description: "Path of the Part B field the answer goes into, e.g. organisation_context.risk_method.matrix."}
+    priority: {type: "enum(1, 2, 3)", required: yes, description: "1 = agent cannot explain or check ratings without it. 2 = needed for a complete answer. 3 = useful."}
+
+# =======================================================================================
+# PART B: ORGANISATION CONTEXT
+# Filled by employees. Agents read it, never write it. If a field is unknown, write
+# "missing" (R2). Where possible, attach the controlled document reference.
+# =======================================================================================
+organisation_context:
+  identity:
+    doc_ref: {type: string, required: yes, description: "HIRA reference."}
+    title: {type: string, required: yes, description: "Full title."}
+    department: {type: string, required: yes, description: "Owning department and section."}
+    issue_date: {type: date, required: yes, description: "Date of the current issue."}
+    current_revision: {type: string, required: yes, description: "Revision number and date, or 'none recorded'."}
+    is_current_version: {type: boolean, required: yes, description: "True only if the owner confirms this is the live version."}
+    approver: {type: string, required: yes, description: "Role or name that approved it."}
+    review_interval: {type: string, required: yes, description: "How often it must be reviewed and what triggers an early review."}
+    linked_procedures:
+      type: list[procedure]
+      required: yes
+      description: "Procedures the HIRA cites."
+  site:
+    zones: {type: "list[zone]", required: yes, description: "Every zone the activity applies to, with what is in it and which hazards are present."}
+    layout_refs: {type: "list[string]", required: no, description: "Drawing or P&ID references that show the systems named in the HIRA."}
+    equipment_tags: {type: "list[string]", required: no, description: "Tag numbers or naming scheme of the instruments in scope."}
+  job:
+    steps_in_order: {type: "list[string]", required: yes, description: "The real job, step by step, including restoring to service."}
+    permit_process: {type: string, required: yes, description: "Permits or clearances needed, who issues them, how long they last, how they are closed."}
+    competent_authority: {type: string, required: yes, description: "Role that grants permission, as named in the HIRA."}
+    team_and_duration: {type: string, required: no, description: "Typical team size and time on the job."}
+    stop_work_triggers: {type: "list[string]", required: yes, description: "Conditions that require stopping, e.g. gas reading above limit."}
+  people:
+    roles_at_risk: {type: "list[string]", required: yes, description: "Roles exposed, split into employees and contract workers, with headcount if known."}
+    training_required: {type: "list[string]", required: yes, description: "Training or certification needed before doing the job."}
+    contractor_rules: {type: string, required: no, description: "How contract workers are inducted and supervised."}
+  substances_on_site:
+    type: list[site_substance]
+    required: yes
+    description: "One entry per substance named in the HIRA, linked to its Part A topic_doc."
+  controls:
+    type: list[site_control]
+    required: yes
+    description: "One entry per control in the HIRA."
+  risk_method:
+    likelihood_scale: {type: "list[level]", required: yes, description: "Every likelihood level, in order, with a definition."}
+    severity_scale: {type: "list[level]", required: yes, description: "Every severity level, in order, with a definition including injury examples."}
+    matrix: {type: string, required: yes, description: "How likelihood and severity combine into a risk category. Table or file reference."}
+    category_definitions: {type: "list[level]", required: yes, description: "Each risk category and its meaning."}
+    RAL_meaning: {type: string, required: yes, description: "What a Risk Acceptable Level number means and which action each level triggers."}
+    acceptance_rule: {type: string, required: yes, description: "Rule that decides whether a risk needs further action."}
+    procedure_ref: {type: string, required: yes, description: "Controlled procedure that defines the method."}
+    rated_by_and_date: {type: string, required: yes, description: "Who rated the hazards in this HIRA and when."}
+  incidents:
+    summary: {type: string, required: yes, description: "Counts with and without injury, for what period."}
+    blank_means: {type: "enum(none, not_recorded)", required: yes, description: "What a blank incident history in the HIRA means."}
+    causes_and_actions: {type: "list[string]", required: no, description: "Main causes and what was changed."}
+    near_misses: {type: "list[string]", required: no, description: "Relevant near misses."}
+  emergency:
+    arrangements: {type: string, required: yes, description: "Alarm, rescue, first aid, evacuation and assembly for the hazards in this HIRA."}
+    contacts: {type: "list[string]", required: no, description: "Roles or numbers to call."}
+  legal_copies:
+    type: list[controlled_copy]
+    required: yes
+    description: "The plant's own copy of each standard or guideline cited, especially internal or industry guidelines not freely online."
+
+procedure:
+  fields:
+    proc_id: {type: string, required: yes, description: "Procedure reference."}
+    title: {type: string, required: yes, description: "Title."}
+    acronym_expansions: {type: "list[string]", required: no, description: "Full forms of acronyms in the reference, e.g. what MRS stands for."}
+    file_ref: {type: string, required: yes, description: "Where the controlled copy is kept."}
+
+zone:
+  fields:
+    zone_name: {type: string, required: yes, description: "Name used at the plant."}
+    units_inside: {type: "list[string]", required: yes, description: "Units or shops in the zone."}
+    gas_systems_present: {type: "list[string]", required: yes, description: "Which systems named in the HIRA run through or near it."}
+    access_rules: {type: string, required: no, description: "Restrictions or entry requirements."}
+
+site_substance:
+  fields:
+    topic_id: {type: string, required: yes, description: "K-id of the Part A topic."}
+    local_name: {type: string, required: yes, description: "Name used at the plant."}
+    actual_composition: {type: string, required: yes, description: "Measured or design composition at this plant."}
+    msds_ref: {type: string, required: yes, description: "Safety data sheet reference."}
+    where_found: {type: "list[string]", required: yes, description: "Zones or lines where it is present."}
+
+site_control:
+  fields:
+    control_id: {type: string, required: yes, description: "Id used by the HIRA or assigned by the plant, e.g. 1c."}
+    hazard_ref: {type: string, required: yes, description: "Hazard number the control addresses."}
+    text: {type: string, required: yes, description: "Control text, verbatim from the HIRA."}
+    type: {type: enum(control_type), required: yes, description: "Employee-assigned type. Decides how strong the control is."}
+    owner: {type: string, required: yes, description: "Role responsible for the control."}
+    how_verified: {type: string, required: yes, description: "How and by whom the control is checked before and during the job."}
+    frequency: {type: string, required: yes, description: "How often the check or maintenance happens."}
+    equipment_or_ppe: {type: "list[string]", required: no, description: "Actual items used, e.g. monitor model, breathing apparatus type, tools."}
+    parameters: {type: "list[number_fact]", required: no, description: "Numbers the control relies on, with unit and basis. For this plant, not general."}
+
+level:
+  fields:
+    name: {type: string, required: yes, description: "Level name as written in the HIRA."}
+    definition: {type: string, required: yes, description: "What the level means in practice."}
+
+controlled_copy:
+  fields:
+    instrument: {type: string, required: yes, description: "Standard, law or guideline, e.g. SG-21."}
+    version: {type: string, required: yes, description: "Version or date the plant follows."}
+    clause_text_or_file: {type: string, required: yes, description: "The relevant clause or the file location."}

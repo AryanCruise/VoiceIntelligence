@@ -1,0 +1,15 @@
+term: Hook reading system (crane/hook instrumentation)
+key_facts:
+- In rolling mills / steel plants, a hook reading system typically senses crane/hook
+  load or position for material handling displays.
+- Maintenance may require access at height near cranes, stands or platforms in WRM/MMSM/STM
+  areas.
+sources:
+- url: https://www.isa.org/intech-home/2018/november-december/features/weighing-in-on-crane-scales
+  publisher: ISA InTech – crane/hook weighing overview (general instrumentation context)
+  date_read: '2026-11-29'
+- url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+  publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel
+    Sector
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

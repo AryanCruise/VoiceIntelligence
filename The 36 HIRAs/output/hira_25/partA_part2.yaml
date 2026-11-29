@@ -1,0 +1,164 @@
+hira_ref: QSHE-H-C&I-G-25
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-25 | People visiting or entering into Instrumentation Dept.  with Covid-19
+    like Symptoms or an asymptomatic
+  plain_meaning: COVID-19 entry/contact and gathering risks for Instrumentation Department; medium risk
+    / RAL-2 requiring strict control adherence.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K15.method_extras
+  - K13.definition
+  does_not_say:
+  - Approver/revision
+  implies:
+  - '[inference from K01.how_it_works] Job context implies the named hazards unless controls hold.'
+- section: 1.0 Activity
+  as_written: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or an
+    asymptomatic
+  plain_meaning: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or
+    an asymptomatic
+  topics_used:
+  - K01.one_line
+  - K01.how_it_works
+  does_not_say:
+  - Full procedure
+- section: 2.0 Scope / applicability
+  as_written: Instrumentation Department (extract scope missing)
+  plain_meaning: Instrumentation Department (extract scope missing)
+  topics_used:
+  - K01.where_in_plant
+  does_not_say:
+  - Zone list
+- section: 3.0 Personnel at risk
+  as_written: Employees +  Contractual  workmen
+  plain_meaning: Named employees/roles and contract workmen as written.
+  topics_used:
+  - K13.definition
+  does_not_say:
+  - Headcounts
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ------------------------
+
+    4.3 | Causes | -----------------------'
+  plain_meaning: Incident fields blank in extract (Total '4.2' often parse noise).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot validate likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: Close contact with the persons with Covid-19 like symptoms | Fever, cold, cough, breathlessness
+    and loss of life .
+  plain_meaning: Close contact with symptomatic people can transmit COVID-19 with listed outcomes.
+  topics_used:
+  - K03.one_line
+  - K02.hazards_to_people
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: Gatherings/ meetings/training programmes | Fever, cold, cough, breathlessness and loss of
+    life etc.
+  plain_meaning: Gatherings/meetings/training can spread infection similarly.
+  topics_used:
+  - K05.one_line
+  - K04.one_line
+  does_not_say:
+  - Site specifics
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Existing controls not enumerated in extract — source requires strict adherence at RAL-2.
+  plain_meaning: Existing controls not enumerated in extract — source requires strict adherence at RAL-2.
+  topics_used:
+  - K06.one_line
+  - K14.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: N.A. (as written in source docx)
+  plain_meaning: N.A. (as written in source docx)
+  topics_used:
+  - K11.one_line
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'Hazard No.1 &2 : Since the risk acceptability level is RAL-2, the persons shall be more
+    cautious and follow the existing controls strictly. (from docx risk cell; extract action_plan missing)'
+  plain_meaning: 'Hazard No.1 &2 : Since the risk acceptability level is RAL-2, the persons shall be more
+    cautious and follow the existing controls strictly. (from docx risk cell; extract action_plan missing)'
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Acceptance authority
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: Unlikely / Moderate / Medium risk / RAL-2; Hazard 2: Unlikely / Moderate / Medium
+    risk / RAL-2'
+  plain_meaning: 'Hazard 1: Unlikely / Moderate / Medium risk / RAL-2; Hazard 2: Unlikely / Moderate /
+    Medium risk / RAL-2 Do not re-rate (R7).'
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Synthesis
+  plain_meaning: Infectious disease HIRA with two exposure situations; controls not listed in extract
+    so Part B must supply them; ratings stored as medium/RAL-2 (not re-rated).
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K15.method_extras
+  - K13.definition
+  - K15.method_extras
+  does_not_say:
+  - Site procedure detail
+  implies:
+  - '[inference from K01.one_line] Maintaining listed controls is the acceptance condition stated in the
+    form where present.'
+cross_checks:
+- claim: Controls address listed hazards
+  check: hazard vs control topics
+  result: consistent
+- claim: Extract completeness
+  check: JSON vs docx nested tables
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL on this form?
+  why_it_matters: Needed to interpret stored ratings without guessing scales.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for People visiting or entering into Instrum including
+    isolation/permit steps?
+  why_it_matters: HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: What PPE and tools are mandatory for each hazard control locally?
+  why_it_matters: Control text is generic without models/types.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm zones/equipment tags in scope.
+  why_it_matters: Scope text is coarse or was missing in extract.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of cited legal/other requirements kept?
+  why_it_matters: Part B legal_copies must be filled by the plant.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3
+- id: Q07
+  question: List the existing COVID controls the HIRA says must be followed strictly at RAL-2.
+  why_it_matters: Extract has no control text; reading agent cannot verify adequacy.
+  fills_part_b_field: organisation_context.controls
+  priority: 1

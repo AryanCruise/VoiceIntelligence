@@ -1,0 +1,34 @@
+REF: QSHE-H-C&I-G-02
+TITLE: MAINTENANCE OF FIELD INSTRUMENTS IN STEAM SERVICES
+DEPT: Instrumentation Department
+DATE: missing
+ACTIVITY: Maintenance / replacement of different field instruments installed in Steam services .
+SCOPE: all the zones in the plant where steam is in use
+PERSONNEL: Instrumentation dept. Employees & Contract workmen.
+INCIDENTS: {"section_no": "4.1", "with_injury": "missing", "without_injury": "missing", "total": "4.2", "nature_of_injuries": "missing", "causes": "missing", "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | --------"}
+HAZARDS:
+  {"hazard_no": "1", "source_situation": "Contact with high pressure steam", "ill_health_injury": "Burns."}
+CONTROLS:
+  {"hazard_no": "1", "controls": ["Safety aspects including behavior aspects are discussed before the start of the work.", "Clearance /Permission to be taken from competent  authority.", "Check heartiness of the Root valves/Isolation valves before start of the job.", "Isolation and draining of impulse line prior to commencement of job.", "Usage of PPEs like gloves, etc."]}
+  {"hazard_no": "2", "controls": ["Usage of PPEs like ear plugsetc.", "Limited exposure"]}
+  {"hazard_no": "3", "controls": ["Housekeeping, Caution boards, Training on safe practice."]}
+LEGAL: []
+OTHER: ["a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04).", "b)    Management of PPEs (SG-18)"]
+RISK_ASSESS: {"action_plan": "For hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.", "ohs_opportunities": "Nil", "verbatim": "Risk Assessment:\nRisk Control Action Plan :\nFor hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH&S  Opportunities:\nNil"}
+RATINGS:
+  {"hazard_no": "1", "likelihood": "Very unlikely", "severity": "Moderate harm", "risk_category": "Very low risk", "ral": "RAL - 4"}
+  {"hazard_no": "2", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL - 4"}
+  {"hazard_no": "3", "likelihood": "Very unlikely", "severity": "Moderate harm", "risk_category": "Low risk", "ral": "RAL - 4"}
+DEVIATIONS:
+  Controls row for hazard 2 has no matching hazard identification row
+  Controls row for hazard 3 has no matching hazard identification row
+SECTIONS:
+  1.0_activity: {"section": "1.0 Activity", "text": "Maintenance / replacement of different field instruments installed in Steam services ."}
+  2.0_scope: {"section": "2.0 Scope / applicability", "text": "all the zones in the plant where steam is in use"}
+  3.0_personnel: {"section": "3.0 Personnel at risk", "text": "Instrumentation dept. Employees & Contract workmen."}
+  4.0_incidents: {"section": "4.0 Incident history", "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | --------"}
+  5.0_hazards: {"section": "5.0 Hazard identification", "text": "Hazard 1: Contact with high pressure steam | Injury/ill-health: Burns."}
+  6.0_controls: {"section": "6.0 Existing controls", "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Clearance /Permission to be taken from competent  authority.\nHazard 1, control 3: Check heartiness of the Root valves/Isolation valves before start of the job.\nHazard 1, control 4: Isolation and draining of impulse line prior to commencement of job.\nHazard 1, control 5: Usage of PPEs like gloves, etc.\nHazard 2, control 1: Usage of PPEs like ear plugsetc.\nHazard 2, control 2: Limited exposure\nHazard 3, control 1: Housekeeping, Caution boards, Training on safe practice."}
+  7.0_legal: {"section": "7.0 Legal / other requirements", "text": "a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04).\nb)    Management of PPEs (SG-18)"}
+  8.0_risk_assessment: {"section": "8.0 Risk assessment", "text": "Risk Control Action Plan: For hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH&S Opportunities: Nil"}
+  9.0_risk_ratings: {"section": "9.0 Risk ratings", "text": "Hazard 1: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Moderate harm; category=Low risk; RAL=RAL - 4"}

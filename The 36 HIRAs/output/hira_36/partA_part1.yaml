@@ -1,0 +1,560 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-36
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which
+      includes handling and of calibration of Load cel...
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - belt scale coal conveyor load cell tachometer
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which
+        includes handling and of calibration of Load cells, and Tachometer. The calibration will be carried
+        out as per work procedure vi
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Belt Scales of Coal Conveyor CC63 and CC64
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - conveyor belt scale coal
+    found_in:
+      section: '1.0'
+      quote: Belt Scales of Coal Conveyor CC63 and CC64
+  - id: K03
+    term: Load cells and Tachometer
+    type: equipment
+    origin: in_hira
+    why_needed: Named components.
+    depth: detail
+    search_hints:
+    - belt scale load cell tachometer
+    found_in:
+      section: '1.0'
+      quote: Load cells, and Tachometer
+  - id: K04
+    term: QSHE-P-Q-C&I-03
+    type: method
+    origin: in_hira
+    why_needed: Cited procedure.
+    depth: explain
+    search_hints:
+    - calibration procedure
+    found_in:
+      section: '1.0'
+      quote: QSHE-P-Q-C&I-03
+  - id: K05
+    term: Exposure to dust
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - coal dust
+    found_in:
+      section: 5.0 H1
+      quote: Exposure to dust
+  - id: K06
+    term: Material handling (hazard 2 controls)
+    type: hazard
+    origin: prerequisite
+    why_needed: Controls for tools/tackles/lifting.
+    depth: explain
+    search_hints:
+    - material handling
+    needed_by:
+    - K01
+  - id: K07
+    term: Housekeeping/slip (hazard 3)
+    type: hazard
+    origin: prerequisite
+    why_needed: Housekeeping control block.
+    depth: explain
+    search_hints:
+    - housekeeping slip
+    needed_by:
+    - K01
+  - id: K08
+    term: Conveyor motion / energy (implied by shutdown & ratings hazard 4)
+    type: hazard
+    origin: prerequisite
+    why_needed: Ratings include hazard 4; shutdown control implies conveyor energy.
+    depth: detail
+    search_hints:
+    - conveyor lockout belt scale
+    needed_by:
+    - K01
+  - id: K09
+    term: Dust mask / goggles PPE
+    type: control
+    origin: in_hira
+    why_needed: Dust PPE.
+    depth: explain
+    search_hints:
+    - dust mask goggles
+    found_in:
+      section: 6.0 H1
+      quote: dust mask
+  - id: K10
+    term: Shutdown / work permit
+    type: control
+    origin: in_hira
+    why_needed: Energy control.
+    depth: detail
+    search_hints:
+    - conveyor LOTO permit
+    found_in:
+      section: 6.0 H1
+      quote: Shutdown / Work permit
+  - id: K11
+    term: Proper tools/tackles / material handling training
+    type: control
+    origin: in_hira
+    why_needed: Handling controls.
+    depth: explain
+    search_hints:
+    - material handling training
+    found_in:
+      section: 6.0 H2
+      quote: Safety training on material handling
+  - id: K12
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H3 control.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H3
+      quote: Housekeeping
+  - id: K13
+    term: Risk method / RAL
+    type: method
+    origin: in_hira
+    why_needed: Four ratings present.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K14
+    term: TPP / all areas of plant
+    type: system
+    origin: in_hira
+    why_needed: Scope/context.
+    depth: explain
+    search_hints:
+    - thermal power plant coal conveyor
+    found_in:
+      section: 2.0 / title
+      quote: all areas of plant
+  - id: K15
+    term: Instrumentation / contract workmen
+    type: concept
+    origin: in_hira
+    why_needed: People.
+    depth: explain
+    search_hints:
+    - instrumentation
+    found_in:
+      section: '3.0'
+      quote: Instrumentation employees & Contract workmen.
+  - id: K16
+    term: Integrated plant / TPP coal handling
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - coal handling plant belt conveyor
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K17
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K18
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K19
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K20
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K21
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  - id: K22
+    term: TPP
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as TPP.
+    depth: define
+    search_hints:
+    - TPP
+    found_in:
+      section: header/controls
+      quote: TPP
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Belt scale maintenance/calibration on CC63/CC64
+  type: system
+  one_line: Maintain, replace or calibrate belt scales on coal conveyors CC63 and CC64 including load
+    cells and tachometer, per QSHE-P-Q-C&I-03.
+  purpose_in_plant: Keeps coal mass-flow measurement accurate for TPP/fuel accounting.
+  where_in_plant: Coal conveyors CC63/CC64 (TPP)
+  sources:
+  - &id001
+    url: https://www.thayerscale.com/conveyor-belt-scale-calibration-guide-for-accuracy/
+    publisher: Thayer Scale – Belt scale calibration guide
+    date_read: '2026-11-29'
+  - &id002
+    url: https://cache.industry.siemens.com/dl/files/602/109812602/att_1111576/v1/Calibration_and_verification_of_Belt_Conveyor_Scales.pdf
+    publisher: Siemens – Belt conveyor scale calibration
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Belt%20Conveyor%20Safety%20Alert.pdf
+    publisher: MSHA – Belt conveyor safety alert
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Conveyor lockout points
+  how_it_works: Weighbridge load cells measure belt load; tachometer measures speed; integrator computes
+    rate. Work requires conveyor isolation.
+  hazards_to_people:
+  - Coal dust, handling of components, slips, unexpected belt motion if not locked out.
+  usual_safeguards:
+  - Shutdown/permit, dust PPE, proper tackles, housekeeping, LOTO.
+  why_humans_work_on_it: Calibration drift and component failures require periodic work.
+- id: K02
+  term: Coal conveyor belt scale (CC63/CC64)
+  type: equipment
+  one_line: In-motion scale weighing coal on a belt conveyor.
+  purpose_in_plant: Measures mass flow for process and commercial control.
+  where_in_plant: On conveyors CC63 and CC64
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Load cells under weigh idlers sense belt load; speed sensor provides belt velocity; electronics
+    compute flow/total.
+  failure_modes:
+  - Build-up, misalignment, load-cell damage, speed sensor slip.
+  hazards_to_people:
+  - Working beside conveyors — entanglement if not locked out; dust.
+  usual_safeguards:
+  - LOTO/block against motion before work.
+  why_humans_work_on_it: Calibration and mechanical/electrical repairs.
+- id: K03
+  term: Load cells and tachometer (speed sensor)
+  type: equipment
+  one_line: Force sensors and belt-speed sensor used by the belt scale.
+  purpose_in_plant: Provide the two signals needed for mass-flow calculation.
+  where_in_plant: At weighbridge and belt/tail pulley area
+  sources:
+  - *id001
+  - *id002
+  - url: https://docs.blhnobel.com/?id=2931
+    publisher: BLH Nobel – Weighing systems servicing
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Load cells output force proportional to load; tachometer/encoder measures belt travel/speed.
+  failure_modes:
+  - Cable damage, contamination, mechanical binding, encoder slip.
+  hazards_to_people:
+  - Handling cells; access near moving belt if not isolated.
+  usual_safeguards:
+  - Permit/shutdown; lifting aids.
+  why_humans_work_on_it: Replacement and calibration.
+- id: K04
+  term: Work procedure QSHE-P-Q-C&I-03
+  type: method
+  one_line: Plant-controlled procedure for calibration/work.
+  purpose_in_plant: Governs how calibration is done.
+  where_in_plant: C&I document control
+  sources:
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: low
+  plant_to_confirm:
+  - Attach procedure
+  how_it_works: Follow plant procedure — contents are Part B.
+  method_extras:
+    steps:
+    - Use controlled procedure
+    scales: n/a
+    how_results_read: Plant-defined
+- id: K05
+  term: Exposure to dust / particulate
+  type: hazard
+  one_line: Inhaling or contacting airborne dust that irritates eyes, nose and throat.
+  purpose_in_plant: Common in SMS, crane bays, boiler feeder floors and coal conveyors.
+  where_in_plant: Dusty process areas
+  sources:
+  - url: https://www.cdc.gov/niosh/topics/dust/
+    publisher: NIOSH – Dust topics
+    date_read: '2026-11-29'
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Disturbing settled dust or process emissions raises particulate in the breathing zone.
+  hazards_to_people:
+  - Irritation of eyes, nose, throat; chronic lung risk depends on dust type (Part B).
+- id: K06
+  term: Equipment / material handling
+  type: hazard
+  one_line: Manual lifting and tool use that can cut, strain or crush.
+  purpose_in_plant: Applies when moving instruments, load cells or calibration weights.
+  where_in_plant: At the equipment
+  sources:
+  - &id005
+    url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Overexertion, dropped loads and sharp edges injure hands/body.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Example per-person lift limit stated in some plant HIRAs (organisation rule)
+    source:
+      url: https://www.osha.gov/material-handling
+      publisher: OSHA – Materials handling and storage
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Cuts, sprains, fractures.
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing leading to same-level or lower-level fall injuries.
+  purpose_in_plant: Named or implied hazard on platforms and mill floors.
+  where_in_plant: Platforms, stairs, monkey ladders
+  sources:
+  - &id006
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Low friction, clutter or missing edge protection causes falls.
+  hazards_to_people:
+  - Sprain, cut, fracture, crush.
+- id: K08
+  term: Unexpected conveyor motion / stored energy
+  type: hazard
+  one_line: Belt movement or stored tension that can entangle or strike a worker during scale work.
+  purpose_in_plant: Implied by shutdown/permit controls and a fourth rated hazard without extracted hazard
+    text.
+  where_in_plant: At the conveyor
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Energised drives or residual belt tension move the belt; workers in the weighbridge area
+    can be caught.
+  hazards_to_people:
+  - Entanglement, crush, struck-by.
+  usual_safeguards:
+  - Lock-out, tag-out, try-out, block against motion.
+- id: K09
+  term: Usage of PPE
+  type: control
+  one_line: Wearing required personal protective equipment for residual risk.
+  purpose_in_plant: Last layer of defence.
+  where_in_plant: On the person during the job
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select from plant PPE matrix for the hazards present.
+- id: K10
+  term: Shutdown / work permit before belt-scale work
+  type: control
+  one_line: Take shutdown/permit as applicable before starting.
+  purpose_in_plant: Ensures conveyor energy is controlled.
+  where_in_plant: Permit desk / conveyor MCC
+  sources:
+  - *id004
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate electrical energy, lock/tag, try, and block belt motion before accessing scale
+    parts.
+- id: K11
+  term: Proper tools/tackles and material-handling training
+  type: control
+  one_line: Use correct lifting tools and trained methods for handling instruments/equipment.
+  purpose_in_plant: Reduces handling injuries.
+  where_in_plant: During component change
+  sources:
+  - *id005
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select rated tackles; trained persons lift.
+- id: K12
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep floors clear, post warnings, and use trained people to reduce slips and mishaps.
+  purpose_in_plant: Supports slip/fall and general safe practice.
+  where_in_plant: Work platforms and access routes
+  sources:
+  - *id006
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Clean floors, signs and training reduce incidents.
+- id: K13
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K14
+  term: TPP coal conveyors / all plant areas scope wording
+  type: system
+  one_line: Thermal power plant coal conveyors; scope text says all areas of plant.
+  purpose_in_plant: Locates CC63/CC64 work.
+  where_in_plant: TPP coal handling
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Coal conveyors feed boilers; belt scales sit on selected conveyors.
+- id: K15
+  term: Instrumentation employees and contract workmen
+  type: concept
+  one_line: Populations at risk.
+  purpose_in_plant: Who may be harmed.
+  where_in_plant: C&I crews
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Employees and contractors.
+- id: K16
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: TPP / coal handling linked to the works
+  sources:
+  - *id003
+  - url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+glossary:
+- id: K17
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id003
+  expansion: Personal Protective Equipment
+- id: K18
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id003
+  expansion: Risk Acceptable Level
+- id: K19
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id003
+  expansion: Occupational Health and Safety
+- id: K20
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id003
+  expansion: Quality, Safety, Health and Environment
+- id: K21
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id003
+  expansion: Control and Instrumentation
+- id: K22
+  term: TPP
+  definition: Power generation area often linked to a steelworks.
+  source: *id003
+  expansion: Thermal Power Plant

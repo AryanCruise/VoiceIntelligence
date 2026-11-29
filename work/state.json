@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-11-29",
+  "hiras": {
+    "hira1": {
+      "status": "in_progress",
+      "source": "QSHE-H-C&I-G-01.doc",
+      "stages_done": []
+    },
+    "hira2": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-02.doc",
+      "stages_done": []
+    },
+    "hira3": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-03.doc",
+      "stages_done": []
+    },
+    "hira4": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-04.doc",
+      "stages_done": []
+    },
+    "hira5": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-05.doc",
+      "stages_done": []
+    },
+    "hira6": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-06.doc",
+      "stages_done": []
+    },
+    "hira7": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-07.doc",
+      "stages_done": []
+    },
+    "hira8": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-08.doc",
+      "stages_done": []
+    },
+    "hira9": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-09.doc",
+      "stages_done": []
+    },
+    "hira10": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-10.doc",
+      "stages_done": []
+    },
+    "hira11": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-11.doc",
+      "stages_done": []
+    },
+    "hira12": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-12.doc",
+      "stages_done": []
+    },
+    "hira13": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-13.doc",
+      "stages_done": []
+    },
+    "hira14": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-14.doc",
+      "stages_done": []
+    },
+    "hira15": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-15.doc",
+      "stages_done": []
+    },
+    "hira16": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-16.doc",
+      "stages_done": []
+    },
+    "hira17": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-17.doc",
+      "stages_done": []
+    },
+    "hira18": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-18.doc",
+      "stages_done": []
+    },
+    "hira19": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-19.doc",
+      "stages_done": []
+    },
+    "hira20": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-20.doc",
+      "stages_done": []
+    },
+    "hira21": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-21.doc",
+      "stages_done": []
+    },
+    "hira22": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-22.doc",
+      "stages_done": []
+    },
+    "hira23": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-23.doc",
+      "stages_done": []
+    },
+    "hira24": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-24.doc",
+      "stages_done": []
+    },
+    "hira25": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-25.doc",
+      "stages_done": []
+    },
+    "hira26": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-26.doc",
+      "stages_done": []
+    },
+    "hira27": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-27.doc",
+      "stages_done": []
+    },
+    "hira28": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-28.doc",
+      "stages_done": []
+    },
+    "hira29": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-29.doc",
+      "stages_done": []
+    },
+    "hira30": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-30.doc",
+      "stages_done": []
+    },
+    "hira31": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-31.doc",
+      "stages_done": []
+    },
+    "hira32": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-32.doc",
+      "stages_done": []
+    },
+    "hira33": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-33.doc",
+      "stages_done": []
+    },
+    "hira34": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-34.doc",
+      "stages_done": []
+    },
+    "hira35": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-35.doc",
+      "stages_done": []
+    },
+    "hira36": {
+      "status": "pending",
+      "source": "QSHE-H-C&I-G-36.doc",
+      "stages_done": []
+    }
+  }
+}

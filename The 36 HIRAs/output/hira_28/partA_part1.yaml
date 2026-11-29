@@ -1,0 +1,472 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-28
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintaining Level measuring systems in large Silos/Bunkers and Underground Water Sumps
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - silo bunker sump level measurement maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintaining Level measuring systems in large Silos/Bunkers and Underground Water Sumps
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Level measuring systems
+    type: equipment
+    origin: in_hira
+    why_needed: Equipment maintained.
+    depth: detail
+    search_hints:
+    - level transmitter radar ultrasonic silo
+    found_in:
+      section: '1.0'
+      quote: Level measuring systems
+  - id: K03
+    term: Silos / Bunkers / Underground Water Sumps
+    type: system
+    origin: in_hira
+    why_needed: Vessels where fall-in hazard exists.
+    depth: detail
+    search_hints:
+    - silo bunker confined fall hazard
+    found_in:
+      section: '1.0'
+      quote: Silos/Bunkers and Underground Water Sumps
+  - id: K04
+    term: Slip and Fall into Silo/Bunker and Sumps
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - fall into silo bunker sump
+    found_in:
+      section: 5.0 H1
+      quote: Slip and Fall into Silo/Bunker and Sumps | Fatal/Physical Injury
+  - id: K05
+    term: Contact with live wires / equipment
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 from docx.
+    depth: detail
+    search_hints:
+    - electrical shock
+    found_in:
+      section: 5.0 H2
+      quote: Contact with live wires / equipment | Shock
+  - id: K06
+    term: PPE / housekeeping / torch light / briefing
+    type: control
+    origin: in_hira
+    why_needed: Hazard 1 controls.
+    depth: explain
+    search_hints:
+    - torch light silo work housekeeping PPE
+    found_in:
+      section: 6.0 H1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.; Use of
+        PPEs.; Good housekeeping.; Torch light to be carried wherever required.
+  - id: K07
+    term: Isolate Power Supply While attending the job
+    type: control
+    origin: in_hira
+    why_needed: Hazard 2 control.
+    depth: detail
+    search_hints:
+    - electrical isolation before instrument work
+    found_in:
+      section: 6.0 H2
+      quote: Isolate Power Supply While attending the job.
+  - id: K08
+    term: Section 32 / SG-02
+    type: standard
+    origin: in_hira
+    why_needed: Cited requirements.
+    depth: detail
+    search_hints:
+    - Factories Act section 32
+    - SG-02 working at height
+    found_in:
+      section: '7.0'
+      quote: 'Section 32 of factories act 1948 for access
+
+        Safety Guide lines for Iron & Steel '
+  - id: K09
+    term: Torch light / illumination for dark sumps
+    type: equipment
+    origin: prerequisite
+    why_needed: Named control tool.
+    depth: explain
+    search_hints:
+    - portable torch confined dark work
+    needed_by:
+    - K06
+    stop_reason: one_sentence_explainable
+  - id: K10
+    term: Electrical isolation
+    type: method
+    origin: prerequisite
+    why_needed: Needed for hazard 2 control.
+    depth: explain
+    search_hints:
+    - LOTO electrical isolation
+    needed_by:
+    - K07
+    stop_reason: one_sentence_explainable
+  - id: K11
+    term: all zones of the plant
+    type: system
+    origin: in_hira
+    why_needed: Scope.
+    depth: explain
+    search_hints:
+    - integrated steel plant zones
+    found_in:
+      section: '2.0'
+      quote: all zones of the plant
+  - id: K12
+    term: Working at height / open vessel edge
+    type: concept
+    origin: prerequisite
+    why_needed: Fall into vessel related to height/edge work.
+    depth: explain
+    search_hints:
+    - fall into open vessel silo
+    needed_by:
+    - K04
+    - K08
+  - id: K13
+    term: PPE
+    type: concept
+    origin: prerequisite
+    why_needed: PPE.
+    depth: define
+    search_hints:
+    - PPE
+    needed_by:
+    - K06
+  - id: K14
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: H1 Very unlikely / Moderate Harm / Very low risk / RAL-4; H2 Very unlikely / Low Harm / Very
+        Low risk / RAL-4
+  - id: K16
+    term: Personnel roles named in HIRA
+    type: role
+    origin: in_hira
+    why_needed: People at risk.
+    depth: define
+    search_hints:
+    - steel plant roles
+    found_in:
+      section: '3.0'
+      quote: Instrumentation Employees & Contract workmen.
+  - id: K17
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Instrumentation Employees & Contract workmen.
+  - id: K18
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA meaning
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K19
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department.
+    depth: explain
+    search_hints:
+    - C&I department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintaining level measuring systems on silos/bunkers/sumps
+  type: system
+  one_line: Service level instruments on large silos, bunkers and underground water sumps.
+  purpose_in_plant: Keeps inventory/level control measurements available.
+  where_in_plant: Topsides and local panels of silos/bunkers/sumps across plant zones.
+  sources:
+  - &id001
+    url: https://www.isa.org/intech-home/2019/march-april/features/a-guide-to-level-measurement
+    publisher: ISA InTech – A guide to level measurement
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Instrument technologies
+  - fall-protection rules at vessel tops
+  how_it_works: Access instrument locations, isolate power if needed, maintain/replace sensors/electronics,
+    restore.
+  hazards_to_people:
+  - Fall into vessel/sump
+  - electric shock
+  usual_safeguards:
+  - Briefing
+  - PPE
+  - housekeeping
+  - torch
+  - power isolation
+  why_humans_work_on_it: Sensors foul, fail, or need calibration/replacement.
+- id: K02
+  term: Level measuring systems
+  type: equipment
+  one_line: Devices (radar, ultrasonic, displacer, DP, etc.) that measure material or liquid level.
+  purpose_in_plant: Provide level indication/alarms/control inputs.
+  where_in_plant: Mounted on vessels/sumps or stilling wells.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sensor views or contacts the surface/pressure head and transmits a level signal.
+  failure_modes:
+  - build-up
+  - echo loss
+  - wiring faults
+  hazards_to_people:
+  - Work near open vessel edges
+  - energised wiring
+  why_humans_work_on_it: Need cleaning, aiming, replacement, wiring checks.
+- id: K03
+  term: Silos, bunkers and underground water sumps
+  type: system
+  one_line: Large storage vessels for solids or water pits below grade.
+  purpose_in_plant: Hold bulk materials or water; level instruments mount on them.
+  where_in_plant: Throughout material handling and utilities.
+  sources:
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Filled/emptied in operation; openings and topsides are access points for instruments.
+  hazards_to_people:
+  - Fall-in leading to fatal/physical injury
+  - poor lighting in sumps
+- id: K04
+  term: Slip and Fall into Silo/Bunker and Sumps
+  type: hazard
+  one_line: Slipping/falling into a silo, bunker or sump with fatal or serious physical injury potential
+    as written.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: Vessel tops and sump openings.
+  sources:
+  - *id002
+  - &id006
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Fatal/physical injury from fall-in
+- id: K05
+  term: Contact with live wires / equipment
+  type: hazard
+  one_line: Touching live wires/equipment causing electric shock.
+  purpose_in_plant: Hazard 2.
+  where_in_plant: At instrument power/signal terminals.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Electric shock
+- id: K06
+  term: Briefing, PPE, housekeeping, torch
+  type: control
+  one_line: Discuss safety; wear PPE; keep area clear; carry torch where dark.
+  purpose_in_plant: Reduce fall-in and poor-visibility risk.
+  where_in_plant: At vessel/sump work site.
+  sources:
+  - *id002
+  - &id007
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+- id: K07
+  term: Isolate power supply while attending
+  type: control
+  one_line: De-energise electrical supply before working on the instrument.
+  purpose_in_plant: Prevents shock from live equipment.
+  where_in_plant: At isolator before terminal work.
+  sources:
+  - &id005
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, lock/tag if required by site rules, verify dead, then work.
+- id: K08
+  term: Section 32 and SG-02
+  type: standard
+  one_line: Factories Act safe access duties and MoS working-at-height guideline.
+  purpose_in_plant: Cited for access/height aspects of vessel work.
+  where_in_plant: Factory vessel tops/sumps.
+  sources:
+  - *id002
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: GoI / MoS
+    version_or_date: as cited
+    applies_to: access and height work
+    clause_summary: s.32 floors/stairs/access; SG-02 working at height.
+    link: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+- id: K09
+  term: Torch light
+  type: equipment
+  one_line: Portable light for dark underground sumps or poorly lit vessel areas.
+  purpose_in_plant: Improves visibility to avoid missteps.
+  where_in_plant: Carried by the worker.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+- id: K10
+  term: Electrical isolation method
+  type: method
+  one_line: Remove and verify absence of electrical energy before work.
+  purpose_in_plant: Shock prevention method behind the HIRA control.
+  where_in_plant: At electrical isolators.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Identify source
+    - Isolate
+    - Lock/tag
+    - Verify
+    scales: n/a
+    how_results_read: Circuit confirmed de-energised.
+- id: K11
+  term: All zones of the plant
+  type: system
+  one_line: Scope covering every plant zone where such vessels exist.
+  purpose_in_plant: Defines applicability breadth.
+  where_in_plant: Plant-wide.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+- id: K12
+  term: Open vessel edge / height-related fall-in
+  type: concept
+  one_line: Fall hazard into a vessel is a form of height/edge fall requiring access controls.
+  purpose_in_plant: Links SG-02/s.32 to silo/bunker work.
+  where_in_plant: Vessel tops.
+  sources:
+  - *id006
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood, severity, category and RAL labels for each hazard.
+  purpose_in_plant: Communicate assessed risk; never re-rate (R7).
+  where_in_plant: Risk ratings section of the HIRA.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions in Part B
+    how_results_read: H1 Very unlikely / Moderate Harm / Very low risk / RAL-4; H2 Very unlikely / Low
+      Harm / Very Low risk / RAL-4
+- id: K19
+  term: Instrumentation Department
+  type: concept
+  one_line: C&I owners.
+  purpose_in_plant: Department.
+  where_in_plant: Plant-wide vessels.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K16
+  term: Personnel roles named in HIRA
+  definition: Officers/chargemen/technicians/khalasis/employees as written.
+  source: *id004
+- id: K17
+  term: Contract workmen
+  definition: Contractor-engaged workers on site.
+  source: *id004
+- id: K18
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id007
+  expansion: Hazard Identification and Risk Assessment
+- id: K13
+  term: PPE
+  definition: Personal protective equipment.
+  source: *id007
+  expansion: Personal Protective Equipment
+- id: K14
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id007
+  expansion: Hazard Identification and Risk Assessment

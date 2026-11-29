@@ -1,0 +1,750 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-12
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of field instruments in LPG handling systems
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - LPG instrument maintenance
+    - LPG storage distribution instrumentation
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+        transmitters, switches and other instruments which are used in LPG handling in LPG storage and
+        distribution facility.
+    prerequisites:
+    - K02
+    - K03
+    - K07
+  - id: K02
+    term: LPG handling / storage and distribution
+    type: system
+    origin: in_hira
+    why_needed: Process context.
+    depth: detail
+    search_hints:
+    - LPG storage distribution facility hazards
+    found_in:
+      section: '1.0'
+      quote: LPG handling in LPG storage and distribution facility
+    prerequisites:
+    - K04
+  - id: K03
+    term: pressure / DP transmitters and switches
+    type: equipment
+    origin: in_hira
+    why_needed: Named instruments.
+    depth: detail
+    search_hints:
+    - pressure transmitter LPG service
+    found_in:
+      section: '1.0'
+      quote: pressure transmitters, differential pressure transmitters, switches
+    prerequisites:
+    - K07
+  - id: K04
+    term: LPG
+    type: substance
+    origin: in_hira
+    why_needed: Flammable gas/liquid service.
+    depth: detail
+    search_hints:
+    - LPG propane butane SDS
+    - LPG LEL UEL
+    found_in:
+      section: '1.0'
+      quote: LPG handling
+  - id: K05
+    term: Inhalation of gases and vapors
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - LPG inhalation asphyxiant irritation
+    found_in:
+      section: 5.0 H1
+      quote: Inhalation of gases and vapors.
+    prerequisites:
+    - K04
+  - id: K06
+    term: Fire and explosion
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - LPG fire explosion burns
+    found_in:
+      section: 5.0 H2
+      quote: Fire and explosion.
+    prerequisites:
+    - K04
+    - K09
+  - id: K07
+    term: impulse lines
+    type: equipment
+    origin: in_hira
+    why_needed: Isolation/drain control.
+    depth: detail
+    search_hints:
+    - impulse line LPG isolation
+    found_in:
+      section: 6.0 H1 C2
+      quote: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+        of job.
+  - id: K08
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H3
+      quote: Slip & Fall
+  - id: K09
+    term: explosion proof instruments
+    type: control
+    origin: in_hira
+    why_needed: Fire/explosion control.
+    depth: detail
+    search_hints:
+    - explosion proof instrument hazardous area
+    found_in:
+      section: 6.0 H2 C1
+      quote: Using explosion proof instruments
+    prerequisites:
+    - K04
+  - id: K10
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: H1 C1.
+    depth: explain
+    search_hints:
+    - toolbox talk LPG
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K11
+    term: Impulse shutdown isolation drain
+    type: control
+    origin: in_hira
+    why_needed: H1 C2.
+    depth: detail
+    search_hints:
+    - LPG impulse isolation drain
+    found_in:
+      section: 6.0 H1 C2
+      quote: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+        of job.
+    prerequisites:
+    - K07
+  - id: K12
+    term: Usage of PPEs
+    type: control
+    origin: in_hira
+    why_needed: H1 C3.
+    depth: explain
+    search_hints:
+    - PPE LPG area
+    found_in:
+      section: 6.0 H1 C3
+      quote: Usage of PPEs.
+    prerequisites:
+    - K13
+  - id: K13
+    term: PPE / SG-18 / Rule 61E
+    type: standard
+    origin: prerequisite
+    why_needed: PPE framework.
+    depth: explain
+    search_hints:
+    - SG-18 PPE
+    - Rule 61E
+    needed_by:
+    - K12
+    - K16
+  - id: K14
+    term: Housekeeping, caution boards, training
+    type: control
+    origin: in_hira
+    why_needed: Slip control.
+    depth: explain
+    search_hints:
+    - housekeeping slip
+    found_in:
+      section: 6.0 H3
+      quote: Housekeeping, Caution boards, Training on safe practice.
+  - id: K15
+    term: Gas Cylinder Rules 2004
+    type: standard
+    origin: in_hira
+    why_needed: Cited legal.
+    depth: detail
+    search_hints:
+    - Gas Cylinder Rules 2004 India
+    found_in:
+      section: '7.0'
+      quote: Gas cylinder rules 2004.
+  - id: K16
+    term: Rule 61E AP Factories Rules
+    type: standard
+    origin: in_hira
+    why_needed: Cited PPE rule.
+    depth: explain
+    search_hints:
+    - Rule 61E PPE
+    found_in:
+      section: '7.0'
+      quote: Rule 61E of AP  factories rules 1950 for PPE
+  - id: K17
+    term: SG-21 Handling of Fuel Gases
+    type: standard
+    origin: in_hira
+    why_needed: Cited other requirement.
+    depth: explain
+    search_hints:
+    - SG-21 fuel gases
+    found_in:
+      section: '7.0'
+      quote: Handling of Fuel gases SG-21
+  - id: K18
+    term: Auxiliary Shops
+    type: concept
+    origin: in_hira
+    why_needed: Scope area.
+    depth: explain
+    search_hints:
+    - auxiliary shops steel plant LPG
+    found_in:
+      section: '2.0'
+      quote: Auxiliary Shops
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4
+
+        Hazard 2: likelihood=Very '
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: LPG field-instrument maintenance
+  type: system
+  one_line: Maintain/replace transmitters and switches on LPG storage and distribution services.
+  purpose_in_plant: Keeps LPG facility instrumentation working.
+  where_in_plant: LPG storage/distribution in auxiliary shops.
+  sources:
+  - &id001
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.110
+    publisher: OSHA – 29 CFR 1910.110 LPG
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate/drain impulse lines, service instruments, restore; control ignition sources.
+  operating_conditions:
+  - value: service pressure
+    unit: bar
+    basis: LPG system design pressure — plant specific
+    source:
+      url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.110
+      publisher: OSHA – 29 CFR 1910.110 LPG
+      date_read: '2026-11-29'
+  failure_modes:
+  - Opening live LPG impulse line
+  - Using non-Ex tools/instruments in classified areas
+  hazards_to_people:
+  - Inhalation of LPG vapours
+  - Fire/explosion if released and ignited
+  - Slip/fall
+  usual_safeguards:
+  - 'Typical: isolation/drain, Ex-rated gear, PPE, no ignition sources.'
+  why_humans_work_on_it: Calibration, replacement, troubleshooting.
+- id: K02
+  term: LPG storage and distribution facility
+  type: system
+  one_line: Plant systems that store and distribute liquefied petroleum gas.
+  purpose_in_plant: Provide LPG fuel/utility to users.
+  where_in_plant: Auxiliary shops / LPG handling areas.
+  sources:
+  - *id001
+  - &id002
+    url: https://www.cdc.gov/niosh/npg/npgd0524.html
+    publisher: NIOSH Pocket Guide – Propane
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Pressurised storage, vaporisation/distribution piping, safety valves and instruments.
+  failure_modes:
+  - Hose/flange leaks
+  - Overpressure relief events
+  hazards_to_people:
+  - Flammable release
+  - Cold burns from liquid LPG
+  - Asphyxiation in high concentrations
+  usual_safeguards:
+  - 'Typical: hazardous-area classification, leak control, hot-work controls.'
+- id: K03
+  term: Pressure/DP transmitters and switches on LPG
+  type: equipment
+  one_line: Field devices measuring or switching on LPG pressure signals.
+  purpose_in_plant: Indication, alarm and control for LPG systems.
+  where_in_plant: On LPG piping and vessels.
+  sources:
+  - &id003
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sense pressure via impulse connection; output electrical signal/switch action.
+  operating_conditions:
+  - value: design
+    unit: bar
+    basis: LPG line design
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Seal leak
+  - Incorrect Ex maintenance
+  hazards_to_people:
+  - Release of LPG when opened
+  - Ignition if non-Ex equipment used
+  usual_safeguards:
+  - Ex certification where required; isolate/drain before opening.
+  why_humans_work_on_it: Maintenance and replacement.
+- id: K04
+  term: LPG (liquefied petroleum gas)
+  type: substance
+  one_line: Flammable petroleum gas mixture stored as liquid under pressure (mainly propane/butane).
+  purpose_in_plant: Fuel/utility gas in the plant.
+  where_in_plant: LPG storage and distribution systems.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '2.1'
+    unit: '%'
+    basis: Propane LEL (NIOSH)
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0524.html
+      publisher: NIOSH Pocket Guide – Propane
+      date_read: '2026-11-29'
+  - value: '9.5'
+    unit: '%'
+    basis: Propane UEL (NIOSH)
+    source:
+      url: https://www.cdc.gov/niosh/npg/npgd0524.html
+      publisher: NIOSH Pocket Guide – Propane
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Fire/explosion
+  - Asphyxiation
+  - Cold burns from liquid
+  usual_safeguards:
+  - Ventilation, ignition control, Ex equipment, PPE.
+  substance_extras:
+    composition: Primarily propane/butane mix — confirm plant SDS.
+    toxic_limits:
+    - value: '1000'
+      unit: ppm
+      basis: NIOSH REL propane TWA (asphyxiant context)
+      source:
+        url: https://www.cdc.gov/niosh/npg/npgd0524.html
+        publisher: NIOSH Pocket Guide – Propane
+        date_read: '2026-11-29'
+    flammable_range: Propane LEL 2.1% UEL 9.5% (NIOSH).
+    density_vs_air: Heavier than air — can pool low.
+    odour: Often odorized; do not rely solely on smell.
+    health_effects: Displacement of oxygen; frostbite from liquid; burn injuries if ignited.
+    first_aid: Move to fresh air; treat burns/frostbite per SDS/medical guidance.
+- id: K05
+  term: Inhalation of LPG gases/vapours
+  type: hazard
+  one_line: Breathing LPG-rich air causing irritation or asphyxia risk.
+  purpose_in_plant: Unwanted exposure during instrument opening/leaks.
+  where_in_plant: Near LPG instrument points and low-lying areas.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Eye/nose/throat irritation as listed
+  - Oxygen displacement at high concentration
+  usual_safeguards:
+  - Isolate/drain; ventilate; leave if readings unsafe.
+- id: K06
+  term: Fire and explosion (LPG)
+  type: hazard
+  one_line: Ignition of released LPG causing burns.
+  purpose_in_plant: Unwanted event if flammable atmosphere meets an ignition source.
+  where_in_plant: LPG hazardous areas and during hot work.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Thermal burns
+  - Blast trauma in severe events
+  usual_safeguards:
+  - Ex instruments, no smoking/hot work without controls, gas-freeing.
+- id: K07
+  term: impulse lines (impulse tubing)
+  type: equipment
+  one_line: Small-bore tubing connecting a process tap to a pressure or DP instrument.
+  purpose_in_plant: Transmit process pressure to instruments without placing the full device in the main
+    line.
+  where_in_plant: Alongside process piping wherever pressure/DP instruments are installed.
+  sources:
+  - *id003
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Root valve feeds tubing/manifold to the transmitter; isolation and drain/vent allow safe
+    opening.
+  operating_conditions:
+  - value: service-specific
+    unit: bar
+    basis: set by process design
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak at fittings releasing process fluid.
+  - Opening without drain releasing trapped fluid.
+  hazards_to_people:
+  - Release of toxic, corrosive or flammable fluid when tubing is opened.
+  usual_safeguards:
+  - 'Typical practice: isolate, depressurise, drain/vent, verify, then open; PPE per SDS.'
+  why_humans_work_on_it: Calibration, replacement and leak repair require opening impulse connections.
+- id: K08
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id005
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K09
+  term: Explosion-proof instruments
+  type: control
+  one_line: Use of Ex/flameproof certified instruments suitable for flammable atmospheres.
+  purpose_in_plant: Reduces ignition likelihood from the instrument itself.
+  where_in_plant: Classified LPG areas.
+  sources:
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Enclosures and certification limit ability of internal sparks to ignite external atmosphere.
+  usual_safeguards:
+  - Maintain Ex integrity; no unauthorised modifications.
+- id: K10
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K11
+  term: Shutdown / isolation / draining of impulse lines
+  type: control
+  one_line: Take impulse lines out of service and empty them before opening.
+  purpose_in_plant: Prevents LPG release at the instrument.
+  where_in_plant: At LPG instrument manifolds.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Shutdown/isolate, drain/vent safely, verify, then open.
+- id: K12
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K13
+  term: PPE framework (Rule 61E / SG-18)
+  type: standard
+  one_line: PPE rules/guidelines.
+  purpose_in_plant: Supports PPE controls.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: AP Rules / MoS
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: Suitable PPE required.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K14
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id005
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K15
+  term: Gas Cylinder Rules 2004 (as cited)
+  type: standard
+  one_line: Indian rules for gas cylinders (HIRA cites 2004).
+  purpose_in_plant: Legal citation for cylinder-related LPG handling context.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - url: https://peso.gov.in/web/gas-cylinder-rules-2016
+    publisher: PESO – Gas Cylinder Rules portal
+    date_read: '2026-11-29'
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: PESO / Government of India
+    version_or_date: HIRA cites 2004; plant may follow 2016 — confirm Part B
+    who_applies: Cylinder users/occupiers
+    clause_summary: Controls filling, storage, transport and use of cylinders.
+    link: https://peso.gov.in/web/gas-cylinder-rules-2016
+- id: K16
+  term: Rule 61E AP Factories Rules
+  type: standard
+  one_line: State PPE rule.
+  purpose_in_plant: Supports PPE citation.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: AP Factories Rules
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: PPE requirements.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+- id: K17
+  term: SG-21 Handling of Fuel Gases
+  type: standard
+  one_line: MoS guideline for fuel-gas handling.
+  purpose_in_plant: Other requirement cited.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: Plant SG-21
+    who_applies: Steel plants
+    clause_summary: Fuel gas handling safety practices.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K18
+  term: Auxiliary Shops scope
+  type: concept
+  one_line: Plant area group where this LPG instrument HIRA applies.
+  purpose_in_plant: Limits geographic applicability.
+  where_in_plant: Auxiliary shops containing LPG handling.
+  sources:
+  - &id006
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Scope text names Auxiliary Shops rather than all zones.
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id006
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id006
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id006
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id006
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id006
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id006

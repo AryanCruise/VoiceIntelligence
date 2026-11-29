@@ -1,0 +1,246 @@
+hira_ref: QSHE-H-C&I-G-23
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-23 | Sensor cleaning and calibration for Concentration meters installed in
+    hazardous liquid  like Acids and Alkalis of Chemical Water treatment Plant in TPP & BH .
+  plain_meaning: In-situ cleaning/calibration of CWTP concentration-meter sensors in acid/alkali service
+    at TPP & BH.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K03.one_line
+  - K18.definition
+  does_not_say:
+  - Approver/revision
+  implies:
+  - '[inference from K01.how_it_works] Job context implies the named hazards unless controls hold.'
+- section: 1.0 Activity
+  as_written: Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like
+    Acids and Alkalis of Chemical Water treatment Plant in TPP & BH .
+  plain_meaning: Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like
+    Acids and Alkalis of Chemical Water treatment Plant in TPP & BH .
+  topics_used:
+  - K01.one_line
+  - K01.how_it_works
+  does_not_say:
+  - Full procedure
+- section: 2.0 Scope / applicability
+  as_written: Chemical Water treatment Plant in TPP & BH (from activity text; extract scope missing)
+  plain_meaning: Chemical Water treatment Plant in TPP & BH (from activity text; extract scope missing)
+  topics_used:
+  - K01.where_in_plant
+  does_not_say:
+  - Zone list
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Named employees/roles and contract workmen as written.
+  topics_used:
+  - K18.definition
+  does_not_say:
+  - Headcounts
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ------------------------
+
+    4.3 | Causes | -----------------------'
+  plain_meaning: Incident fields blank in extract (Total '4.2' often parse noise).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot validate likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: Exposure to fumes and vapors of Hazardous liquid | Irritation of eyes, nose and throat
+  plain_meaning: Fumes may irritate eyes/nose/throat.
+  topics_used:
+  - K06.one_line
+  - K03.hazards_to_people
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: Contact to the hazardous liquid | Burns, Irritation of skin
+  plain_meaning: Liquid contact can burn/irritate skin.
+  topics_used:
+  - K07.one_line
+  - K04.hazards_to_people
+  does_not_say:
+  - Site specifics
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: Slip & Fall | Sprain, Cut injury, Fracture
+  plain_meaning: Slips can sprain/cut/fracture.
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Site specifics
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: Safety aspects including behavior aspects are discussed before the start of the work.
+  topics_used: &id001
+  - K10.one_line
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 2
+  as_written: Usage of Face shield.
+  plain_meaning: Usage of Face shield.
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 3
+  as_written: Use of  nose mask.
+  plain_meaning: Use of  nose mask.
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 4
+  as_written: Following MSDS guide lines for the related liquid.
+  plain_meaning: Following MSDS guide lines for the related liquid.
+  topics_used: *id001
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 1
+  as_written: Use of Hand gloves.
+  plain_meaning: Use of Hand gloves.
+  topics_used: &id002
+  - K09.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 2
+  as_written: Use of face shield.
+  plain_meaning: Use of face shield.
+  topics_used: *id002
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 3
+  as_written: Use of apron..
+  plain_meaning: Use of apron..
+  topics_used: *id002
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 4
+  as_written: Following MSDS guide lines for the related liquid
+  plain_meaning: Following MSDS guide lines for the related liquid
+  topics_used: *id002
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 3, item 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: 'Section 36 of Factories act 1948 for dangerous fumes and gases.
+
+    Rule 61E of AP factories rules 1950 for PPE
+
+    Safety Guidelines for Iron & Steel Industry (Permit to work operation & Maintenance SG-04, PPE Management
+    – SG 18)'
+  plain_meaning: 'Section 36 of Factories act 1948 for dangerous fumes and gases.
+
+    Rule 61E of AP factories rules 1950 for PPE
+
+    Safety Guidelines for Iron & Steel Industry (Permit to work operation & Maintenance SG-04, PPE Management
+    – SG 18)'
+  topics_used:
+  - K11.one_line
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1, 2  and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    9.0 OH & S Opportunities :
+
+    Opportunity against Hazard No1: Compliance to legal & other Requirements.
+
+    Opportunity against Hazard No2: Improvement of skills and competence.
+
+    Opportunity against Hazard No3: Safe working environment.'
+  plain_meaning: 'For hazards 1, 2  and 3 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    9.0 OH & S Opportunities :
+
+    Opportunity against Hazard No1: Compliance to legal & other Requirements.
+
+    Opportunity against Hazard No2: Improvement of skills and competence.
+
+    Opportunity against Hazard No3: Safe working environment.'
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Acceptance authority
+- section: 9.0 Risk ratings
+  as_written: H1 Very unlikely/Slight/Very low/RAL-4; H2 Unlikely/Slight/Very low/RAL-4; H3 Unlikely/Slight/Very
+    low/RAL-4
+  plain_meaning: H1 Very unlikely/Slight/Very low/RAL-4; H2 Unlikely/Slight/Very low/RAL-4; H3 Unlikely/Slight/Very
+    low/RAL-4 Do not re-rate (R7).
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Synthesis
+  plain_meaning: Chemical sensor work uses PPE+MSDS against vapour/contact plus housekeeping for slips;
+    residual risk stored as very low/RAL-4.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K03.one_line
+  - K18.definition
+  - K15.method_extras
+  does_not_say:
+  - Site procedure detail
+  implies:
+  - '[inference from K01.usual_safeguards] Maintaining listed controls is the acceptance condition stated
+    in the form where present.'
+cross_checks:
+- claim: Controls address listed hazards
+  check: hazard vs control topics
+  result: consistent
+- claim: Extract completeness
+  check: JSON vs docx nested tables
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL on this form?
+  why_it_matters: Needed to interpret stored ratings without guessing scales.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for Sensor cleaning and calibration for Conc including
+    isolation/permit steps?
+  why_it_matters: HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: What PPE and tools are mandatory for each hazard control locally?
+  why_it_matters: Control text is generic without models/types.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm zones/equipment tags in scope.
+  why_it_matters: Scope text is coarse or was missing in extract.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of cited legal/other requirements kept?
+  why_it_matters: Part B legal_copies must be filled by the plant.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3

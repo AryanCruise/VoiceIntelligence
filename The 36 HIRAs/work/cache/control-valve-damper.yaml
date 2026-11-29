@@ -1,0 +1,8 @@
+term: Control valve / damper
+key_facts:
+- Final control elements that throttle flow or air; moving parts can crush/pinch.
+sources:
+- url: https://www.emerson.com/documents/automation/manual-fisher-657-667-diaphragm-actuators-en-124786.pdf
+  publisher: Emerson Fisher – Diaphragm actuators
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

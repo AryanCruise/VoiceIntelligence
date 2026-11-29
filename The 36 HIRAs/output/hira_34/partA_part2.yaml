@@ -1,0 +1,335 @@
+hira_ref: QSHE-H-C&I-G-34
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-34 | PRDS valve HIRA | Maintenance/ Replacement/ Calibration of PRDS control
+    valves which includes handling, calibration of Control Valves positioner and Pressure Transmitter
+    in hazard area with less Oxy
+  plain_meaning: HIRA for PRDS valve/positioner/PT maintenance in low-O2, hot, noisy, elevated areas per
+    procedure QSHE-P-Q-C&I-03.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K23.definition
+  - K21.definition
+  does_not_say:
+  - Scope zone
+  - True title (header noisy)
+  implies:
+  - '[inference from K03.one_line, K09.operating_conditions] Time limits and hydration exist because the
+    environment itself is a hazard driver.'
+- section: 1.0 Activity
+  as_written: 'Maintenance/ Replacement/ Calibration of PRDS control valves which includes handling, calibration
+    of Control Valves positioner and Pressure Transmitter in hazard area with less Oxygen level, high
+    Temperature, high Noise and high rise working platform . The calibration will be carried out as per
+    work procedure vide Ref: QSHE-P-Q-C&I-03.'
+  plain_meaning: Maintain/replace/calibrate PRDS valves including positioner and pressure transmitter
+    work in a harsh elevated area, per QSHE-P-Q-C&I-03.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K04.one_line
+  does_not_say:
+  - Attach procedure
+- section: 2.0 Scope / applicability
+  as_written: missing
+  plain_meaning: Scope missing in extract.
+  topics_used:
+  - K17.one_line
+  does_not_say:
+  - Zone list
+- section: 3.0 Personnel at risk
+  as_written: Instrumentation dept. employees & Contract workmen.
+  plain_meaning: Instrumentation employees and contract workmen.
+  topics_used:
+  - K16.one_line
+  does_not_say:
+  - Training
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------------------
+
+    4.3 | Causes | -------------------'
+  plain_meaning: Incident fields blank.
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank meaning
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: High Temperature, Pressure, Noise | Burn due to heat and pressure, hearing loss.
+  plain_meaning: Heat/pressure can burn; noise can cause hearing loss.
+  topics_used:
+  - K05.hazards_to_people
+  - K12.one_line
+  - K14.operating_conditions
+  does_not_say:
+  - Measured noise at point
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: Lack of Oxygen and Dehydration | Difficulty breathing..., Headache
+  plain_meaning: Low oxygen and dehydration can cause breathing difficulty and headache.
+  topics_used:
+  - K06.hazards_to_people
+  - K09.one_line
+  does_not_say:
+  - O2 alarm setpoints
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: Sudden movement of Valve and Dampers | Cut/Crush/Sprain
+  plain_meaning: Unexpected valve/damper motion can cut, crush or sprain.
+  topics_used:
+  - K07.hazards_to_people
+  - K10.one_line
+  does_not_say:
+  - Actuator energy type
+- section: 5.0 Hazard identification, Hazard 4
+  as_written: Slip & Fall on monkey ladder/platform | Sprain/fracture/fall
+  plain_meaning: Falls from ladders/platforms cause serious injuries.
+  topics_used:
+  - K08.hazards_to_people
+  - K11.one_line
+  does_not_say:
+  - Anchor points
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Safety aspects including behavior aspects are discussed before start of the job.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Owner
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable.
+  plain_meaning: Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable.
+  topics_used:
+  - K12.one_line
+  - K18.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs like hand gloves, safety goggles, ear plugs.
+  plain_meaning: Usage of PPEs like hand gloves, safety goggles, ear plugs.
+  topics_used:
+  - K12.one_line
+  - K18.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 1, control 4
+  as_written: Limiting the time of working to 30 minutes.
+  plain_meaning: Limiting the time of working to 30 minutes.
+  topics_used:
+  - K09.operating_conditions
+  - K06.one_line
+  does_not_say:
+  - Enforcement rules
+- section: 6.0 Existing controls, hazard 1, control 5
+  as_written: Use of Material Safety data sheet
+  plain_meaning: Use of Material Safety data sheet
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Owner
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Safety aspects including behavior aspects are discussed before start of the job.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Owner
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Should carry water while on job and always keep body hydrated.
+  plain_meaning: Should carry water while on job and always keep body hydrated.
+  topics_used:
+  - K09.operating_conditions
+  - K06.one_line
+  does_not_say:
+  - Enforcement rules
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: Limiting the working time to 30 minute for calibration or valve change of PRDS.
+  plain_meaning: Limiting the working time to 30 minute for calibration or valve change of PRDS.
+  topics_used:
+  - K09.operating_conditions
+  - K06.one_line
+  does_not_say:
+  - Enforcement rules
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Come out to open space every 30 minute for fresh air during PRDS job.
+  plain_meaning: Come out to open space every 30 minute for fresh air during PRDS job.
+  topics_used:
+  - K09.operating_conditions
+  - K06.one_line
+  does_not_say:
+  - Enforcement rules
+- section: 6.0 Existing controls, hazard 2, control 5
+  as_written: Usage of Thermal Insulating Jackets.
+  plain_meaning: Usage of Thermal Insulating Jackets.
+  topics_used:
+  - K12.one_line
+  - K18.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Moving parts of Valve / Damper of PRDS should not be touched while on job.
+  plain_meaning: Moving parts of Valve / Damper of PRDS should not be touched while on job.
+  topics_used:
+  - K10.one_line
+  - K07.hazards_to_people
+  does_not_say:
+  - Isolation points
+- section: 6.0 Existing controls, hazard 3, control 2
+  as_written: Isolation of the Control Valve and Depressurizing to be ensured before starting a job.
+  plain_meaning: Isolation of the Control Valve and Depressurizing to be ensured before starting a job.
+  topics_used:
+  - K10.one_line
+  - K07.hazards_to_people
+  does_not_say:
+  - Isolation points
+- section: 6.0 Existing controls, hazard 4, control 1
+  as_written: Housekeeping, Caution boards, Training on safe practice.
+  plain_meaning: Housekeeping, Caution boards, Training on safe practice.
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Training
+- section: 6.0 Existing controls, hazard 4, control 2
+  as_written: Use of Safety Belt while working at height.
+  plain_meaning: Use of Safety Belt while working at height.
+  topics_used:
+  - K11.one_line
+  - K08.one_line
+  does_not_say:
+  - Harness standard
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements:
+
+    Permissible noise level less than 90 db TWA Rule 95, Schedule of AP Factories Rule, 1950
+
+    Section 13 and 14 of Factories act 1948
+
+    Rule 61 E of AP factories rules 1950 for PPEs (Also  SG-18)
+
+    Other Requirements:
+
+    a)Safety Guidelines for Iron & Steel Industry(Permit to work Operation and Maintenance SG-04, PPE
+    Management – SG 18)
+
+    7.0Risk Assessment:
+
+    HAZARD(1)(2)(3)(4)7.1Likely hood of harmVery Unlikely Very UnlikelyUnlikelyUnlikely7.2Severity of
+    harmModerate  harmModerate harmModerate harm   Moderate harm7.3Estimated risk categorylow risklow
+    risklow risk           low risk7.4Risk Acceptable Level (RAL)RAL - 4RAL - 4RAL - 4       RAL - 4
+
+    Risk Control Action Plan :
+
+    For hazards 1 , 2 , 3 and 4:
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities:
+
+    Nil'
+  plain_meaning: Structured legal list empty; verbatim cites noise <90 dB TWA, Factories Act, SG-04/SG-18.
+  topics_used:
+  - K14.one_line
+  - K14.operating_conditions
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1 , 2 , 3 and 4:
+
+    These risks are considered acceptable
+
+    Since the risk level is very  low, existing controls are adequate and monitored.
+
+    OH & S Opportunities:
+
+    Nil'
+  plain_meaning: Hazards 1–4 acceptable; controls adequate; OH&S Nil.
+  topics_used:
+  - K15.one_line
+  - K19.definition
+  does_not_say:
+  - Who accepted
+- section: 9.0 Risk ratings
+  as_written: '[{''hazard_no'': ''1'', ''likelihood'': ''Very Unlikely'', ''severity'': ''Moderate  harm'',
+    ''risk_category'': ''low risk'', ''ral'': ''RAL - 4''}, {''hazard_no'': ''2'', ''likelihood'': ''Very
+    Unlikely'', ''severity'': ''Moderate harm'', ''risk_category'': ''low risk'', ''ral'': ''RAL - 4''},
+    {''hazard_no'': ''3'', ''likelihood'': ''Unlikely'', ''severity'': ''Moderate harm'', ''risk_category'':
+    ''low risk'', ''ral'': ''RAL - 4''}, {''hazard_no'': ''4'', ''likelihood'': ''Unlikely'', ''severity'':
+    ''Moderate harm'', ''risk_category'': ''low risk'', ''ral'': ''RAL - 4''}]'
+  plain_meaning: All four hazards rated low risk / RAL-4 with Very Unlikely or Unlikely and Moderate harm.
+    Unchanged (R7).
+  topics_used:
+  - K15.one_line
+  - K19.definition
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: PRDS harsh-area instrument HIRA.
+  plain_meaning: Strong administrative time/hydration controls plus isolation and fall PPE. Scope missing.
+    Do not re-rate.
+  topics_used:
+  - K01.one_line
+  - K09.operating_conditions
+  - K10.one_line
+  - K15.one_line
+  does_not_say:
+  - Zone + O2 monitoring rules
+  implies:
+  - '[inference from K06.hazards_to_people, K09.operating_conditions] Fresh-air breaks target the hypoxia/dehydration
+    pathway.'
+cross_checks:
+- claim: 30-minute limit addresses hypoxia/heat.
+  check: K09 vs K06.
+  result: consistent
+- claim: Depressurise addresses pressure/movement injuries.
+  check: K10 vs K05/K07.
+  result: consistent
+- claim: Scope zones listed.
+  check: Extract scope missing.
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision and who approved it?
+  why_it_matters: Need currency before relying on controls.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning.
+  why_it_matters: Ratings lack scale definitions (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean?
+  why_it_matters: Interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact zones/units and equipment tags in scope.
+  why_it_matters: Scope text is coarse or missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority.
+  why_it_matters: Permission mentioned without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for this job?
+  why_it_matters: HIRA omits rescue details.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: Provide QSHE-P-Q-C&I-03 controlled copy and PRDS zone/tag list.
+  why_it_matters: Procedure and scope are organisation-specific.
+  fills_part_b_field: organisation_context.identity.linked_procedures
+  priority: 1

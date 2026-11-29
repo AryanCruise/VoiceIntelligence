@@ -1,0 +1,134 @@
+{
+  "source_file": "QSHE-H-C&I-G-11.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-11",
+    "title": "MAINTENANCE OF INSTRUMENTS IN ACID AND ALKALI HANDLING SYSTEMS AND SERVICES",
+    "department": "Instrumentation Department",
+    "issue_date": "missing",
+    "revision_rows": []
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "COCCP and TPP"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis& Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | ------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Contact with acid fumes /vapors. | Injury/ill-health: Irritation of eyes, nose, throat\nHazard 2: Contact with acids. | Injury/ill-health: Burns to areas of contact.\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury, Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Isolation and draining of impulse line prior to commencement of job.\nHazard 1, control 3: Usage of PPEs like nose mask, hand gloves, goggles, etc\nHazard 2, control 1: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron etc\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "missing"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No:1: Compliance to legal & other requirements.\nOpportunity against Hazard No:2: Improvement of skills and competence.\nOpportunity against Hazard No:3: Safe working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems.",
+  "scope": "COCCP and TPP",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis& Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | ------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Contact with acid fumes /vapors.",
+      "ill_health_injury": "Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Contact with acids.",
+      "ill_health_injury": "Burns to areas of contact."
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut injury, Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Isolation and draining of impulse line prior to commencement of job.",
+        "Usage of PPEs like nose mask, hand gloves, goggles, etc"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron etc"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [],
+  "other_requirements": [],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No:1: Compliance to legal & other requirements.\nOpportunity against Hazard No:2: Improvement of skills and competence.\nOpportunity against Hazard No:3: Safe working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nSection 36of Factories act 1948 for dangerous gas and fumes.\nRul3 61 E of AP factories rules  1950 for PPE\nOther Requirements:\nSafety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No:1: Compliance to legal & other requirements.\nOpportunity against Hazard No:2: Improvement of skills and competence.\nOpportunity against Hazard No:3: Safe working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: legal_or_other"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29"
+}

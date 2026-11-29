@@ -1,0 +1,162 @@
+{
+  "source_file": "QSHE-H-C&I-G-09.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-09",
+    "title": "MAINTENANCE / REPLACEMENT OF UV FLAME SCANNER",
+    "department": "Instrumentation Department",
+    "issue_date": "missing",
+    "revision_rows": []
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of UV Flame Scanners."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "TPP, BF-1, 2 & 3, CO&CCP and CRMP"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "missing"
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ---------------\n4.3 | Causes | ---------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Inhaling of Particulate matter (Dusts) | Injury/ill-health: Irritation of eyes, nose, throat\nHazard 2: Contact with Hot Surfaces / Flames | Injury/ill-health: Burns\nHazard 3: Contact with Live wires. | Injury/ill-health: Shock, burns.\nHazard 4: Slip & Fall | Injury/ill-health: Sprain, Cut, Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: b.   Use of PPEs like dust mask, etc.\nHazard 2, control 1: a.   Use of PPEs like hand gloves, etc\nHazard 3, control 1: Electrical supply is to be isolated.\nHazard 3, control 2: Shut down to be taken.\nHazard 3, control 3: PPEs to be used.\nHazard 3, control 4: Qualified people only to be allowed to work on electrical installations.\nHazard 3, control 5: Proper earthling of JBs and control panels to be ensured.\nHazard 3, control 6: Usage of insulated tools to be ensured.\nHazard 3, control 7: Rubber gloves to be used to avoid shock.\nHazard 4, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "missing"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1,2, 3 and 4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\n1. Opportunity against Hazard No:1 : Compliance to legal & other requirements.\n2. Opportunity against Hazard No:2 : Improvement of awareness about safety guidelines.\n3. Opportunity against Hazard No:3 : Safe working environment.\n4. Opportunity against Hazard No:4 : Safe working environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 4: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement of UV Flame Scanners.",
+  "scope": "TPP, BF-1, 2 & 3, CO&CCP and CRMP",
+  "personnel_at_risk": "missing",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ---------------\n4.3 | Causes | ---------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Inhaling of Particulate matter (Dusts)",
+      "ill_health_injury": "Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Contact with Hot Surfaces / Flames",
+      "ill_health_injury": "Burns"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Contact with Live wires.",
+      "ill_health_injury": "Shock, burns."
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut, Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "b.   Use of PPEs like dust mask, etc."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "a.   Use of PPEs like hand gloves, etc"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Electrical supply is to be isolated.",
+        "Shut down to be taken.",
+        "PPEs to be used.",
+        "Qualified people only to be allowed to work on electrical installations.",
+        "Proper earthling of JBs and control panels to be ensured.",
+        "Usage of insulated tools to be ensured.",
+        "Rubber gloves to be used to avoid shock."
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    },
+    {
+      "applies_to": "all hazards",
+      "controls": []
+    }
+  ],
+  "legal_requirements": [],
+  "other_requirements": [],
+  "risk_assessment": {
+    "action_plan": "For hazards 1,2, 3 and 4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\n1. Opportunity against Hazard No:1 : Compliance to legal & other requirements.\n2. Opportunity against Hazard No:2 : Improvement of awareness about safety guidelines.\n3. Opportunity against Hazard No:3 : Safe working environment.\n4. Opportunity against Hazard No:4 : Safe working environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nHandling of electric supply lines and apparatus (CEA Regulations clause 3,19(1,2,3,5,6),28,37,41 of  chapter III\nRule 61E of AP factories rules 1950 for PPE\nOther Requirement:\nSafety Guide lines For Iron & Steel Industry\nRisk assessment:\nRisk control action plan :\nFor hazards 1,2, 3 and 4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\n1. Opportunity against Hazard No:1 : Compliance to legal & other requirements.\n2. Opportunity against Hazard No:2 : Improvement of awareness about safety guidelines.\n3. Opportunity against Hazard No:3 : Safe working environment.\n4. Opportunity against Hazard No:4 : Safe working environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: personnel_at_risk",
+    "Standard form field missing or empty: legal_or_other"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29"
+}

@@ -1,0 +1,1230 @@
+hira_ref: QSHE-H-C&I-G-01
+stage: 2
+generated_on: "2026-11-29"
+
+# Sources used in this document
+# S01 Wikipedia RINL-VSP   https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant
+# S02 ispatguru COG        https://www.ispatguru.com/coke-oven-gas-composition-and-properties/
+# S03 Wikipedia BFG        https://en.wikipedia.org/wiki/Blast_furnace_gas
+# S04 ispatguru LDG        https://www.ispatguru.com/converter-gas-and-its-uses/
+# S05 CDC/NIOSH CO         https://www.cdc.gov/niosh/idlh/630080.html
+# S06 advocatekhoj FA      https://www.advocatekhoj.com/library/acts/factories/chapter-10.php?Title=Factories-Act,-1948-Second-Schedule
+# S07 lawgist FA 36        https://www.lawgist.in/acts/factories-act-1948/section-36/
+# S08 fujielectric PT      https://www.fujielectric.com/products/measurement/pressure_transmitter/
+# S09 powermag impulse     https://www.powermag.com/best-practices-for-installing-pressure-instruments/
+# S10 Wikipedia CO         https://en.wikipedia.org/wiki/Carbon_monoxide
+# S11 ispatguru steel BF   https://www.ispatguru.com/blast-furnace-ironmaking/
+# S12 Wikipedia ISO45001   https://en.wikipedia.org/wiki/ISO_45001
+# S13 osha.gov PTW         https://www.osha.gov/confined-spaces/hazardous-atmospheres
+# S14 Wikipedia PTW        https://en.wikipedia.org/wiki/Permit_to_work
+# S15 Wikipedia LOTO       https://en.wikipedia.org/wiki/Lockout_tagout
+# S16 Wikipedia MSDS       https://en.wikipedia.org/wiki/Safety_data_sheet
+# S17 nfpa.org nonspark    https://www.nfpa.org/resources/document-search
+# S18 Wikipedia HIRA       https://en.wikipedia.org/wiki/Risk_assessment
+# S19 ispatguru mixedgas   https://www.ispatguru.com/mixed-gas-and-its-uses-in-steel-plant/
+
+topic_docs:
+
+  # ─── K01 Integrated steel plant (RINL-VSP) ───────────────────────────────────
+  - id: K01
+    term: "Integrated steel plant (RINL-VSP) [Visakhapatnam Steel Plant, Vizag Steel]"
+    type: concept
+    one_line: "An integrated steel plant converts raw materials (iron ore, coking coal, limestone) into finished steel products entirely on a single site using a blast furnace then a converter."
+    purpose_in_plant: "RINL-VSP (Rashtriya Ispat Nigam Limited – Visakhapatnam Steel Plant) is a government-owned integrated steel plant in Visakhapatnam, Andhra Pradesh, India. It is notable as India's first shore-based integrated steel plant, meaning it receives raw materials directly by sea. It uses the blast furnace – basic oxygen furnace (BF-BOF) route. Understanding the plant explains why large volumes of toxic fuel gases (COG, BFG, LDG) circulate continuously and why instrumentation maintenance requires special hazard controls."
+    how_it_works: "Raw materials are unloaded at the harbour and conveyed to raw material handling. Coking coal is carbonised in coke ovens to produce coke (and coke oven gas as a by-product). Coke, iron ore and limestone enter the blast furnace; hot air is blown in to produce liquid pig iron and blast furnace gas (a by-product). Pig iron goes to the basic oxygen furnace (BOF / LD converter) where oxygen is blown to convert it to steel while producing LD/converter gas. Steel is then cast and rolled into final products."
+    where_in_plant: "A single connected site. Production units are arranged sequentially: raw material yard → coke ovens → blast furnaces → steel melting shop (LD converters) → continuous casting → rolling mills. Gas pipelines run between all major units to distribute fuel gases."
+    hazards_to_people:
+      - "Workers anywhere on a large site are exposed to toxic and flammable gases transported through pipelines. A leak from any pipeline is a mass casualty risk."
+      - "High-temperature operations (blast furnace, converters) add burn and explosion risks."
+    operating_conditions:
+      - value: "7.3"
+        unit: "MTPA (million tonnes per annum)"
+        basis: "Installed crude steel production capacity"
+        source: {url: "https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant", publisher: "Wikipedia", date_read: "2026-11-29"}
+    failure_modes:
+      - "Process upset in blast furnace → uncontrolled BFG release via bleeder valves"
+      - "Pipeline joint or valve packing failure → gas leak at any point in the distribution network"
+    usual_safeguards:
+      - "Gas detection systems on main pipelines and in work areas"
+      - "Permit-to-work system before any maintenance on gas-carrying equipment"
+    why_humans_work_on_it: "Instrumentation maintenance on gas-system instruments is typically scheduled based on manufacturer recommendations (usually annually or on condition). The job involves isolating the instrument from the process, draining residual gas, removing the instrument, and fitting a replacement or repaired unit."
+    common_confusions:
+      - "RINL and VSP are the same plant: RINL is the company, VSP is the plant name."
+      - "'Shore-based' means the plant is built close to the sea (for raw material import), not that it is offshore."
+    related: [K02, K03, K04, K07]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - {url: "https://www.ispatguru.com/blast-furnace-ironmaking/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Current installed capacity and production figures"
+      - "Exact layout of gas distribution network at RINL-VSP"
+
+  # ─── K02 Coke oven gas (COG) ─────────────────────────────────────────────────
+  - id: K02
+    term: "Coke oven gas (COG) [coke gas, town gas substitute]"
+    type: substance
+    one_line: "COG is a by-product gas produced when coking coal is heated in an oxygen-free oven to produce coke; it is rich in hydrogen and methane and contains a toxic fraction of carbon monoxide."
+    purpose_in_plant: "COG is recovered, cleaned and distributed throughout the plant as a high-calorie fuel gas. Instrumentation on COG lines measures pressure, flow and composition to control distribution and combustion."
+    how_it_works: "Coking coal is heated to ~1000 °C in coke ovens without air. Volatile matter driven off forms raw COG. It is cleaned to remove tar, ammonia, naphthalene, benzene and hydrogen sulphide before being fed into the main gas pipeline."
+    where_in_plant: "Produced at the coke oven battery. Distributed via a dedicated COG main to boilers, reheating furnaces, and sometimes mixed with BFG to form mixed gas."
+    operating_conditions:
+      - value: "4.6 to 7.5"
+        unit: "% vol"
+        basis: "CO content of cleaned COG"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "42 to 65"
+        unit: "% vol"
+        basis: "H2 content of COG (main component)"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "17 to 34"
+        unit: "% vol"
+        basis: "CH4 content of COG"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "4000 to 4600"
+        unit: "kcal/Nm³"
+        basis: "Gross calorific value of cleaned COG"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "4.4"
+        unit: "% vol"
+        basis: "Lower explosive limit (LEL) of cleaned COG in air"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "34"
+        unit: "% vol"
+        basis: "Upper explosive limit (UEL) of cleaned COG in air"
+        source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    failure_modes:
+      - "Joint leak → flammable atmosphere (LEL 4.4 %) that can ignite from sparks or hot surfaces"
+      - "CO fraction in leaked gas → toxic atmosphere exceeding 50 ppm TWA at low leak rates"
+    hazards_to_people:
+      - "CO poisoning: even modest leaks of COG raise local CO concentrations above 50 ppm within seconds in a confined area."
+      - "Fire and explosion: COG is highly flammable (LEL 4.4 %). A spark from a tool ignites the mixture."
+      - "Hydrogen sulfide (H2S) residual in raw COG causes additional toxic risk during early pipe-work."
+    usual_safeguards:
+      - "Continuous fixed gas detectors on major COG headers"
+      - "Explosion-proof or non-sparking tools in hazardous areas"
+      - "CO monitoring before work on any COG-connected instrument"
+    substance_extras:
+      composition_note: "Varies with coal type and operating conditions. CO fraction is relatively low compared to BFG and LDG but significant at typical leak rates."
+      density_vs_air: "COG is lighter than air (relative density 0.36–0.39); leaks tend to rise and accumulate near ceilings and high points."
+      odour: "Slightly sweet when cleaned; raw COG has a strong tarry odour due to naphthalene and other residuals."
+    common_confusions:
+      - "COG is sometimes called 'coke gas'; do not confuse with coal gas (a historical utility gas with different composition)."
+      - "COG has much lower CO content than LDG or BFG, but its high calorific value and large volumes make it equally hazardous."
+    related: [K03, K04, K05, K06, K44]
+    sources:
+      - {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Actual CO concentration range in RINL-VSP COG mains"
+      - "H2S content after cleaning at RINL-VSP"
+
+  # ─── K03 Blast furnace gas (BFG) ─────────────────────────────────────────────
+  - id: K03
+    term: "Blast furnace gas (BFG) [furnace gas, top gas]"
+    type: substance
+    one_line: "BFG is the low-calorie gas that exits the top of a blast furnace; it is about 22% carbon monoxide and very large volumes are produced continuously."
+    purpose_in_plant: "BFG is recovered and used as fuel for stoves, boilers and power generation. Its high CO content (≈22 %) makes it highly toxic even at modest concentrations."
+    how_it_works: "In the blast furnace, pre-heated air ('hot blast') reacts with coke to form CO and CO2, reducing iron ore to pig iron. These reactions produce BFG, which exits at the furnace top. It is cleaned (cyclone, bag filter) and fed to the gas network."
+    where_in_plant: "Produced at blast furnaces; distributed via BFG main pipeline to hot stoves, boilers and power plant. The longest and largest gas main in a typical integrated steel plant."
+    operating_conditions:
+      - value: "~22"
+        unit: "% vol"
+        basis: "CO content of BFG (approximate)"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - value: "~51"
+        unit: "% vol"
+        basis: "N2 content of BFG (dominant component)"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - value: "3.5"
+        unit: "MJ/m³"
+        basis: "Calorific value (heating value) of BFG"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - value: "27"
+        unit: "% vol"
+        basis: "Lower explosive limit (LEL) of BFG in air"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - value: "75"
+        unit: "% vol"
+        basis: "Upper explosive limit (UEL) of BFG in air"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - value: "630 to 650"
+        unit: "°C"
+        basis: "Auto-ignition temperature of BFG"
+        source: {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+    failure_modes:
+      - "Very wide explosive range (27–75 %) means ignition can occur at both lean and rich mixtures"
+      - "Instrument tapping on BFG lines contains highly toxic gas; any leak causes immediate CO hazard"
+    hazards_to_people:
+      - "CO poisoning: BFG at atmospheric concentrations of just a few percent causes CO concentrations orders of magnitude above IDLH (1500 ppm CO)."
+      - "Fire and explosion: wide flammable range; ignition possible even from warm surfaces."
+      - "Odourless: BFG has no strong warning odour; a CO monitor is the only reliable alert."
+    usual_safeguards:
+      - "Continuous CO monitors at all BFG work locations"
+      - "Breathing apparatus if CO > 50 ppm"
+      - "Positive isolation (spectacle blind) before confined space entry"
+    substance_extras:
+      density_vs_air: "BFG is slightly heavier than air (relative density ~1.02); it accumulates at floor level and in depressions."
+      odour: "Practically odourless – this is a key hazard since there is no sensory warning of leakage."
+    related: [K02, K04, K05, K06, K44]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Blast_furnace_gas", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Actual CO content and pressure in RINL-VSP BFG mains"
+      - "BFG flow volumes and distribution points at RINL-VSP"
+
+  # ─── K04 Converter gas / LD gas (LDG) ────────────────────────────────────────
+  - id: K04
+    term: "Converter gas / LD gas (LDG) [basic oxygen furnace gas, BOF gas]"
+    type: substance
+    one_line: "LDG is the CO-rich gas produced when oxygen is blown into liquid pig iron in a basic oxygen furnace (LD converter); it has the highest CO content of all steel plant gases."
+    purpose_in_plant: "LDG is captured during the oxygen blow, cleaned, and either burned in a flare or recovered as fuel. Its CO content of 58–70 % makes it extremely toxic in any leak situation."
+    how_it_works: "During the LD/BOF process, pure oxygen is blown through a water-cooled lance into the liquid metal. Carbon in the metal reacts with oxygen to form CO. The resulting gas is collected via a hood above the converter, cooled and cleaned."
+    where_in_plant: "Produced at the steel melting shop (LD/BOF shop). Stored in gas holders and distributed as fuel. Instruments on LDG lines measure pressure, flow and composition."
+    operating_conditions:
+      - value: "58 to 70"
+        unit: "% vol"
+        basis: "CO content of LDG (dominant component)"
+        source: {url: "https://www.ispatguru.com/converter-gas-and-its-uses/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "1600 to 2400"
+        unit: "kcal/Nm³"
+        basis: "Calorific value of LDG"
+        source: {url: "https://www.ispatguru.com/converter-gas-and-its-uses/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+      - value: "0.865"
+        unit: "kg/m³"
+        basis: "Density of LDG"
+        source: {url: "https://www.ispatguru.com/converter-gas-and-its-uses/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    failure_modes:
+      - "Very high CO content means even a small pinhole leak is fatal if undetected in a confined or still-air space"
+      - "During oxygen blow, sudden pressure surge can cause blowback through impulse lines"
+    hazards_to_people:
+      - "CO poisoning: highest CO content of all three gases; any significant leak will rapidly exceed IDLH at close range."
+      - "LDG is slightly heavier than air; accumulates at floor level."
+    usual_safeguards:
+      - "Closed-hood LDG recovery system to minimise uncontrolled release"
+      - "Gas holder safety interlocks"
+      - "Breathing apparatus mandatory for any LDG maintenance work"
+    substance_extras:
+      density_vs_air: "LDG is denser than air; it settles at floor level and in depressions."
+      odour: "Odourless – no sensory warning."
+    related: [K02, K03, K05, K06, K44]
+    sources:
+      - {url: "https://www.ispatguru.com/converter-gas-and-its-uses/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "LDG distribution and storage configuration at RINL-VSP"
+      - "Whether LDG impulse lines are in scope for this HIRA at RINL-VSP"
+
+  # ─── K05 Mixed gas ────────────────────────────────────────────────────────────
+  - id: K05
+    term: "Mixed gas (steel plant fuel gas blend)"
+    type: substance
+    one_line: "Mixed gas is a blend of COG and BFG (and sometimes LDG) produced by mixing at a central station to achieve a target calorific value for plant-wide fuel use."
+    purpose_in_plant: "Mixed gas distributes a uniform fuel across the plant to units that cannot use pure BFG (too low calorific value) or pure COG (too valuable to burn). Instruments on mixed gas mains perform the same measurement and isolation functions as on other gas lines."
+    how_it_works: "BFG and COG are proportioned through mixing stations using flow controllers. The ratio is adjusted to meet a target heating value, typically 1600–2000 kcal/Nm³. The resulting blend retains the CO hazard of both constituents."
+    where_in_plant: "Mixing stations near blast furnaces or coke ovens; distributed via mixed gas main to reheating furnaces and boilers."
+    hazards_to_people:
+      - "CO poisoning: mixed gas contains CO from both BFG and COG components; actual CO content depends on blend ratio but is always significant."
+      - "Flammable: blend retains flammable properties of its components."
+    related: [K02, K03, K04, K06, K44]
+    sources:
+      - {url: "https://www.ispatguru.com/mixed-gas-and-its-uses-in-steel-plant/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Blend ratio and CO content of mixed gas at RINL-VSP"
+
+  # ─── K06 Carbon monoxide (CO) ─────────────────────────────────────────────────
+  - id: K06
+    term: "Carbon monoxide (CO)"
+    type: substance
+    one_line: "CO is a colourless, odourless, flammable and acutely toxic gas produced in all incomplete combustion reactions; it poisons by binding to haemoglobin and blocking oxygen delivery to tissues."
+    purpose_in_plant: "CO is the primary toxic hazard in all three major steel plant gases (COG, BFG, LDG). The 50 ppm TWA limit in the HIRA is the statutory threshold that determines whether work can proceed."
+    how_it_works: "CO is produced by partial oxidation of carbon. Toxicologically, CO competes with O2 for binding sites on haemoglobin, forming carboxyhaemoglobin (COHb). COHb cannot carry oxygen; tissues become hypoxic despite normal breathing. The effect accumulates over the TWA period."
+    where_in_plant: "Present in all steel plant fuel gases; can be released wherever gas pipelines, instruments, valves or flanges are opened."
+    operating_conditions:
+      - value: "50"
+        unit: "ppm"
+        basis: "OSHA permissible exposure limit (PEL) – 8-hour TWA"
+        source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+      - value: "35"
+        unit: "ppm"
+        basis: "NIOSH recommended exposure limit (REL) – 8-hour TWA"
+        source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+      - value: "200"
+        unit: "ppm"
+        basis: "NIOSH REL ceiling – not to exceed at any time"
+        source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+      - value: "1500"
+        unit: "ppm"
+        basis: "IDLH (Immediately Dangerous to Life and Health) – NIOSH"
+        source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+      - value: "50"
+        unit: "ppm (55 mg/m³)"
+        basis: "Factories Act 1948 India Second Schedule CO TWA – the limit used in this HIRA"
+        source: {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+    failure_modes:
+      - "Sensor cross-sensitivity: some CO sensors are tripped by H2 or other gases, giving false readings"
+      - "Detector not calibrated → worker enters lethal atmosphere trusting a false 'clear' reading"
+    hazards_to_people:
+      - "50–100 ppm: headache, slight dizziness after 2–3 hours exposure."
+      - "200 ppm: headache within 2 hours."
+      - "400 ppm: frontal headache within 1–2 hours; life-threatening after 3 hours."
+      - "1500 ppm (IDLH): loss of consciousness, death within 1 hour."
+      - "CO is odourless and colourless – there is no sensory warning."
+    usual_safeguards:
+      - "Portable electrochemical CO detector carried by every worker; bump-tested before each shift"
+      - "TWA monitor to track cumulative exposure over shift"
+      - "Withdrawal limit: evacuate if reading reaches 50 ppm"
+      - "SCBA or airline breathing apparatus where CO cannot be excluded"
+    substance_extras:
+      density_vs_air: "CO is almost the same density as air (relative molecular mass 28 vs air 29); it disperses throughout the working atmosphere and does not stratify."
+      odour: "Completely odourless and colourless – no sensory warning whatsoever."
+    common_confusions:
+      - "CO (carbon monoxide) ≠ CO2 (carbon dioxide). CO is acutely toxic at ppm levels; CO2 is an asphyxiant at percent levels."
+      - "TWA 50 ppm does not mean 50 ppm is safe for a moment – it is the 8-hour average limit. Short peaks well above 50 ppm can still accumulate a dangerous TWA."
+    related: [K02, K03, K04, K13, K20, K27, K34]
+    sources:
+      - {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+      - {url: "https://en.wikipedia.org/wiki/Carbon_monoxide", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "Whether RINL-VSP uses the Indian Factories Act limit (50 ppm) or a more restrictive plant standard"
+      - "Whether SCBA is mandatory when CO > 50 ppm or only recommended"
+
+  # ─── K07 Gas distribution system ─────────────────────────────────────────────
+  - id: K07
+    term: "Gas distribution system (steel plant internal fuel gas network)"
+    type: system
+    one_line: "The gas distribution system is the network of pipelines, gas holders, compressors, valves and metering points that move fuel gases from their production source to users across the plant."
+    purpose_in_plant: "It delivers COG, BFG, LDG and mixed gas at the pressure and flow needed by each consuming unit. Instruments (the subject of this HIRA) are mounted on this network to measure and control the distribution."
+    how_it_works: "Gas produced at coke ovens, blast furnaces and converters is collected and fed into mains. Gas holders provide buffer storage and pressure stability. Pressure regulating valves maintain distribution pressure. Metering stations (flow transmitters, pressure transmitters, analyzers) provide control-room visibility."
+    where_in_plant: "Pipelines run overhead (pipe racks) across the entire plant. Major mains are 300–1200 mm diameter; instrument tappings are 25–50 mm branch lines."
+    hazards_to_people:
+      - "Any maintenance on the system exposes workers to pressurised toxic and flammable gas."
+      - "Instruments mounted on the main contain the same gas as the main; removing them without isolation releases the full main inventory."
+    failure_modes:
+      - "Pipe corrosion → wall thinning → sudden rupture"
+      - "Flange joint failure → jet release of toxic/flammable gas"
+      - "Instrument nozzle weld failure"
+    usual_safeguards:
+      - "Permit to work before any intervention on the gas network"
+      - "Root valve (isolation valve) at each instrument tapping"
+      - "Gas detection in all maintenance areas"
+    why_humans_work_on_it: "Instruments require periodic calibration, replacement on failure, and periodic inspection. Access to the instrument requires entering the gas network area and working close to pressurised toxic gas connections."
+    related: [K08, K09, K10, K11, K18, K19]
+    sources:
+      - {url: "https://www.ispatguru.com/blast-furnace-ironmaking/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Gas distribution pipeline pressures at tapping points on COG, BFG, LDG and mixed gas mains at RINL-VSP"
+
+  # ─── K08 Pressure transmitter ─────────────────────────────────────────────────
+  - id: K08
+    term: "Pressure transmitter [process pressure transmitter, gauge/absolute pressure transmitter]"
+    type: equipment
+    one_line: "A pressure transmitter converts the pressure of a gas or liquid it is connected to into an electrical signal (typically 4–20 mA) that is sent to a control system."
+    purpose_in_plant: "On gas mains, pressure transmitters measure and monitor the gas pressure at key points to control distribution and detect leaks. They are the instruments described in this HIRA as 'pressure transmitters'."
+    how_it_works: "Process pressure pushes on a sensing diaphragm. Deformation of the diaphragm is detected by a piezoresistive or capacitive element, which converts it to a voltage. A circuit converts the voltage to a 4–20 mA loop current proportional to the measured pressure. Modern transmitters also support HART digital communication for remote configuration."
+    where_in_plant: "Mounted directly on gas pipeline tappings (impulse lines) or on vessels. Located wherever pressure measurement is required: main header, gas holder, before and after control valves."
+    operating_conditions:
+      - value: "4 to 20"
+        unit: "mA"
+        basis: "Standard output signal range (4 mA = zero, 20 mA = full span)"
+        source: {url: "https://www.fujielectric.com/products/measurement/pressure_transmitter/", publisher: "Fuji Electric", date_read: "2026-11-29"}
+    failure_modes:
+      - "Diaphragm rupture → gas escapes through the transmitter body into the atmosphere during removal"
+      - "Plugged impulse line → transmitter reads falsely low, operator unaware of pressure build-up"
+      - "Electronic failure → output stuck at 4 mA (reads zero) or 20 mA (reads full scale)"
+    hazards_to_people:
+      - "During removal: residual gas in impulse line and transmitter body escapes when flanges or compression fittings are broken. Toxic (CO) and/or flammable gas."
+      - "Struck-by hazard from pressurised release if isolation has not fully depressurised the connection."
+    usual_safeguards:
+      - "Close root valve (isolates from main), close secondary isolation valve, bleed residual pressure through drain or vent valve before disconnecting"
+      - "CO measurement before and after venting the impulse line"
+    why_humans_work_on_it: "Replacement on failure, annual calibration, preventive maintenance. Requires physical disconnection from the process when faulty."
+    common_confusions:
+      - "Pressure transmitter vs pressure gauge: a gauge reads locally on a dial; a transmitter sends a signal to the control room."
+      - "Gauge pressure vs absolute pressure transmitters: gauge measures above atmospheric; absolute measures from zero. Both types appear on gas systems."
+    related: [K09, K10, K18, K19]
+    sources:
+      - {url: "https://www.fujielectric.com/products/measurement/pressure_transmitter/", publisher: "Fuji Electric", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "Exact tag numbers of pressure transmitters in scope"
+      - "Design pressure range and line pressure at tapping points"
+
+  # ─── K09 Differential pressure transmitter ───────────────────────────────────
+  - id: K09
+    term: "Differential pressure transmitter (DP transmitter) [DPT, differential pressure cell]"
+    type: equipment
+    one_line: "A DP transmitter measures the pressure difference between two points and converts it to a 4–20 mA signal; on gas pipes it is typically used to measure flow or level."
+    purpose_in_plant: "DP transmitters with orifice plates or Venturi tubes measure gas flow in mains. They have two impulse lines (high-pressure side and low-pressure side), both of which must be isolated and drained before maintenance, doubling the isolation steps required."
+    how_it_works: "Two impulse lines connect the high-pressure and low-pressure tappings to the transmitter. Pressure difference deflects an internal diaphragm. A three-valve manifold (two block valves + one equalising valve) allows isolation of each side individually and equalisation for zero-calibration."
+    where_in_plant: "Mounted below gas pipelines (impulse lines slope down to drain condensate). Common on main gas headers for flow measurement, and on filters for differential pressure monitoring."
+    failure_modes:
+      - "One impulse line blocked → false differential reading"
+      - "Equalising valve left open → reads zero regardless of actual flow"
+      - "Condensate flooding impulse line → erratic reading; liquid carry-over when draining"
+    hazards_to_people:
+      - "Same as K08 pressure transmitter but with two impulse lines to isolate/drain – greater opportunity for a residual-gas release if one side is not fully drained."
+    usual_safeguards:
+      - "Three-valve manifold procedure: close high-side block → close low-side block → open equaliser to vent → then disconnect"
+    why_humans_work_on_it: "Same as K08. DP transmitters also require periodic impulse-line flushing to clear condensate blockages."
+    related: [K08, K10, K18, K19]
+    sources:
+      - {url: "https://www.fujielectric.com/products/measurement/pressure_transmitter/", publisher: "Fuji Electric", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "Whether DP transmitters on gas lines at RINL-VSP use two-valve or three-valve manifolds"
+
+  # ─── K10 Impulse lines ────────────────────────────────────────────────────────
+  - id: K10
+    term: "Impulse lines (instrument tapping lines) [instrument root line, sensing line, capillary]"
+    type: equipment
+    one_line: "An impulse line is the small-bore tube or pipe that connects the main process pipeline to a pressure or differential pressure transmitter, carrying process fluid (gas or liquid) to the instrument."
+    purpose_in_plant: "Impulse lines are the conduit through which gas pressure reaches the transmitter sensing element. Isolating and draining them is the key physical step that prevents gas exposure during transmitter removal."
+    how_it_works: "A threaded or flanged tapping nozzle on the main pipeline connects to a root valve. After the root valve, a small-bore tube (typically 1.5–2 cm diameter, stainless steel or carbon steel) runs to the transmitter, with an isolation valve close to the transmitter. A drain or vent valve is located at the lowest or end point to allow the tube to be vented to atmosphere."
+    where_in_plant: "Run from the process pipe to the transmitter, distances of 10–50 m in some steel plant installations. For DP transmitters, two impulse lines run to each side of the transmitter."
+    operating_conditions:
+      - value: "1.5 to 2"
+        unit: "cm (internal diameter)"
+        basis: "Typical impulse line bore for gas service"
+        source: {url: "https://www.powermag.com/best-practices-for-installing-pressure-instruments/", publisher: "Power Magazine", date_read: "2026-11-29"}
+      - value: "10 to 50"
+        unit: "m"
+        basis: "Typical impulse line length in industrial installations"
+        source: {url: "https://www.powermag.com/best-practices-for-installing-pressure-instruments/", publisher: "Power Magazine", date_read: "2026-11-29"}
+    failure_modes:
+      - "Corrosion on external surface of small-bore tube → wall failure, gas jet release"
+      - "Condensate or liquid accumulation in line → gas cannot reach transmitter (blocked reading) OR violent liquid ejection when drain valve opened"
+      - "Root valve seat erosion → cannot fully isolate; residual flow past 'closed' valve"
+    hazards_to_people:
+      - "Opening drain valve on a pressurised impulse line without first closing root valve → high-velocity jet of gas at face level."
+      - "Residual gas in impulse line after root valve closed: volume is small but concentration is 100% process gas; must be vented to safe point."
+    usual_safeguards:
+      - "Close root valve first, then open drain slowly, allow residual pressure to bleed off, verify zero before disconnecting tubing"
+      - "CO monitor at nose level while venting"
+    why_humans_work_on_it: "Must be isolated and drained every time the transmitter is removed. Also periodically blown-down to clear condensate blockages."
+    related: [K08, K09, K18, K19]
+    sources:
+      - {url: "https://www.powermag.com/best-practices-for-installing-pressure-instruments/", publisher: "Power Magazine", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Impulse line material and isolation valve type at RINL-VSP (root valve, needle valve, ball valve?)"
+      - "Drain/vent location and direction (vented to atmosphere or to safe point?)"
+
+  # ─── K11 Gas analyzer ─────────────────────────────────────────────────────────
+  - id: K11
+    term: "Gas analyzer (process gas analyzer) [in-line analyzer, extractive analyzer]"
+    type: equipment
+    one_line: "A process gas analyzer continuously or periodically measures the chemical composition of a gas stream and sends the result to the control system."
+    purpose_in_plant: "Gas analyzers on COG/BFG/LDG lines measure composition (CO, CO2, H2, calorific value) for combustion control and safety. They are more complex to remove than transmitters because the sample extraction system must also be isolated."
+    how_it_works: "An extractive analyzer withdraws a sample from the main through a sample probe, conditions it (filter, cooler, dryer) and passes it through a measurement cell (infrared cell for CO/CO2, thermal conductivity detector for H2). An in-situ analyzer (less common) measures directly in the pipe without extraction."
+    where_in_plant: "Analyzer shelters near gas mains, with sample probes penetrating the main. Can be on main headers or at consumer tie-ins."
+    hazards_to_people:
+      - "Sample extraction system contains full-concentration process gas; disconnecting any fitting exposes the worker to gas."
+      - "Analyzer cabinets can accumulate gas if the sample return or purge is not working."
+    related: [K07, K08, K11, K13]
+    sources:
+      - {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Types and locations of analyzers in scope at RINL-VSP"
+
+  # ─── K12 Pressure switch ──────────────────────────────────────────────────────
+  - id: K12
+    term: "Pressure switch (instrument) [electromechanical pressure switch, PSH, PSL]"
+    type: equipment
+    one_line: "A pressure switch is a device that opens or closes an electrical contact when gas or liquid pressure crosses a preset threshold, triggering an alarm or interlock."
+    purpose_in_plant: "On gas mains, pressure switches activate high/low-pressure alarms and shutdown interlocks. Maintenance involves the same process isolation steps as a transmitter."
+    how_it_works: "A pressure-sensing element (piston or diaphragm) moves against a spring. When pressure reaches the set point, the element trips a microswitch. The electrical contact change signals an alarm or activates a shutdown."
+    where_in_plant: "Same locations as pressure transmitters: gas mains, gas holders, regulators. Usually identified by tag codes PSH (pressure switch high) or PSL (pressure switch low)."
+    hazards_to_people:
+      - "Same as K08 pressure transmitter: gas in the connection is released when the switch is removed."
+    related: [K08, K10, K18, K19]
+    sources:
+      - {url: "https://www.fujielectric.com/products/measurement/pressure_transmitter/", publisher: "Fuji Electric", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether pressure switches at RINL-VSP use impulse lines or direct-mount connections"
+
+  # ─── K13 Portable gas detector / CO monitor ──────────────────────────────────
+  - id: K13
+    term: "Portable gas detector / CO monitor [handheld CO meter, personal gas monitor, 4-gas monitor]"
+    type: equipment
+    one_line: "A portable gas detector is a handheld or body-worn instrument that measures gas concentrations in the air around the worker and alarms when a hazardous level is detected."
+    purpose_in_plant: "It is the primary tool that tells workers whether CO is below 50 ppm before and after isolating impulse lines. The HIRA requires a 'properly calibrated portable monitor' as a control."
+    how_it_works: "An electrochemical cell with a CO-selective membrane generates a small current proportional to CO concentration. The current is amplified and displayed in ppm. The instrument also typically has an audible/visual alarm at a pre-set threshold (usually 10, 25 or 50 ppm CO)."
+    where_in_plant: "Worn clipped to clothing at breathing-zone height (lapel or chest). Taken to the work site and held at the work point before and after each isolation step."
+    operating_conditions:
+      - value: "0 to 500"
+        unit: "ppm"
+        basis: "Typical measurement range for CO electrochemical sensor"
+        source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+    failure_modes:
+      - "Sensor expired (electrochemical cells have 2-year life) → reads falsely low or zero"
+      - "Calibration drift → incorrect alarm threshold"
+      - "Bump-test not performed → sensor failure not detected before use"
+      - "Cross-sensitivity to H2 → false positive reading in areas where H2 is present (COG lines)"
+    hazards_to_people:
+      - "A failed or uncalibrated detector provides false confidence; a worker enters a CO-laden atmosphere trusting a zero reading."
+    usual_safeguards:
+      - "Bump test (brief exposure to known concentration span gas) before each use"
+      - "Annual factory calibration by manufacturer or laboratory"
+      - "Replace electrochemical cell per manufacturer schedule (typically 2 years)"
+    related: [K06, K20]
+    sources:
+      - {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "Whether RINL-VSP specifies a particular model/sensor type for CO monitoring"
+      - "Bump-test and calibration frequency required by RINL-VSP procedure"
+
+  # ─── K14 Exposure to leakage of gases (toxic gas exposure hazard) ─────────────
+  - id: K14
+    term: "Exposure to leakage of gases (toxic gas exposure hazard)"
+    type: hazard
+    one_line: "Gas exposure occurs when residual process gas escapes from an opened instrument connection and raises the CO concentration in the worker's breathing zone above a safe limit."
+    purpose_in_plant: "Hazard 1 in this HIRA. The primary hazard for instrumentation maintenance on gas systems. If CO ≥ 50 ppm, the job must stop."
+    how_it_works: "During isolation of an impulse line, residual gas in the tube must be vented. If the root valve does not fully isolate, process gas continues to flow. Venting to atmosphere in a low-ventilation location causes CO to build up. The worker breathes the gas mixture and absorbs CO through the lungs."
+    where_in_plant: "At instrument connections anywhere on the COG, BFG, LDG and mixed gas systems."
+    hazards_to_people:
+      - "CO > 50 ppm: beginning of overexposure zone."
+      - "CO > 200 ppm: acute symptoms within minutes; possible incapacitation."
+      - "CO > 1500 ppm (IDLH): rapid loss of consciousness and risk of death without rescue."
+    usual_safeguards:
+      - "Isolate and drain before work (K18, K19)"
+      - "CO monitor at nose level throughout work (K13, K20)"
+      - "15-minute time limit if CO is between acceptable level and evacuation limit (K21)"
+      - "PPE including SCBA if isolation cannot reduce CO below 50 ppm"
+    failure_modes:
+      - "Root valve fails to isolate fully → continuous gas bleed even after 'isolation'"
+      - "Adjacent equipment fails during work → new gas source appears"
+    related: [K02, K03, K04, K06, K10, K18, K19, K20]
+    sources:
+      - {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "What RINL-VSP's stop-work CO concentration is (whether it is 50 ppm or a lower plant threshold)"
+      - "Whether SCBA is mandatory above 50 ppm or the work stops entirely"
+
+  # ─── K15 Equipment handling hazard ───────────────────────────────────────────
+  - id: K15
+    term: "Equipment handling hazard (manual handling, struck-by)"
+    type: hazard
+    one_line: "Equipment handling hazards arise when workers carry, connect or disconnect field instruments, risking cuts from sharp fittings, sprains from awkward postures, and fractures from dropped equipment."
+    purpose_in_plant: "Hazard 2 in this HIRA. The transmitters and analyzers are heavy (2–15 kg) and are mounted in overhead or confined locations. The risk is mechanical injury from the equipment itself."
+    where_in_plant: "At instrument locations on gas pipelines; often elevated on platforms or in awkward angles."
+    hazards_to_people:
+      - "Cuts from sharp tubing fittings, instrument flanges and tools."
+      - "Sprain or fracture from dropped instruments or awkward lifts."
+      - "Struck-by if a flange bolt shears under load."
+    related: [K16, K23]
+    sources:
+      - {url: "https://www.ispatguru.com/blast-furnace-ironmaking/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Typical instrument weights and mounting heights at RINL-VSP"
+
+  # ─── K16 Slip and fall hazard ─────────────────────────────────────────────────
+  - id: K16
+    term: "Slip and fall hazard"
+    type: hazard
+    one_line: "Slip and fall hazards in gas system maintenance arise from wet or oily surfaces on walkways and platforms caused by gas condensate or drain-off water during impulse line draining."
+    purpose_in_plant: "Hazard 3 in this HIRA. The control is good housekeeping and use of handrails."
+    where_in_plant: "On pipe racks, instrument platforms, stairs and walkways near gas lines where condensate or draining liquid can wet the floor."
+    hazards_to_people:
+      - "Sprain, cut or fracture from a fall at ground level."
+      - "Severe injury or death from a fall from an elevated platform (>2 m)."
+    related: [K15]
+    sources:
+      - {url: "https://www.ispatguru.com/blast-furnace-ironmaking/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Height of elevated platforms where RINL-VSP instrument maintenance is typically performed"
+
+  # ─── K17 Clearance / Permit to Work ──────────────────────────────────────────
+  - id: K17
+    term: "Clearance / Permit to Work (competent authority) [PTW, work permit, clearance certificate]"
+    type: control
+    one_line: "A permit to work is a formal written authorisation that specifies what work is to be done, the hazards present, the controls in place, and who is responsible – issued before any hazardous maintenance begins."
+    purpose_in_plant: "In this HIRA, clearance from a competent authority is listed as the first control for Hazard 1. It is the administrative gate that prevents unplanned, uncontrolled access to gas systems."
+    how_it_works: "A supervisor or safety officer (the 'competent authority') reviews the job, checks that isolation has been or will be done, specifies required PPE and monitoring, and signs the permit. The worker carries the permit at the job site. The permit is cancelled on job completion and isolation is removed."
+    where_in_plant: "Required before work at any gas system component across the whole plant."
+    hazards_to_people:
+      - "Without a permit, isolation steps may be skipped, gas detectors not taken, PPE not worn – all controls in the HIRA depend on the permit process being followed."
+    usual_safeguards:
+      - "Pre-job inspection by issuing authority"
+      - "Copy of permit retained at control room and job site"
+      - "Time limit on permit (typically one shift); cancelled and re-issued for multi-day jobs"
+    related: [K18, K19, K35]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Permit_to_work", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "RINL-VSP permit number format and issuing authority for gas system work"
+      - "Whether the permit is electronic or paper at RINL-VSP"
+
+  # ─── K18 Process isolation ────────────────────────────────────────────────────
+  - id: K18
+    term: "Process isolation of transmitter (isolation valve, root valve) [instrument isolation, LOTO, lockout/tagout]"
+    type: control
+    one_line: "Process isolation means closing the valve(s) between the instrument and the pressurised gas main so that gas can no longer flow to the instrument during maintenance."
+    purpose_in_plant: "Listed as a control for Hazard 1. This is the first physical barrier against gas exposure. Without isolation, the instrument and its connections are live with process gas at full pressure and concentration."
+    how_it_works: "Close the root valve (the valve closest to the main pipeline). For DP transmitters, close both block valves of the three-valve manifold. Apply a lockout device (padlock) on the valve and tag it to prevent accidental re-opening. The transmitter and impulse line are now physically disconnected from the flowing main (though they still contain residual trapped gas at line pressure)."
+    where_in_plant: "Root valve: mounted directly on the pipeline nozzle. Secondary isolation valve: mounted close to the transmitter. Lockout applied at the root valve or manifold."
+    failure_modes:
+      - "Root valve seat worn: valve appears closed but gas bypasses the seat ('leak-past')"
+      - "Lockout device not applied: valve re-opened by another worker who is unaware of the maintenance"
+    hazards_to_people:
+      - "Inadequate isolation: worker opens the instrument connection with live gas still flowing; jet release."
+    usual_safeguards:
+      - "Verify isolation by confirming zero pressure at drain valve before disconnecting"
+      - "Lockout/tagout (LOTO) on all isolation valves"
+      - "CO measurement after isolation confirms whether gas has been successfully excluded"
+    related: [K10, K19, K17]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Lockout_tagout", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "LOTO procedure reference at RINL-VSP"
+      - "Whether blind flanges (spectacle blinds) are required for specific lines"
+
+  # ─── K19 Impulse line shutdown, drain and blowdown ───────────────────────────
+  - id: K19
+    term: "Impulse line shutdown, drain and blowdown [instrument tapping depressurisation, blowdown procedure]"
+    type: control
+    one_line: "After isolation, the residual gas trapped in the impulse line must be vented slowly to atmosphere or a safe point to bring the line to zero pressure and zero concentration before the instrument is disconnected."
+    purpose_in_plant: "Listed as a control for Hazard 1. Even after root valve isolation, the impulse line holds gas at full line pressure in a small volume. Venting this removes the residual hazardous inventory."
+    how_it_works: "Open the drain or vent valve on the impulse line slowly. Gas (and any condensate) bleeds out. Continue until a CO meter confirms the vented stream reads near zero. Close drain valve. The line is now safe to open. The vent should discharge to a safe, ventilated area – not inside an enclosed cabinet."
+    where_in_plant: "Drain/vent valve on the impulse line, typically at the lowest point for liquid drains or at the transmitter body for gas vents."
+    hazards_to_people:
+      - "Gas jet from drain valve if opened too fast (pressurised release)."
+      - "CO accumulation at face height if vented in enclosed space."
+    usual_safeguards:
+      - "Open drain valve slowly (quarter-turn at a time)"
+      - "Stand upwind of vent outlet"
+      - "CO monitor at nose level while venting"
+      - "Do not disconnect tubing until CO meter reads < 50 ppm"
+    related: [K10, K18, K20]
+    sources:
+      - {url: "https://www.powermag.com/best-practices-for-installing-pressure-instruments/", publisher: "Power Magazine", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Safe vent direction and discharge point for impulse lines at RINL-VSP"
+      - "Whether drain valves discharge to a closed recovery system or open atmosphere"
+
+  # ─── K20 CO concentration measurement before work ────────────────────────────
+  - id: K20
+    term: "CO concentration measurement before work (50 ppm TWA limit)"
+    type: control
+    one_line: "Before work starts, a calibrated portable CO monitor is used to confirm that the CO level in the work area is below 50 ppm; if it exceeds 50 ppm, work cannot proceed."
+    purpose_in_plant: "This is the quantitative go/no-go decision point. The 50 ppm TWA is the statutory limit under the Factories Act 1948 Second Schedule and is explicitly named in the HIRA."
+    how_it_works: "Worker holds or wears the CO monitor at nose height in the exact work position. Reading is noted. After isolating the impulse line, the monitor is used again to confirm that the isolation has effectively reduced CO to < 50 ppm. Both readings must be recorded."
+    where_in_plant: "At the instrument location, at nose height of the worker carrying out the job."
+    operating_conditions:
+      - value: "50"
+        unit: "ppm"
+        basis: "Factories Act 1948 Second Schedule CO TWA – go/no-go limit used in this HIRA"
+        source: {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+    failure_modes:
+      - "Monitor not calibrated → false 'clear' reading; worker proceeds into dangerous atmosphere"
+      - "Monitor placed at wrong location (not at nose height) → misses local accumulation"
+      - "Wind direction shifts during work → CO source moves into work zone undetected"
+    usual_safeguards:
+      - "Bump-test before each shift; factory calibration schedule"
+      - "Continuous monitoring, not just pre-job spot check"
+    related: [K06, K13, K27, K34]
+    sources:
+      - {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "Whether RINL-VSP uses a stop-work threshold lower than 50 ppm for specific gases or areas"
+      - "Whether the CO reading is recorded on the work permit form"
+
+  # ─── K21 15-minute exposure limit for CO (STEL) ──────────────────────────────
+  - id: K21
+    term: "15-minute exposure limit for CO (STEL concept)"
+    type: control
+    one_line: "The HIRA limits worker exposure in the gas area to 15 minutes, applying the STEL (short-term exposure limit) principle: even if CO is below the TWA limit, prolonged stay accumulates dose."
+    purpose_in_plant: "This is the time-based control for Hazard 1 when CO is in the acceptable zone but other risks exist. It is a secondary control supplementing the CO measurement."
+    how_it_works: "STEL is a concentration ceiling for a 15-minute period with no more than four such periods per shift and 60-minute rest between exposures (ACGIH STEL concept). The HIRA does not state an STEL concentration – it simply limits on-site time to 15 minutes, which is consistent with the ACGIH STEL definition period."
+    where_in_plant: "Applied at the work site for all maintenance on gas system instruments."
+    related: [K06, K20, K34]
+    sources:
+      - {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether RINL-VSP specifies an STEL concentration or only the 15-minute time limit"
+      - "What action is required when 15 minutes elapses: withdraw and wait, or stop and re-permit?"
+
+  # ─── K22 PPE for gas work ─────────────────────────────────────────────────────
+  - id: K22
+    term: "PPE for gas work (breathing protection, eye protection) [SCBA, air-line BA, gas mask, full-face respirator]"
+    type: control
+    one_line: "PPE for gas system maintenance includes respiratory protection (to prevent CO and gas inhalation), eye/face protection (from pressurised gas jets), and body protection; it is the last line of defence after engineering controls."
+    purpose_in_plant: "Listed as a control in the HIRA ('Usage of all applicable PPEs'). SG-18 governs the specific PPE types required at RINL-VSP."
+    how_it_works: "For CO/gas work: Self-Contained Breathing Apparatus (SCBA) or airline breathing apparatus if CO cannot be excluded; gas cartridge respirator is not effective against CO. Safety glasses or face shield to prevent gas jet to eyes. Chemical-resistant gloves. Safety boots with slip-resistant soles."
+    where_in_plant: "Worn at the instrument work site. SCBA stored at nearest safe refuge point; must be donned before approaching if CO > limit."
+    hazards_to_people:
+      - "SCBA cylinders have limited duration (30–60 min); worker may run out of air inside a hazardous zone."
+    usual_safeguards:
+      - "SCBA air-cylinder pressure checked before donning"
+      - "Buddy system: never enter gas area alone with BA"
+    related: [K30, K40]
+    sources:
+      - {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Specific PPE list for COG/BFG/LDG instrument maintenance at RINL-VSP per SG-18"
+      - "Whether SCBA is mandatory above 50 ppm or only recommended"
+
+  # ─── K23 Non-sparking tools ───────────────────────────────────────────────────
+  - id: K23
+    term: "Non-sparking tools / grease-applied tools [beryllium copper tools, brass tools, spark-free tools]"
+    type: control
+    one_line: "Non-sparking tools are made from alloys (beryllium copper, brass, aluminium bronze) that do not generate sparks when struck against metal, preventing ignition of flammable gas atmospheres."
+    purpose_in_plant: "Listed as the control for Hazard 2 (Equipment Handling) in this HIRA. COG is highly flammable (LEL 4.4 %); a spark from a steel tool in a COG atmosphere can ignite it."
+    how_it_works: "Hard alloys like beryllium copper (Be-Cu) are hard enough for mechanical work but do not generate incendive sparks when impacted. Grease-applied tools (ordinary steel tools coated with thick grease) achieve the same result by preventing metal-to-metal contact."
+    where_in_plant: "Required in any classified (Zone 1 or Zone 2) flammable gas area where COG, BFG or mixed gas is present."
+    hazards_to_people:
+      - "Using ordinary steel tools in a COG/flammable gas area: a struck blow can produce a spark, igniting the mixture and causing a fireball."
+    usual_safeguards:
+      - "Tool inventory tagged 'non-sparking' and colour-coded for easy identification"
+      - "Visual inspection of tools before use to confirm no steel contamination"
+    common_confusions:
+      - "Non-sparking tools are still conductive; they do not protect against electrical hazards."
+      - "Aluminium tools can generate thermite sparks on rusty (iron oxide) surfaces – not suitable everywhere."
+    related: [K02, K15]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Lockout_tagout", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "RINL-VSP tool policy: beryllium copper or brass? Any exceptions for specific job types?"
+
+  # ─── K24 MSDS / SDS ───────────────────────────────────────────────────────────
+  - id: K24
+    term: "MSDS / SDS (Material Safety Data Sheet) [Safety Data Sheet, GHS SDS, chemical safety sheet]"
+    type: method
+    one_line: "An MSDS or SDS is a standardised document that lists a substance's hazards, exposure limits, first aid, handling, storage, PPE and emergency response information."
+    purpose_in_plant: "The HIRA references MSDS as a source of safety guidance for each gas (Hazard 1, control item i). The worker must consult the relevant gas MSDS before starting work."
+    how_it_works: "The GHS (Globally Harmonised System) format defines 16 sections: identification, hazard classification, composition, first aid, fire-fighting, accidental release, handling/storage, exposure controls/PPE, physical/chemical properties, stability, toxicological information, ecological, disposal, transport, regulatory, other."
+    where_in_plant: "Maintained in the site chemical register. For COG/BFG/LDG, the MSDS is specific to the plant's gas composition."
+    related: [K42]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Safety_data_sheet", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: high
+    plant_to_confirm:
+      - "RINL-VSP MSDS document references for COG, BFG, LDG and mixed gas"
+
+  # ─── K25 Toolbox talk / TBT ───────────────────────────────────────────────────
+  - id: K25
+    term: "Safety aspects discussion before job (toolbox talk / TBT) [pre-job briefing, task safety analysis brief]"
+    type: control
+    one_line: "A toolbox talk is a brief (5–15 minute) safety meeting held at the work site, immediately before the job, covering the specific hazards, controls, PPE and emergency procedures for that day's task."
+    purpose_in_plant: "Listed as the first control in the HIRA. It ensures every person in the work team knows the hazards and their role before touching any equipment."
+    how_it_works: "The job supervisor leads the talk using the HIRA or a task-specific checklist as an agenda. Workers confirm understanding and can raise concerns. The MRS procedure (K26) governs the format at RINL-VSP."
+    where_in_plant: "At the work site or a nearby safe area before work begins."
+    related: [K26, K41]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether TBT attendance is recorded and filed with the permit"
+
+  # ─── K26 MRS procedure ────────────────────────────────────────────────────────
+  - id: K26
+    term: "MRS procedure (QSHE-P-S-MRS-01) [Morning Review of Safety, Management Review of Safety – inference only]"
+    type: method
+    one_line: "The MRS procedure at RINL-VSP is an internal controlled document that defines how the pre-job safety briefing ('safety aspects discussion') is to be conducted before any maintenance task."
+    purpose_in_plant: "Referenced in Hazard 1 controls. The HIRA states that safety aspects are discussed 'as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01'."
+    how_it_works: "The full text of QSHE-P-S-MRS-01 is not publicly available. 'MRS' may stand for 'Morning Review of Safety' or 'Management Review of Safety' – this is an inference, not a confirmed fact."
+    where_in_plant: "Internal RINL-VSP controlled procedure."
+    method_extras:
+      steps: "Not publicly known. Part B must supply the content."
+      note: "INFERENCE: 'MRS' likely refers to a structured pre-job safety review process; actual steps are defined in the RINL-VSP controlled document and must not be assumed."
+    related: [K25, K41]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: low
+    plant_to_confirm:
+      - "Full text and expansion of 'MRS' in QSHE-P-S-MRS-01"
+      - "What the MRS procedure requires the supervisor to cover before each job"
+
+  # ─── K27 Factories Act 1948 Second Schedule ───────────────────────────────────
+  - id: K27
+    term: "Factories Act 1948 (India) - Second Schedule - CO 50 ppm TWA [Indian occupational exposure limits]"
+    type: standard
+    one_line: "The Second Schedule of the Factories Act 1948 is India's statutory list of maximum permissible concentrations (MPCs) for hazardous chemicals in factory workplaces."
+    purpose_in_plant: "It provides the legal basis for the 50 ppm CO TWA used as the go/no-go limit in this HIRA. It is a statutory requirement, not just a guideline."
+    where_in_plant: "Applies to all factory operations in India, including RINL-VSP."
+    standard_extras:
+      issuer: "Parliament of India / Ministry of Labour"
+      version_or_date: "1948 (amended periodically)"
+      who_it_applies_to: "All factories registered under the Factories Act 1948, including RINL-VSP"
+      co_twa: "50 ppm (55 mg/m³) – 8-hour time-weighted average"
+      co_stel: "400 ppm (440 mg/m³) – short-term exposure limit"
+      clause_reference: "Second Schedule (Section 41F reference), Factories Act 1948"
+    operating_conditions:
+      - value: "50"
+        unit: "ppm (55 mg/m³)"
+        basis: "CO 8-hour TWA – Second Schedule Factories Act 1948 India"
+        source: {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+      - value: "400"
+        unit: "ppm (440 mg/m³)"
+        basis: "CO short-term exposure limit (STEL) – Second Schedule"
+        source: {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+    hazards_to_people:
+      - "Exceeding the TWA creates a legal breach for the employer and indicates unsafe worker exposure."
+    related: [K06, K20, K28, K34]
+    sources:
+      - {url: "https://www.advocatekhoj.com/library/acts/factories/chapter-10.php", publisher: "advocatekhoj.com", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether RINL-VSP applies a more restrictive internal limit than 50 ppm TWA"
+
+  # ─── K28 Factories Act Section 36 ────────────────────────────────────────────
+  - id: K28
+    term: "Factories Act 1948 Section 36 - dangerous fumes and gases [confined space dangerous fumes India]"
+    type: standard
+    one_line: "Section 36 of the Factories Act 1948 prohibits entry into any confined space or chamber containing dangerous fumes or gases unless specific conditions are met."
+    purpose_in_plant: "Listed as a legal requirement in this HIRA. It imposes the obligation to measure gas concentration, certify safety by a competent person, and provide breathing apparatus."
+    where_in_plant: "Applies to any enclosed or partly enclosed space in any Indian factory where dangerous gas can accumulate."
+    standard_extras:
+      issuer: "Parliament of India / Ministry of Labour"
+      version_or_date: "1948"
+      who_it_applies_to: "All Indian factories"
+      key_provision: "No person shall enter any chamber, tank, vat, pit, pipe, flue or other confined space in which any gas, fume, vapour or dust is likely to be present unless: (a) a certificate of safety is given by a competent person, OR (b) the person is provided with a suitable breathing apparatus, belt, and lifeline, with a person outside to control the lifeline."
+      note: "The section applies to confined space entry. Whether the instrument maintenance locations in this HIRA are legally 'confined spaces' under Indian rules must be confirmed in Part B."
+    hazards_to_people:
+      - "Without the prescribed controls, entry into a gas-filled space is a criminal offence under the Act and immediately hazardous."
+    related: [K27, K35, K17]
+    sources:
+      - {url: "https://www.lawgist.in/acts/factories-act-1948/section-36/", publisher: "lawgist.in", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether instrument maintenance locations at RINL-VSP are classified as confined spaces"
+      - "Who is the 'competent person' under Section 36 at RINL-VSP"
+
+  # ─── K29 SG-21 ───────────────────────────────────────────────────────────────
+  - id: K29
+    term: "SG-21 (Safety Guidelines Iron & Steel Industry - Handling of Fuel Gases) [Ministry of Steel safety guideline SG-21]"
+    type: standard
+    one_line: "SG-21 is an Indian Ministry of Steel safety guideline that covers the safe handling, distribution, maintenance and emergency response for fuel gases (COG, BFG, LDG, mixed gas) in integrated steel plants."
+    purpose_in_plant: "Listed as an 'other requirement' in the HIRA. SG-21 is the industry-specific standard that all the gas-handling controls in this HIRA are consistent with."
+    where_in_plant: "Applies to all integrated steel plants in India, including RINL-VSP."
+    standard_extras:
+      issuer: "Ministry of Steel, Government of India / Joint Plant Committee (JPC)"
+      version_or_date: "Published; exact version not confirmed – PDF could not be fetched (too large)"
+      who_it_applies_to: "Iron and steel plants in India using fuel gases (COG, BFG, LDG)"
+      note: "Full text not retrieved (PDF size limit exceeded). Content here is inferred from the HIRA controls and the guideline title. This is a low-confidence entry."
+    related: [K02, K03, K04, K05, K30]
+    sources:
+      - {url: "https://swp.dddgov.in/assets/pdf/Safety_Guidelines_For_Iron_Steel_Sector.pdf", publisher: "Ministry of Steel / DGFASLI", date_read: "2026-11-29"}
+    confidence: low
+    plant_to_confirm:
+      - "Obtain and read SG-21 full text to verify consistency with HIRA controls"
+      - "Current version/revision of SG-21 and whether RINL-VSP uses a local adaptation"
+
+  # ─── K30 SG-18 ───────────────────────────────────────────────────────────────
+  - id: K30
+    term: "SG-18 (Safety Guidelines - Management and Use of PPEs)"
+    type: standard
+    one_line: "SG-18 is an Indian Ministry of Steel safety guideline that specifies how personal protective equipment is to be selected, issued, used, maintained and recorded in steel plants."
+    purpose_in_plant: "Listed as an 'other requirement' in the HIRA. It defines the specific PPE items required for gas system maintenance."
+    where_in_plant: "Applies to all Indian steel plants."
+    standard_extras:
+      issuer: "Ministry of Steel, Government of India / JPC"
+      version_or_date: "Published; full text not retrieved"
+      who_it_applies_to: "Iron and steel plants in India"
+      note: "Full text not retrieved. Content inferred from title and HIRA context."
+    related: [K22, K29, K40]
+    sources:
+      - {url: "https://swp.dddgov.in/assets/pdf/Safety_Guidelines_For_Iron_Steel_Sector.pdf", publisher: "Ministry of Steel / DGFASLI", date_read: "2026-11-29"}
+    confidence: low
+    plant_to_confirm:
+      - "SG-18 full text and specific PPE requirements for gas system maintenance work"
+
+  # ─── K31 HIRA methodology ─────────────────────────────────────────────────────
+  - id: K31
+    term: "HIRA methodology (Hazard Identification and Risk Assessment)"
+    type: method
+    one_line: "HIRA is a structured process for identifying hazards in a task, assessing the likelihood and severity of harm, selecting controls, and documenting the residual risk in a formal document."
+    purpose_in_plant: "This HIRA document is the output of the HIRA process for the instrumentation maintenance activity. Understanding the method helps the reader interpret why the document is structured as it is."
+    how_it_works: "Steps: (1) describe the activity and scope; (2) identify personnel at risk; (3) list hazards (sources and consequences); (4) identify existing controls; (5) rate likelihood and severity for each hazard; (6) calculate risk category; (7) determine if risk is acceptable (RAL); (8) define action plan if not acceptable."
+    where_in_plant: "HIRA documents cover all hazardous activities in the plant. This one covers instrumentation maintenance on gas systems."
+    method_extras:
+      steps: "Activity → Hazard ID → Controls → Risk Rating → Acceptability → Action Plan"
+      scale_note: "The specific likelihood, severity and RAL scales used at RINL-VSP are defined in an internal procedure. They are Part B, not Part A."
+    related: [K32, K33]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+      - {url: "https://en.wikipedia.org/wiki/ISO_45001", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "RINL-VSP HIRA procedure reference number and version"
+
+  # ─── K32 Risk rating matrix ───────────────────────────────────────────────────
+  - id: K32
+    term: "Risk rating matrix (likelihood x severity) [risk matrix, 5x5 matrix, risk assessment matrix]"
+    type: method
+    one_line: "A risk rating matrix multiplies (or combines) a likelihood score with a severity score to produce a risk category that tells the reviewer how urgent the risk is."
+    purpose_in_plant: "This HIRA records a likelihood, severity and risk category for each hazard. Without knowing the matrix, the reader cannot judge whether the ratings are correct."
+    how_it_works: "Rows represent likelihood levels (from Unlikely to Almost Certain); columns represent severity levels (from Insignificant to Catastrophic). The cell at their intersection gives a risk category (Very Low, Low, Medium, High, Extreme). The HIRA uses a 'Slight harm / Unlikely' combination for all three hazards."
+    where_in_plant: "Defined in RINL-VSP's QSHE procedure for HIRA."
+    method_extras:
+      scale_note: "The exact labels for each level, and what 'Slight harm' and 'Unlikely' mean at RINL-VSP, are defined in the RINL-VSP risk procedure. These are Part B fields."
+      result_note: "INFERENCE: The HIRA rates all three hazards as 'Very Low' (RAL-4). Whether the control regime is sufficient to justify 'Unlikely' cannot be verified without Part B."
+    related: [K31, K33]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "RINL-VSP risk matrix: exact likelihood and severity scale definitions"
+      - "What 'Unlikely' and 'Slight harm' mean quantitatively in the RINL-VSP scale"
+
+  # ─── K33 RAL ─────────────────────────────────────────────────────────────────
+  - id: K33
+    term: "RAL (Risk Acceptable Level)"
+    type: method
+    one_line: "RAL is RINL-VSP's classification of whether the residual risk after controls is acceptable and what action is required."
+    purpose_in_plant: "Every hazard in this HIRA is rated RAL-4. The action plan states that RAL-4 risks are 'considered acceptable' with no further action other than maintaining controls."
+    how_it_works: "INFERENCE: RAL is an internal RINL-VSP classification derived from the risk category. 'RAL-4' appears to correspond to 'Very Low' risk category. The numbering scheme (RAL-1 to RAL-4 or similar) and the exact actions required at each level are defined in the RINL-VSP HIRA procedure – this is Part B information."
+    where_in_plant: "Used in all RINL-VSP HIRA documents."
+    method_extras:
+      scale_note: "INFERENCE: RAL-4 = Very Low risk = acceptable without further action. The full RAL scale definition belongs in Part B (organisation_context.risk_method.RAL_meaning)."
+    related: [K31, K32]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: low
+    plant_to_confirm:
+      - "Full RAL scale at RINL-VSP: how many levels, what each means, what action each triggers"
+      - "Whether RAL-4 always means 'no further action' or whether it depends on the hazard type"
+
+  # ─── K46 Housekeeping as a safety control ────────────────────────────────────
+  - id: K46
+    term: "Housekeeping as a safety control [5S, good housekeeping, industrial tidiness]"
+    type: control
+    one_line: "In industrial safety, 'housekeeping' means keeping the work area clean, dry and free of trip hazards as a formal control against slip, trip and fall incidents."
+    purpose_in_plant: "Listed as the control for Hazard 3 (Slip & Fall) in this HIRA. At gas system maintenance sites, condensate from drain-offs and water from cleaning can wet walkways and platforms."
+    where_in_plant: "Applies at all instrument maintenance locations: on pipe racks, platforms, stairs and ground-level areas around gas systems."
+    related: [K16]
+    sources:
+      - {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+    confidence: medium
+    plant_to_confirm:
+      - "Whether RINL-VSP has a 5S or formal housekeeping standard that applies to gas system areas"
+
+# ──────────────────────────────────────────────────────────────────────────────
+glossary:
+
+  - id: K34
+    term: "TWA (Time Weighted Average)"
+    expansion: "Time Weighted Average"
+    definition: "TWA is the average concentration of a substance in air over a defined period (usually 8 hours), calculated by weighting each concentration measurement by the time it lasted. A TWA limit is a legal ceiling on the average exposure, not on any single peak."
+    source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+
+  - id: K35
+    term: "Competent authority"
+    expansion: "missing"
+    definition: "In the Indian Factories Act context, a 'competent authority' is an official or trained person designated by the occupier (employer) to perform a specific statutory function – in this HIRA, the person who issues clearance/permission before work begins. The term does not refer to a government regulator."
+    source: {url: "https://www.lawgist.in/acts/factories-act-1948/section-36/", publisher: "lawgist.in", date_read: "2026-11-29"}
+
+  - id: K36
+    term: "Instrumentation Department"
+    expansion: "missing"
+    definition: "The Instrumentation Department in a steel plant is responsible for the installation, maintenance and calibration of all measurement and control instruments – including pressure, flow, temperature and analytical instruments – that monitor and control the plant's processes."
+    source: {url: "https://www.ispatguru.com/blast-furnace-ironmaking/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+
+  - id: K37
+    term: "Contract workmen"
+    expansion: "missing"
+    definition: "Contract workmen (or contract labour) in India are workers employed through a contractor to perform work on a principal employer's premises. Under the Contract Labour (Regulation and Abolition) Act 1970, the principal employer is responsible for safety and health of contract workers at the workplace."
+    source: {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K38
+    term: "RINL-VSP"
+    expansion: "Rashtriya Ispat Nigam Limited – Visakhapatnam Steel Plant"
+    definition: "RINL (Rashtriya Ispat Nigam Limited) is the government-owned company that operates VSP (Visakhapatnam Steel Plant), India's first shore-based integrated steel plant, located in Visakhapatnam (Vizag), Andhra Pradesh."
+    source: {url: "https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K39
+    term: "QSHE"
+    expansion: "Quality, Safety, Health and Environment"
+    definition: "QSHE is the management system that integrates quality management, occupational safety, occupational health, and environmental management under one framework. QSHE-H-C&I-G-01 is a HIRA document in the QSHE category, for the C&I (Controls & Instrumentation) department."
+    source: {url: "https://en.wikipedia.org/wiki/ISO_45001", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K40
+    term: "PPE (Personal Protective Equipment)"
+    expansion: "Personal Protective Equipment"
+    definition: "PPE is any device or clothing worn by a person to protect against specific health or safety risks. For gas system work, relevant PPE includes respiratory protection, eye/face protection, hand protection and foot protection."
+    source: {url: "https://www.cdc.gov/niosh/idlh/630080.html", publisher: "CDC/NIOSH", date_read: "2026-11-29"}
+
+  - id: K41
+    term: "MRS (procedure acronym)"
+    expansion: "Morning Review of Safety (inferred – not confirmed)"
+    definition: "MRS refers to RINL-VSP internal procedure QSHE-P-S-MRS-01, which governs the safety discussion that must be held before any maintenance job. The expansion 'Morning Review of Safety' is an inference and must be confirmed by RINL-VSP staff."
+    source: {url: "https://en.wikipedia.org/wiki/Risk_assessment", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K42
+    term: "MSDS (Material Safety Data Sheet)"
+    expansion: "Material Safety Data Sheet"
+    definition: "An MSDS (now also called SDS – Safety Data Sheet, under the GHS system) is a standardised document that describes a chemical substance's hazards, handling precautions, PPE, first aid, and emergency response. The HIRA requires workers to follow MSDS guidelines for the specific gas being worked on."
+    source: {url: "https://en.wikipedia.org/wiki/Safety_data_sheet", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K43
+    term: "OH&S (Occupational Health and Safety)"
+    expansion: "Occupational Health and Safety"
+    definition: "OH&S (also written OHS or OSH) is the field concerned with the safety, health and welfare of people at work. ISO 45001 uses the term 'OH&S management system'. The HIRA uses 'OH&S Opportunities' as a section heading, following the ISO 45001 requirement to identify positive opportunities alongside risks."
+    source: {url: "https://en.wikipedia.org/wiki/ISO_45001", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+  - id: K44
+    term: "COG / BFG / LDG (gas acronyms)"
+    expansion: "COG = Coke Oven Gas; BFG = Blast Furnace Gas; LDG = LD Gas (LD = Linz-Donawitz, the basic oxygen furnace process)"
+    definition: "These three abbreviations are the standard short names for the three main fuel gases in an integrated steel plant. All three contain carbon monoxide and are both toxic and flammable. They appear on plant signage, instrument tag labels, work permits and all operational documents."
+    source: {url: "https://www.ispatguru.com/coke-oven-gas-composition-and-properties/", publisher: "ispatguru.com", date_read: "2026-11-29"}
+
+  - id: K45
+    term: "OH&S Opportunities (ISO 45001 concept)"
+    expansion: "missing"
+    definition: "ISO 45001 requires organisations to identify both OH&S risks and OH&S opportunities: circumstances that could lead to improvement of OH&S performance. In this HIRA, the section reads 'Nil', meaning no OH&S improvement opportunities were identified for this activity."
+    source: {url: "https://en.wikipedia.org/wiki/ISO_45001", publisher: "Wikipedia", date_read: "2026-11-29"}
+
+# ──────────────────────────────────────────────────────────────────────────────
+hira_reading_guide:
+  hira_ref: QSHE-H-C&I-G-01
+
+  sections:
+
+    - section: "Header – Document identification"
+      as_written: "REF: QSHE-H-C&I-G-01 | MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES | INSTRUMENTATION DEPARTMENT | E-ISSUE DATE: 20-01-2024"
+      plain_meaning: "This is RINL-VSP's formal hazard assessment (HIRA) for instrument maintenance on gas lines, owned by the Instrumentation Department and issued on 20 January 2024. The document reference code uses QSHE (Quality, Safety, Health, Environment – K39) as the management system prefix."
+      topics_used: [K01, K36, K38, K39]
+      does_not_say:
+        - "Who approved the document and in what role"
+        - "Review interval – how often this HIRA must be updated"
+        - "Whether this is the current live version"
+
+    - section: "Activity description"
+      as_written: "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments like Analyzer, which are used in systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas."
+      plain_meaning: "Workers from the Instrumentation Department (K36) carry out hands-on removal and fitting of pressure transmitters (K08), DP transmitters (K09), pressure switches (K12) and gas analyzers (K11) that are mounted on pipelines carrying four toxic and flammable gases: COG (K02), BFG (K03), LDG/Converter gas (K04) and Mixed gas (K05)."
+      topics_used: [K02, K03, K04, K05, K08, K09, K11, K12, K36]
+      does_not_say:
+        - "How often this maintenance is performed (frequency not stated)"
+        - "Whether instruments are removed under pressure or only after full isolation"
+        - "Which specific instruments (tag numbers) are in scope"
+
+    - section: "Scope"
+      as_written: "This is applicable to all zones of the plant."
+      plain_meaning: "The HIRA covers instrument maintenance on gas lines anywhere in the RINL-VSP plant (K01), not limited to a single department or area. The gas distribution system (K07) spans the whole site."
+      topics_used: [K01, K07]
+      does_not_say:
+        - "Whether any zones are excluded (e.g., confined-space entries that require a separate HIRA)"
+
+    - section: "Personnel at risk"
+      as_written: "Instrumentation department employees & contract workmen."
+      plain_meaning: "Both directly employed instrument technicians and contract workers (K37) engaged through contractors are exposed. Indian law treats contract workers' safety as the principal employer's responsibility (K37)."
+      topics_used: [K36, K37]
+      does_not_say:
+        - "Number of personnel typically in the work team"
+        - "Whether contract workers receive gas-safety induction before starting"
+
+    - section: "Incidents history (sections 4.1–4.3)"
+      as_written: "With injury: Without | Without injury: Total: | Nature of injuries: --------------- | Causes: missing"
+      plain_meaning: "The incident history fields appear to be blank or contain placeholder text. The document does not record any past injury data for this activity. Whether this means zero incidents have occurred or that records are not being tracked is not stated."
+      topics_used: []
+      implies:
+        - "INFERENCE: Blank incident history may mean zero incidents (good) or no recording system. Part B must clarify."
+      does_not_say:
+        - "Reference period for incident count (how many years)"
+        - "Whether near-misses are included"
+
+    - section: "Hazard 1 – Exposure to leakage of gases"
+      as_written: "Source/situation: Exposure to leakage of gases | Ill-health / injury: Gas poisoning, Irritation of eyes, nose, throat"
+      plain_meaning: "When instruments on gas lines are opened for maintenance, process gas (COG K02, BFG K03, LDG K04 or mixed gas K05) can escape. Each gas contains carbon monoxide (K06), which causes poisoning even at concentrations just above 50 ppm (K27). At higher concentrations, CO causes incapacitation and death (K14). Irritation of eyes, nose and throat indicates the gas is also reaching mucous membranes at exposure levels below incapacitation."
+      topics_used: [K02, K03, K04, K05, K06, K14, K27]
+      implies:
+        - "INFERENCE: 'Irritation of eyes, nose, throat' may indicate H2S or other irritant gases in COG (H2S is present in raw COG). The HIRA does not list H2S separately."
+      does_not_say:
+        - "Whether the gas exposure hazard applies equally to all four gases or is higher for LDG (highest CO content)"
+        - "What concentration of CO triggers immediate evacuation versus continued work with 15-minute limit"
+
+    - section: "Controls for Hazard 1 (a–i)"
+      as_written: "a. Safety aspects including behavior aspects are discussed before start of the job. b. Clearance/Permission to be taken from competent authority. c. Isolate the transmitter from process line before start of the job. d. Shutdown/isolation of the impulse lines and draining of impulse lines prior to commencement of job. e. Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portable monitor before and after isolating impulse lines. CO concentration should be less than 50 ppm, for 8 hours working Time Weighted Average (TWA). f. Limiting the time of exposure to 15 minutes. g. Usage of all applicable PPEs. h. Proper tools are used (non-sparking or grease-applied). i. Following guidelines of MSDS for related gas."
+      plain_meaning: >
+        The controls address the hazard in this order:
+        (a) Pre-job briefing per MRS procedure (K25, K26): behavioural controls discussed.
+        (b) Work permit from competent authority (K17, K35): administrative gate.
+        (c) Close root valve / isolation valve (K18): physical isolation of instrument from live gas.
+        (d) Drain impulse lines (K19): remove residual trapped gas after isolation.
+        (e) Measure CO with calibrated portable monitor (K13, K20): go/no-go < 50 ppm (K27, K34).
+        (f) 15-minute time limit (K21): STEL concept, limits cumulative dose.
+        (g) PPE including respiratory protection (K22, K40): last line of defence.
+        (h) Non-sparking tools (K23): prevents flammable-gas ignition (relevant for COG K02).
+        (i) MSDS guidelines for the specific gas (K24, K42).
+      topics_used: [K13, K17, K18, K19, K20, K21, K22, K23, K24, K25, K26, K34, K35, K40, K42]
+      implies:
+        - "INFERENCE: Controls (c) and (d) together aim to establish a gas-free environment before work. Controls (e) and (f) provide monitoring and time limits during work. Control (g) is the residual-risk layer. The sequence implies the work proceeds only if CO < 50 ppm at step (e)."
+      does_not_say:
+        - "What action to take if CO reading is ≥ 50 ppm – the HIRA specifies the limit but not the response"
+        - "What PPE is 'applicable' – specific respiratory protection type not named"
+        - "Who holds the CO monitor and where it is positioned during work"
+
+    - section: "Hazard 2 – Equipment Handling"
+      as_written: "Source/situation: Equipment Handling | Ill-health/injury: Cuts, Fracture, sprain | Control: Proper tools are to be used (Non-sparking tools or grease-applied tools.)"
+      plain_meaning: "Physical handling of instruments and tools can cause mechanical injuries (K15). The control (K23) is to use the correct non-sparking tools, which also reduces improvised tool use that can cause slips and cuts."
+      topics_used: [K15, K23]
+      does_not_say:
+        - "Whether a manual handling risk assessment is required for heavy instruments"
+        - "Whether lifting equipment is provided for heavy analyzers"
+
+    - section: "Hazard 3 – Slip & Fall"
+      as_written: "Source/situation: Slip & Fall | Ill-health/injury: Sprain, cut injury, fracture | Control: Housekeeping, Caution boards, Training on safe practice, hand rails"
+      plain_meaning: "Wet or cluttered surfaces at gas-line locations create slip and fall risk (K16). The controls are housekeeping (K46) to keep surfaces dry and clear, warning signs, training and use of handrails."
+      topics_used: [K16, K46]
+      does_not_say:
+        - "Whether working at height is involved and whether fall arrest is required"
+
+    - section: "Legal requirements"
+      as_written: "The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA. | Section 36 of Factories Act 1948 for dangerous fumes and gases."
+      plain_meaning: "Two statutory requirements are cited: (1) The Second Schedule sets the 50 ppm CO TWA limit that is used as the go/no-go measurement threshold (K27). (2) Section 36 imposes the specific confined-space duties: certificate of safety by a competent person, or breathing apparatus and lifeline (K28)."
+      topics_used: [K27, K28, K34, K35]
+      does_not_say:
+        - "Whether the work locations are classified as confined spaces under Indian rules"
+        - "Whether a formal safety certificate (per Section 36) is part of the work permit at RINL-VSP"
+
+    - section: "Other requirements"
+      as_written: "a). Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases: SG-21) | b). Management & use of PPEs. (SG-18)"
+      plain_meaning: "Two industry safety guidelines are cited: SG-21 (K29) for fuel gas handling and SG-18 (K30) for PPE management. Both are Ministry of Steel publications that give more detailed operational guidance than the Factories Act alone."
+      topics_used: [K29, K30]
+      does_not_say:
+        - "Which specific clauses of SG-21 and SG-18 are relevant to this activity"
+        - "Whether RINL-VSP has implemented these guidelines in a local controlled document"
+
+    - section: "Risk assessment action plan and OH&S opportunities"
+      as_written: "Risk Control Action Plan: For hazards 1 and 2 and 3: These risks are considered acceptable. No further action is necessary other than to ensure that the controls are maintained. | OH&S Opportunities: Nil."
+      plain_meaning: "All three hazards are rated RAL-4 (K33), which RINL-VSP defines as acceptable. The action plan is to maintain the existing controls. No opportunities for OH&S improvement were identified (K45)."
+      topics_used: [K31, K32, K33, K45]
+      implies:
+        - "INFERENCE: RAL-4 = acceptable = no new engineering controls required. The residual risk is considered tolerable given the existing controls. This conclusion can only be verified if the RAL scale definitions are known (Part B)."
+      does_not_say:
+        - "Who is responsible for ensuring controls are maintained and by what date"
+        - "What review trigger would cause this HIRA to be revised (e.g., an incident, process change)"
+
+    - section: "Risk ratings table"
+      as_written: "7.1 Likelihood of harm: Unlikely (all 3 hazards) | 7.2 Severity of harm: Slight harm (all 3 hazards) | 7.3 Estimated risk category: Very Low (all 3 hazards) | 7.4 RAL: RAL-4 (all 3 hazards)"
+      plain_meaning: "Every hazard is rated Unlikely × Slight harm = Very Low risk, giving RAL-4. This rating assumes the controls in sections 5–6 are in place and effective. Without them, the actual likelihood and severity of Hazard 1 (gas poisoning from BFG/LDG) would be much higher."
+      topics_used: [K31, K32, K33]
+      implies:
+        - "INFERENCE: The rating 'Unlikely' for gas poisoning (Hazard 1) is only valid when the isolation, CO measurement and time-limit controls are properly followed. If any control fails, the actual residual risk is higher than RAL-4."
+        - "INFERENCE: 'Slight harm' for gas poisoning (Hazard 1) may understate the potential severity. CO poisoning from BFG/LDG at a significant leak can cause death. This requires confirmation of RINL-VSP's severity scale definition."
+      does_not_say:
+        - "What the numeric/verbal definitions of 'Unlikely' and 'Slight harm' are in the RINL-VSP scale"
+        - "Whether the rating was reviewed after any incident"
+
+  cross_checks:
+
+    - claim: "The 50 ppm CO limit in control (e) matches the Factories Act Second Schedule cited in legal requirements."
+      check: "Control e states 'CO concentration should be less than 50 ppm, 8 hours TWA'. Legal requirement states 'Second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA'. Both cite the same number and basis."
+      result: consistent
+
+    - claim: "Non-sparking tools in Hazard 2 controls are also relevant to Hazard 1 (COG flammability)."
+      check: "COG has LEL 4.4 % (K02). The HIRA lists non-sparking tools under Hazard 2 (Equipment Handling). No ignition control appears in Hazard 1 controls despite COG being highly flammable."
+      result: questionable
+
+    - claim: "SG-21 and SG-18 requirements are covered by the existing controls."
+      check: "SG-21 and SG-18 full text not retrieved (PDF too large). Cannot confirm all required controls are present."
+      result: cannot_tell
+
+    - claim: "Section 36 Factories Act requirements are met by the existing controls."
+      check: "Section 36 requires either a competent person certificate or breathing apparatus + lifeline. Control (b) covers the competent authority certificate (K35). Control (g) covers PPE including breathing apparatus. The controls appear consistent with Section 36 requirements, but confined-space classification has not been confirmed."
+      result: questionable
+
+    - claim: "The 15-minute time limit in control (f) is consistent with STEL principles for CO."
+      check: "ACGIH STEL for CO is 400 ppm for 15 minutes. The HIRA does not name a STEL concentration – it simply states a 15-minute limit. The limit is consistent with standard STEL duration but the HIRA does not specify the CO concentration at which the 15-minute clock starts."
+      result: questionable
+
+    - claim: "All three hazards are rated Slight harm, but gas poisoning from BFG/LDG (Hazard 1) can be fatal."
+      check: "BFG CO content ≈22 %, LDG CO content 58–70 % (K03, K04). NIOSH IDLH for CO is 1500 ppm (K06). A major leak of either gas into a confined space can reach IDLH within seconds. 'Slight harm' implies minor reversible injury in most risk matrices. The rating depends on RINL-VSP's severity scale definition."
+      result: questionable
+
+  employee_questions:
+
+    - id: Q01
+      question: "What is the full definition of each level on RINL-VSP's likelihood scale (at minimum: what does 'Unlikely' mean in terms of frequency or probability)?"
+      why_it_matters: "Without knowing what 'Unlikely' means quantitatively, the reading agent cannot assess whether the risk ratings are justified."
+      fills_part_b_field: "organisation_context.risk_method.likelihood_scale"
+      priority: 1
+
+    - id: Q02
+      question: "What is the full definition of each level on RINL-VSP's severity scale (at minimum: what does 'Slight harm' mean – is it minor injury only, or does it include reversible illness)?"
+      why_it_matters: "CO poisoning can be fatal; if 'Slight harm' excludes fatality, the Hazard 1 rating may be conservative."
+      fills_part_b_field: "organisation_context.risk_method.severity_scale"
+      priority: 1
+
+    - id: Q03
+      question: "What does each RAL number mean and what action does each level require (in full: RAL-1, RAL-2, RAL-3, RAL-4)?"
+      why_it_matters: "The agent cannot explain the disposition of any risk in this HIRA without knowing what RAL-4 requires."
+      fills_part_b_field: "organisation_context.risk_method.RAL_meaning"
+      priority: 1
+
+    - id: Q04
+      question: "What is the controlled document reference for the RINL-VSP risk assessment procedure that defines the matrix, scales and RAL?"
+      why_it_matters: "The procedure sets the context for all risk ratings in this HIRA."
+      fills_part_b_field: "organisation_context.risk_method.procedure_ref"
+      priority: 1
+
+    - id: Q05
+      question: "If CO ≥ 50 ppm is detected before or during work, what exactly must the worker do (evacuate? stop work? use BA and continue? re-isolate and re-measure?)?"
+      why_it_matters: "The HIRA states the limit but not the response action. The agent cannot answer 'what do I do if CO is high' without this."
+      fills_part_b_field: "organisation_context.job.stop_work_triggers"
+      priority: 1
+
+    - id: Q06
+      question: "What PPE items are specifically required for COG/BFG/LDG instrument maintenance – what type of respiratory protection, and when is SCBA mandatory?"
+      why_it_matters: "The HIRA says 'all applicable PPEs' but does not list items. The specific respiratory protection type (SCBA, airline BA, canister respirator) is critical for CO work."
+      fills_part_b_field: "organisation_context.controls"
+      priority: 1
+
+    - id: Q07
+      question: "Who is the 'competent authority' at RINL-VSP who issues clearance for this work (name the role, not an individual)?"
+      why_it_matters: "The permit chain cannot be explained without knowing the issuing authority role."
+      fills_part_b_field: "organisation_context.job.competent_authority"
+      priority: 2
+
+    - id: Q08
+      question: "What are the step-by-step job steps for instrument removal and reinstatement at RINL-VSP, in the order they are actually performed?"
+      why_it_matters: "The HIRA describes hazards but not the job sequence. The agent cannot map controls to steps without this."
+      fills_part_b_field: "organisation_context.job.steps_in_order"
+      priority: 2
+
+    - id: Q09
+      question: "What is the full text and expansion of 'MRS' in procedure QSHE-P-S-MRS-01?"
+      why_it_matters: "The acronym is used in the controls but not expanded. The agent cannot describe what the pre-job briefing contains without the procedure."
+      fills_part_b_field: "organisation_context.identity.linked_procedures"
+      priority: 2
+
+    - id: Q10
+      question: "Are the instrument maintenance locations on gas pipelines classified as confined spaces under Indian rules, and if so, is a Section 36 certificate required each time?"
+      why_it_matters: "Section 36 requirements are more stringent than a standard work permit. The classification affects the control regime."
+      fills_part_b_field: "organisation_context.site.zones"
+      priority: 2
+
+    - id: Q11
+      question: "What is the venting/drain direction for impulse lines at RINL-VSP – do they vent to open atmosphere, to a closed recovery line, or to a flare?"
+      why_it_matters: "Venting to open atmosphere in a low-ventilation area can create a CO accumulation; the agent cannot assess this control without the site-specific detail."
+      fills_part_b_field: "organisation_context.job.steps_in_order"
+      priority: 2
+
+    - id: Q12
+      question: "What is the reference period for the incident history (sections 4.1–4.3) and does the blank/placeholder data mean zero incidents occurred?"
+      why_it_matters: "Incident history informs the 'Unlikely' likelihood rating. A truly blank history (zero incidents) supports the rating; uncollected data does not."
+      fills_part_b_field: "organisation_context.incidents.blank_means"
+      priority: 3
+
+    - id: Q13
+      question: "What is the CO content of RINL-VSP's mixed gas and what are the pipeline pressures at tapping points on each gas main?"
+      why_it_matters: "The hazard severity depends on actual gas composition and pressure. The values in Part A are general; plant-specific data may differ."
+      fills_part_b_field: "organisation_context.substances_on_site"
+      priority: 3

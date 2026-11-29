@@ -1,0 +1,449 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-35
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers,
+      Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s.
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - hot air gate cold air damper boiler feeder floor
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers,
+        Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s.
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: Hot Air Gate / Cold Air Gate
+    type: equipment
+    origin: in_hira
+    why_needed: Named gates.
+    depth: detail
+    search_hints:
+    - pulverizer hot air gate
+    found_in:
+      section: '1.0'
+      quote: Hot Air Gate
+  - id: K03
+    term: Hot Air Damper / Cold Air Damper
+    type: equipment
+    origin: in_hira
+    why_needed: Named dampers.
+    depth: detail
+    search_hints:
+    - mill hot cold air damper
+    found_in:
+      section: '1.0'
+      quote: Hot Air Dampers
+  - id: K04
+    term: Limit Switches on feeder floor of boilers
+    type: equipment
+    origin: in_hira
+    why_needed: Named instruments.
+    depth: explain
+    search_hints:
+    - limit switch damper gate
+    found_in:
+      section: '1.0'
+      quote: Limit Switches in feeder floor
+  - id: K05
+    term: Boiler feeder floor dust and flue gas exposure (from title)
+    type: hazard
+    origin: in_hira
+    why_needed: Title states dust and flue gas exposure though hazard table empty.
+    depth: detail
+    search_hints:
+    - coal dust flue gas boiler feeder
+    found_in:
+      section: header title
+      quote: MAINTENANCE OF FIELD INSTRUMENTS IN FEEDER FLOOR AREA OF BOILER’S WITH EXPOSURE TO DUST AND
+        FLUE GAS
+  - id: K06
+    term: SG-21 / SG-18 / SG-16
+    type: standard
+    origin: in_hira
+    why_needed: Cited other requirements.
+    depth: explain
+    search_hints:
+    - SG-21 SG-18 SG-16
+    found_in:
+      section: 7.0/other
+      quote: '[''a)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management
+        – SG 18,  Fire Safety – SG 16)'']'
+  - id: K07
+    term: Risk acceptance narrative for hazards 1–3
+    type: method
+    origin: in_hira
+    why_needed: Risk text refers to hazards 1–3 though table empty.
+    depth: explain
+    search_hints:
+    - HIRA risk acceptance
+    found_in:
+      section: '8.0'
+      quote: hazards 1 and 2 and 3
+  - id: K08
+    term: all zones of the plant
+    type: system
+    origin: in_hira
+    why_needed: Scope.
+    depth: explain
+    search_hints:
+    - plant wide boilers
+    found_in:
+      section: '2.0'
+      quote: all zones of the plant
+  - id: K09
+    term: Instrumentation / contract workmen
+    type: concept
+    origin: in_hira
+    why_needed: People.
+    depth: explain
+    search_hints:
+    - instrumentation
+    found_in:
+      section: '3.0'
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K10
+    term: Integrated steel / captive power boilers context
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - boiler pulverizer steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K11
+    term: Flue gas (general)
+    type: substance
+    origin: prerequisite
+    why_needed: Title mentions flue gas.
+    depth: detail
+    search_hints:
+    - boiler flue gas CO hazards
+    needed_by:
+    - K05
+  - id: K12
+    term: Coal / mill dust
+    type: substance
+    origin: prerequisite
+    why_needed: Feeder floor dust.
+    depth: explain
+    search_hints:
+    - coal dust irritation
+    needed_by:
+    - K05
+  - id: K13
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K14
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K15
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K16
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K17
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance of boiler feeder-floor air gates/dampers/limit switches
+  type: system
+  one_line: Maintain or replace hot/cold air gates, dampers and limit switches on boiler feeder floors.
+  purpose_in_plant: Keeps pulveriser primary-air isolation and temperature control devices operable.
+  where_in_plant: Boiler feeder floors (stated all zones)
+  sources:
+  - &id001
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Boiler IDs
+  - Missing hazard/control tables
+  how_it_works: Gates isolate hot/cold air; dampers modulate flow/temperature; limit switches prove position;
+    technicians service them in dusty feeder floors.
+  hazards_to_people:
+  - Dust and flue-gas exposure; possible heat/moving dampers — details missing in extract hazard table.
+  usual_safeguards:
+  - 'Typical: permit, isolation, dust/gas PPE, SG guidelines cited.'
+  why_humans_work_on_it: Actuators, switches and seals fail or need adjustment.
+- id: K02
+  term: Hot air gate / cold air gate
+  type: equipment
+  one_line: Shutoff gates that isolate hot or cold primary air to a coal pulveriser/mill.
+  purpose_in_plant: Safety isolation of air paths when mills stop or trip conditions occur.
+  where_in_plant: Pulveriser air ducts at feeder floor
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Powered gates open/close to admit or block hot/cold air; interlocks often tie to mill
+    status/temperature.
+  failure_modes:
+  - Gate jams, actuator failure, false limit indication.
+  hazards_to_people:
+  - Moving gate parts; hot air if isolation incomplete; dust.
+  usual_safeguards:
+  - Shutdown/isolation before work; PPE.
+  why_humans_work_on_it: Mechanical/electrical repairs and limit switch setting.
+- id: K03
+  term: Hot/cold air dampers
+  type: equipment
+  one_line: Modulating dampers proportioning hot and cold air to control mill outlet temperature and airflow.
+  purpose_in_plant: Process control of pulveriser drying/temperature.
+  where_in_plant: Primary air ducting
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Linked dampers adjust mix of hot and cold air under temperature/flow control.
+  failure_modes:
+  - Damper sticking, position feedback faults.
+  hazards_to_people:
+  - Moving blades; heat; dust.
+  usual_safeguards:
+  - Isolate drives; prove zero energy.
+  why_humans_work_on_it: Actuator and linkage maintenance.
+- id: K04
+  term: Limit switches on gates/dampers
+  type: equipment
+  one_line: Switches that indicate open/closed (or position) of gates and dampers to control systems.
+  purpose_in_plant: Prove device position for interlocks and operator displays.
+  where_in_plant: Mounted on gate/damper actuators
+  sources:
+  - *id001
+  - url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Mechanical actuation closes electrical contacts at end positions.
+  hazards_to_people:
+  - Electrical contact during adjustment; awkward access in dusty floors.
+  usual_safeguards:
+  - Isolate power; PPE.
+  why_humans_work_on_it: Adjustment, replacement, cable repairs.
+- id: K05
+  term: Dust and flue gas exposure on feeder floor
+  type: hazard
+  one_line: Breathing dust and possible flue-gas constituents while working on boiler feeder floors.
+  purpose_in_plant: Title of the HIRA highlights this exposure though the hazard table is empty in the
+    extract.
+  where_in_plant: Boiler feeder floors
+  sources:
+  - &id003
+    url: https://www.cdc.gov/niosh/topics/dust/
+    publisher: NIOSH – Dust topics
+    date_read: '2026-11-29'
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Coal dust from feeders and flue-gas leaks can enter the breathing zone during maintenance.
+  hazards_to_people:
+  - Irritation of eyes/nose/throat; flue gas may include CO and other combustion products — confirm on
+    site.
+- id: K06
+  term: SG-21, SG-18, SG-16
+  type: standard
+  one_line: Ministry of Steel guidelines on fuel gases, PPE and fire safety cited as other requirements.
+  purpose_in_plant: Industry guidance backdrop for this job.
+  where_in_plant: Cited for boiler/fuel-related instrument work
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: SG-21 fuel gases, SG-18 PPE, SG-16 fire safety expectations.
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: as in sector guidelines PDF
+    who_it_applies_to: Iron & steel sector
+    clause_summary: Fuel gas, PPE, fire safety.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K07
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K08
+  term: All zones of the plant
+  type: system
+  one_line: Scope stated as all plant zones (where such boiler feeder instruments exist).
+  purpose_in_plant: Geographic applicability.
+  where_in_plant: Plant-wide boilers
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Captive power/process boilers may exist in multiple zones.
+- id: K09
+  term: Instrumentation employees and contract workmen
+  type: concept
+  one_line: Populations at risk.
+  purpose_in_plant: Who may be harmed.
+  where_in_plant: C&I crews
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Employees and contractors.
+- id: K10
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: Boiler/pulveriser areas of an integrated works
+  sources:
+  - *id002
+  - url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+- id: K11
+  term: Flue gas (general)
+  type: substance
+  one_line: Combustion product gas leaving a boiler; may contain CO2, N2, O2, CO, SOx/NOx and particulates
+    depending on fuel/firing.
+  purpose_in_plant: Named exposure in the HIRA title.
+  where_in_plant: Boiler ducts/flues near feeder floors if leaks occur
+  sources:
+  - *id002
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Actual flue gas MSDS / monitoring
+  how_it_works: Flue gas is drawn through ducts; leaks expose workers to asphyxiant/toxic constituents.
+  hazards_to_people:
+  - Asphyxiation/CO poisoning risk if CO present; irritation.
+  substance_extras:
+    composition: Plant- and fuel-specific; often CO2/N2-rich with residual O2 and pollutants.
+    toxic_limits:
+    - value: '50'
+      unit: ppm
+      basis: CO TWA if CO present — Factories Act Schedule II reference used generally
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act Schedule II
+        date_read: '2026-11-29'
+    flammable_range: Not primarily a fuel gas stream; treat leaks case-by-case.
+    density_vs_air: Often denser components present — do not assume safe layering.
+    odour: Variable; do not rely on smell for CO.
+    health_effects_by_dose: Irritation; CO effects if present.
+    first_aid: Fresh air; emergency care for suspected inhalation.
+- id: K12
+  term: Coal / mill dust
+  type: substance
+  one_line: Airborne coal and mill dust common on feeder floors.
+  purpose_in_plant: Dust exposure driver.
+  where_in_plant: Feeder floors
+  sources:
+  - *id003
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Handling coal feed creates respirable and inhalable dust.
+  hazards_to_people:
+  - Eye/nose/throat irritation; fire/explosion dust hazard in some conditions.
+glossary:
+- id: K13
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id002
+  expansion: Personal Protective Equipment
+- id: K14
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id002
+  expansion: Risk Acceptable Level
+- id: K15
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id002
+  expansion: Occupational Health and Safety
+- id: K16
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id002
+  expansion: Quality, Safety, Health and Environment
+- id: K17
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id002
+  expansion: Control and Instrumentation

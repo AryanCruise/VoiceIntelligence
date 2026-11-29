@@ -1,0 +1,611 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-34
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance/ Replacement/ Calibration of PRDS control valves which includes handling, calibration
+      of Control Valves posi...
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - PRDS control valve maintenance calibration
+    found_in:
+      section: '1.0'
+      quote: Maintenance/ Replacement/ Calibration of PRDS control valves which includes handling, calibration
+        of Control Valves positioner and Pressure Transmitter in hazard area with less Oxygen level, high
+        Temp
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: PRDS control valves / positioner / pressure transmitter
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - PRDS control valve positioner
+    found_in:
+      section: '1.0'
+      quote: PRDS control valves
+  - id: K03
+    term: Low oxygen / high temperature / high noise / high-rise platform
+    type: concept
+    origin: in_hira
+    why_needed: Environment described.
+    depth: detail
+    search_hints:
+    - oxygen deficient area heat noise platform
+    found_in:
+      section: '1.0'
+      quote: less Oxygen level, high Temperature, high Noise
+  - id: K04
+    term: QSHE-P-Q-C&I-03 work procedure
+    type: method
+    origin: in_hira
+    why_needed: Cited calibration procedure.
+    depth: explain
+    search_hints:
+    - instrument calibration procedure
+    found_in:
+      section: '1.0'
+      quote: QSHE-P-Q-C&I-03
+  - id: K05
+    term: High Temperature, Pressure, Noise
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - heat pressure noise burns hearing
+    found_in:
+      section: 5.0 H1
+      quote: High Temperature, Pressure, Noise
+  - id: K06
+    term: Lack of Oxygen and Dehydration
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - oxygen deficiency dehydration
+    found_in:
+      section: 5.0 H2
+      quote: Lack of Oxygen and Dehydration
+  - id: K07
+    term: Sudden movement of Valve and Dampers
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - valve crush injury moving parts
+    found_in:
+      section: 5.0 H3
+      quote: Sudden movement of Valve and Dampers
+  - id: K08
+    term: Slip & Fall on monkey ladder / platform
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 4.
+    depth: detail
+    search_hints:
+    - monkey ladder fall from height
+    found_in:
+      section: 5.0 H4
+      quote: monkey ladder
+  - id: K09
+    term: 30-minute work / fresh-air breaks
+    type: control
+    origin: in_hira
+    why_needed: Time/hydration controls.
+    depth: detail
+    search_hints:
+    - work rest cycle heat oxygen
+    found_in:
+      section: '6.0'
+      quote: 30 minute
+  - id: K10
+    term: Isolation and depressurising of control valve
+    type: control
+    origin: in_hira
+    why_needed: Energy isolation.
+    depth: detail
+    search_hints:
+    - control valve isolation depressurize
+    found_in:
+      section: 6.0 H3
+      quote: Depressurizing
+  - id: K11
+    term: Safety belt at height
+    type: control
+    origin: in_hira
+    why_needed: Fall protection.
+    depth: explain
+    search_hints:
+    - safety harness platform
+    found_in:
+      section: 6.0 H4
+      quote: Safety Belt
+  - id: K12
+    term: Ear plugs / thermal insulating jackets / PPE
+    type: control
+    origin: in_hira
+    why_needed: PPE suite.
+    depth: explain
+    search_hints:
+    - hearing protection thermal jacket
+    found_in:
+      section: '6.0'
+      quote: ear plugs
+  - id: K13
+    term: Clearances / shutdowns / MSDS
+    type: control
+    origin: in_hira
+    why_needed: Admin controls.
+    depth: explain
+    search_hints:
+    - shutdown MSDS
+    found_in:
+      section: 6.0 H1
+      quote: clearances / shutdowns
+  - id: K14
+    term: Noise 90 dB / Factories rules / SG-04 / SG-18 (verbatim)
+    type: standard
+    origin: in_hira
+    why_needed: Legal citations in verbatim.
+    depth: detail
+    search_hints:
+    - 90 dB TWA factories noise
+    - SG-18
+    found_in:
+      section: verbatim
+      quote: 90 db TWA
+  - id: K15
+    term: Risk method / RAL
+    type: method
+    origin: in_hira
+    why_needed: Ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K16
+    term: Instrumentation / contract workmen
+    type: concept
+    origin: in_hira
+    why_needed: People.
+    depth: explain
+    search_hints:
+    - instrumentation
+    found_in:
+      section: '3.0'
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K17
+    term: Integrated steel / power utilities context
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - PRDS steam plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K18
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K19
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K20
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K21
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K22
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  - id: K23
+    term: PRDS
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PRDS.
+    depth: define
+    search_hints:
+    - PRDS
+    found_in:
+      section: header/controls
+      quote: PRDS
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: PRDS control valve maintenance/calibration
+  type: system
+  one_line: Maintain, replace or calibrate PRDS valves, positioners and related pressure transmitters
+    in harsh areas.
+  purpose_in_plant: Keeps steam conditioning control accurate and safe.
+  where_in_plant: PRDS stations (zone missing in extract)
+  sources:
+  - &id001
+    url: https://www.thermaxglobal.com/industrial-products/steam-accessories/steam-distribution/pressure-reducing-and-desuperheating-system
+    publisher: Thermax – PRDS
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.forbesmarshall.com/wp-content/uploads/2024/10/Pressure-Reducing-and-Desuperheating-Valves.pdf
+    publisher: Forbes Marshall – PRDS valves
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - PRDS tag list
+  - Zone
+  how_it_works: Technicians calibrate positioners/transmitters and change valves after isolation/depressurisation
+    on high platforms.
+  hazards_to_people:
+  - Heat, pressure release, noise, oxygen deficiency, moving parts, falls.
+  usual_safeguards:
+  - Shutdown/clearance, time limits, hydration, PPE, isolation, safety belt.
+  why_humans_work_on_it: Valves and instruments drift, leak or fail and need calibration/replacement.
+- id: K02
+  term: PRDS control valve, positioner and pressure transmitter
+  type: equipment
+  one_line: Steam PRDS valve with actuator/positioner and pressure measurement for control.
+  purpose_in_plant: Reduce steam pressure and (with desuperheat) temperature to required conditions.
+  where_in_plant: Steam PRDS skids
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Valve throttles steam; positioner drives actuator; transmitter feeds pressure control;
+    spray water cools steam in desuperheat designs.
+  failure_modes:
+  - Seat wear, packing leaks, positioner failure, transmitter drift.
+  hazards_to_people:
+  - Stored pressure/heat if not depressurised; crush from sudden movement.
+  usual_safeguards:
+  - Isolate and depressurise; do not touch moving parts while live.
+  why_humans_work_on_it: Calibration and overhaul.
+- id: K03
+  term: Harsh PRDS environment (O2, heat, noise, height)
+  type: concept
+  one_line: Work area characterised by reduced oxygen, high temperature, high noise and elevated platforms.
+  purpose_in_plant: Explains why time limits, hydration, hearing PPE and fall protection appear.
+  where_in_plant: At PRDS platforms
+  sources:
+  - &id003
+    url: https://www.osha.gov/heat-exposure
+    publisher: OSHA – Heat exposure
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.osha.gov/noise
+    publisher: OSHA – Occupational noise
+    date_read: '2026-11-29'
+  - &id005
+    url: https://www.osha.gov/confined-spaces
+    publisher: OSHA – Confined spaces / oxygen deficiency context
+    date_read: '2026-11-29'
+  - &id006
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Enclosed/hot utility areas can deplete oxygen or dehydrate workers; steam systems are
+    noisy; valves often above grade.
+- id: K04
+  term: Work procedure QSHE-P-Q-C&I-03
+  type: method
+  one_line: Plant-controlled calibration/work procedure referenced for this job.
+  purpose_in_plant: Defines how calibration is to be performed.
+  where_in_plant: C&I document control
+  sources:
+  - &id008
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: low
+  plant_to_confirm:
+  - Attach controlled copy of QSHE-P-Q-C&I-03
+  how_it_works: Organisation procedure — contents are Part B; Part A only notes that a controlled procedure
+    is cited.
+  method_extras:
+    steps:
+    - Follow controlled procedure as issued by the plant
+    scales: n/a
+    how_results_read: Plant procedure governs
+- id: K05
+  term: High temperature, pressure and noise
+  type: hazard
+  one_line: Combined heat, stored pressure and noise that can burn, injure or damage hearing.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: At the PRDS
+  sources:
+  - *id003
+  - *id004
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Hot surfaces/steam, pressurised fluid release and high dB levels harm people.
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Permissible noise level less than 90 dB TWA cited in extract verbatim (AP Factories Rule context)
+    source:
+      url: https://www.osha.gov/noise
+      publisher: OSHA – Occupational noise
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Burns from heat/pressure; hearing loss.
+- id: K06
+  term: Lack of oxygen and dehydration
+  type: hazard
+  one_line: Breathing difficulty/headache from low oxygen and fluid loss in hot confined-ish areas.
+  purpose_in_plant: Hazard 2.
+  where_in_plant: PRDS hazard area
+  sources:
+  - *id005
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Oxygen displacement or poor ventilation plus sweating without fluid replacement.
+  hazards_to_people:
+  - Shortness of breath, headache; progression to serious hypoxia/heat illness.
+- id: K07
+  term: Sudden movement of valves/dampers
+  type: hazard
+  one_line: Unintended motion of actuated valves/dampers causing crush/cut injuries.
+  purpose_in_plant: Hazard 3.
+  where_in_plant: At valve/damper
+  sources:
+  - *id002
+  - &id007
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Stored pneumatic/hydraulic/spring energy or control signals move the stem while hands
+    are nearby.
+  hazards_to_people:
+  - Cut, crush, sprain.
+- id: K08
+  term: Fall from monkey ladder / platform
+  type: hazard
+  one_line: Fall while climbing monkey ladders or working on elevated platforms.
+  purpose_in_plant: Hazard 4.
+  where_in_plant: High-rise PRDS platforms
+  sources:
+  - *id006
+  - url: https://www.hse.gov.uk/work-at-height/ladders.htm
+    publisher: UK HSE – Safe use of ladders and stepladders
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Loss of grip/footing on ladders/platforms leads to falls.
+  hazards_to_people:
+  - Sprain, fracture, crush, fall injuries.
+- id: K09
+  term: 30-minute work limit and fresh-air / hydration breaks
+  type: control
+  one_line: Limit continuous work to about 30 minutes with hydration and periodic exit to fresh air.
+  purpose_in_plant: Administrative control for heat and low-oxygen exposure.
+  where_in_plant: During PRDS jobs
+  sources:
+  - *id003
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Hard stop vs guidance
+  how_it_works: Timers/crew rotation; carry water; exit to open space each interval.
+  operating_conditions:
+  - value: '30'
+    unit: minutes
+    basis: Working time limit stated in HIRA controls for PRDS calibration/valve change
+    source:
+      url: https://www.osha.gov/heat-exposure
+      publisher: OSHA – Heat exposure
+      date_read: '2026-11-29'
+- id: K10
+  term: Isolate and depressurise control valve; do not touch moving parts
+  type: control
+  one_line: Energy isolation before work; keep clear of moving stems while live.
+  purpose_in_plant: Prevents crush and pressure release injuries.
+  where_in_plant: At the valve
+  sources:
+  - *id007
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate process/actuator energy and depressurise; verify zero energy before break-in.
+- id: K11
+  term: Safety belt while working at height
+  type: control
+  one_line: Use a safety belt/harness on elevated work.
+  purpose_in_plant: Fall protection PPE.
+  where_in_plant: Platforms/monkey ladders
+  sources:
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Anchor approved harness/belt before ladder/platform work.
+- id: K12
+  term: Ear plugs, gloves, goggles, thermal jackets
+  type: control
+  one_line: Hearing, hand, eye and thermal insulating PPE.
+  purpose_in_plant: Reduces noise/heat injury severity.
+  where_in_plant: On the person
+  sources:
+  - *id008
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Wear listed PPE for the exposure.
+- id: K13
+  term: Clearances/shutdowns and MSDS use
+  type: control
+  one_line: Obtain clearances/shutdowns and follow MSDS.
+  purpose_in_plant: Authorisation and substance info.
+  where_in_plant: Permit desk / workplace
+  sources:
+  - *id008
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Shutdown granted; MSDS consulted for materials present.
+- id: K14
+  term: Noise 90 dB and SG-04/SG-18 / Factories citations
+  type: standard
+  one_line: Noise limit and permit/PPE guidelines cited in extract verbatim.
+  purpose_in_plant: Legal/other backdrop.
+  where_in_plant: PRDS maintenance
+  sources:
+  - *id004
+  - *id008
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Verbatim cites <90 dB TWA (AP Factories Rule context), Factories Act sections, SG-04 and
+    SG-18.
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Permissible noise level less than 90 dB TWA as quoted in HIRA verbatim
+    source:
+      url: https://www.osha.gov/noise
+      publisher: OSHA – Occupational noise
+      date_read: '2026-11-29'
+  standard_extras:
+    issuer: AP Factories Rules / Factories Act / Ministry of Steel
+    version_or_date: as cited in extract
+    who_it_applies_to: Factories / steel sector
+    clause_summary: Noise limit, PPE, PTW.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K15
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id008
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K16
+  term: Instrumentation employees and contract workmen
+  type: concept
+  one_line: Populations at risk.
+  purpose_in_plant: Who may be harmed.
+  where_in_plant: C&I crews
+  sources:
+  - *id008
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Employees and contractors.
+- id: K17
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: Steam/utilities areas of an integrated works
+  sources:
+  - *id008
+  - url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+glossary:
+- id: K18
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id008
+  expansion: Personal Protective Equipment
+- id: K19
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id008
+  expansion: Risk Acceptable Level
+- id: K20
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id008
+  expansion: Occupational Health and Safety
+- id: K21
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id008
+  expansion: Quality, Safety, Health and Environment
+- id: K22
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id008
+  expansion: Control and Instrumentation
+- id: K23
+  term: PRDS
+  definition: Steam pressure and temperature conditioning system.
+  source: *id001
+  expansion: Pressure Reducing and Desuperheating Station

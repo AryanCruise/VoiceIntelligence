@@ -1,0 +1,16 @@
+term: Conveyor belt scale
+key_facts:
+- Belt scales weigh material on conveyors using load cells and a speed sensor/tachometer.
+- Calibration and load-cell work require conveyor isolation (LOTO) and dust PPE on
+  coal conveyors.
+sources:
+- url: https://www.thayerscale.com/conveyor-belt-scale-calibration-guide-for-accuracy/
+  publisher: Thayer Scale – Belt scale calibration guide
+  date_read: '2026-11-29'
+- url: https://cache.industry.siemens.com/dl/files/602/109812602/att_1111576/v1/Calibration_and_verification_of_Belt_Conveyor_Scales.pdf
+  publisher: Siemens – Belt conveyor scale calibration
+  date_read: '2026-11-29'
+- url: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Belt%20Conveyor%20Safety%20Alert.pdf
+  publisher: MSHA – Belt conveyor safety alert
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,43 @@
+REF: QSHE-H-C&I-G-05
+TITLE: MAINTENANCE OF RADIOACTIVE SOURCES AND DETECTOR
+DEPT: Instrumentation Department
+DATE: missing
+ACTIVITY: Maintenance / Replacement of radioactive sources and detectors.
+SCOPE: missing
+PERSONNEL: Officers, Chargemen, Technicians, Khalasees & Contract workmen.
+INCIDENTS: {"section_no": "4.1", "with_injury": "missing", "without_injury": "missing", "total": "4.2", "nature_of_injuries": "missing", "causes": "missing", "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------------------\n4.3 | Causes | --------------------"}
+HAZARDS:
+  {"hazard_no": "1", "source_situation": "Radiation hazard", "ill_health_injury": "Nausea."}
+  {"hazard_no": "1", "source_situation": "Hazard 2", "ill_health_injury": "Usage of PPEs"}
+  {"hazard_no": "2", "source_situation": "missing", "ill_health_injury": "Use of proper tools/ tackles for the required job"}
+  {"hazard_no": "3", "source_situation": "missing", "ill_health_injury": "Use of proper tools / tackles for lifting of equipment, instruments, etc"}
+  {"hazard_no": "4", "source_situation": "missing", "ill_health_injury": "Weight for lifting should not be more than 50 Kgs per man"}
+  {"hazard_no": "5", "source_situation": "missing", "ill_health_injury": "Training on Material Handling"}
+CONTROLS:
+LEGAL: []
+OTHER: []
+RISK_ASSESS: {"action_plan": "Hazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment.", "ohs_opportunities": "missing", "verbatim": "Applicable Legal And Other Requirements:\nRadiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause S 72)\nNo adult male unaided by other person, lift, carry or move by hand any material\nmore than 50kg and no woman more than 30kg, Excessive weights, Rule 57,\nA.P  Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to cause him injury., Excessive weights, Section 34(a),The Factories\nAct –1948.\nOther Requirements:\nSafety Guide lines For Iron & Steel Industry – SG-16 (
+RATINGS:
+  {"hazard_no": "1", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL-4"}
+  {"hazard_no": "2", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL-4"}
+  {"hazard_no": "3", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL-4"}
+  {"hazard_no": "4", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL-4"}
+DEVIATIONS:
+  Standard form field missing or empty: scope
+  Standard form field missing or empty: existing_controls
+  Standard form field missing or empty: legal_or_other
+  Hazard 1 has no dedicated controls row
+  Hazard 2 has no dedicated controls row
+  Hazard 3 has no dedicated controls row
+  Hazard 4 has no dedicated controls row
+  Hazard 5 has no dedicated controls row
+SECTIONS:
+  1.0_activity: {"section": "1.0 Activity", "text": "Maintenance / Replacement of radioactive sources and detectors."}
+  2.0_scope: {"section": "2.0 Scope / applicability", "text": "missing"}
+  3.0_personnel: {"section": "3.0 Personnel at risk", "text": "Officers, Chargemen, Technicians, Khalasees & Contract workmen."}
+  4.0_incidents: {"section": "4.0 Incident history", "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------------------\n4.3 | Causes | --------------------"}
+  5.0_hazards: {"section": "5.0 Hazard identification", "text": "Hazard 1: Radiation hazard | Injury/ill-health: Nausea.\nHazard 1: Hazard 2 | Injury/ill-health: Usage of PPEs\nHazard 2: missing | Injury/ill-health: Use of proper tools/ tackles for the required job\nHazard 3: missing | Injury/ill-health: Use of proper tools / tackles for lifting of equipment, instruments, etc\nHazard 4: missing | Injury/ill-health: Weight for lifting should not be more than 50 Kgs per man\nHazard 5: missing | Injury/ill-health: Training on Material Handling"}
+  6.0_controls: {"section": "6.0 Existing controls", "text": "missing"}
+  7.0_legal: {"section": "7.0 Legal / other requirements", "text": "missing"}
+  8.0_risk_assessment: {"section": "8.0 Risk assessment", "text": "Risk Control Action Plan: Hazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment.\nOH&S Opportunities: missing"}
+  9.0_risk_ratings: {"section": "9.0 Risk ratings", "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 4: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4"}

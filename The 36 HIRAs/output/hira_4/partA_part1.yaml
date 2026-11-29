@@ -1,0 +1,538 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-04
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of electrical actuators of control valves/dampers
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - electric actuator maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of actuators of electrical control valves and Dampers.
+    prerequisites:
+    - K02
+  - id: K02
+    term: Electrical actuator
+    type: equipment
+    origin: in_hira
+    why_needed: Device maintained.
+    depth: detail
+    search_hints:
+    - electric valve actuator
+    found_in:
+      section: '1.0'
+      quote: electrical control valves
+    prerequisites:
+    - K03
+  - id: K03
+    term: Electrical supply / isolation
+    type: equipment
+    origin: in_hira
+    why_needed: Must isolate supply.
+    depth: detail
+    search_hints:
+    - electrical isolation LOTO
+    found_in:
+      section: 6.0 h3 c1
+      quote: Electrical supply is to be isolated
+  - id: K05
+    term: Noise
+    type: hazard
+    origin: in_hira
+    why_needed: H1 hearing loss.
+    depth: detail
+    search_hints:
+    - noise
+    found_in:
+      section: '5.0'
+      quote: Noise
+  - id: K06
+    term: Mechanical handling (implied H2)
+    type: hazard
+    origin: prerequisite
+    why_needed: H2 isolation from actuator / gloves.
+    depth: explain
+    search_hints:
+    - manual handling actuator
+    needed_by:
+    - K12
+  - id: K07
+    term: Electric shock (implied H3)
+    type: hazard
+    origin: prerequisite
+    why_needed: H3 electrical controls.
+    depth: detail
+    search_hints:
+    - electric shock actuator
+    needed_by:
+    - K13
+    - K14
+  - id: K09
+    term: Pre-job talk
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects
+  - id: K10
+    term: Ear plugs
+    type: control
+    origin: in_hira
+    why_needed: Hearing PPE.
+    depth: explain
+    search_hints:
+    - ear plugs
+    found_in:
+      section: 6.0 h1 c2
+      quote: ear plugs
+  - id: K12
+    term: Isolate valve from actuator / gloves
+    type: control
+    origin: in_hira
+    why_needed: H2 controls.
+    depth: explain
+    search_hints:
+    - isolate actuator
+    found_in:
+      section: 6.0 h2
+      quote: Isolation of the control valve from actuator
+  - id: K13
+    term: Electrical isolation / permit / qualified / earthing / insulated tools
+    type: control
+    origin: in_hira
+    why_needed: H3 electrical controls.
+    depth: detail
+    search_hints:
+    - electrical isolation earthing insulated tools
+    found_in:
+      section: 6.0 h3
+      quote: Electrical supply is to be isolated
+  - id: K20
+    term: CEA / electrical safety practice
+    type: standard
+    origin: prerequisite
+    why_needed: Electrical work standards.
+    depth: explain
+    search_hints:
+    - CEA electrical safety
+    needed_by:
+    - K13
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Risk sections weak/missing.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: 8.0/9.0
+      quote: missing
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Electrical actuator maintenance
+  type: system
+  one_line: Maintain or replace electric actuators on control valves and dampers.
+  purpose_in_plant: Restores powered valve/damper positioning.
+  where_in_plant: Plant-wide where electric actuators are used.
+  sources:
+  - &id001
+    url: https://www.rotork.com/en/products-and-services/actuators/electric-actuators
+    publisher: Rotork – Electric actuators overview
+    date_read: '2026-11-29'
+  - &id002
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+    publisher: CEA – Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Electrically isolate, permit, use qualified people, earth, insulated tools, separate actuator
+    as needed, restore.
+  hazards_to_people:
+  - Noise
+  - Shock/burns
+  - Handling injuries
+  usual_safeguards:
+  - LOTO
+  - PPE
+  - Qualified workers
+  why_humans_work_on_it: Actuator failures and planned replacement.
+  failure_modes:
+  - Live work → shock
+  operating_conditions: []
+- id: K02
+  term: Electrical actuator
+  type: equipment
+  one_line: Motor-driven device that positions a valve or damper.
+  purpose_in_plant: Provides remote powered actuation.
+  where_in_plant: On control valves/dampers.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Electric motor and gearing drive the stem; limit switches stop travel.
+  hazards_to_people:
+  - Shock if energised
+  - Pinch on moving parts
+  failure_modes:
+  - Motor fault
+  - Gear jam
+  usual_safeguards:
+  - Isolate electrical supply before opening
+  why_humans_work_on_it: Repair/replacement.
+  operating_conditions: []
+- id: K03
+  term: Electrical supply isolation
+  type: equipment
+  one_line: Means to disconnect electrical energy from the actuator.
+  purpose_in_plant: Creates a safe electrical work boundary.
+  where_in_plant: MCC/local isolator/panel.
+  sources:
+  - *id002
+  - &id004
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Open isolator, lock/tag, prove dead.
+  hazards_to_people:
+  - Shock if not proven dead
+  failure_modes:
+  - Wrong circuit isolated
+  usual_safeguards:
+  - Prove-dead test
+  - Earthing
+  why_humans_work_on_it: Required every electrical maintenance job.
+  operating_conditions: []
+- id: K05
+  term: Occupational noise / hearing loss
+  type: hazard
+  one_line: Workplace sound that can permanently damage hearing.
+  purpose_in_plant: Explains ear-plug and noise controls in actuator/cryogenic HIRAs.
+  where_in_plant: Near valves, vents, compressors and process noise sources.
+  sources:
+  - &id003
+    url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH – Noise and hearing loss
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/noise
+    publisher: OSHA – Noise
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sound energy damages cochlear hair cells with sufficient dose.
+  hazards_to_people:
+  - Noise-induced hearing loss (deafness)
+  usual_safeguards:
+  - Ear plugs/muffs
+  - Time limits
+  - Engineering noise control
+  operating_conditions:
+  - value: '90'
+    unit: dB
+    basis: Commonly cited TWA-style limit in AP Factories Rules Rule 95 references
+    source:
+      url: https://labour.ap.gov.in/
+      publisher: AP Labour Dept – Factories Rules context
+      date_read: '2026-11-29'
+- id: K06
+  term: Equipment handling injury
+  type: hazard
+  one_line: Cuts/strains when handling actuators and tools.
+  purpose_in_plant: Explains H2 gloves/isolation-from-actuator controls.
+  where_in_plant: At the valve/actuator assembly.
+  sources:
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Cuts
+  - sprain
+  usual_safeguards:
+  - Gloves
+  - Proper tools
+- id: K07
+  term: Electric shock / burns
+  type: hazard
+  one_line: Contact with live conductors causing shock or burns.
+  purpose_in_plant: Explains H3 electrical controls.
+  where_in_plant: Inside actuators, JBs, panels.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Shock
+  - burns
+  usual_safeguards:
+  - Isolate
+  - Prove dead
+  - Insulated tools
+  - Qualified persons
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short talk covering hazards and expected behaviours before work.
+  purpose_in_plant: Aligns the crew on controls to be used.
+  where_in_plant: At the job site before starting.
+  sources:
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards/PPE/isolation; crew confirms understanding.
+- id: K10
+  term: Ear plugs
+  type: control
+  one_line: Hearing PPE.
+  purpose_in_plant: Reduces noise dose.
+  where_in_plant: Noise zones.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Insert correctly.
+- id: K12
+  term: Isolate actuator / gloves
+  type: control
+  one_line: Separate control valve from actuator as required and use hand gloves.
+  purpose_in_plant: Reduces unexpected movement and handling injury.
+  where_in_plant: At valve/actuator coupling.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Mechanically disconnect after energy isolation; wear gloves.
+- id: K13
+  term: Electrical safe work controls
+  type: control
+  one_line: Isolate supply, take clearance, use PPE, allow only qualified people, earth equipment, use
+    insulated tools.
+  purpose_in_plant: Prevents shock/burns during electrical work.
+  where_in_plant: At electrical isolators and actuator terminals.
+  sources:
+  - *id002
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: LOTO, permit, prove dead, earth, insulated tools, PPE.
+- id: K20
+  term: CEA electrical safety regulations (context)
+  type: standard
+  one_line: Indian CEA safety-and-supply regulations underpin safe work on electrical apparatus.
+  purpose_in_plant: Legal/practice backdrop for isolation and competence.
+  where_in_plant: Electrical installations in factories.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Central Electricity Authority
+    version_or_date: Measures relating to Safety and Electric Supply (as published)
+    who_it_applies_to: Electrical installations/apparatus
+    clause_summary: Safe handling of electric supply lines and apparatus.
+    link: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id005
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id005
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id005
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id005
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id005
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id005
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source: *id004
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id005
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id005
+  expansion: missing

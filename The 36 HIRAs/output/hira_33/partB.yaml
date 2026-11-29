@@ -1,0 +1,148 @@
+organisation_context:
+  identity:
+    doc_ref: missing  # hint: HIRA header.ref
+    title: missing  # hint: HIRA title
+    department: missing  # hint: Instrumentation Department
+    issue_date: missing
+    current_revision: missing
+    is_current_version: missing
+    approver: missing
+    review_interval: missing
+    linked_procedures:
+    - proc_id: missing
+      title: missing
+      acronym_expansions:
+      - missing
+      file_ref: missing
+  site:
+    zones:  # hint: SMS zone
+    - zone_name: missing
+      units_inside:
+      - missing
+      gas_systems_present:
+      - missing
+      access_rules: missing
+    layout_refs:
+    - missing
+    equipment_tags:
+    - missing
+  job:
+    steps_in_order:  # hint: slag detection maintenance steps
+    - missing
+    permit_process: missing  # hint: permit/clearance controls
+    competent_authority: missing
+    team_and_duration: missing
+    stop_work_triggers:  # hint: stop conditions
+    - missing
+  people:
+    roles_at_risk:  # hint: HIRA 3.0
+    - missing
+    training_required:  # hint: training controls
+    - missing
+    contractor_rules: missing
+  substances_on_site:  # hint: substances named in HIRA
+  - topic_id: missing
+    local_name: missing
+    actual_composition: missing
+    msds_ref: missing
+    where_found:
+    - missing
+  controls:  # hint: HIRA 6.0
+  - control_id: missing
+    hazard_ref: missing
+    text: missing
+    type: missing
+    owner: missing
+    how_verified: missing
+    frequency: missing
+    equipment_or_ppe:
+    - missing
+    parameters:
+    - value: missing
+      unit: missing
+      basis: missing
+      source:
+        url: missing
+        publisher: missing
+        date_read: missing
+  risk_method:
+    likelihood_scale:  # hint: HIRA risk ratings likelihood labels
+    - name: missing
+      definition: missing
+    severity_scale:  # hint: HIRA severity labels
+    - name: missing
+      definition: missing
+    matrix: missing  # hint: HIRA risk category / RAL
+    category_definitions:  # hint: HIRA risk categories
+    - name: missing
+      definition: missing
+    RAL_meaning: missing  # hint: HIRA RAL value
+    acceptance_rule: missing  # hint: HIRA risk control action plan
+    procedure_ref: missing  # hint: risk method procedure not cited
+    rated_by_and_date: missing  # hint: not stated in HIRA
+  incidents:
+    summary: missing  # hint: HIRA 4.0 blank incident counts
+    blank_means: missing  # hint: HIRA 4.0 blank fields
+    causes_and_actions:
+    - missing
+    near_misses:
+    - missing
+  emergency:
+    arrangements: missing  # hint: not stated in HIRA
+    contacts:
+    - missing
+  legal_copies:  # hint: HIRA 7.0 / other requirements
+  - instrument: missing
+    version: missing
+    clause_text_or_file: missing
+hira_to_partB_map:
+  mindmap: "```mermaid\nmindmap\n  root((QSHE-H-C&I-G-33))\n    Header\n      identity\n    Activity\n\
+    \      job.steps_in_order\n    Scope\n      site.zones\n    People\n      people.roles_at_risk\n \
+    \   Controls\n      controls\n    Legal\n      legal_copies\n    Risk\n      risk_method\n```"
+  rows:
+  - hira_locus: header.ref
+    part_b_path: organisation_context.identity.doc_ref
+    note: Document reference
+  - hira_locus: 1.0 Activity
+    part_b_path: organisation_context.job.steps_in_order
+    note: slag detection maintenance steps
+  - hira_locus: 2.0 Scope
+    part_b_path: organisation_context.site.zones
+    note: SMS zone
+  - hira_locus: 3.0 Personnel
+    part_b_path: organisation_context.people.roles_at_risk
+    note: personnel at risk
+  - hira_locus: 6.0 Controls
+    part_b_path: organisation_context.controls
+    note: existing controls
+  - hira_locus: 6.0 Controls
+    part_b_path: organisation_context.job.permit_process
+    note: permit/clearance
+  - hira_locus: 7.0 Legal
+    part_b_path: organisation_context.legal_copies
+    note: cited instruments
+  - hira_locus: 9.0 ratings
+    part_b_path: organisation_context.risk_method
+    note: scales/RAL
+  fields_not_informed_by_hira:
+  - organisation_context.identity.current_revision
+  - organisation_context.identity.is_current_version
+  - organisation_context.identity.approver
+  - organisation_context.identity.review_interval
+  - organisation_context.identity.linked_procedures
+  - organisation_context.site.layout_refs
+  - organisation_context.site.equipment_tags
+  - organisation_context.job.team_and_duration
+  - organisation_context.people.training_required
+  - organisation_context.people.contractor_rules
+  - organisation_context.risk_method.likelihood_scale
+  - organisation_context.risk_method.severity_scale
+  - organisation_context.risk_method.matrix
+  - organisation_context.risk_method.category_definitions
+  - organisation_context.risk_method.RAL_meaning
+  - organisation_context.risk_method.procedure_ref
+  - organisation_context.risk_method.rated_by_and_date
+  - organisation_context.incidents.causes_and_actions
+  - organisation_context.incidents.near_misses
+  - organisation_context.emergency.arrangements
+  - organisation_context.emergency.contacts

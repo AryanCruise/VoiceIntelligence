@@ -1,0 +1,718 @@
+hira_ref: QSHE-H-C&I-G-01
+assumed_reader: "engineer with general science and no steel, gas or plant-safety knowledge"
+max_depth: 3
+items:
+
+  # ─── PLANT & PROCESS CONTEXT ────────────────────────────────────────────────
+
+  - id: K01
+    term: "Integrated steel plant (RINL-VSP)"
+    type: concept
+    origin: prerequisite
+    needed_by: [K02, K03, K04, K05, K06, K07, K08]
+    why_needed: "Without knowing what an integrated steel plant is and where this instrumentation work fits in it, the reader cannot understand why gas systems exist or why maintenance is hazardous."
+    depth: detail
+    prerequisites: []
+    search_hints:
+      - "integrated steel plant process overview blast furnace coke ovens converter"
+      - "RINL Visakhapatnam Steel Plant VSP process description"
+      - "steelmaking process flow from ore to steel"
+    stop_reason: "one_sentence_explainable after detail is written"
+
+  - id: K02
+    term: "Coke oven gas (COG)"
+    type: substance
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas"
+    why_needed: "The instruments serviced are on COG lines; the reader must understand what COG is, its composition and why it is hazardous before evaluating any control."
+    depth: detail
+    prerequisites: [K01]
+    search_hints:
+      - "coke oven gas composition properties steel plant"
+      - "COG hazards hydrogen carbon monoxide benzene"
+      - "coke oven gas TWA exposure limits OSHA"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K03
+    term: "Blast furnace gas (BFG)"
+    type: substance
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas"
+    why_needed: "BFG is high-volume, low-calorie gas with significant CO content; reader must understand it to evaluate gas-leakage hazard on BFG lines."
+    depth: detail
+    prerequisites: [K01]
+    search_hints:
+      - "blast furnace gas composition CO content steel plant"
+      - "blast furnace gas toxicity explosion limits"
+      - "BFG safety handling properties"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K04
+    term: "Converter gas / LD gas (LDG)"
+    type: substance
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas"
+    why_needed: "Converter gas is rich in CO and produced in the steel converter; reader needs to know its properties and hazards to understand the risk on LDG lines."
+    depth: detail
+    prerequisites: [K01]
+    search_hints:
+      - "converter gas LD gas composition CO content steel plant"
+      - "LDG properties explosion limits toxicity"
+      - "basic oxygen furnace gas handling safety"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K05
+    term: "Mixed gas (steel plant fuel gas)"
+    type: substance
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas"
+    why_needed: "Mixed gas is a blend of COG, BFG and sometimes LDG distributed across the plant as general fuel; its variable composition affects hazard levels."
+    depth: explain
+    prerequisites: [K02, K03, K04]
+    search_hints:
+      - "mixed gas steel plant blend COG BFG composition"
+      - "mixed gas calorific value hazard steel"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K06
+    term: "Carbon monoxide (CO)"
+    type: substance
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portable monitor"
+    why_needed: "CO is the primary toxic component of steel plant fuel gases; its exposure limit of 50 ppm TWA drives the measurement and evacuation controls."
+    depth: detail
+    prerequisites: [K02, K03]
+    search_hints:
+      - "carbon monoxide CO properties toxicology exposure limits"
+      - "CO 50 ppm TWA OSHA Factories Act India"
+      - "CO poisoning symptoms mechanism treatment"
+      - "carbon monoxide density air flammability"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K07
+    term: "Gas distribution system (steel plant)"
+    type: system
+    origin: prerequisite
+    needed_by: [K08, K09, K10, K11]
+    why_needed: "The instruments being maintained are part of the gas distribution network; understanding how gas flows from production to users explains why isolation is needed."
+    depth: detail
+    prerequisites: [K01, K02, K03, K04]
+    search_hints:
+      - "steel plant gas distribution system piping layout"
+      - "coke oven gas blast furnace gas network distribution"
+      - "gas holder pressure regulation distribution steel plant"
+    stop_reason: "one_sentence_explainable after detail"
+
+  # ─── EQUIPMENT BEING MAINTAINED ─────────────────────────────────────────────
+
+  - id: K08
+    term: "Pressure transmitter"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "instruments like pressure transmitters, differential pressure transmitters, switches and other instruments like Analyzer"
+    why_needed: "One of the main instruments being serviced; reader must understand what it does, how it connects to the gas system, and why maintenance requires process isolation."
+    depth: detail
+    prerequisites: [K07]
+    search_hints:
+      - "pressure transmitter working principle types installation"
+      - "process pressure transmitter gas line maintenance isolation"
+      - "4-20mA pressure transmitter industrial application"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K09
+    term: "Differential pressure transmitter (DP transmitter)"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "differential pressure transmitters"
+    why_needed: "DP transmitters are used for flow and level measurement in gas systems; they have impulse lines on both sides that must both be isolated and drained before maintenance."
+    depth: detail
+    prerequisites: [K08, K10]
+    search_hints:
+      - "differential pressure transmitter working principle applications"
+      - "DP transmitter impulse lines isolation maintenance"
+      - "differential pressure measurement gas flow steel plant"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K10
+    term: "Impulse lines (instrument tapping lines)"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job"
+    why_needed: "Impulse lines connect the transmitter to the process line; isolating and draining them is the key step that prevents gas exposure during maintenance."
+    depth: detail
+    prerequisites: [K07, K08]
+    search_hints:
+      - "impulse lines process instrumentation function isolation"
+      - "instrument root valve impulse line drain maintenance"
+      - "impulse tubing blowdown procedure"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K11
+    term: "Gas analyzer (process gas analyzer)"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "other instruments like Analyzer, which are used in systems and services of Coke oven gas"
+    why_needed: "Gas analyzers are another type of instrument being maintained; they may be in continuous contact with the gas stream, increasing exposure risk during removal."
+    depth: explain
+    prerequisites: [K07]
+    search_hints:
+      - "process gas analyzer types working principle steel plant"
+      - "CO analyzer extractive in-situ gas analysis industrial"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K12
+    term: "Pressure switch (instrument)"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Activity description"
+      quote: "switches and other instruments"
+    why_needed: "Pressure switches trigger alarms or shutdowns at set points; maintenance involves the same gas-system access and isolation as transmitters."
+    depth: explain
+    prerequisites: [K08]
+    search_hints:
+      - "pressure switch industrial instrumentation working principle"
+      - "pressure switch maintenance gas line isolation"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K13
+    term: "Portable gas detector / CO monitor"
+    type: equipment
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portable monitor"
+    why_needed: "The detector is the primary safety tool that tells workers whether CO exceeds the 50 ppm limit; understanding its limitations (calibration, sensor type) is essential."
+    depth: detail
+    prerequisites: [K06]
+    search_hints:
+      - "portable CO gas detector electrochemical sensor working principle"
+      - "gas detector calibration maintenance steel plant"
+      - "CO monitor bump test cross-sensitivity"
+    stop_reason: "one_sentence_explainable after detail"
+
+  # ─── HAZARDS ─────────────────────────────────────────────────────────────────
+
+  - id: K14
+    term: "Exposure to leakage of gases (toxic gas exposure hazard)"
+    type: hazard
+    origin: in_hira
+    found_in:
+      section: "Hazard identification"
+      quote: "Exposure to leakage of gases"
+    why_needed: "This is the primary hazard; the reader must understand the mechanism by which gas leaks occur during instrument removal and how CO enters the breathing zone."
+    depth: detail
+    prerequisites: [K02, K03, K04, K06, K10]
+    search_hints:
+      - "CO gas poisoning mechanism symptoms IDLH"
+      - "toxic gas exposure instrumentation maintenance steel plant"
+      - "hydrogen sulfide CO exposure blowdown route"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K15
+    term: "Equipment handling hazard (manual handling, struck-by)"
+    type: hazard
+    origin: in_hira
+    found_in:
+      section: "Hazard identification"
+      quote: "Equipment Handling"
+    why_needed: "The second listed hazard; the reader must understand what physical injuries arise from carrying, connecting and disconnecting field instruments in confined or awkward spaces."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "equipment handling hazards maintenance workers cuts fractures"
+      - "manual handling instrumentation field tools injuries"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K16
+    term: "Slip and fall hazard"
+    type: hazard
+    origin: in_hira
+    found_in:
+      section: "Hazard identification"
+      quote: "Slip & Fall"
+    why_needed: "The third hazard; the reader needs to understand why slip/fall risk is elevated around gas systems (wet surfaces from drain-offs, elevated platforms, condensate)."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "slip fall hazard maintenance steel plant platform walkway"
+      - "condensate wet floor industrial slip prevention"
+    stop_reason: "one_sentence_explainable after explain"
+
+  # ─── CONTROLS ────────────────────────────────────────────────────────────────
+
+  - id: K17
+    term: "Clearance / Permit to Work (competent authority)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Clearance /Permission to be taken from competent authority"
+    why_needed: "The permit-to-work system is the administrative gatekeeper; without understanding what it involves the reader cannot assess whether the control is adequate."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "permit to work system definition gas hazardous area"
+      - "clearance certificate before job instrument maintenance steel"
+      - "Indian factories act permit to work confined space"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K18
+    term: "Process isolation of transmitter (isolation valve, root valve)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Isolate the transmitter from process line before start of the job"
+    why_needed: "Isolation is the first physical barrier against gas release; the reader needs to understand what 'isolate' means mechanically and what residual risk remains after isolation."
+    depth: detail
+    prerequisites: [K08, K10]
+    search_hints:
+      - "instrument isolation valve root valve shutoff procedure"
+      - "process isolation transmitter maintenance LOTO"
+      - "lockout tagout instrumentation gas line"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K19
+    term: "Impulse line shutdown, drain and blowdown"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job"
+    why_needed: "Even after isolation, residual gas and liquid in the impulse lines must be drained; this step removes the residual hazardous inventory."
+    depth: detail
+    prerequisites: [K10, K18]
+    search_hints:
+      - "impulse line drain blowdown before instrument removal gas"
+      - "impulse tubing vent drain procedure maintenance"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K20
+    term: "CO concentration measurement before work (50 ppm TWA limit)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portable monitor before and after isolating impulse lines. CO concentration should be less than 50 ppm"
+    why_needed: "This is the quantitative safety decision point: if CO ≥ 50 ppm the job must not proceed. The reader must understand the number, its basis, and what happens if the limit is exceeded."
+    depth: detail
+    prerequisites: [K06, K13]
+    search_hints:
+      - "CO 50 ppm TWA Factories Act 1948 India Second Schedule"
+      - "carbon monoxide occupational exposure limit OEL TWA STEL"
+      - "CO monitoring before entry gas area procedure"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K21
+    term: "15-minute exposure limit for CO (STEL)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Limiting the time of exposure to 15 minutes"
+    why_needed: "The 15-minute limit is a short-term exposure limit concept; without knowing what STEL means and why 15 minutes is specified, the reader cannot understand the rationale."
+    depth: explain
+    prerequisites: [K06, K20]
+    search_hints:
+      - "carbon monoxide STEL 15 minute short-term exposure limit OSHA India"
+      - "CO STEL 150 ppm ACGIH time limit"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K22
+    term: "PPE for gas work (breathing protection, eye protection)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Usage of all applicable PPEs"
+    why_needed: "PPE is the last line of defence; the reader needs to know which PPE types are relevant for CO/gas work (SCBA, gas mask, face shield) and their limitations."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "PPE carbon monoxide gas work SCBA canister respirator"
+      - "breathing apparatus types limitations confined space gas"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K23
+    term: "Non-sparking tools / grease-applied tools"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 2"
+      quote: "Proper tools are to be used (Non-sparking tools or grease applied tools.)"
+    why_needed: "Some steel plant gases (COG in particular) are flammable; sparking tools can ignite gas; reader must understand why non-sparking tools are required and how they work."
+    depth: explain
+    prerequisites: [K02]
+    search_hints:
+      - "non-sparking tools beryllium copper brass maintenance gas area"
+      - "grease applied tools spark prevention flammable gas"
+      - "tool ignition hazard flammable atmosphere"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K24
+    term: "MSDS / SDS (Material Safety Data Sheet)"
+    type: method
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Following guidelines of MSDS for related gas"
+    why_needed: "The HIRA refers to MSDS as a source of safety guidance; reader must know what an MSDS contains and how to use it."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "material safety data sheet MSDS SDS format sections"
+      - "MSDS GHS format hazardous gas"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K25
+    term: "Safety aspects discussion before job (toolbox talk / TBT)"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Safety aspects including behavior aspects are discussed before start of the job"
+    why_needed: "The HIRA lists pre-job safety discussion as a control; this is the administrative / behavioural safety element, explaining what it involves and why it matters."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "toolbox talk pre-job safety briefing industrial maintenance"
+      - "behavioral safety aspects discussion before task HSE"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K26
+    term: "MRS procedure (QSHE-P-S-MRS-01)"
+    type: method
+    origin: in_hira
+    found_in:
+      section: "Existing controls, all hazards"
+      quote: "Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    why_needed: "The 'MRS' procedure governs the pre-job safety discussion; the reader must know what MRS stands for and what the procedure covers."
+    depth: explain
+    prerequisites: [K25]
+    search_hints:
+      - "MRS safety procedure steel plant meaning morning review"
+      - "RINL VSP MRS safety discussion procedure"
+    stop_reason: "one_sentence_explainable after explain"
+
+  # ─── LEGAL REQUIREMENTS AND STANDARDS ───────────────────────────────────────
+
+  - id: K27
+    term: "Factories Act 1948 (India) - Second Schedule - CO 50 ppm TWA"
+    type: standard
+    origin: in_hira
+    found_in:
+      section: "Legal requirements"
+      quote: "The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA."
+    why_needed: "This is the statutory basis for the 50 ppm CO limit used as the go/no-go decision in the control. The reader must understand the legal authority and the number's meaning."
+    depth: detail
+    prerequisites: [K06]
+    search_hints:
+      - "Factories Act 1948 India Second Schedule occupational exposure limits"
+      - "Carbon Monoxide 50 ppm TWA Factories Act India legal limit"
+      - "Indian occupational exposure limits Schedule 2 Factories Act"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K28
+    term: "Factories Act 1948 Section 36 - dangerous fumes and gases"
+    type: standard
+    origin: in_hira
+    found_in:
+      section: "Legal requirements"
+      quote: "Section 36 of factories act 1948 for dangerous fumes and gases."
+    why_needed: "Section 36 imposes specific duties on employers regarding dangerous fumes; this is a second statutory requirement that shapes the control regime."
+    depth: detail
+    prerequisites: []
+    search_hints:
+      - "Factories Act 1948 Section 36 dangerous fumes gases duties employer India"
+      - "Section 36 factories act confined space gas hazard"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K29
+    term: "SG-21 (Safety Guidelines Iron & Steel Industry - Handling of Fuel Gases)"
+    type: standard
+    origin: in_hira
+    found_in:
+      section: "Other requirements"
+      quote: "Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21)"
+    why_needed: "SG-21 is the primary industry-specific standard governing fuel gas handling; it covers all the safety rules that the HIRA controls are based on."
+    depth: detail
+    prerequisites: [K02, K03, K04]
+    search_hints:
+      - "SG-21 Safety Guidelines Iron Steel Industry fuel gas handling India"
+      - "SAIL JNSISC SG-21 coke oven blast furnace gas safety guideline"
+      - "steel plant fuel gas handling guideline India SG-21"
+    stop_reason: "one_sentence_explainable after detail"
+
+  - id: K30
+    term: "SG-18 (Safety Guidelines - Management and Use of PPEs)"
+    type: standard
+    origin: in_hira
+    found_in:
+      section: "Other requirements"
+      quote: "Management & use of PPEs. (SG-18)"
+    why_needed: "SG-18 governs what PPE must be worn; since the HIRA lists PPE as a control, readers must know the standard that defines the required items."
+    depth: explain
+    prerequisites: [K22]
+    search_hints:
+      - "SG-18 Safety Guidelines Iron Steel Industry PPE management India"
+      - "JNSISC SG-18 personal protective equipment steel plant"
+    stop_reason: "one_sentence_explainable after explain"
+
+  # ─── RISK ASSESSMENT METHOD ──────────────────────────────────────────────────
+
+  - id: K31
+    term: "HIRA methodology (Hazard Identification and Risk Assessment)"
+    type: method
+    origin: in_hira
+    found_in:
+      section: "Document title"
+      quote: "HAZARD IDENTIFICATION AND ASSESSMENT OF RISKS AND OPPORTUNITIES"
+    why_needed: "The document itself is a HIRA; a newcomer must understand the process of hazard identification, risk assessment and control selection before the content is meaningful."
+    depth: explain
+    prerequisites: []
+    search_hints:
+      - "HIRA hazard identification risk assessment method process"
+      - "ISO 45001 HIRA risk assessment process"
+      - "hazard identification method systematic approach"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K32
+    term: "Risk rating matrix (likelihood x severity)"
+    type: method
+    origin: in_hira
+    found_in:
+      section: "Risk ratings table"
+      quote: "7.1 Likely hood of harm | 7.2 Severity of harm | 7.3 Estimated risk category"
+    why_needed: "The risk ratings in the HIRA (Unlikely x Slight harm = Very Low risk) can only be evaluated if the reader understands how likelihood and severity combine into a risk category."
+    depth: explain
+    prerequisites: [K31]
+    search_hints:
+      - "risk matrix likelihood severity risk category general principle"
+      - "risk assessment 5x5 matrix categories ISO 45001"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K33
+    term: "RAL (Risk Acceptable Level)"
+    type: method
+    origin: in_hira
+    found_in:
+      section: "Risk ratings table"
+      quote: "7.4 Risk Acceptable Level (RAL) RAL - 4"
+    why_needed: "Every hazard in this HIRA is rated RAL-4; without knowing what RAL means and what action RAL-4 triggers, the reader cannot understand the disposition of the risk."
+    depth: explain
+    prerequisites: [K32]
+    search_hints:
+      - "Risk Acceptable Level RAL steel plant India HIRA meaning"
+      - "RAL 4 risk acceptable level definition action required"
+    stop_reason: "one_sentence_explainable after explain"
+
+  - id: K34
+    term: "TWA (Time Weighted Average)"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Legal requirements"
+      quote: "Carbon Mono Oxide gas 50 ppm TWA"
+    why_needed: "TWA is an acronym that modifies the 50 ppm limit; without knowing what it means the reader cannot assess compliance."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "time weighted average TWA occupational exposure limit definition"
+    stop_reason: "one_sentence_explainable"
+
+  # ─── ROLES ───────────────────────────────────────────────────────────────────
+
+  - id: K35
+    term: "Competent authority"
+    type: role
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Clearance /Permission to be taken from competent authority"
+    why_needed: "The 'competent authority' issues the work permit; the reader must know what the term means in the Indian factories/safety context."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "competent authority definition Factories Act India meaning"
+      - "competent authority permit to work industrial safety"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K36
+    term: "Instrumentation Department"
+    type: role
+    origin: in_hira
+    found_in:
+      section: "Header"
+      quote: "INSTRUMENTATION DEPARTMENT"
+    why_needed: "The owning department; a newcomer may not know what an instrumentation department does in a steel plant."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "instrumentation department steel plant responsibilities"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K37
+    term: "Contract workmen"
+    type: role
+    origin: in_hira
+    found_in:
+      section: "Personnel at risk"
+      quote: "Instrumentation department employees & contract workmen"
+    why_needed: "Contract workmen are separately listed; in the Indian legal context this carries specific obligations under the Contract Labour Act."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "contract workmen India definition Factories Act Contract Labour Act"
+    stop_reason: "one_sentence_explainable"
+
+  # ─── ACRONYMS ────────────────────────────────────────────────────────────────
+
+  - id: K38
+    term: "RINL-VSP"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Document header"
+      quote: "RINL – VSP"
+    why_needed: "The organisation that owns this HIRA; a newcomer needs to know what RINL and VSP stand for to understand the plant context."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "RINL Rashtriya Ispat Nigam Limited Visakhapatnam Steel Plant"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K39
+    term: "QSHE"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Document reference"
+      quote: "QSHE-H-C&I-G-01"
+    why_needed: "The document code prefix; reader should know the expansion to understand the document classification system."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "QSHE acronym quality safety health environment management"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K40
+    term: "PPE (Personal Protective Equipment)"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Usage of all applicable PPEs"
+    why_needed: "Used throughout; definition needed for readers unfamiliar with safety terminology."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "personal protective equipment PPE definition categories"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K41
+    term: "MRS (procedure acronym)"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Existing controls, all hazards"
+      quote: "MRS procedure no. QSHE-P-S-MRS-01"
+    why_needed: "MRS is referenced but not expanded; the reader cannot know what procedure category this is without knowing the acronym."
+    depth: define
+    prerequisites: [K26]
+    search_hints:
+      - "MRS safety procedure steel plant RINL VSP meaning acronym"
+      - "morning review safety RINL instrumentation"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K42
+    term: "MSDS (Material Safety Data Sheet)"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 1"
+      quote: "Following guidelines of MSDS for related gas"
+    why_needed: "MSDS is called out as a reference; reader needs to know what it is."
+    depth: define
+    prerequisites: [K24]
+    search_hints:
+      - "MSDS SDS GHS material safety data sheet acronym"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K43
+    term: "OH&S (Occupational Health and Safety)"
+    type: acronym
+    origin: in_hira
+    found_in:
+      section: "Risk assessment"
+      quote: "OH&S Opportunities"
+    why_needed: "Used in the ISO 45001 / OHSAS 18001 context; reader must know what the initialism means."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "OH&S OHS occupational health safety acronym ISO 45001"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K44
+    term: "COG / BFG / LDG (gas acronyms)"
+    type: acronym
+    origin: prerequisite
+    needed_by: [K02, K03, K04]
+    why_needed: "These abbreviations appear in plant documentation and signage; reader must know expansions."
+    depth: define
+    prerequisites: [K02, K03, K04]
+    search_hints:
+      - "COG coke oven gas BFG blast furnace gas LDG LD gas acronyms steel"
+    stop_reason: "one_sentence_explainable"
+
+  # ─── SUPPORTING CONCEPTS ─────────────────────────────────────────────────────
+
+  - id: K45
+    term: "OH&S Opportunities (ISO 45001 concept)"
+    type: concept
+    origin: in_hira
+    found_in:
+      section: "Risk assessment"
+      quote: "OH&S Opportunities : Nil."
+    why_needed: "ISO 45001 introduced 'OH&S opportunities' alongside risks; reader must understand why the HIRA has this section and what 'Nil' means."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "OH&S opportunities ISO 45001 meaning risks and opportunities"
+    stop_reason: "one_sentence_explainable"
+
+  - id: K46
+    term: "Housekeeping as a safety control"
+    type: control
+    origin: in_hira
+    found_in:
+      section: "Existing controls, Hazard 3"
+      quote: "Housekeeping, Caution boards, Training on safe practice, hand rails"
+    why_needed: "Housekeeping is listed as a control against slip/fall; a newcomer may not know why routine tidiness is a formal safety control."
+    depth: define
+    prerequisites: []
+    search_hints:
+      - "good housekeeping industrial safety control slip fall prevention"
+    stop_reason: "one_sentence_explainable"
+
+completeness_check:
+  uncovered_terms: []
+  checked_on: "2026-11-29"

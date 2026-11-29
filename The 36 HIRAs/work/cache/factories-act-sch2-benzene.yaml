@@ -1,0 +1,14 @@
+term: Factories Act Schedule II – Benzene
+key_facts:
+- Second Schedule (s.41F) lists benzene TWA 0.5 ppm (1.5 mg/m3) and STEL 25 ppm (7.5
+  mg/m3) in current published mirrors.
+- HIRA text may cite an older 10 ppm figure — report HIRA wording separately; do not
+  re-rate.
+sources:
+- url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  publisher: Factories Act 1948 Schedule II
+  date_read: '2026-11-29'
+- url: https://www.cdc.gov/niosh/npg/npgd0049.html
+  publisher: NIOSH Pocket Guide – Benzene (benzol)
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,148 @@
+{
+  "source_file": "QSHE-H-C&I-G-01.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-01",
+    "title": "MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES",
+    "department": "Instrumentation Department",
+    "issue_date": "20-01-2024",
+    "revision_rows": []
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments like Analyzer ,which are used in systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all zones of the plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation department employees & contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ---------------\n4.3 | Causes | ----------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Exposure to leakage of gases | Injury/ill-health: Gas poisoning, Irritation of eyes, nose, throat\nHazard 2: Equipment Handling. | Injury/ill-health: Cuts. Fracture, sprain\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Clearance /Permission to be taken from competent  authority.\nHazard 1, control 3: Isolate the transmitter from process line before start of the job.\nHazard 1, control 4: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.\nHazard 1, control 5: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.\nHazard 1, control 6: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).\nHazard 1, control 7: Limiting the time of exposure to 15 minutes\nHazard 1, control 8: Usage of all applicable PPEs.\nHazard 1, control 9: Following guidelines of MSDS for related gas.\nHazard 2, control 1: Proper tools are to be used (Non-sparking tools or grease applied tools.)\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice, hand rails"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.\nSection 36 of factories act 1948 for dangerous fumes and gases.\na). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)\nb). Management & use of PPEs. (SG-18)"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH&S Opportunities: Nil."
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Un Likely; severity=Slight harm; category=Very Low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments like Analyzer ,which are used in systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas.",
+  "scope": "all zones of the plant",
+  "personnel_at_risk": "Instrumentation department employees & contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ---------------\n4.3 | Causes | ----------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Exposure to leakage of gases",
+      "ill_health_injury": "Gas poisoning, Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Equipment Handling.",
+      "ill_health_injury": "Cuts. Fracture, sprain"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Clearance /Permission to be taken from competent  authority.",
+        "Isolate the transmitter from process line before start of the job.",
+        "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job.",
+        "Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.",
+        "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).",
+        "Limiting the time of exposure to 15 minutes",
+        "Usage of all applicable PPEs.",
+        "Following guidelines of MSDS for related gas."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Proper tools are to be used (Non-sparking tools or grease applied tools.)"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice, hand rails"
+      ]
+    },
+    {
+      "applies_to": "all hazards",
+      "controls": []
+    }
+  ],
+  "legal_requirements": [
+    "The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.",
+    "Section 36 of factories act 1948 for dangerous fumes and gases."
+  ],
+  "other_requirements": [
+    "a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)",
+    "b). Management & use of PPEs. (SG-18)"
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.",
+    "ohs_opportunities": "Nil.",
+    "verbatim": "Risk Assessment:\nRisk Control Action Plan :\nFor hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH&S  Opportunities :\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Un Likely",
+      "severity": "Slight harm",
+      "risk_category": "Very Low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29"
+}

@@ -1,0 +1,233 @@
+hira_ref: QSHE-H-C&I-G-21
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-21 | panel/PLC/DCS secondary instrument maintenance | Maintenance / Replacement
+    of different secondary instruments which are installed in panels, different type  of cards and modules
+    of PLC/DCS.
+  plain_meaning: HIRA for maintaining/replacing panel secondary instruments and PLC/DCS cards/modules
+    across plant zones, with electrical, material-handling and slip/fall hazards.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K19.definition
+  does_not_say:
+  - Approver/revision status
+  - Panel tag list
+  implies:
+  - '[inference from K02.how_it_works, K04.hazards_to_people] Opening panels can expose live terminals
+    unless isolated.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of different secondary instruments which are installed in panels,
+    different type  of cards and modules of PLC/DCS.
+  plain_meaning: People maintain or replace panel instruments and PLC/DCS cards/modules.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K03.one_line
+  does_not_say:
+  - Restore-to-service steps
+- section: 2.0 Scope / applicability
+  as_written: 'all the zones of Plant '
+  plain_meaning: Applies in all plant zones.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Zone exclusions if any
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Officers, chargemen, technicians, khalasis and contract workmen are at risk.
+  topics_used:
+  - K17.definition
+  - K18.definition
+  does_not_say:
+  - Headcounts
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -----------------
+
+    4.3 | Causes | -------------------'
+  plain_meaning: Incident fields blank in extract (Total '4.2' is parse noise).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot validate Unlikely/Very unlikely labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Contact with live wires / equipment | Injury/ill-health: Shock, burns'
+  plain_meaning: Touching live wires/equipment can cause electric shock and burns.
+  topics_used:
+  - K04.one_line
+  - K05.one_line
+  - K02.hazards_to_people
+  does_not_say:
+  - Further site-specific injury scenarios
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: 'Hazard 2: Material handling | Injury/ill-health: Cuts, Crush injury, Sprains'
+  plain_meaning: Handling modules/instruments/tools can cause cuts, crush injuries or sprains.
+  topics_used:
+  - K06.one_line
+  - K06.hazards_to_people
+  does_not_say:
+  - Further site-specific injury scenarios
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: 'Hazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury, Fracture'
+  plain_meaning: Slips or falls in the work area can cause sprain, cut or fracture.
+  topics_used:
+  - K07.one_line
+  - K07.hazards_to_people
+  does_not_say:
+  - Further site-specific injury scenarios
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: Safety aspects including behavior aspects are discussed before the start of the work.
+  topics_used:
+  - K13.one_line
+  - K08.one_line
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 1, item 2
+  as_written: Usage of properly insulated tools.
+  plain_meaning: Usage of properly insulated tools.
+  topics_used:
+  - K08.one_line
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 2, item 1
+  as_written: Use of proper tools/ tackles for the required job.
+  plain_meaning: Use of proper tools/ tackles for the required job.
+  topics_used:
+  - K09.one_line
+  - K14.definition
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 2, item 2
+  as_written: Use of proper PPEs.
+  plain_meaning: Use of proper PPEs.
+  topics_used:
+  - K14.definition
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 2, item 3
+  as_written: Safety training on material handling
+  plain_meaning: Safety training on material handling
+  topics_used:
+  - K14.definition
+  does_not_say:
+  - Verification method / owner
+- section: 6.0 Existing controls, hazard 3, item 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Verification method / owner
+- section: 7.0 Legal / other requirements
+  as_written: 'Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6)
+    ,28,37,41of chapter III)
+
+    Safety Guidelines for Iron & Steel Industry (Electrical Safety SG-15)'
+  plain_meaning: Cites CEA regulation clauses for electric supply lines/apparatus and MoS SG-15 electrical
+    safety.
+  topics_used:
+  - K10.one_line
+  - K10.standard_extras
+  does_not_say:
+  - Controlled copy locations
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1,  2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities :
+
+    Opportunity against Hazard No1: Compliance to legal & other Requirements.
+
+    Opportunity against Hazard No2: Improvement of Skills and Competence.
+
+    Opportunity against Hazard No3: Safe working environment'
+  plain_meaning: Hazards 1–3 are considered acceptable if existing controls are maintained; OH&S opportunities
+    listed per hazard.
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Who accepted and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL -
+    4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Stored ratings show all hazards very low risk / RAL-4 with Unlikely or Very unlikely
+    likelihood and Slight harm. Do not re-rate (R7).
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Synthesis of panel/PLC/DCS maintenance HIRA.
+  plain_meaning: Electrical contact is the lead hazard with insulated tools and briefing; handling and
+    slip/fall have matching controls; residual risk recorded as very low/RAL-4 and accepted.
+  topics_used:
+  - K01.one_line
+  - K04.one_line
+  - K06.one_line
+  - K07.one_line
+  - K15.method_extras
+  does_not_say:
+  - LOTO detail
+  - PPE matrix
+  implies:
+  - '[inference from K04.hazards_to_people, K08.one_line] Insulated tools reduce but do not replace isolation
+    where required.'
+cross_checks:
+- claim: Hazard 1 controls address shock/burns
+  check: K04 vs K08/K13
+  result: consistent
+- claim: Hazard 2 controls address material handling injuries
+  check: K06 vs K09
+  result: consistent
+- claim: Hazard 3 controls address slip/fall
+  check: K07 vs K12
+  result: consistent
+- claim: Extract missed hazards 2–3 text
+  check: JSON vs docx nested table
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL on this form?
+  why_it_matters: Needed to interpret stored ratings without guessing scales.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for panel/PLC/DCS instrument maintenance including
+    isolation/permit steps?
+  why_it_matters: HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: What PPE and tools are mandatory for each hazard control locally?
+  why_it_matters: Control text is generic without models/types.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm zones/equipment tags in scope.
+  why_it_matters: Scope text is coarse or was missing in extract.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of cited legal/other requirements kept?
+  why_it_matters: Part B legal_copies must be filled by the plant.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3

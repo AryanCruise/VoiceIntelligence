@@ -1,0 +1,495 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-23
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Sensor cleaning and calibration of concentration meters in acid/alkali CWTP
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - concentration meter sensor cleaning calibration acid
+    found_in:
+      section: '1.0'
+      quote: Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like
+        Acids and Alkalis of Chemical Water treatment Plant in TPP & BH .
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: Concentration meters / sensors
+    type: equipment
+    origin: in_hira
+    why_needed: Sensors being cleaned/calibrated.
+    depth: detail
+    search_hints:
+    - process concentration conductivity pH sensor
+    found_in:
+      section: '1.0'
+      quote: Concentration meters
+  - id: K03
+    term: Acids
+    type: substance
+    origin: in_hira
+    why_needed: Hazardous liquid class.
+    depth: detail
+    search_hints:
+    - acid corrosive sensor
+    found_in:
+      section: '1.0'
+      quote: Acids and Alkalis
+  - id: K04
+    term: Alkalis
+    type: substance
+    origin: in_hira
+    why_needed: Hazardous liquid class.
+    depth: detail
+    search_hints:
+    - alkali caustic sensor
+    found_in:
+      section: '1.0'
+      quote: Acids and Alkalis
+  - id: K05
+    term: Chemical Water treatment Plant (CWTP) in TPP & BH
+    type: system
+    origin: in_hira
+    why_needed: Process location.
+    depth: explain
+    search_hints:
+    - chemical water treatment plant power plant
+    found_in:
+      section: '1.0'
+      quote: Chemical Water treatment Plant in TPP & BH
+  - id: K06
+    term: Exposure to fumes and vapors of Hazardous liquid
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - acid alkali vapour irritation
+    found_in:
+      section: 5.0 H1
+      quote: Exposure to fumes and vapors of Hazardous liquid | Irritation of eyes, nose and throat
+  - id: K07
+    term: Contact to the hazardous liquid
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 from docx.
+    depth: detail
+    search_hints:
+    - corrosive liquid contact
+    found_in:
+      section: 5.0 H2
+      quote: Contact to the hazardous liquid | Burns, Irritation of skin
+  - id: K08
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3 from docx.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H3
+      quote: Slip & Fall | Sprain, Cut injury, Fracture
+  - id: K09
+    term: Face shield / nose mask / gloves / apron / MSDS
+    type: control
+    origin: in_hira
+    why_needed: PPE+SDS controls.
+    depth: explain
+    search_hints:
+    - chemical PPE SDS
+    found_in:
+      section: '6.0'
+      quote: Face shield; nose mask; gloves; apron; MSDS
+  - id: K10
+    term: Pre-job briefing / housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: Admin controls.
+    depth: explain
+    search_hints:
+    - toolbox talk housekeeping
+    found_in:
+      section: '6.0'
+      quote: Safety aspects including behavior aspects are discussed before the start of the work.
+  - id: K11
+    term: Section 36 / Rule 61E / SG-04 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Cited requirements.
+    depth: detail
+    search_hints:
+    - Factories Act 36
+    - SG-18
+    found_in:
+      section: '7.0'
+      quote: 'Section 36 of Factories act 1948 for dangerous fumes and gases.
+
+        Rule 61E of AP f'
+  - id: K12
+    term: Sensor calibration / cleaning method
+    type: method
+    origin: in_hira
+    why_needed: Core method of the activity.
+    depth: explain
+    search_hints:
+    - analytical sensor calibration cleaning
+    found_in:
+      section: '1.0'
+      quote: Sensor cleaning and calibration
+  - id: K13
+    term: MSDS
+    type: method
+    origin: in_hira
+    why_needed: Follow MSDS for liquid.
+    depth: explain
+    search_hints:
+    - SDS use
+    found_in:
+      section: '6.0'
+      quote: Following MSDS guide lines
+  - id: K14
+    term: PPE
+    type: concept
+    origin: prerequisite
+    why_needed: PPE term.
+    depth: define
+    search_hints:
+    - PPE
+    needed_by:
+    - K09
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: H1 Very unlikely/Slight/Very low/RAL-4; H2 Unlikely/Slight/Very low/RAL-4; H3 Unlikely/Slight/Very
+        low/RAL-4
+  - id: K16
+    term: Personnel roles named in HIRA
+    type: role
+    origin: in_hira
+    why_needed: People at risk.
+    depth: define
+    search_hints:
+    - steel plant roles
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K17
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K18
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA meaning
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K19
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department.
+    depth: explain
+    search_hints:
+    - C&I department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: In-situ cleaning/calibration of concentration-meter sensors in CWTP
+  type: system
+  one_line: Clean and calibrate sensors of concentration meters in acid/alkali water-treatment service
+    at TPP & BH.
+  purpose_in_plant: Keeps water-chemistry measurements trustworthy for treatment control.
+  where_in_plant: CWTP areas of TPP and BH.
+  sources:
+  - &id002
+    url: https://www.cdc.gov/niosh/npg/npgd0577.html
+    publisher: NIOSH Pocket Guide – Sulfuric acid
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.cdc.gov/niosh/npg/npgd0565.html
+    publisher: NIOSH Pocket Guide – Sodium hydroxide
+    date_read: '2026-11-29'
+  - &id001
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Meter types
+  - calibration standards
+  how_it_works: Sensor is accessed in place, cleaned of deposits, checked/adjusted against standards,
+    returned to service.
+  failure_modes:
+  - contaminated calibration
+  - sensor breakage
+  - liquid splash
+  hazards_to_people:
+  - Fume irritation
+  - corrosive contact burns
+  - slips
+  usual_safeguards:
+  - Briefing
+  - face shield
+  - mask
+  - gloves
+  - apron
+  - MSDS
+  - housekeeping
+  why_humans_work_on_it: Sensors foul and drift; need periodic cleaning/calibration.
+- id: K02
+  term: Concentration meter sensors
+  type: equipment
+  one_line: Sensors that measure liquid concentration-related properties (e.g. conductivity/pH/specific
+    ion) in treatment plants.
+  purpose_in_plant: Provide signals for chemistry control.
+  where_in_plant: In CWTP tanks/lines.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Sensing element contacts process liquid; electronics convert to concentration-related
+    reading.
+  failure_modes:
+  - coating
+  - drift
+  - cable damage
+  hazards_to_people:
+  - Exposure when withdrawn/cleaned
+  why_humans_work_on_it: Cleaning and calibration require human handling.
+- id: K03
+  term: Acids
+  type: substance
+  one_line: Acidic treatment chemicals that burn tissue and irritate airways.
+  purpose_in_plant: Used in chemical water treatment.
+  where_in_plant: CWTP acid systems.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns
+  - fume irritation
+  substance_extras:
+    composition_notes: Plant-specific
+    health_effects: Corrosive
+    typical_controls: SDS PPE
+- id: K04
+  term: Alkalis
+  type: substance
+  one_line: Alkaline treatment chemicals that cause corrosive burns.
+  purpose_in_plant: Used in CWTP.
+  where_in_plant: CWTP alkali systems.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns
+  - mist irritation
+  substance_extras:
+    composition_notes: Plant-specific
+    health_effects: Corrosive
+    typical_controls: SDS PPE
+- id: K05
+  term: CWTP in TPP & BH
+  type: system
+  one_line: Chemical water treatment plants serving thermal power and related BH facilities.
+  purpose_in_plant: Host concentration meters being serviced.
+  where_in_plant: TPP & BH water treatment areas.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+- id: K06
+  term: Exposure to fumes and vapors of Hazardous liquid
+  type: hazard
+  one_line: Vapour/fume exposure irritating eyes/nose/throat.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: At open sensors.
+  sources:
+  - &id004
+    url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation of eyes, nose and throat
+- id: K07
+  term: Contact to the hazardous liquid
+  type: hazard
+  one_line: Liquid contact causing burns/skin irritation.
+  purpose_in_plant: Hazard 2.
+  where_in_plant: During sensor handling.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns, irritation of skin
+- id: K08
+  term: Slip & Fall
+  type: hazard
+  one_line: Slip/fall injuries.
+  purpose_in_plant: Hazard 3.
+  where_in_plant: CWTP floors.
+  sources:
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+- id: K09
+  term: Chemical PPE + MSDS controls
+  type: control
+  one_line: Face shield, mask, gloves, apron; follow MSDS.
+  purpose_in_plant: Reduce chemical injury.
+  where_in_plant: On worker.
+  sources:
+  - &id005
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+- id: K10
+  term: Briefing and housekeeping/caution/training
+  type: control
+  one_line: Pre-job talk and slip-prevention admin controls.
+  purpose_in_plant: Support safe start and floor safety.
+  where_in_plant: Job site.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+- id: K11
+  term: s.36 / Rule 61E / SG-04 / SG-18
+  type: standard
+  one_line: Dangerous fumes law, PPE rule, PTW and PPE guidelines.
+  purpose_in_plant: Cited compliance basis.
+  where_in_plant: Factory CWTP work.
+  sources:
+  - *id004
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: GoI/AP/MoS
+    version_or_date: as cited
+    applies_to: fumes/PPE/PTW
+    clause_summary: s.36 fumes; 61E PPE; SG-04; SG-18.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+- id: K12
+  term: Sensor cleaning and calibration
+  type: method
+  one_line: Remove deposits and adjust sensor reading against known references.
+  purpose_in_plant: Restores measurement accuracy.
+  where_in_plant: At the meter.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Isolate/access
+    - Clean
+    - Calibrate
+    - Restore
+    scales: n/a
+    how_results_read: Sensor reads within tolerance after calibration.
+- id: K13
+  term: MSDS use
+  type: method
+  one_line: Follow the liquid SDS for PPE and emergency steps.
+  purpose_in_plant: Substance-specific controls.
+  where_in_plant: During planning/work.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Identify liquid
+    - Read SDS
+    - Apply controls
+    scales: n/a
+    how_results_read: SDS governs.
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood, severity, category and RAL labels for each hazard.
+  purpose_in_plant: Communicate assessed risk; never re-rate (R7).
+  where_in_plant: Risk ratings section of the HIRA.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions in Part B
+    how_results_read: H1 Very unlikely/Slight/Very low/RAL-4; H2 Unlikely/Slight/Very low/RAL-4; H3 Unlikely/Slight/Very
+      low/RAL-4
+- id: K19
+  term: Instrumentation Department
+  type: concept
+  one_line: C&I owners of concentration-meter work.
+  purpose_in_plant: Department context.
+  where_in_plant: TPP/BH CWTP.
+  sources:
+  - *id001
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K16
+  term: Personnel roles named in HIRA
+  definition: Officers/chargemen/technicians/khalasis/employees as written.
+  source: *id001
+- id: K17
+  term: Contract workmen
+  definition: Contractor-engaged workers on site.
+  source: *id001
+- id: K18
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id005
+  expansion: Hazard Identification and Risk Assessment
+- id: K14
+  term: PPE
+  definition: Personal protective equipment.
+  source: *id005
+  expansion: Personal Protective Equipment

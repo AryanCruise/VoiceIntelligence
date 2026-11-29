@@ -1,0 +1,17 @@
+term: Carbon monoxide
+key_facts:
+- Colorless, odorless, flammable, toxic gas (CAS 630-08-0).
+- 'India Factories Act Second Schedule: CO TWA 50 ppm / 55 mg/m3; STEL 400 ppm / 440 mg/m3.'
+- OSHA PEL 50 ppm 8-h TWA; NIOSH REL 35 ppm TWA, ceiling 200 ppm; IDLH 1200 ppm.
+- LEL 12.5%, UEL 74% (OSHA).
+sources:
+- url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+  date_read: '2026-11-29'
+- url: https://www.osha.gov/chemicaldata/462
+  publisher: OSHA – Carbon monoxide chemical data
+  date_read: '2026-11-29'
+- url: https://cdc.gov/niosh/idlh/630080.html
+  publisher: NIOSH / CDC – Carbon monoxide IDLH
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

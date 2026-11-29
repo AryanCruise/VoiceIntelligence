@@ -1,0 +1,572 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-14
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Installation/fabrication/repair of instrumentation items
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - instrument installation fabrication
+    - impulse line laying junction box
+    found_in:
+      section: '1.0'
+      quote: Laying/repair of impulse lines, Junction box, pull box, canopy, instrument stand and
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: impulse lines
+    type: equipment
+    origin: in_hira
+    why_needed: Named work item.
+    depth: detail
+    search_hints:
+    - impulse tubing installation
+    found_in:
+      section: '1.0'
+      quote: Laying/repair of impulse lines
+  - id: K03
+    term: Junction box / pull box / canopy / instrument stand
+    type: equipment
+    origin: in_hira
+    why_needed: Named hardware.
+    depth: detail
+    search_hints:
+    - instrument junction box installation
+    found_in:
+      section: '1.0'
+      quote: Junction box, pull box, canopy, instrument stand
+  - id: K04
+    term: Slip and Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H1
+      quote: Slip and Fall
+  - id: K05
+    term: Contact with live wires
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - electrical shock burns live wires
+    found_in:
+      section: 5.0 H2
+      quote: Contact with live wires
+  - id: K06
+    term: Material handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - manual material handling injury
+    found_in:
+      section: 5.0 H3
+      quote: Material handling
+  - id: K07
+    term: Gas cylinders / Oxygen cylinder
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 4.
+    depth: detail
+    search_hints:
+    - oxygen cylinder burn hazard welding
+    found_in:
+      section: 5.0 H4
+      quote: Gas cylinders/Oxygen cylinder
+  - id: K08
+    term: Electrical isolation / earthing / insulated tools
+    type: control
+    origin: in_hira
+    why_needed: Electrical controls.
+    depth: detail
+    search_hints:
+    - electrical isolation LOTO insulated tools
+    found_in:
+      section: 6.0 H2
+      quote: Electrical supply is to be isolated.
+  - id: K09
+    term: PPE
+    type: control
+    origin: in_hira
+    why_needed: PPE listed.
+    depth: explain
+    search_hints:
+    - PPE shoes gloves dust mask
+    found_in:
+      section: '6.0'
+      quote: Use of PPEs like shoes, hand gloves, dust mask, etc.
+  - id: K10
+    term: Clearance/Permit from competent authority
+    type: control
+    origin: in_hira
+    why_needed: Permit control.
+    depth: explain
+    search_hints:
+    - permit to work clearance
+    found_in:
+      section: 6.0 H2
+      quote: Proper clearance/Permit to be taken from competent authority as applicable.
+  - id: K11
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K12
+    term: Housekeeping / hand rails
+    type: control
+    origin: in_hira
+    why_needed: Slip controls.
+    depth: explain
+    search_hints:
+    - housekeeping handrails
+    found_in:
+      section: 6.0 H1
+      quote: Ensuring good housekeeping at the work spot.
+  - id: K13
+    term: CEA / electrical safety practices
+    type: standard
+    origin: prerequisite
+    why_needed: Electrical work context.
+    depth: explain
+    search_hints:
+    - CEA electrical safety regulations
+    needed_by:
+    - K05
+    - K08
+  - id: K14
+    term: Gas cylinder / oxygen safety
+    type: concept
+    origin: prerequisite
+    why_needed: Explains hazard 4.
+    depth: detail
+    search_hints:
+    - oxygen cylinder fire hazard
+    needed_by:
+    - K07
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: missing
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Instrumentation installation/fabrication/repair
+  type: system
+  one_line: Lay/repair impulse lines and install/repair junction boxes, pull boxes, canopies and stands.
+  purpose_in_plant: Builds and maintains the physical infrastructure for field instruments.
+  where_in_plant: All sections (scope text truncated in extract).
+  sources:
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  - &id001
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Fabricate/route tubing and enclosures, terminate cables, mount stands; may involve electrical
+    and hot-work energies.
+  failure_modes:
+  - Working live
+  - Poor housekeeping
+  - Unsafe lifting
+  hazards_to_people:
+  - Slip/fall
+  - Electric shock/burns
+  - Handling injuries
+  - Cylinder/oxygen fire burns
+  usual_safeguards:
+  - Briefing, PPE, isolation, permits, housekeeping, qualified electrical workers.
+  why_humans_work_on_it: New installs and repairs are manual craft work.
+- id: K02
+  term: impulse lines (impulse tubing)
+  type: equipment
+  one_line: Small-bore tubing connecting a process tap to a pressure or DP instrument.
+  purpose_in_plant: Transmit process pressure to instruments without placing the full device in the main
+    line.
+  where_in_plant: Alongside process piping wherever pressure/DP instruments are installed.
+  sources:
+  - *id001
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Root valve feeds tubing/manifold to the transmitter; isolation and drain/vent allow safe
+    opening.
+  operating_conditions:
+  - value: service-specific
+    unit: bar
+    basis: set by process design
+    source:
+      url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+      publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leak at fittings releasing process fluid.
+  - Opening without drain releasing trapped fluid.
+  hazards_to_people:
+  - Release of toxic, corrosive or flammable fluid when tubing is opened.
+  usual_safeguards:
+  - 'Typical practice: isolate, depressurise, drain/vent, verify, then open; PPE per SDS.'
+  why_humans_work_on_it: Calibration, replacement and leak repair require opening impulse connections.
+- id: K03
+  term: Junction box / pull box / canopy / instrument stand
+  type: equipment
+  one_line: Enclosures and supports for field wiring and instruments.
+  purpose_in_plant: Protect terminations and support instruments.
+  where_in_plant: Throughout plant instrument installations.
+  sources:
+  - *id002
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Boxes terminate cables; stands support transmitters; canopies weather-protect devices.
+  failure_modes:
+  - Undetected live circuits
+  - Insecure mounting
+  hazards_to_people:
+  - Contact with energised conductors inside boxes
+  - Handling/crush injuries while mounting
+  usual_safeguards:
+  - Isolate supply; qualified persons; lifting aids.
+  why_humans_work_on_it: Installation and repair require opening and handling these items.
+- id: K04
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id007
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K05
+  term: Contact with live wires
+  type: hazard
+  one_line: Touching energised conductors causing shock or burns.
+  purpose_in_plant: Unwanted event during JB/panel/cable work.
+  where_in_plant: At junction boxes and supply points.
+  sources:
+  - *id002
+  - &id005
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  - &id006
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+    publisher: CEA – Measures relating to Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Electric shock
+  - Electrical burns
+  usual_safeguards:
+  - Isolate, verify dead, insulated tools, rubber gloves, qualified persons.
+- id: K06
+  term: Material handling injuries
+  type: hazard
+  one_line: Cut, crush, muscle pull or sprain while lifting/moving materials.
+  purpose_in_plant: Unwanted outcome of manual handling during install/repair.
+  where_in_plant: At work spots where tubing, boxes and stands are moved.
+  sources:
+  - url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/34-factories-act-excessive-weights-section-34-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act s.34
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Cut/crush injury
+  - Muscle pull/sprains
+  usual_safeguards:
+  - Proper tools/tackles, team lifts, training.
+- id: K07
+  term: Gas/oxygen cylinder burn hazard
+  type: hazard
+  one_line: Fire/burn risk associated with gas cylinders especially oxygen during fabrication.
+  purpose_in_plant: Unwanted event if cylinders are mishandled near ignition/oil.
+  where_in_plant: Where cutting/welding gases support fabrication.
+  sources:
+  - &id008
+    url: https://peso.gov.in/web/gas-cylinder-rules-2016
+    publisher: PESO – Gas Cylinder Rules portal
+    date_read: '2026-11-29'
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Burns from fire/explosion or oxygen-enriched fire
+  usual_safeguards:
+  - Cylinder rules, keep oils away from oxygen, secure cylinders, trained users.
+- id: K08
+  term: Electrical isolation, earthing, insulated tools
+  type: control
+  one_line: Make circuits safe before work and use insulating methods.
+  purpose_in_plant: Prevents shock/burns from live parts.
+  where_in_plant: At electrical supply and JB/panels.
+  sources:
+  - *id005
+  - *id002
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate supply, verify, earth as required, use insulated tools and rubber gloves.
+- id: K09
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K10
+  term: Clearance / Permit
+  type: control
+  one_line: Obtain clearance/permit from competent authority before applicable electrical/install work.
+  purpose_in_plant: Administrative gate for hazardous energy work.
+  where_in_plant: Before starting jobs requiring PTW.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Request, receive and close permit per plant procedure.
+- id: K11
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K12
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id007
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K13
+  term: Electrical safety regulations (CEA / general)
+  type: standard
+  one_line: Rules and practices for safe work on electrical apparatus.
+  purpose_in_plant: Background for live-wire controls.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id006
+  - *id002
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: CEA / general electrical safety practice
+    version_or_date: Part B
+    who_applies: Electrical workers
+    clause_summary: Safe isolation, competent persons, protective equipment.
+    link: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+- id: K14
+  term: Oxygen/gas cylinder safety concept
+  type: concept
+  one_line: Cylinders store compressed gases; oxygen strongly supports combustion.
+  purpose_in_plant: Explains hazard 4 in fabrication contexts.
+  where_in_plant: Wherever cylinders support hot work.
+  sources:
+  - *id008
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Store/secure upright; control ignition; keep oxygen away from oils/grease.
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id004
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id003
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id003
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id003
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id003
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id003
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id003

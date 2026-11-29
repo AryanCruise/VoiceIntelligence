@@ -1,0 +1,588 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-08
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of instruments in oxygen systems
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - oxygen service instrument maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+        transmitters, switches and other instruments which are used in oxygen service applications like
+        oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Oxygen service / oxygen gas
+    type: substance
+    origin: in_hira
+    why_needed: Service medium.
+    depth: detail
+    search_hints:
+    - oxygen fire hazard oil grease
+    found_in:
+      section: '1.0'
+      quote: oxygen service
+  - id: K03
+    term: Pressure/DP transmitters and switches (oxygen)
+    type: equipment
+    origin: in_hira
+    why_needed: Devices maintained.
+    depth: detail
+    search_hints:
+    - oxygen compatible transmitter
+    found_in:
+      section: '1.0'
+      quote: pressure transmitters
+    prerequisites:
+    - K04
+  - id: K04
+    term: Impulse lines (oxygen)
+    type: equipment
+    origin: in_hira
+    why_needed: Shutdown/isolation required.
+    depth: detail
+    search_hints:
+    - oxygen impulse isolation
+    found_in:
+      section: 6.0 h1 c2
+      quote: impulse lines
+  - id: K05
+    term: Oxygen fire / enrichment (implied H1)
+    type: hazard
+    origin: prerequisite
+    why_needed: H1 controls target O2 fire.
+    depth: detail
+    search_hints:
+    - oxygen fire oil grease
+    needed_by:
+    - K10
+    - K11
+  - id: K06
+    term: Electrical ignition in O2 (implied H2)
+    type: hazard
+    origin: prerequisite
+    why_needed: H2 electrical isolation/IS.
+    depth: detail
+    search_hints:
+    - intrinsic safety oxygen
+    needed_by:
+    - K14
+  - id: K07
+    term: Slip/housekeeping (implied H3)
+    type: hazard
+    origin: prerequisite
+    why_needed: H3 controls.
+    depth: explain
+    search_hints:
+    - slip fall
+    needed_by:
+    - K16
+  - id: K09
+    term: Pre-job talk
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects
+  - id: K10
+    term: Shutdown / close first isolation / non-sparking / no hot work / oil-free / cleaning / PPE /
+      O2 compatible
+    type: control
+    origin: in_hira
+    why_needed: H1 O2 controls.
+    depth: detail
+    search_hints:
+    - oxygen clean oil free non-sparking
+    found_in:
+      section: 6.0 h1
+      quote: oil free
+  - id: K14
+    term: Electrical isolation / intrinsically safe
+    type: control
+    origin: in_hira
+    why_needed: H2 controls.
+    depth: detail
+    search_hints:
+    - intrinsically safe oxygen instrument
+    found_in:
+      section: 6.0 h2
+      quote: intrinsically safe
+  - id: K16
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H3.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h3
+      quote: Housekeeping
+  - id: K20
+    term: Rule 61E / CEA / SG-20 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Legal/other in verbatim.
+    depth: detail
+    search_hints:
+    - SG-20 oxygen nitrogen
+    - CEA regulations
+    found_in:
+      section: verbatim
+      quote: SG-20
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings missing.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '8.0'
+      quote: acceptable
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Oxygen-service instrument maintenance
+  type: system
+  one_line: Maintain/replace pressure/DP transmitters, switches and related instruments on oxygen compressors,
+    headers, PRDS and LD converters.
+  purpose_in_plant: Keeps O2 measurement/control devices working without introducing ignition hazards.
+  where_in_plant: Plant O2 systems and labs where O2 instruments are repaired/calibrated.
+  sources:
+  - &id002
+    url: https://www.eiga.eu/uploads/documents/DOC_13_20_Oxygen_Pipeline_and_Piping_Systems.pdf
+    publisher: EIGA Doc 13/20 – Oxygen piping systems
+    date_read: '2026-11-29'
+  - &id001
+    url: https://encyclopedia.airliquide.com/oxygen
+    publisher: Air Liquide – Oxygen encyclopedia
+    date_read: '2026-11-29'
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Shutdown, close first isolations, use clean oil-free non-sparking tools, avoid hot work,
+    ensure O2-compatible replacements, electrically isolate/verify IS as required, PPE, housekeeping.
+  hazards_to_people:
+  - Fire/burn from O2-enriched ignition
+  - Shock if electrical work unsafe
+  usual_safeguards:
+  - O2 cleanliness
+  - Compatible materials
+  - Isolation
+  - IS equipment
+  why_humans_work_on_it: Calibration, repair, replacement.
+  operating_conditions: []
+- id: K02
+  term: Oxygen (industrial)
+  type: substance
+  one_line: Elemental O2 gas that strongly supports combustion; not flammable itself but makes fires far
+    more intense.
+  purpose_in_plant: Used in steelmaking (e.g. LD converters) and utilities.
+  where_in_plant: ASP/oxygen plants, headers, compressors, PRDS, converters.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Distributed as compressed gas; enrichment accelerates oxidation of oils, metals, organics.
+  hazards_to_people:
+  - Violent fire if oil/grease or incompatible materials ignite in O2
+  - Pressure release injuries
+  usual_safeguards:
+  - Oil-free cleanliness
+  - Compatible materials
+  - No grease
+  substance_extras:
+    composition: O2 (typically high purity industrial grade).
+    toxic_limits: []
+    flammable_range: Oxidiser — widens flammability of other materials.
+    density_vs_air: Slightly heavier than air as gas.
+    odour: Odourless.
+    health_effects_by_dose: Not a classic toxicant at ambient; high O2 has special medical/fire risks.
+    first_aid: For fire/burn injuries follow emergency burn care; move from enriched atmospheres.
+  operating_conditions: []
+- id: K03
+  term: O2-service field instruments
+  type: equipment
+  one_line: Transmitters/switches built or prepared for oxygen service (compatible elastomers/lubricants).
+  purpose_in_plant: Measure O2 system pressures safely.
+  where_in_plant: On O2 compressors, headers, PRDS, converters.
+  sources:
+  - *id002
+  - &id003
+    url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com – Impulse lines / accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Same sensing principle as standard transmitters but materials/cleanliness suit O2.
+  hazards_to_people:
+  - Introducing oily/non-compatible parts can create fire hazard
+  failure_modes:
+  - Contamination during maintenance
+  usual_safeguards:
+  - O2-compatible spares only
+  - Clean assembly
+  why_humans_work_on_it: Replacement/calibration.
+  operating_conditions: []
+- id: K04
+  term: Oxygen impulse lines
+  type: equipment
+  one_line: Tubing connecting O2 process taps to instruments.
+  purpose_in_plant: Transmits O2 pressure to sensors.
+  where_in_plant: Between first isolation valves and instruments.
+  sources:
+  - *id003
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Pressurized O2 fills tubing until isolated/vented.
+  hazards_to_people:
+  - O2 release / enrichment
+  - Fire if contaminants present
+  failure_modes:
+  - Leak
+  usual_safeguards:
+  - Shutdown
+  - Close first isolations
+  - Clean tools
+  why_humans_work_on_it: Opened during instrument removal.
+  operating_conditions: []
+- id: K05
+  term: Oxygen-enriched fire hazard
+  type: hazard
+  one_line: Fire that starts or intensifies because oxygen concentration/pressure is elevated, especially
+    with oil/grease.
+  purpose_in_plant: Primary implied hazard behind H1 controls.
+  where_in_plant: At opened O2 fittings and contaminated tools/parts.
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: O2 lowers ignition energy and raises burn rate of contaminants and metals.
+  hazards_to_people:
+  - Severe burns from O2 fires
+  usual_safeguards:
+  - Cleanliness
+  - Non-sparking tools
+  - No hot work
+  - Compatible materials
+- id: K06
+  term: Electrical ignition in oxygen service
+  type: hazard
+  one_line: Electrical energy as an ignition source in oxygen-enriched surroundings.
+  purpose_in_plant: Explains H2 electrical isolation and intrinsically safe power levels.
+  where_in_plant: At instrument wiring/PLC interfaces.
+  sources:
+  - *id002
+  - &id005
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/06/Measuresrelatingtosafetyandelectric.pdf
+    publisher: CEA – Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Fire/burn if ignition occurs
+  - Shock
+  usual_safeguards:
+  - Isolate power
+  - Use IS circuits
+  - PPE
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - *id004
+  - url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short talk covering hazards and expected behaviours before work.
+  purpose_in_plant: Aligns the crew on controls to be used.
+  where_in_plant: At the job site before starting.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards/PPE/isolation; crew confirms understanding.
+- id: K10
+  term: Oxygen-safe mechanical controls set
+  type: control
+  one_line: Shutdown; close first isolations; non-sparking tools; no nearby hot work; oil-free hands/tools;
+    cleaning agent; PPE; O2-compatible instruments.
+  purpose_in_plant: Prevents O2 fires from contamination or ignition sources during break-in.
+  where_in_plant: At O2 instrument jobs.
+  sources:
+  - *id002
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove energy, keep system clean/compatible, eliminate sparks/heat, wear PPE.
+- id: K14
+  term: Electrical isolation / intrinsically safe
+  type: control
+  one_line: Electrically isolate at PLC panel before removal; keep O2 instrument power intrinsically safe/low.
+  purpose_in_plant: Removes electrical ignition and shock energy.
+  where_in_plant: At PLC/marshalling and instrument.
+  sources:
+  - *id005
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate, verify IS design ratings, PPE.
+- id: K16
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: Rule 61E, CEA, SG-20, SG-18 (as cited)
+  type: standard
+  one_line: HIRA verbatim cites PPE rule, CEA electrical clauses, SG-20 O2/N2 lines, and SG-18 PPE.
+  purpose_in_plant: Legal/other anchors for O2 instrument work.
+  where_in_plant: O2 systems in steel plants.
+  sources:
+  - *id004
+  - *id005
+  - url: https://labour.ap.gov.in/
+    publisher: AP Labour Dept – Factories Rules context
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: AP Factories Rules / CEA / Ministry of Steel
+    version_or_date: as cited in HIRA verbatim
+    who_it_applies_to: O2/N2 line and electrical work
+    clause_summary: PPE; electrical apparatus safety; SG-20 oxygen/nitrogen lines; SG-18 PPE.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id004
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id004
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id004
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id004
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id004
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id004
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source:
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id004
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id004
+  expansion: missing

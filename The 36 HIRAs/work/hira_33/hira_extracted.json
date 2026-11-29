@@ -1,0 +1,145 @@
+{
+  "source_file": "QSHE-H-C&I-G-33.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-33",
+    "title": "MAINTENANCE OF SLAG DETECTION SYSTEMS",
+    "department": "Instrumentation Department",
+    "issue_date": "missing",
+    "revision_rows": []
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance of Slag Detection System."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "SMS zone"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------\n4.3 | Causes | -----------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: 1 | Injury/ill-health: Inhaling of Particulate matter (Dusts)"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Use of PPEs like dust mask, etc.\nHazard 2, control 1: a. Use of PPEs like hand gloves, etc\nHazard 3, control 1: Electrical supply is to be isolated.\nHazard 3, control 2: Shut down to be taken.\nHazard 3, control 3: PPEs to be used.\nHazard 3, control 4: Qualified people only to be allowed to work on electrical installations.\nHazard 3, control 5: Proper earthling of JBs and control panels to be ensured.\nHazard 3, control 6: Usage of insulated tools to be ensured.\nHazard 3, control 7: Rubber gloves to be used to avoid shock.\nHazard 4, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "missing"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1, 2, 3 & 4  :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 4: likelihood=Very unlikely; severity=Moderate harm; category=low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance of Slag Detection System.",
+  "scope": "SMS zone",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------\n4.3 | Causes | -----------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "1",
+      "ill_health_injury": "Inhaling of Particulate matter (Dusts)"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Use of PPEs like dust mask, etc."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "a. Use of PPEs like hand gloves, etc"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Electrical supply is to be isolated.",
+        "Shut down to be taken.",
+        "PPEs to be used.",
+        "Qualified people only to be allowed to work on electrical installations.",
+        "Proper earthling of JBs and control panels to be ensured.",
+        "Usage of insulated tools to be ensured.",
+        "Rubber gloves to be used to avoid shock."
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [],
+  "other_requirements": [],
+  "risk_assessment": {
+    "action_plan": "For hazards 1, 2, 3 & 4  :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil.",
+    "ohs_opportunities": "missing",
+    "verbatim": "6.0   Applicable legal and other requirements:\nHandling of electric supply lines and apparatus (CEA Regulations clause 3,19(1,2,3,5,6),28,37,41 of chapter III\nRule 61E of AP factories rules 1950 for PPE\nOther Requirement:\nSafety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2, 3 & 4  :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: legal_or_other",
+    "Controls row for hazard 2 has no matching hazard identification row",
+    "Controls row for hazard 3 has no matching hazard identification row",
+    "Controls row for hazard 4 has no matching hazard identification row"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29"
+}

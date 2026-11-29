@@ -1,0 +1,13 @@
+term: Pneumatic actuator
+key_facts:
+- Air-powered actuator positions valves/dampers; stored air pressure can move equipment
+  unexpectedly.
+- Isolate pneumatic supply and depressurise before maintenance (manufacturer practice).
+sources:
+- url: https://www.emerson.com/documents/automation/manual-fisher-657-667-diaphragm-actuators-en-124786.pdf
+  publisher: Emerson Fisher – Diaphragm actuators
+  date_read: '2026-11-29'
+- url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+  publisher: UK HSE – HSG253 safe isolation
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

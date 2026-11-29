@@ -1,0 +1,302 @@
+hira_ref: QSHE-H-C&I-G-19
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-19 | RECORD OF REVISIONS WITH THE APPROVAL OF DOCUMENT CONTROLLING AUTHORITY
+    | Instrumentation Department
+
+    1.0 Maintenance of Hot Metal Detectors (HMDs).'
+  plain_meaning: Maintain Hot Metal Detectors (HMDs). Header title in extract looks like revision-block
+    text; activity text is authoritative.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K08.one_line
+  - K10.one_line
+  - K21.one_line
+  does_not_say:
+  - Live revision/approver
+  - Linked procedure IDs
+  implies:
+  - '[inference from K01.one_line, K02.one_line] The HIRA''s hazards and controls must be read together
+    with the activity''s energy/substance sources.'
+- section: 1.0 Activity
+  as_written: Maintenance of Hot Metal Detectors (HMDs).
+  plain_meaning: Maintain Hot Metal Detectors (HMDs). Header title in extract looks like revision-block
+    text; activity text is authoritative.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K08.one_line
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: missing
+  plain_meaning: Scope missing in extract — plant must confirm areas.
+  topics_used:
+  - K21.one_line
+  does_not_say:
+  - Concrete zone inventory
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Named supervisory, trade and contract roles can be harmed.
+  topics_used:
+  - K22.definition
+  - K23.definition
+  - K24.definition
+  - K25.definition
+  - K26.definition
+  does_not_say:
+  - Headcounts
+  - Training requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -----------------
+
+    4.2 | Causes | ----------------'
+  plain_meaning: Incident fields appear blank in the extract; avoid mistaking section numbers for totals.
+  topics_used:
+  - K20.one_line
+  does_not_say:
+  - Blank means zero vs not recorded
+  implies:
+  - '[inference from K20.method_extras] Blank history cannot validate stored likelihood labels.'
+- section: 5.0 Hazard 1
+  as_written: Slip and fall | Cuts, muscle pull, fracture and sprains
+  plain_meaning: Footing failures cause the listed injuries.
+  topics_used:
+  - K04.hazards_to_people
+  - K06.one_line
+  does_not_say:
+  - Access routes to HMDs
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job..
+  plain_meaning: 'Control: Safety aspects including behavior aspects are discussed before start of the
+    job..'
+  topics_used:
+  - K05.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Good housekeeping.
+  plain_meaning: 'Control: Good housekeeping.'
+  topics_used:
+  - K06.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs
+  plain_meaning: 'Control: Usage of PPEs'
+  topics_used:
+  - K07.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: HMD box to be kept at designated place with proper support
+  plain_meaning: 'Control: HMD box to be kept at designated place with proper support'
+  topics_used:
+  - K08.one_line
+  - K02.one_line
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K08.one_line, K01.how_it_works] These controls imply a moving-line/hot-product exposure
+    even though hazard identification lists only slip/fall.'
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Usage of PPEs during maintenance of HMDs
+  plain_meaning: 'Control: Usage of PPEs during maintenance of HMDs'
+  topics_used:
+  - K07.one_line
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K08.one_line, K01.how_it_works] These controls imply a moving-line/hot-product exposure
+    even though hazard identification lists only slip/fall.'
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: Stoppage  of rolling to be ensured.
+  plain_meaning: 'Control: Stoppage  of rolling to be ensured.'
+  topics_used:
+  - K08.one_line
+  - K02.one_line
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K08.one_line, K01.how_it_works] These controls imply a moving-line/hot-product exposure
+    even though hazard identification lists only slip/fall.'
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Clearance is to be taken from Operation in-charge of respective area before start of work.
+  plain_meaning: 'Control: Clearance is to be taken from Operation in-charge of respective area before
+    start of work.'
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K08.one_line, K01.how_it_works] These controls imply a moving-line/hot-product exposure
+    even though hazard identification lists only slip/fall.'
+- section: 6.0 Existing controls, hazard 2, control 5
+  as_written: Safety training on material handling
+  plain_meaning: 'Control: Safety training on material handling'
+  topics_used:
+  - K08.one_line
+  - K02.one_line
+  does_not_say:
+  - Owner/verification
+  implies:
+  - '[inference from K08.one_line, K01.how_it_works] These controls imply a moving-line/hot-product exposure
+    even though hazard identification lists only slip/fall.'
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements:
+
+    Section 32 of Factories act 1948 for access/approach.
+
+    Rule 61 E of AP factories rules 1950 for PPE
+
+    Other Requirements:
+
+    Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04, PPE Management
+    – SG -18)
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    For hazards 1 and2 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities:
+
+    Opportunity against Hazard No1: Safe working Environment.
+
+    Opportunity against Hazard No2: Improvement of Skills and Competence.'
+  plain_meaning: Cites Factories Act s.32, Rule 61E, SG-04 and SG-18 (verbatim).
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Controlled copy versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1 and2 :
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S Opportunities:
+
+    Opportunity against Hazard No1: Safe working Environment.
+
+    Opportunity against Hazard No2: Improvement of Skills and Competence.
+
+    OH&S Opportunities: missing'
+  plain_meaning: Action plan text as extracted; acceptance/further-action statements are reported as written.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Who accepted risks and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Stored rating labels are reported exactly (R7) — not recalculated.
+  topics_used:
+  - K20.one_line
+  - K20.method_extras
+  does_not_say:
+  - Plant scale definitions
+- section: Overall analysis
+  as_written: Synthesis for QSHE-H-C&I-G-19.
+  plain_meaning: HMD maintenance HIRA lists only slip/fall as a hazard, yet controls also require rolling
+    stoppage and operations clearance — indicating additional line hazards to confirm in Part B; ratings
+    very low.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K08.one_line
+  - K10.one_line
+  - K21.one_line
+  does_not_say:
+  - Site procedure detail
+  - Scale definitions
+  implies:
+  - '[inference from K01.one_line, K20.method_extras] Acceptance depends on maintaining the listed controls
+    — not on re-rating.'
+cross_checks:
+- claim: Housekeeping/PPE address slip/fall.
+  check: K06/K07 vs K04
+  result: consistent
+- claim: Hazard 2 controls exist without hazard 2 identification row.
+  check: extract deviations
+  result: questionable
+- claim: Scope missing.
+  check: extract scope
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scale definitions, matrix and meaning of RAL used on this form.
+  why_it_matters: Required to explain stored ratings without re-rating (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for this activity including restore-to-service?
+  why_it_matters: HIRA names activity/controls but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Do blank incident fields mean zero incidents or not recorded, and for what period?
+  why_it_matters: Interpreting section 4 and likelihood claims.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q04
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Identity/currency often missing in extract.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q05
+  question: List mandatory PPE items for this job under local SG-18 rules.
+  why_it_matters: Controls often say 'PPE' without listing items.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Provide controlled copies of legal/other instruments cited.
+  why_it_matters: Legal citations need plant-controlled texts.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q07
+  question: What emergency arrangements apply for the hazards in this HIRA?
+  why_it_matters: Emergency response is not described in the HIRA body.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q08
+  question: What training is required before this work for employees and contract workmen?
+  why_it_matters: Personnel section lists roles but not competency.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q09
+  question: Name concrete zones/units and equipment tags in scope.
+  why_it_matters: Scope text is often high-level or incomplete.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q10
+  question: Who is the competent authority for any clearance/permit required?
+  why_it_matters: Permit/clearance controls need a named grantor.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 2
+- id: Q11
+  question: What hazard(s) do the 'hazard 2' controls (rolling stoppage, HMD box support) address, and
+    should a hazard row be added?
+  why_it_matters: Controls exist without a matching hazard identification row.
+  fills_part_b_field: organisation_context.controls
+  priority: 1
+- id: Q12
+  question: Which mills/lines are in scope for HMD maintenance?
+  why_it_matters: Scope field missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 1

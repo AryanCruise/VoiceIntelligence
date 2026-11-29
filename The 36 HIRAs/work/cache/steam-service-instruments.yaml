@@ -1,0 +1,15 @@
+term: Steam service field instruments
+key_facts:
+- Transmitters/switches on steam see process pressure/temperature via impulse lines.
+- Isolate, vent, allow cool-down before opening (Spirax/HSG253).
+sources:
+- url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/tva-im-p192_11-en.ashx
+  publisher: Spirax Sarco – Steam equipment IM
+  date_read: '2026-11-29'
+- url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+  publisher: UK HSE – HSG253 safe isolation
+  date_read: '2026-11-29'
+- url: https://instrumentationtools.com/pressure-transmitter-manifolds/
+  publisher: InstrumentationTools – Pressure transmitter manifolds
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

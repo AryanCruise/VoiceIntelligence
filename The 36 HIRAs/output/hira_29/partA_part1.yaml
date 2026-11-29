@@ -1,0 +1,1043 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-29
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of AMANOSCOPE Blast furnace
+    type: system
+    origin: in_hira
+    why_needed: Whole activity assessed by the HIRA.
+    depth: detail
+    search_hints:
+    - amanoscope blast furnace maintenance
+    - tuyere peep sight replacement
+    found_in:
+      section: 1.0 Activity
+      quote: Maintenance / Replacement of AMANOSCOPE  Blast furnace .
+    prerequisites:
+    - K02
+    - K03
+    - K04
+    - K05
+  - id: K02
+    term: Amanoscope
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment being maintained.
+    depth: detail
+    search_hints:
+    - amanoscope tuyere peep
+    - blast furnace tuyere camera
+    found_in:
+      section: 1.0 Activity
+      quote: AMANOSCOPE
+    prerequisites:
+    - K03
+    - K04
+  - id: K03
+    term: Blast furnace
+    type: system
+    origin: in_hira
+    why_needed: Process unit and zone for the work.
+    depth: detail
+    search_hints:
+    - blast furnace tuyere raceway
+    - integrated steel plant blast furnace
+    found_in:
+      section: 1.0 / 2.0
+      quote: Blast furnace / Blast Furnace zone
+    prerequisites:
+    - K20
+  - id: K04
+    term: Blast furnace gas
+    type: substance
+    origin: prerequisite
+    why_needed: Gas around tuyere peep equipment; drives CO hazard.
+    depth: detail
+    search_hints:
+    - blast furnace gas SDS
+    - BFG carbon monoxide
+    needed_by:
+    - K01
+    - K06
+    - K05
+  - id: K05
+    term: Carbon monoxide
+    type: substance
+    origin: in_hira
+    why_needed: Named toxic gas with numeric controls and legal limit.
+    depth: detail
+    search_hints:
+    - carbon monoxide TWA 50 ppm
+    found_in:
+      section: '6.0'
+      quote: Carbon Monoxide (CO)
+    prerequisites:
+    - K04
+  - id: K06
+    term: Exposure to leakage of gases
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 source situation.
+    depth: detail
+    search_hints:
+    - fuel gas leak CO poisoning
+    found_in:
+      section: 5.0 Hazard 1
+      quote: Exposure to leakage of gases
+  - id: K07
+    term: Equipment Handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: explain
+    search_hints:
+    - manual handling cuts fractures
+    found_in:
+      section: 5.0 Hazard 2
+      quote: Equipment Handling.
+  - id: K08
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: explain
+    search_hints:
+    - slip fall platform handrails
+    found_in:
+      section: 5.0 Hazard 3
+      quote: Slip & Fall
+  - id: K09
+    term: Impulse lines
+    type: equipment
+    origin: in_hira
+    why_needed: Disconnected during job; can release gas.
+    depth: detail
+    search_hints:
+    - impulse line isolation
+    found_in:
+      section: 6.0 hazard 1 control 5
+      quote: Disconnect the impulse lines
+  - id: K10
+    term: Portable CO monitor
+    type: equipment
+    origin: in_hira
+    why_needed: Measures CO before/after impulse isolation.
+    depth: detail
+    search_hints:
+    - portable CO monitor calibration
+    found_in:
+      section: 6.0 hazard 1 control 6
+      quote: portablemonitor
+  - id: K11
+    term: Isolate the Nitrogen
+    type: control
+    origin: in_hira
+    why_needed: Utility isolation before opening.
+    depth: explain
+    search_hints:
+    - nitrogen purge isolation asphyxiation
+    found_in:
+      section: 6.0 hazard 1 control 3
+      quote: Isolate the Nitrogen
+  - id: K12
+    term: Isolate Power supply from Mains
+    type: control
+    origin: in_hira
+    why_needed: Electrical isolation.
+    depth: explain
+    search_hints:
+    - LOTO instrument power
+    found_in:
+      section: 6.0 hazard 1 control 4
+      quote: Isolate Power supply from Mains
+  - id: K13
+    term: CO less than 50 ppm TWA
+    type: control
+    origin: in_hira
+    why_needed: Numeric atmospheric criterion.
+    depth: detail
+    search_hints:
+    - CO 50 ppm TWA Factories Act
+    found_in:
+      section: 6.0 hazard 1 control 7
+      quote: less than 50 ppm
+  - id: K14
+    term: Limiting exposure time to 15 minutes
+    type: control
+    origin: in_hira
+    why_needed: Administrative time cap.
+    depth: explain
+    search_hints:
+    - exposure time limit gas work
+    found_in:
+      section: 6.0 hazard 1 control 8
+      quote: 15 minutes
+  - id: K15
+    term: Non-sparking / grease-applied tools
+    type: control
+    origin: in_hira
+    why_needed: Ignition control for handling.
+    depth: explain
+    search_hints:
+    - non-sparking tools fuel gas
+    found_in:
+      section: 6.0 hazard 2 control 1
+      quote: Non-sparking tools
+  - id: K16
+    term: Housekeeping, caution boards, training, hand rails
+    type: control
+    origin: in_hira
+    why_needed: Slip/fall controls.
+    depth: explain
+    search_hints:
+    - housekeeping handrails
+    found_in:
+      section: 6.0 hazard 3 control 1
+      quote: Housekeeping, Caution boards
+  - id: K17
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Start-of-job briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 hazard 1 control 1
+      quote: Safety aspects including behavior
+  - id: K18
+    term: Clearance / Permission from competent authority
+    type: control
+    origin: in_hira
+    why_needed: Permission gate.
+    depth: explain
+    search_hints:
+    - permit to work competent authority
+    found_in:
+      section: 6.0 hazard 1 control 2
+      quote: Clearance /Permission
+  - id: K19
+    term: Applicable PPEs and MSDS follow
+    type: control
+    origin: in_hira
+    why_needed: PPE and SDS controls.
+    depth: explain
+    search_hints:
+    - PPE gas area
+    - MSDS
+    found_in:
+      section: 6.0 hazard 1 controls 9-10
+      quote: PPEs / MSDS
+  - id: K20
+    term: Integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root plant context.
+    depth: explain
+    search_hints:
+    - integrated steel plant
+    needed_by:
+    - K03
+    stop_reason: one_sentence_explainable
+  - id: K21
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department / people at risk.
+    depth: explain
+    search_hints:
+    - C&I instrumentation department
+    found_in:
+      section: header / 3.0
+      quote: Instrumentation Department
+  - id: K22
+    term: Factories Act Second Schedule CO 50 ppm
+    type: standard
+    origin: in_hira
+    why_needed: Legal exposure limit cited.
+    depth: detail
+    search_hints:
+    - Factories Act Schedule II CO
+    found_in:
+      section: '7.0'
+      quote: second Schedule ... 50 ppm TWA
+  - id: K23
+    term: Factories Act Section 36
+    type: standard
+    origin: in_hira
+    why_needed: Dangerous fumes precautions cited.
+    depth: explain
+    search_hints:
+    - Factories Act section 36
+    found_in:
+      section: '7.0'
+      quote: Section 36 of factories act 1948
+  - id: K24
+    term: SG-21 Handling of Fuel Gases
+    type: standard
+    origin: in_hira
+    why_needed: Fuel-gas guideline cited.
+    depth: detail
+    search_hints:
+    - SG-21 fuel gases
+    found_in:
+      section: '7.0'
+      quote: SG-21
+  - id: K25
+    term: SG-18 PPE Management
+    type: standard
+    origin: prerequisite
+    why_needed: Supports applicable PPE understanding.
+    depth: explain
+    search_hints:
+    - SG-18 PPE
+    needed_by:
+    - K19
+  - id: K26
+    term: Risk assessment method / RAL
+    type: method
+    origin: in_hira
+    why_needed: Read section 8–9 without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA risk matrix RAL
+    found_in:
+      section: 8.0 / 9.0
+      quote: RAL - 4
+  - id: K27
+    term: TWA
+    type: acronym
+    origin: in_hira
+    why_needed: Appears with 50 ppm.
+    depth: define
+    search_hints:
+    - TWA
+    found_in:
+      section: '6.0'
+      quote: TWA
+  - id: K28
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPEs
+  - id: K29
+    term: CO
+    type: acronym
+    origin: in_hira
+    why_needed: Chemical acronym.
+    depth: define
+    search_hints:
+    - CO
+    found_in:
+      section: '6.0'
+      quote: CO
+  - id: K30
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K31
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Risk code.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K32
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Opportunities line.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K33
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE-H-C&I-G-29
+  - id: K34
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: In doc ref.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: QSHE-H-C&I-G-29
+  - id: K35
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Grants clearance.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent authority
+  - id: K36
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Persons at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract workmen
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance / replacement of amanoscope on blast furnace
+  type: system
+  one_line: Work to service or replace a tuyere peep-sight/optical monitor (amanoscope) on a blast furnace.
+  purpose_in_plant: Keeps tuyere viewing/sensing path serviceable for raceway observation.
+  where_in_plant: Blast-furnace tuyere platform / peephole locations.
+  sources:
+  - &id002
+    url: https://www.tipl.com/product/furnace-monitoring-cameras/tuyere-camera-monitoring-system-stv4800-series/
+    publisher: TIPL – Tuyere camera / peephole monitoring system
+    date_read: '2026-11-29'
+  - &id001
+    url: https://www.freepatentsonline.com/5397108.html
+    publisher: US Patent 5397108 – Peepsight for blast furnace tuyere sensor system
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.sms-group.com/en-us/insights/all-insights/tuyere-phenomena-detection-system
+    publisher: SMS group – Tuyere Phenomena Detection System
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - OEM model
+  - Tuyere numbers covered
+  how_it_works: A sealed peep or camera housing looks into the tuyere; N2, power and impulse connections
+    may need isolation before opening.
+  operating_conditions:
+  - value: '>1800'
+    unit: deg C
+    basis: Order of raceway temperatures cited in tuyere-camera vendor material
+    source:
+      url: https://pyrosens.com/wp-content/uploads/2025/01/TU-100BF.pdf
+      publisher: PyroSens / AST – Blast furnace tuyere monitoring camera brochure
+      date_read: '2026-11-29'
+  failure_modes:
+  - Seal/window failure, purge loss, camera failure.
+  hazards_to_people:
+  - CO-bearing gas release if opened live.
+  - Handling injuries; slip/fall on tuyere floor.
+  usual_safeguards:
+  - 'Typical: permit, isolate utilities, CO monitoring, time limits, PPE, non-sparking tools.'
+  why_humans_work_on_it: Windows, seals and sensors foul or fail in heat and dust.
+- id: K02
+  term: Amanoscope (tuyere peep-sight / optical monitor)
+  type: equipment
+  one_line: A peep-sight or camera that views a blast-furnace tuyere raceway through a sealed window.
+  purpose_in_plant: Provides visual/optical tuyere information without continuous unprotected open-peep
+    checks.
+  where_in_plant: Mounted on tuyere peepholes around the hearth.
+  sources:
+  - *id001
+  - *id002
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Local OEM mapping
+  how_it_works: Housing with viewing glass and often fibre-optic/camera optics seals to the peephole.
+  failure_modes:
+  - Broken glass, failed gasket, lost purge.
+  hazards_to_people:
+  - BFG/CO leak if opened live.
+  - Radiant heat near tuyere floor.
+  usual_safeguards:
+  - Isolate utilities, gas testing, heat/gas PPE.
+  why_humans_work_on_it: Optics foul; seals age; cameras fail.
+  common_confusions:
+  - Plant term; public equivalents are tuyere peep-sight / tuyere camera.
+- id: K03
+  term: Blast furnace
+  type: system
+  one_line: Shaft furnace that reduces iron ore with coke and hot blast to make liquid iron, producing
+    toxic blast-furnace gas.
+  purpose_in_plant: Primary ironmaking unit.
+  where_in_plant: Ironmaking zone; tuyere floor surrounds the hearth.
+  sources:
+  - &id009
+    url: https://www.ispatguru.com/blast-furnace-and-its-design/
+    publisher: IspatGuru – Blast furnace overview
+    date_read: '2026-11-29'
+  - *id003
+  confidence: high
+  plant_to_confirm:
+  - Which furnace(s)
+  how_it_works: Hot blast enters through tuyeres forming raceways; top gas is captured.
+  failure_modes:
+  - Tuyere damage, gas leaks, cooling failures.
+  hazards_to_people:
+  - Hot metal/slag, CO gas, heat, slips, heavy handling.
+  usual_safeguards:
+  - Zone access rules, gas monitoring, PPE, permitted windows.
+  why_humans_work_on_it: Instrumentation and tuyere systems need planned maintenance.
+- id: K04
+  term: Blast furnace gas (BFG)
+  type: substance
+  one_line: Low-calorific by-product fuel gas from the blast furnace containing carbon monoxide.
+  purpose_in_plant: Collected as fuel; present around tuyere/top-gas systems.
+  where_in_plant: BF piping, stove systems, instrument take-offs on BFG services.
+  sources:
+  - &id005
+    url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Blast-Furnace-Gas.pdf
+    publisher: Stelco – Blast Furnace Gas SDS
+    date_read: '2026-11-29'
+  - &id007
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - &id004
+    url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Actual composition and SDS
+  how_it_works: Reducing gases leave the furnace top; CO is the main toxic hazard to people.
+  operating_conditions:
+  - value: 20 to 30
+    unit: '% vol'
+    basis: Typical CO content order-of-magnitude in BFG (composition varies)
+    source:
+      url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Blast-Furnace-Gas.pdf
+      publisher: Stelco – Blast Furnace Gas SDS
+      date_read: '2026-11-29'
+  failure_modes:
+  - Leaks at flanges, impulse lines, peepsights.
+  hazards_to_people:
+  - CO poisoning and asphyxiation.
+  - Fire/explosion if mixed with air.
+  usual_safeguards:
+  - Gas clearance, isolation, purging, CO monitoring, non-sparking tools.
+  substance_extras:
+    composition: Typically CO, CO2, N2, H2 and residual dust; plant-specific.
+    toxic_limits:
+    - value: '50'
+      unit: ppm
+      basis: CO 8-h TWA (Factories Act Schedule II)
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    flammable_range: Depends on composition; treat as flammable fuel gas.
+    density_vs_air: Near air; do not assume safe layering.
+    odour: Unreliable; CO itself is odorless.
+    health_effects_by_dose: Driven mainly by CO content.
+    first_aid: Fresh air and emergency response; follow site SDS.
+- id: K05
+  term: Carbon monoxide (CO)
+  type: substance
+  one_line: Colorless, odorless toxic gas that binds to haemoglobin and can poison without smell warning.
+  purpose_in_plant: Main toxic component of steel-plant fuel gases workers may meet when opening gas-side
+    equipment.
+  where_in_plant: BFG and other fuel-gas / incomplete-combustion streams.
+  sources:
+  - *id004
+  - &id011
+    url: https://www.osha.gov/chemicaldata/462
+    publisher: OSHA – Carbon monoxide chemical data
+    date_read: '2026-11-29'
+  - &id006
+    url: https://cdc.gov/niosh/idlh/630080.html
+    publisher: NIOSH / CDC – Carbon monoxide IDLH
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Alarm setpoints
+  how_it_works: Absorbed through lungs forming carboxyhaemoglobin; reduces oxygen delivery.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Factories Act Second Schedule 8-h TWA
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  - value: '1200'
+    unit: ppm
+    basis: NIOSH IDLH
+    source:
+      url: https://cdc.gov/niosh/idlh/630080.html
+      publisher: NIOSH / CDC – Carbon monoxide IDLH
+      date_read: '2026-11-29'
+  failure_modes:
+  - Monitors can under-read if uncalibrated.
+  hazards_to_people:
+  - Headache, collapse, fatal poisoning at high concentration.
+  usual_safeguards:
+  - CO monitoring, ventilation, isolation, time limits, respiratory PPE as required.
+  substance_extras:
+    composition: Elemental gas CO (CAS 630-08-0).
+    toxic_limits:
+    - value: '50'
+      unit: ppm
+      basis: Factories Act Schedule II TWA
+      source:
+        url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+        publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+        date_read: '2026-11-29'
+    flammable_range: LEL 12.5% to UEL 74% (OSHA).
+    density_vs_air: Slightly lighter than air.
+    odour: Odourless.
+    health_effects_by_dose: Low ppm headache; high rapid unconsciousness.
+    first_aid: Fresh air, oxygen if trained, emergency care.
+- id: K06
+  term: Exposure to leakage of gases
+  type: hazard
+  one_line: Process or utility gas escaping into the breathing zone during maintenance.
+  purpose_in_plant: Named hazard driving isolation and CO monitoring.
+  where_in_plant: Open flanges, impulse lines and peep housings on the tuyere floor.
+  sources:
+  - *id005
+  - *id006
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Confirmed gases at amanoscope
+  how_it_works: Breaking containment on a live gas path lets BFG/CO into air around the worker.
+  hazards_to_people:
+  - Gas poisoning and eye/nose/throat irritation.
+- id: K07
+  term: Equipment handling
+  type: hazard
+  one_line: Manual moving or tool-work that can cut, strain or fracture a person.
+  purpose_in_plant: Covers physical injury while removing/refitting the assembly.
+  where_in_plant: Tuyere platform work positions.
+  sources:
+  - *id007
+  - url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm:
+  - Assembly mass / lifting aids
+  how_it_works: Mass, awkward posture, sharp edges and dropped tools transfer energy into the body.
+  hazards_to_people:
+  - Cuts, fractures, sprains.
+- id: K08
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing leading to a fall on industrial floors/platforms.
+  purpose_in_plant: Tuyere floors can be congested and slippery.
+  where_in_plant: Walkways and platforms around the blast furnace.
+  sources:
+  - &id008
+    url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Fall-protection rules at tuyere floor
+  how_it_works: Reduced friction or missing handrails let a person fall.
+  hazards_to_people:
+  - Sprain, cut, fracture.
+- id: K09
+  term: Impulse lines
+  type: equipment
+  one_line: Small tubes carrying process pressure (and sometimes gas/liquid) from a tap to an instrument.
+  purpose_in_plant: Connect transmitters/switches to the process.
+  where_in_plant: At pressure instruments and some sample take-offs.
+  sources:
+  - url: https://control.com/textbook/continuous-pressure-measurement/pressure-sensor-accessories/
+    publisher: Control.com (Lessons In Industrial Instrumentation) – Pressure sensor accessories
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Manifold / prove-isolation method
+  how_it_works: Process pressure travels through sealed tubing; manifolds allow blocking and venting.
+  failure_modes:
+  - Blocked, leaking or mis-valved lines.
+  hazards_to_people:
+  - Opening charged lines can release toxic/flammable gas.
+  usual_safeguards:
+  - Isolate, depressurise, prove zero energy, monitor atmosphere.
+  why_humans_work_on_it: Disconnected during device replacement.
+- id: K10
+  term: Portable CO monitor
+  type: equipment
+  one_line: Hand-carried instrument measuring carbon monoxide in air.
+  purpose_in_plant: Confirms whether a work area is acceptable before/during gas-side work.
+  where_in_plant: Carried at gas-risk jobs.
+  sources:
+  - url: https://www.cdc.gov/niosh/docs/2003-154/pdfs/chapter-h.pdf
+    publisher: NIOSH – Portable electrochemical sensor methods (NMAM Chapter H)
+    date_read: '2026-11-29'
+  - *id004
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Model, calibration interval, alarm setpoints
+  how_it_works: Electrochemical sensor displays ppm and alarms at setpoints.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: Common work-area CO criterion linked to Schedule II TWA
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+  failure_modes:
+  - Out-of-calibration, dead battery, blocked inlet.
+  hazards_to_people:
+  - Under-reading can leave workers in a toxic atmosphere.
+  usual_safeguards:
+  - Bump test/calibration, fresh-air zero, withdraw on alarm.
+  why_humans_work_on_it: Needs charging, calibration and sensor replacement.
+- id: K11
+  term: Nitrogen isolation
+  type: control
+  one_line: Stopping nitrogen used for purge/seal before opening equipment.
+  purpose_in_plant: Prevents unexpected pressure or asphyxiant release from N2 utilities.
+  where_in_plant: At sealed instrument housings using N2.
+  sources:
+  - *id002
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - N2 duty on amanoscope
+  how_it_works: Valve isolation and depressurisation before opening flanges.
+  hazards_to_people:
+  - N2 is an asphyxiant; pressurised release can eject debris.
+  usual_safeguards:
+  - Lockable isolation and atmospheric checks where confined.
+- id: K12
+  term: Isolate power from mains
+  type: control
+  one_line: Cutting electrical energy so maintenance cannot cause shock or unexpected energisation.
+  purpose_in_plant: Camera/sensor heads are electrically powered.
+  where_in_plant: Field instrument power feeds and local panels.
+  sources:
+  - url: https://www.osha.gov/electrical
+    publisher: OSHA – Electrical safety
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Isolator IDs
+  how_it_works: Isolators opened, locked and tagged; try-start proves isolation.
+  hazards_to_people:
+  - Electric shock if isolation incomplete.
+  usual_safeguards:
+  - LOTO and proving dead.
+- id: K13
+  term: CO less than 50 ppm (8-hour TWA criterion)
+  type: control
+  one_line: 'Numeric criterion: carbon monoxide should be below 50 ppm for 8-hour TWA working.'
+  purpose_in_plant: Defines atmospheric acceptance for continuing work under the stated assumption.
+  where_in_plant: Checked with portable monitor at the job point.
+  sources:
+  - *id004
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Permit stop-work setpoint vs 50 ppm wording
+  how_it_works: Measured CO compared with 50 ppm; if higher, stop/ventilate/withdraw per procedure.
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: 8-hour TWA criterion from Factories Act Second Schedule / HIRA control
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II (MyNation bare-act mirror)
+      date_read: '2026-11-29'
+- id: K14
+  term: Administrative exposure time limit
+  type: control
+  one_line: Cap on how long a person stays in an exposure situation during a job.
+  purpose_in_plant: Reduces cumulative inhalation dose when residual gas may be present.
+  where_in_plant: Gas-risk field jobs with rotation or short-duration entry.
+  sources:
+  - *id007
+  - *id006
+  confidence: medium
+  plant_to_confirm:
+  - Whether 15 minutes is hard stop or rotation
+  how_it_works: Permit/procedure states a maximum stay; crews rotate or withdraw. Numeric minutes are
+    organisation-specific (Part B).
+- id: K15
+  term: Non-sparking or grease-applied tools
+  type: control
+  one_line: Tools chosen or treated to reduce ignition sparks near flammable gas.
+  purpose_in_plant: Reduces ignition likelihood if residual fuel gas is present.
+  where_in_plant: Gas-side maintenance jobs.
+  sources:
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Approved tool list
+  how_it_works: Non-sparking alloys or greased contacts reduce incendive sparks vs dry steel-on-steel.
+  hazards_to_people:
+  - Does not remove toxicity; only addresses ignition.
+  usual_safeguards:
+  - Used with isolation and gas testing, not instead of them.
+- id: K16
+  term: Housekeeping, caution boards, training, hand rails
+  type: control
+  one_line: Measures that keep floors clear, warn of hazards, skill workers, and provide edge protection.
+  purpose_in_plant: Reduces slip/fall likelihood.
+  where_in_plant: Platforms and access routes.
+  sources:
+  - *id008
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - Training module IDs
+  how_it_works: Clean floors, signs, training and handrails reduce fall likelihood/severity.
+- id: K17
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: Short briefing before work covering hazards, controls and safe behaviours.
+  purpose_in_plant: Aligns the team before tools come out.
+  where_in_plant: Job site or permit office.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - Toolbox-talk checklist
+  how_it_works: Supervisor/team talk through steps and stop-work triggers.
+- id: K18
+  term: Clearance / permission from competent authority
+  type: control
+  one_line: Formal go-ahead from the role authorised to allow the job.
+  purpose_in_plant: Prevents unofficial break-in on live equipment.
+  where_in_plant: Permit/clearance desks for the blast-furnace zone.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - Named competent authority role
+  how_it_works: Authorised person reviews isolations then issues clearance.
+- id: K19
+  term: Applicable PPE and MSDS-following
+  type: control
+  one_line: Wear required PPE and follow the related-gas safety data sheet.
+  purpose_in_plant: Last-layer defence plus substance-specific instructions.
+  where_in_plant: On the person / at the workplace SDS pack.
+  sources:
+  - *id007
+  - *id005
+  confidence: high
+  plant_to_confirm:
+  - Exact PPE list and controlled SDS ref
+  how_it_works: PPE from plant matrix; SDS sections guide first aid and handling.
+- id: K20
+  term: Integrated steel plant
+  type: system
+  one_line: Works that make iron and steel through linked units with shared utilities and fuel gases.
+  purpose_in_plant: Root context for where a blast furnace sits.
+  where_in_plant: Entire site.
+  sources:
+  - *id009
+  - *id007
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Material and energy flows connect ironmaking to steelmaking; by-product gases are redistributed.
+- id: K21
+  term: Instrumentation Department / C&I
+  type: concept
+  one_line: Plant function that owns field measurement and control devices.
+  purpose_in_plant: Clarifies who executes this HIRA's work.
+  where_in_plant: Across process units with instruments.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - Crew composition
+  how_it_works: C&I technicians isolate instruments, replace devices, restore signals under operations
+    clearance.
+- id: K22
+  term: Factories Act 1948 Second Schedule – CO limits
+  type: standard
+  one_line: Indian factories schedule listing 50 ppm 8-hour TWA for carbon monoxide.
+  purpose_in_plant: Legal exposure number many gas HIRAs quote.
+  where_in_plant: Cited in gas-work HIRAs and hygiene programmes.
+  sources:
+  - *id004
+  - &id010
+    url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI / Government of India – Factories Act 1948
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - How plant converts Schedule II into permit limits
+  how_it_works: Schedule II publishes exposure limits used in workplace control criteria.
+  standard_extras:
+    issuer: Government of India – Factories Act 1948
+    version_or_date: Second Schedule as published
+    who_it_applies_to: Factories covered by the Act
+    clause_summary: 'CO permissible exposure: 50 ppm (55 mg/m3) TWA and 400 ppm (440 mg/m3) STEL.'
+    link: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+- id: K23
+  term: Factories Act 1948 Section 36 (dangerous fumes)
+  type: standard
+  one_line: Requires precautions against dangerous fumes and lack of oxygen.
+  purpose_in_plant: Legal backbone for gas clearance and testing before work.
+  where_in_plant: Jobs that open into gas-containing systems.
+  sources:
+  - url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  - *id010
+  confidence: high
+  plant_to_confirm:
+  - Gas-clearance procedure implementing s.36
+  how_it_works: Requires fumes removed or breathing apparatus/other precautions, with testing as applicable.
+  standard_extras:
+    issuer: Government of India – Factories Act 1948
+    version_or_date: Section 36 as published
+    who_it_applies_to: Factories covered by the Act
+    clause_summary: Precautions against dangerous fumes and gases.
+    link: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+- id: K24
+  term: SG-21 Handling of Fuel Gases
+  type: standard
+  one_line: Ministry of Steel guideline for handling steel-plant fuel gases including CO monitoring and
+    isolation.
+  purpose_in_plant: Industry expectations for permits, isolation, monitoring and tools on fuel-gas systems.
+  where_in_plant: Cited for fuel-gas maintenance.
+  sources:
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - Adopted revision
+  how_it_works: Sets procedural expectations; does not replace plant procedures.
+  standard_extras:
+    issuer: Ministry of Steel, Government of India
+    version_or_date: SG/21 as in Safety Guidelines for Iron & Steel Sector PDF
+    who_it_applies_to: Iron and steel sector organisations following the guidelines
+    clause_summary: Fuel-gas hazards; permits, isolation, CO monitoring, non-sparking tools.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K25
+  term: SG-18 PPE Management
+  type: standard
+  one_line: Ministry of Steel guideline on selecting, using and managing PPE.
+  purpose_in_plant: Supports consistent PPE expectations.
+  where_in_plant: Referenced where HIRAs list applicable PPEs.
+  sources:
+  - *id007
+  confidence: high
+  plant_to_confirm:
+  - PPE matrix for this job
+  how_it_works: Describes PPE programme elements; plant matrix defines exact kit.
+  standard_extras:
+    issuer: Ministry of Steel, Government of India
+    version_or_date: SG-18 as compiled in sector guidelines PDF
+    who_it_applies_to: Iron and steel sector organisations following the guidelines
+    clause_summary: PPE selection, use and control.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K26
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity, classifies risk, and records an acceptable-level code.
+  purpose_in_plant: Explains section 8–9 without changing stored ratings (R7).
+  where_in_plant: OH&S risk assessment procedures.
+  sources:
+  - *id007
+  confidence: medium
+  plant_to_confirm:
+  - Full matrix and RAL definitions
+  how_it_works: Select likelihood and severity labels, read category from plant matrix, assign RAL, decide
+    further action. Exact scales are Part B.
+  method_extras:
+    steps:
+    - Identify hazard
+    - Select likelihood/severity
+    - Read category
+    - Record RAL/acceptance
+    scales: Plant-specific
+    how_results_read: Lower category / acceptable RAL generally means monitor existing controls.
+glossary:
+- id: K27
+  term: TWA
+  definition: Average exposure over a reference period (often 8 hours) used in occupational limits.
+  source: *id004
+  expansion: Time Weighted Average
+- id: K28
+  term: PPE
+  definition: Equipment worn to reduce exposure when other controls leave residual risk.
+  source: *id007
+  expansion: Personal Protective Equipment
+- id: K29
+  term: CO
+  definition: Toxic colorless odorless gas measured in ppm for this HIRA.
+  source: *id011
+  expansion: Carbon monoxide
+- id: K30
+  term: MSDS
+  definition: Substance hazard and handling document (now usually SDS).
+  source: *id005
+  expansion: Material Safety Data Sheet
+- id: K31
+  term: RAL
+  definition: Organisation code for acceptability of a rated risk; exact meaning is Part B.
+  source: *id007
+  expansion: Risk Acceptable Level
+- id: K32
+  term: OH&S
+  definition: Health and safety management context for the opportunities line.
+  source: *id007
+  expansion: Occupational Health and Safety
+- id: K33
+  term: QSHE
+  definition: Document-prefix acronym in the HIRA reference.
+  source: *id007
+  expansion: Quality, Safety, Health and Environment
+- id: K34
+  term: C&I
+  definition: Instrumentation discipline referenced in the document number.
+  source: *id007
+  expansion: Control and Instrumentation
+- id: K35
+  term: competent authority
+  definition: Role authorised to grant clearance/permission; plant-specific holder.
+  source: *id007
+  expansion: missing
+- id: K36
+  term: contract workmen
+  definition: Workers engaged through a contractor and listed among persons at risk.
+  source: *id007
+  expansion: missing

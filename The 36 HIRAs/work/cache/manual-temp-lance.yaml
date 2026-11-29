@@ -1,0 +1,13 @@
+term: Manual temperature lance
+key_facts:
+- Manual immersion temperature lances dip disposable thermocouple tips into liquid
+  iron/steel.
+- Operators work near radiant heat, splash and fumes; tips are consumable.
+sources:
+- url: https://www.ametek-land.com/-/media/AmetekLandInstruments/Documentation/Industries/Steel/AMETEK_Land_Liquid_Metal_Temperature_Measurement_Application_Note_Rev_2_EN.pdf
+  publisher: AMETEK Land – Liquid metal temperature measurement
+  date_read: '2026-11-29'
+- url: https://www.heraeus-electro-nite.com/dam/jcr:434922de-a99b-415b-bb62-ebb7a0af120f/celoxforon-lineprocesscontrolinmodernsteelmaking-rudimaes%20-%20clean.pdf
+  publisher: Heraeus Electro-Nite – Celox / immersion lance
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,610 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-18
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of junction boxes and marshalling panels
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - junction box marshalling panel maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance of l junction boxes and marshaling  panels used for instrumentation equipment.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: junction boxes
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - instrumentation junction box
+    found_in:
+      section: '1.0'
+      quote: junction boxes
+  - id: K03
+    term: marshalling panels
+    type: equipment
+    origin: in_hira
+    why_needed: Named equipment.
+    depth: detail
+    search_hints:
+    - marshalling panel instrumentation
+    found_in:
+      section: '1.0'
+      quote: marshaling  panels
+  - id: K04
+    term: Contact with live wires
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - electrical shock
+    found_in:
+      section: 5.0 H1
+      quote: Contact with live wires
+  - id: K05
+    term: Inhaling cleansing sprays (Orion 77, contact cleaners)
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - contact cleaner solvent inhalation
+    found_in:
+      section: 5.0 H2
+      quote: Inhaling cleansing sprays
+  - id: K06
+    term: Material handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - manual handling 50 kg
+    found_in:
+      section: 5.0 H3
+      quote: Material handling.
+  - id: K07
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 4.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H4
+      quote: Slip & Fall
+  - id: K08
+    term: Electrical isolation / shutdown / earthing / insulated tools / rubber gloves
+    type: control
+    origin: in_hira
+    why_needed: Electrical controls.
+    depth: detail
+    search_hints:
+    - electrical isolation marshalling panel
+    found_in:
+      section: 6.0 H1
+      quote: Electrical supply is to be isolated.
+  - id: K09
+    term: Dust mask PPE for cleaners
+    type: control
+    origin: in_hira
+    why_needed: Spray inhalation control.
+    depth: explain
+    search_hints:
+    - respirator contact cleaner
+    found_in:
+      section: 6.0 H2
+      quote: Usage of PPE like dust mask
+  - id: K10
+    term: Material handling 50 kg limit / tools / training
+    type: control
+    origin: in_hira
+    why_needed: Handling controls.
+    depth: detail
+    search_hints:
+    - manual handling 50 kg limit
+    found_in:
+      section: 6.0 H3
+      quote: Weight for lifting should not be more than 50 Kgs per man.
+  - id: K11
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: Slip control.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H4
+      quote: Housekeeping, Caution boards , Training on safe practice
+  - id: K12
+    term: CEA regulations / Factories Act s.34 / Rule 57 / Rule 61E / s.32 / SG-16
+    type: standard
+    origin: in_hira
+    why_needed: Legal bundle.
+    depth: detail
+    search_hints:
+    - CEA regulations electrical
+    - Factories Act section 34 excessive weights
+    found_in:
+      section: legal verbatim
+      quote: CEA Regulations clause 3, 19
+  - id: K13
+    term: Contact cleaners / Orion 77
+    type: substance
+    origin: in_hira
+    why_needed: Named cleansing sprays.
+    depth: detail
+    search_hints:
+    - electrical contact cleaner SDS
+    found_in:
+      section: 5.0 H2
+      quote: Orion 77, Contact cleaners
+  - id: K14
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before the start of the work.
+  - id: K15
+    term: Qualified people only for electrical work
+    type: control
+    origin: in_hira
+    why_needed: Competence control.
+    depth: explain
+    search_hints:
+    - qualified electrical worker
+    found_in:
+      section: 6.0 H1 C5
+      quote: Qualified people only to be allowed to work on electrical installations.
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+        - 4
+
+        Hazard 2: likelihood=Very '
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: JB and marshalling panel maintenance
+  type: system
+  one_line: Maintain instrumentation junction boxes and marshalling panels.
+  purpose_in_plant: Keeps field wiring terminations and cross-connects serviceable.
+  where_in_plant: All zones of the plant.
+  sources:
+  - &id001
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  - &id004
+    url: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+    publisher: CEA – Measures relating to Safety and Electric Supply Regulations
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Isolate as required, open enclosures, clean/terminate/repair, restore earthing and covers.
+  failure_modes:
+  - Working live
+  - Poor ventilation with cleaners
+  hazards_to_people:
+  - Shock/burns
+  - Solvent spray inhalation
+  - Handling injuries
+  - Slip/fall
+  usual_safeguards:
+  - Isolation, qualified persons, PPE, lifting limits, housekeeping.
+  why_humans_work_on_it: Fault finding, terminations and cleaning.
+- id: K02
+  term: Junction boxes
+  type: equipment
+  one_line: Enclosures where field instrument cables are terminated/spliced.
+  purpose_in_plant: Protect and organise field wiring.
+  where_in_plant: Near field instruments across the plant.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Terminals join cables; covers and glands protect against environment and contact.
+  failure_modes:
+  - Undetected energy
+  hazards_to_people:
+  - Live terminals
+  usual_safeguards:
+  - Isolate; verify dead; insulated tools.
+  why_humans_work_on_it: Termination repairs and inspections.
+- id: K03
+  term: Marshalling panels
+  type: equipment
+  one_line: Panels that marshal many field signals to control system I/O.
+  purpose_in_plant: Organised cross-connection of instrumentation signals.
+  where_in_plant: Control rooms / rack rooms / local equipment rooms.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Terminal rows interconnect field cables to system cables.
+  failure_modes:
+  - Working on energised marshalled circuits
+  hazards_to_people:
+  - Live terminals
+  - Handling heavy panel doors/modules
+  usual_safeguards:
+  - Isolation; qualified persons; two-person lifts where needed.
+  why_humans_work_on_it: Fault finding and modifications.
+- id: K04
+  term: Contact with live wires
+  type: hazard
+  one_line: Shock/burns from energised conductors.
+  purpose_in_plant: Unwanted event when working in JB/panels.
+  where_in_plant: Inside enclosures.
+  sources:
+  - *id001
+  - &id003
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Shock
+  - Burns
+  usual_safeguards:
+  - Isolate, shutdown, earth, insulated tools, rubber gloves, qualified people.
+- id: K05
+  term: Inhaling cleansing sprays
+  type: hazard
+  one_line: Airway/eye irritation from solvent contact cleaners such as Orion 77.
+  purpose_in_plant: Unwanted exposure during cleaning of contacts.
+  where_in_plant: At open JB/panels when spraying cleaners.
+  sources:
+  - &id005
+    url: https://www.cdc.gov/niosh/topics/organic-solvents/default.html
+    publisher: NIOSH – Organic solvents
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Irritation to eyes, nose, throat
+  usual_safeguards:
+  - Dust mask/respirator per SDS; ventilate; minimise spray.
+- id: K06
+  term: Material handling
+  type: hazard
+  one_line: Cut/crush/fracture/sprain from lifting/moving materials.
+  purpose_in_plant: Unwanted handling injury.
+  where_in_plant: During panel/JB work and equipment moves.
+  sources:
+  - &id007
+    url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - &id006
+    url: https://www.aaptaxlaw.com/factories-act/34-factories-act-excessive-weights-section-34-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act s.34
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: HIRA stated max unaided lift per man
+    source:
+      url: https://www.aaptaxlaw.com/factories-act/34-factories-act-excessive-weights-section-34-of-factories-act-1948.html
+      publisher: AapTaxLaw – Factories Act s.34
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Cut, crush, fracture, muscle pull, sprains
+  usual_safeguards:
+  - Tools/tackles; ≤50 kg per man as written; training.
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id008
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K08
+  term: Electrical isolation controls
+  type: control
+  one_line: Isolate supply, take shutdown, earth JBs/panels, use insulated tools and rubber gloves.
+  purpose_in_plant: Prevents contact with live parts.
+  where_in_plant: Before opening energised enclosures.
+  sources:
+  - *id003
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Follow isolation/verify-dead sequence; use insulating PPE/tools.
+- id: K09
+  term: Dust mask for cleaners
+  type: control
+  one_line: Wear dust mask (or better respirator per SDS) when using cleansing sprays.
+  purpose_in_plant: Reduces inhalation of spray mist.
+  where_in_plant: During contact cleaning.
+  sources:
+  - *id005
+  - &id009
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Don suitable respiratory PPE before spraying.
+- id: K10
+  term: Material handling controls including 50 kg limit
+  type: control
+  one_line: Use proper tools/tackles; do not lift more than 50 kg per man; train workers.
+  purpose_in_plant: Reduces handling injuries.
+  where_in_plant: During lifts.
+  sources:
+  - *id006
+  - *id007
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Plan lift; use tackle; respect stated weight limit.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: HIRA max per man; AP Rules often cite related limits
+    source:
+      url: https://www.aaptaxlaw.com/factories-act/34-factories-act-excessive-weights-section-34-of-factories-act-1948.html
+      publisher: AapTaxLaw – Factories Act s.34
+      date_read: '2026-11-29'
+- id: K11
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id008
+  - *id009
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K12
+  term: CEA regs / Factories Act s.34 / AP Rule 57 / Rule 61E / s.32 / SG-16
+  type: standard
+  one_line: Bundle of electrical, lifting, PPE, access and fire citations.
+  purpose_in_plant: Legal/other backdrop from HIRA verbatim.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id004
+  - *id006
+  - *id008
+  - *id009
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: CEA / Factories Act / AP Rules / MoS
+    version_or_date: Part B
+    who_applies: Factory
+    clause_summary: Electrical safety clauses; excessive weight limits; PPE; access; fire safety SG-16.
+    link: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+- id: K13
+  term: Contact cleaners (e.g. Orion 77)
+  type: substance
+  one_line: Solvent aerosol cleaners used on electrical contacts.
+  purpose_in_plant: Remove contamination from terminals/contacts.
+  where_in_plant: Used during JB/panel maintenance.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm:
+  - Exact products and SDS
+  hazards_to_people:
+  - Irritation of eyes/airways
+  - Possible flammability — see SDS
+  usual_safeguards:
+  - Ventilation, PPE, SDS.
+  substance_extras:
+    composition: Proprietary solvent blend — confirm SDS for Orion 77 / site cleaners.
+    toxic_limits:
+    - value: missing
+      unit: ppm
+      basis: Product-specific OEL — use SDS
+      source:
+        url: https://www.cdc.gov/niosh/topics/organic-solvents/default.html
+        publisher: NIOSH – Organic solvents
+        date_read: '2026-11-29'
+    flammable_range: Product-specific — SDS
+    density_vs_air: Often heavier vapours — SDS
+    odour: Solvent odour — not a safe exposure guide
+    health_effects: Irritation; dizziness possible with high exposure
+    first_aid: Fresh air; SDS guidance
+- id: K14
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id009
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K15
+  term: Qualified electrical persons only
+  type: control
+  one_line: Only qualified people work on electrical installations.
+  purpose_in_plant: Competence barrier against shock incidents.
+  where_in_plant: Electrical JB/panel tasks.
+  sources:
+  - *id001
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Restrict task to authorised/qualified workers.
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id009
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id002
+  - *id009
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id002
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id002
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id002
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id002
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id002

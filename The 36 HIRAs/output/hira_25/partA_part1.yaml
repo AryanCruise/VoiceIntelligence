@@ -1,0 +1,397 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-25
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or an asymptomatic
+    type: system
+    origin: in_hira
+    why_needed: Whole activity/scenario assessed.
+    depth: detail
+    search_hints:
+    - COVID-19 workplace entry symptomatic asymptomatic
+    found_in:
+      section: '1.0'
+      quote: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or an
+        asymptomatic
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: COVID-19 / SARS-CoV-2 infection
+    type: hazard
+    origin: in_hira
+    why_needed: Infectious disease hazard behind both situations.
+    depth: detail
+    search_hints:
+    - COVID-19 transmission workplace
+    found_in:
+      section: '5.0'
+      quote: Close contact with the persons with Covid-19 like symptoms
+    prerequisites:
+    - K04
+  - id: K03
+    term: Close contact with the persons with Covid-19 like symptoms
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 close contact.
+    depth: detail
+    search_hints:
+    - close contact COVID symptoms
+    found_in:
+      section: 5.0 H1
+      quote: Close contact with the persons with Covid-19 like symptoms | Fever, cold, cough, breathlessness
+        and loss of life .
+  - id: K04
+    term: SARS-CoV-2 virus
+    type: substance
+    origin: prerequisite
+    why_needed: Infectious agent.
+    depth: detail
+    search_hints:
+    - SARS-CoV-2 transmission droplets aerosols
+    needed_by:
+    - K02
+    - K03
+  - id: K05
+    term: Gatherings/ meetings/training programmes
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2 gatherings (from docx).
+    depth: detail
+    search_hints:
+    - workplace meeting COVID transmission
+    found_in:
+      section: 5.0 H2
+      quote: Gatherings/ meetings/training programmes | Fever, cold, cough, breathlessness and loss of
+        life etc.
+  - id: K06
+    term: Existing controls (not listed in extract)
+    type: control
+    origin: in_hira
+    why_needed: Source says follow existing controls for RAL-2 but extract has empty controls.
+    depth: explain
+    search_hints:
+    - COVID workplace controls masking distancing hygiene
+    found_in:
+      section: 8.0 Risk control action plan
+      quote: follow the existing controls strictly
+  - id: K07
+    term: Instrumentation Department workplace
+    type: system
+    origin: in_hira
+    why_needed: Location of entry/visiting scenario.
+    depth: explain
+    search_hints:
+    - instrumentation department office shop floor
+    found_in:
+      section: '1.0'
+      quote: Instrumentation Dept.
+  - id: K08
+    term: RAL-2 medium risk acceptance rule
+    type: method
+    origin: in_hira
+    why_needed: HIRA states RAL-2 requires stricter adherence to controls.
+    depth: explain
+    search_hints:
+    - risk acceptability level RAL-2
+    found_in:
+      section: '8.0'
+      quote: RAL-2
+  - id: K09
+    term: Asymptomatic infection concept
+    type: concept
+    origin: in_hira
+    why_needed: Activity text includes asymptomatic persons.
+    depth: define
+    search_hints:
+    - asymptomatic COVID transmission
+    found_in:
+      section: '1.0'
+      quote: asymptomatic
+  - id: K10
+    term: Fever, cold, cough, breathlessness
+    type: concept
+    origin: in_hira
+    why_needed: Listed ill-health outcomes.
+    depth: define
+    search_hints:
+    - COVID-19 symptoms
+    found_in:
+      section: '5.0'
+      quote: Fever, cold, cough, breathlessness and loss of life .
+  - id: K11
+    term: Legal requirements N.A.
+    type: standard
+    origin: in_hira
+    why_needed: Source marks legal N.A.
+    depth: explain
+    search_hints:
+    - COVID workplace legal requirements India
+    found_in:
+      section: 6.0/7.0
+      quote: N.A.
+  - id: K12
+    term: Employees and contractual workmen
+    type: role
+    origin: in_hira
+    why_needed: Personnel at risk.
+    depth: define
+    search_hints:
+    - employees contractual workmen
+    found_in:
+      section: '3.0'
+      quote: Employees +  Contractual  workmen
+  - id: K13
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K14
+    term: Physical distancing / hygiene controls (general knowledge)
+    type: control
+    origin: prerequisite
+    why_needed: Typical COVID controls when plant list missing.
+    depth: explain
+    search_hints:
+    - workplace COVID controls masking hygiene
+    needed_by:
+    - K06
+    stop_reason: one_sentence_explainable
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored medium/RAL-2 ratings.
+    depth: explain
+    search_hints:
+    - RAL-2 medium risk
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: Unlikely / Moderate / Medium risk / RAL-2; Hazard 2: Unlikely / Moderate / Medium
+        risk / RAL-2'
+  - id: K16
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning area.
+    depth: explain
+    search_hints:
+    - C&I department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: People entering Instrumentation Dept. with COVID-like symptoms or asymptomatic
+  type: system
+  one_line: Scenario covering visitors/entrants who may be symptomatic or asymptomatic for COVID-19.
+  purpose_in_plant: Manages infectious disease risk to department occupants.
+  where_in_plant: Instrumentation Department workplaces.
+  sources:
+  - &id001
+    url: https://www.cdc.gov/covid/index.html
+    publisher: CDC – COVID-19
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.who.int/health-topics/coronavirus
+    publisher: WHO – Coronavirus disease (COVID-19)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Actual entry screening SOP
+  - isolation rules
+  - vaccination/policy status
+  how_it_works: Entry/interaction rules aim to reduce close contact and gathering exposure; plant controls
+    belong in Part B.
+  hazards_to_people:
+  - COVID-19 transmission leading to fever/respiratory illness and potentially death as written
+  usual_safeguards:
+  - Follow plant COVID controls strictly (HIRA); typical public-health controls include distancing, masking,
+    hygiene, isolation of symptomatic persons
+  why_humans_work_on_it: People must enter the department for work; infection control is organisational.
+- id: K02
+  term: COVID-19 workplace infection hazard
+  type: hazard
+  one_line: Spread of SARS-CoV-2 among workers causing COVID-19.
+  purpose_in_plant: Underlying hazard for both listed situations.
+  where_in_plant: Shared indoor workplaces.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Fever, cough, breathlessness; severe disease can be fatal
+- id: K03
+  term: Close contact with the persons with Covid-19 like symptoms
+  type: hazard
+  one_line: Close contact with symptomatic persons increases transmission likelihood.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: Face-to-face work/entry points.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Infection with listed symptoms / loss of life as written
+- id: K04
+  term: SARS-CoV-2
+  type: substance
+  one_line: Virus that causes COVID-19; spreads mainly via respiratory particles.
+  purpose_in_plant: Infectious agent of concern.
+  where_in_plant: Exhaled breath of infected persons; contaminated air/surfaces as secondary pathways.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - COVID-19 disease
+  substance_extras:
+    composition_notes: Virus (not a chemical)
+    health_effects: Respiratory illness ranging mild to fatal
+    typical_controls: Vaccination policy, masking, ventilation, isolation — plant-specific in Part B
+- id: K05
+  term: Gatherings/ meetings/training programmes
+  type: hazard
+  one_line: Meetings/trainings gather people and raise transmission opportunity.
+  purpose_in_plant: Hazard 2 from docx.
+  where_in_plant: Meeting rooms/training halls.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Same COVID outcomes as hazard 1
+- id: K06
+  term: Existing controls (plant list not in extract)
+  type: control
+  one_line: HIRA requires strict follow of existing controls at RAL-2 but does not enumerate them in the
+    extracted controls table.
+  purpose_in_plant: Intended to keep medium risk acceptable through compliance.
+  where_in_plant: Instrumentation Department.
+  sources:
+  - *id001
+  confidence: low
+  plant_to_confirm:
+  - Full control list
+  - owners
+  - verification
+- id: K07
+  term: Instrumentation Department workplace
+  type: system
+  one_line: Offices/shops of the instrumentation function where people enter and gather.
+  purpose_in_plant: Exposure setting.
+  where_in_plant: Department facilities.
+  sources:
+  - &id004
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+- id: K08
+  term: RAL-2 meaning in this HIRA
+  type: method
+  one_line: 'Risk acceptability level 2 as used on this form: be more cautious and follow existing controls
+    strictly.'
+  purpose_in_plant: Tells residual risk posture without defining the full matrix (Part B).
+  where_in_plant: Risk action plan section.
+  sources:
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read RAL-2 instruction
+    - Do not invent scale
+    scales: Plant matrix in Part B
+    how_results_read: Both hazards medium risk / RAL-2 per source ratings table.
+- id: K11
+  term: Legal requirements marked N.A.
+  type: standard
+  one_line: Source document states applicable legal & other requirements as N.A.
+  purpose_in_plant: Records that no legal citation was listed on the form.
+  where_in_plant: Legal section.
+  sources:
+  - *id001
+  confidence: low
+  plant_to_confirm: []
+  standard_extras:
+    issuer: n/a on form
+    version_or_date: n/a
+    applies_to: n/a
+    clause_summary: Form states N.A.; public COVID guidance still exists generally but is not cited here.
+    link: https://www.who.int/health-topics/coronavirus
+- id: K14
+  term: General COVID workplace controls (public knowledge)
+  type: control
+  one_line: Typical measures include staying home if ill, masking, distancing, ventilation, hygiene and
+    isolating cases.
+  purpose_in_plant: Provides general understanding when plant list is missing — not a claim of what this
+    plant does (R4/R6).
+  where_in_plant: Workplaces generally.
+  sources:
+  - *id001
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood, severity, category and RAL labels for each hazard.
+  purpose_in_plant: Communicate assessed risk; never re-rate (R7).
+  where_in_plant: Risk ratings section of the HIRA.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions in Part B
+    how_results_read: 'Hazard 1: Unlikely / Moderate / Medium risk / RAL-2; Hazard 2: Unlikely / Moderate
+      / Medium risk / RAL-2'
+- id: K16
+  term: Instrumentation Department
+  type: concept
+  one_line: Owning department for this HIRA.
+  purpose_in_plant: Context.
+  where_in_plant: Department.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K09
+  term: asymptomatic
+  definition: Infected person without noticeable symptoms who may still transmit virus.
+  source: *id001
+- id: K10
+  term: Fever, cold, cough, breathlessness
+  definition: Common COVID-19 symptom descriptors listed as ill-health outcomes.
+  source: *id002
+- id: K12
+  term: Employees and contractual workmen
+  definition: Direct employees plus contractor workers named as at risk.
+  source: *id004
+- id: K13
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id003
+  expansion: Hazard Identification and Risk Assessment

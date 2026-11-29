@@ -1,0 +1,339 @@
+hira_ref: QSHE-H-C&I-G-06
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-06 | MAINTENANCE OF WEIGHING SYSTEMS | Instrumentation Department
+
+    1.0: Maintenance / Replacement of instrument installations in belt weigh scales and weigh batchers.
+    Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration weights,
+    maintenance of tachometer etc.'
+  plain_meaning: 'Controlled HIRA for: Maintenance / Replacement of instrument installations in belt weigh
+    scales and weigh batchers. Weigh bridge.  This includes calibration, replacement of load cells and
+    handling of calibration weights, maintenance of tachometer etc.'
+  topics_used:
+  - K01.one_line
+  - K26.one_line
+  - K43.definition
+  - K44.definition
+  does_not_say:
+  - Live revision confirmation
+  - Approver / review interval
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of instrument installations in belt weigh scales and weigh batchers.
+    Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration weights,
+    maintenance of tachometer etc.
+  plain_meaning: Maintenance / Replacement of instrument installations in belt weigh scales and weigh
+    batchers. Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration
+    weights, maintenance of tachometer etc.
+  topics_used:
+  - K01.how_it_works
+  - K01.purpose_in_plant
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: missing
+  plain_meaning: Scope is not stated in the extract.
+  topics_used:
+  - K26.where_in_plant
+  does_not_say:
+  - Concrete zone/unit list
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  topics_used:
+  - K48.definition
+  - K47.definition
+  does_not_say:
+  - Training/competency requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -----------------
+
+    4.3 | Causes | ----------------'
+  plain_meaning: Incident fields are blank or missing in the extract; heading numbers in totals are parse
+    noise.
+  topics_used:
+  - K30.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K30.method_extras] Blank history cannot cross-check likelihood ratings.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Exposure to Dust | Injury/ill-health: Irritation of eyes, nose, throat'
+  plain_meaning: Dust exposure can irritate eyes, nose and throat.
+  topics_used:
+  - K05.hazards_to_people
+  does_not_say:
+  - Dust type/composition
+- section: 5.0 Hazard identification (extract gap – hazards 2–3)
+  as_written: (controls for H2–H3 without ID rows)
+  plain_meaning: H2 manual handling and H3 slip/housekeeping implied.
+  topics_used:
+  - K06.one_line
+  - K07.one_line
+  does_not_say:
+  - Authoritative hazard wording
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Pre-job safety discussion.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Checklist
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Shutdown/ Work permit as applicable is to be taken.
+  plain_meaning: Shutdown/work permit as applicable.
+  topics_used:
+  - K10.how_it_works
+  - K46.definition
+  does_not_say:
+  - Permit form
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs like dust masks, etc
+  plain_meaning: Use dust masks.
+  topics_used:
+  - K11.how_it_works
+  - K05.hazards_to_people
+  - K40.definition
+  does_not_say:
+  - Mask type
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Use of proper tools/ tackles for the required job
+  plain_meaning: Use proper tools/tackles.
+  topics_used:
+  - K12.how_it_works
+  does_not_say:
+  - Tool list
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Use of proper tools / tackles for lifting of equipment, instruments, etc
+  plain_meaning: Use proper lifting tools/tackles.
+  topics_used:
+  - K12.how_it_works
+  does_not_say:
+  - Tackle ratings
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: Weight for lifting should not be more than 50 Kgs per man.
+  plain_meaning: Max 50 kg per man.
+  topics_used:
+  - K12.how_it_works
+  - K12.operating_conditions
+  does_not_say:
+  - Team-lift rules
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Safety Training on Material handling
+  plain_meaning: Safety training on material handling.
+  topics_used:
+  - K12.how_it_works
+  does_not_say:
+  - Training ID
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, caution boards, training.
+  topics_used:
+  - K16.how_it_works
+  - K07.usual_safeguards
+  does_not_say:
+  - Owner
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable legal and other requirements :
+
+    No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and
+    no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950
+
+    No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely
+    to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948.
+
+    Section 32 of Factories act 1948 for means to access.
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation &
+
+    Maintenance SG-04)
+
+    Risk assessment  :
+
+    Risk control action plan :
+
+    For hazards 1, 2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH  & S Opportunities:
+
+    Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines.
+
+    Opportunity against Hazard No: 2: Improvement of Skills and Competence.
+
+    Opportunity against Hazard No: 3:  Safe working Environment.'
+  plain_meaning: 'Applicable legal and other requirements :
+
+    No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and
+    no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950
+
+    No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely
+    to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948.
+
+    Section 32 of Factories act 1948 for means to access.
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry(Permit to Work Operation &
+
+    Maintenance SG-04)
+
+    Risk assessment  :
+
+    Risk control action plan :
+
+    For hazards 1, 2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH  & S Opportunities:
+
+    Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines.
+
+    Opportunity against Hazard No: 2: Improvement of Skills and Competence.
+
+    Opportunity against Hazard No: 3:  Safe working Environment.'
+  topics_used:
+  - K20.standard_extras
+  - K21.standard_extras
+  does_not_say:
+  - Plant-controlled copies and versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: For hazards 1, 2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH  & S Opportunities:
+
+    Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines.
+
+    Opportunity against Hazard No: 2: Improvement of Skills and Competence.
+
+    Opportunity against Hazard No: 3:  Safe working Environment.
+
+    OH&S Opportunities: missing'
+  plain_meaning: 'Risk Control Action Plan: For hazards 1, 2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH  & S Opportunities:
+
+    Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines.
+
+    Opportunity against Hazard No: 2: Improvement of Skills and Competence.
+
+    Opportunity against Hazard No: 3:  Safe working Environment.
+
+    OH&S Opportunities: missing'
+  topics_used:
+  - K30.how_it_works
+  - K42.definition
+  does_not_say:
+  - Written acceptance rule / signer
+  implies:
+  - '[inference from K30.method_extras] Part A reports acceptance as written and does not re-rate (R7).'
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4'
+  plain_meaning: Stored ratings reported unchanged from the extract.
+  topics_used:
+  - K30.method_extras
+  - K41.definition
+  does_not_say:
+  - Scale definitions and matrix
+- section: Overall analysis
+  as_written: (reading-guide synthesis; not a HIRA section)
+  plain_meaning: 'Weighing-system work: dust irritation plus handling and slip controls. Permit, dust
+    masks, 50 kg/tackle/training, housekeeping. Legal: excessive weights / access + SG-04. Ratings very
+    low RAL-4.'
+  topics_used:
+  - K01.how_it_works
+  - K05.hazards_to_people
+  - K12.operating_conditions
+  - K30.how_it_works
+  does_not_say:
+  - End-to-end verified procedure
+  - Emergency arrangements
+  implies:
+  - '[inference from K05.hazards_to_people, K11.how_it_works] Dust mask selection needs plant dust characterisation.'
+  - '[inference from K06.one_line, K12.how_it_works] Calibration weights drive the handling hazard.'
+cross_checks:
+- claim: Dust mask addresses dust irritation
+  check: K11 vs K05
+  result: consistent
+- claim: 50 kg control matches legal citation
+  check: K12 vs K20
+  result: consistent
+- claim: H2/H3 identified
+  check: Only H1 in extract
+  result: questionable
+- claim: Acceptance vs ratings
+  check: Matrix absent
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scales, matrix and RAL meaning used in section 9.0.
+  why_it_matters: Ratings cannot be explained or checked without plant scales (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: Who is the competent authority and what permit/clearance form is used?
+  why_it_matters: Permission controls name an unnamed role.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 1
+- id: Q03
+  question: Provide step-by-step site procedure including isolation and restore-to-service.
+  why_it_matters: Needed to verify how controls are performed.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q04
+  question: Does blank incident history mean zero or not recorded?
+  why_it_matters: Section 4 interpretation.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q05
+  question: List mandatory PPE for this activity.
+  why_it_matters: PPE controls often say 'applicable' without listing.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Currency of the HIRA.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q07
+  question: Name zones/units where this HIRA applies.
+  why_it_matters: Scope needs concrete inventory.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q08
+  question: Provide controlled copies of cited legal/other instruments.
+  why_it_matters: Plant must confirm texts in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q09
+  question: What emergency arrangements apply for the main hazard?
+  why_it_matters: HIRA omits rescue/first aid detail.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q10
+  question: What training is required for employees and contractors?
+  why_it_matters: Competency not stated.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3

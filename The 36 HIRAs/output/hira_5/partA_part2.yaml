@@ -1,0 +1,321 @@
+hira_ref: QSHE-H-C&I-G-05
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-05 | MAINTENANCE OF RADIOACTIVE SOURCES AND DETECTOR | Instrumentation Department
+
+    1.0: Maintenance / Replacement of radioactive sources and detectors.'
+  plain_meaning: 'Controlled HIRA for: Maintenance / Replacement of radioactive sources and detectors.'
+  topics_used:
+  - K01.one_line
+  - K26.one_line
+  - K43.definition
+  - K44.definition
+  does_not_say:
+  - Live revision confirmation
+  - Approver / review interval
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of radioactive sources and detectors.
+  plain_meaning: Maintenance / Replacement of radioactive sources and detectors.
+  topics_used:
+  - K01.how_it_works
+  - K01.purpose_in_plant
+  does_not_say:
+  - Step-by-step site procedure
+- section: 2.0 Scope / applicability
+  as_written: missing
+  plain_meaning: Scope is not stated in the extract.
+  topics_used:
+  - K26.where_in_plant
+  does_not_say:
+  - Concrete zone/unit list
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasees & Contract workmen.
+  plain_meaning: Officers, Chargemen, Technicians, Khalasees & Contract workmen.
+  topics_used:
+  - K48.definition
+  - K47.definition
+  does_not_say:
+  - Training/competency requirements
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | --------------------
+
+    4.3 | Causes | --------------------'
+  plain_meaning: Incident fields are blank or missing in the extract; heading numbers in totals are parse
+    noise.
+  topics_used:
+  - K30.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K30.method_extras] Blank history cannot cross-check likelihood ratings.'
+- section: 5.0 Hazard identification (weak extract)
+  as_written: 'Hazard 1: Radiation hazard | Injury/ill-health: Nausea.
+
+    Hazard 1: Hazard 2 | Injury/ill-health: Usage of PPEs
+
+    Hazard 2: missing | Injury/ill-health: Use of proper tools/ tackles for the required job
+
+    Hazard 3: missing | Injury/ill-health: Use of proper tools / tackles for lifting of equipment, instruments,
+    etc
+
+    Hazard 4: missing | Injury/ill-health: Weight for lifting should not be more than 50 Kgs per man
+
+    Hazard 5: missing | Injury/ill-health: Training on Material Handling'
+  plain_meaning: Extract mixes true hazard (radiation → nausea) with control text (PPE, tools, 50 kg,
+    training) as separate 'hazard' rows; reading guide treats radiation and manual handling as the real
+    hazards and the rest as controls.
+  topics_used:
+  - K05.hazards_to_people
+  - K06.hazards_to_people
+  - K11.operating_conditions
+  does_not_say:
+  - Clean hazard vs control split from controlled document
+  - Scope of which gauges
+  implies:
+  - '[inference from K05.one_line, K20.operating_conditions] Dose-rate numeric limits belong with radiation
+    controls/monitoring.'
+- section: 6.0 Existing controls
+  as_written: missing
+  plain_meaning: No dedicated controls table was extracted; control-like text appears under hazard identification
+    and OH&S opportunities (survey meter).
+  topics_used:
+  - K09.how_it_works
+  - K10.how_it_works
+  - K11.how_it_works
+  - K12.how_it_works
+  - K04.one_line
+  does_not_say:
+  - Authoritative control list per hazard
+- section: 7.0 Legal / other requirements
+  as_written: 'Applicable Legal And Other Requirements:
+
+    Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source
+    (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause
+    S 72)
+
+    No adult male unaided by other person, lift, carry or move by hand any material
+
+    more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,
+
+    A.P  Factories Rules - 1950
+
+    No person shall be employed in any factory to lift, carry or move any load so heavy as to cause him
+    injury., Excessive weights, Section 34(a),The Factories
+
+    Act –1948.
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    Hazards 1 , 2, 3 and 4:
+
+    Since the risk levels are trivial, the existing control measures are adequate and they
+
+    Will be monitored on each occasion.
+
+    9.0   OH & S Opportunities :
+
+    Opportunity against Hazard No: 1: Use of Radiation survey meter.
+
+    Opportunity against Hazard No: 2: Improvement of skills and competence.
+
+    Opportunity against Hazard No: 3: Compliance to legal and other requirements.
+
+    Opportunity against Hazard No: 4: Safe Working Environment'
+  plain_meaning: 'Applicable Legal And Other Requirements:
+
+    Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source
+    (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause
+    S 72)
+
+    No adult male unaided by other person, lift, carry or move by hand any material
+
+    more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,
+
+    A.P  Factories Rules - 1950
+
+    No person shall be employed in any factory to lift, carry or move any load so heavy as to cause him
+    injury., Excessive weights, Section 34(a),The Factories
+
+    Act –1948.
+
+    Other Requirements:
+
+    Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).
+
+    Risk Assessment:
+
+    Risk Control Action Plan :
+
+    Hazards 1 , 2, 3 and 4:
+
+    Since the risk levels are trivial, the existing control measures are adequate and they
+
+    Will be monitored on each occasion.
+
+    9.0   OH & S Opportunities :
+
+    Opportunity against Hazard No: 1: Use of Radiation survey meter.
+
+    Opportunity against Hazard No: 2: Improvement of skills and competence.
+
+    Opportunity against Hazard No: 3: Compliance to legal and other requirements.
+
+    Opportunity against Hazard No: 4: Safe Working Environment'
+  topics_used:
+  - K20.standard_extras
+  - K20.operating_conditions
+  - K21.standard_extras
+  - K22.standard_extras
+  does_not_say:
+  - Plant-controlled copies and versions
+- section: 8.0 Risk assessment
+  as_written: 'Risk Control Action Plan: Hazards 1 , 2, 3 and 4:
+
+    Since the risk levels are trivial, the existing control measures are adequate and they
+
+    Will be monitored on each occasion.
+
+    9.0   OH & S Opportunities :
+
+    Opportunity against Hazard No: 1: Use of Radiation survey meter.
+
+    Opportunity against Hazard No: 2: Improvement of skills and competence.
+
+    Opportunity against Hazard No: 3: Compliance to legal and other requirements.
+
+    Opportunity against Hazard No: 4: Safe Working Environment.
+
+    OH&S Opportunities: missing'
+  plain_meaning: 'Risk Control Action Plan: Hazards 1 , 2, 3 and 4:
+
+    Since the risk levels are trivial, the existing control measures are adequate and they
+
+    Will be monitored on each occasion.
+
+    9.0   OH & S Opportunities :
+
+    Opportunity against Hazard No: 1: Use of Radiation survey meter.
+
+    Opportunity against Hazard No: 2: Improvement of skills and competence.
+
+    Opportunity against Hazard No: 3: Compliance to legal and other requirements.
+
+    Opportunity against Hazard No: 4: Safe Working Environment.
+
+    OH&S Opportunities: missing'
+  topics_used:
+  - K30.how_it_works
+  - K42.definition
+  does_not_say:
+  - Written acceptance rule / signer
+  implies:
+  - '[inference from K30.method_extras] Part A reports acceptance as written and does not re-rate (R7).'
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4
+
+    Hazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4
+
+    Hazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4
+
+    Hazard 4: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4'
+  plain_meaning: Stored ratings reported unchanged from the extract.
+  topics_used:
+  - K30.method_extras
+  - K41.definition
+  does_not_say:
+  - Scale definitions and matrix
+- section: Overall analysis
+  as_written: (reading-guide synthesis; not a HIRA section)
+  plain_meaning: 'Source/detector work: ionising radiation (nausea) plus manual handling. Extract is weak—controls
+    folded into hazard rows; 6.0/7.0 missing as structured fields but verbatim carries ICRP dose rates,
+    lift limits, SG-16. Opportunities mention survey meter. Ratings trivial/very low RAL-4; do not re-rate.'
+  topics_used:
+  - K01.how_it_works
+  - K05.hazards_to_people
+  - K20.operating_conditions
+  - K30.how_it_works
+  does_not_say:
+  - End-to-end verified procedure
+  - Emergency arrangements
+  implies:
+  - '[inference from K05.hazards_to_people, K04.one_line] Survey meter opportunity is central to verifying
+    cited dose rates.'
+  - '[inference from K06.operating_conditions, K11.operating_conditions] 50 kg limit is both legal citation
+    and control text.'
+cross_checks:
+- claim: ICRP numbers match HIRA citation
+  check: K20 vs verbatim
+  result: consistent
+- claim: Hazard rows are cleanly hazards
+  check: Controls embedded in hazard_identification
+  result: questionable
+- claim: Existing controls section adequate
+  check: 6.0 missing in extract
+  result: cannot_tell
+- claim: Ratings support trivial risk claim
+  check: Matrix not in Part A
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Provide likelihood/severity scales, matrix and RAL meaning used in section 9.0.
+  why_it_matters: Ratings cannot be explained or checked without plant scales (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: Who is the competent authority and what permit/clearance form is used?
+  why_it_matters: Permission controls name an unnamed role.
+  fills_part_b_field: organisation_context.job.competent_authority
+  priority: 1
+- id: Q03
+  question: Provide step-by-step site procedure including isolation and restore-to-service.
+  why_it_matters: Needed to verify how controls are performed.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q04
+  question: Does blank incident history mean zero or not recorded?
+  why_it_matters: Section 4 interpretation.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 1
+- id: Q05
+  question: List mandatory PPE for this activity.
+  why_it_matters: PPE controls often say 'applicable' without listing.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q06
+  question: Confirm live revision, approver and review interval.
+  why_it_matters: Currency of the HIRA.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 2
+- id: Q07
+  question: Name zones/units where this HIRA applies.
+  why_it_matters: Scope needs concrete inventory.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q08
+  question: Provide controlled copies of cited legal/other instruments.
+  why_it_matters: Plant must confirm texts in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q09
+  question: What emergency arrangements apply for the main hazard?
+  why_it_matters: HIRA omits rescue/first aid detail.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q10
+  question: What training is required for employees and contractors?
+  why_it_matters: Competency not stated.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 3
+- id: Q11
+  question: Provide clean hazard list and control list for radiation source work from the controlled HIRA.
+  why_it_matters: Extract conflates hazards and controls.
+  fills_part_b_field: organisation_context.controls
+  priority: 1

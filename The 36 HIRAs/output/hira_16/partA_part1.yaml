@@ -1,0 +1,741 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-16
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance/calibration of gas analyzers including calibration cylinders
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - gas analyzer calibration cylinders
+    - process analyzer maintenance
+    found_in:
+      section: '1.0'
+      quote: 'Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration
+        gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.'
+    prerequisites:
+    - K02
+    - K03
+    - K04
+  - id: K02
+    term: gas analyzers
+    type: equipment
+    origin: in_hira
+    why_needed: Primary equipment.
+    depth: detail
+    search_hints:
+    - process gas analyzer maintenance
+    found_in:
+      section: '1.0'
+      quote: gas analyzers
+  - id: K03
+    term: calibration gas cylinders
+    type: equipment
+    origin: in_hira
+    why_needed: Handled during calibration.
+    depth: detail
+    search_hints:
+    - calibration gas cylinder handling
+    found_in:
+      section: '1.0'
+      quote: calibration gas cylinders
+  - id: K04
+    term: calibration gases (CO, H2, mixtures)
+    type: substance
+    origin: in_hira
+    why_needed: Gases in cylinders/sample.
+    depth: detail
+    search_hints:
+    - calibration gas CO H2 hazards
+    found_in:
+      section: '6.0'
+      quote: portable gas meter (CO, H2, O2 )
+  - id: K05
+    term: Inhalation of gases and vapors
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1.
+    depth: detail
+    search_hints:
+    - gas poisoning analyzer room
+    found_in:
+      section: 5.0 H1
+      quote: Inhalation of gases and vapors.
+  - id: K06
+    term: Gas cylinder handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - cylinder handling crush burn
+    found_in:
+      section: 5.0 H2
+      quote: Gas cylinder handling and usage
+  - id: K07
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H3
+      quote: Slip & Fall
+  - id: K08
+    term: Portable gas meter (CO, H2, O2)
+    type: control
+    origin: in_hira
+    why_needed: Atmosphere check.
+    depth: detail
+    search_hints:
+    - portable multi gas detector
+    found_in:
+      section: 6.0 H1 C3
+      quote: calibrated portable gas meter (CO, H2, O2 )
+  - id: K09
+    term: Clearances / shutdowns / sample isolation
+    type: control
+    origin: in_hira
+    why_needed: Work authorisation & isolation.
+    depth: detail
+    search_hints:
+    - analyzer clearance sample isolation
+    found_in:
+      section: 6.0 H1 C2
+      quote: necessary clearances / shutdowns
+  - id: K10
+    term: Cylinder handling controls (trolley, soap test, no flames)
+    type: control
+    origin: in_hira
+    why_needed: Cylinder safety.
+    depth: detail
+    search_hints:
+    - gas cylinder trolley soap leak test
+    found_in:
+      section: 6.0 H2
+      quote: Cylinder is to be transported in a trolley
+  - id: K11
+    term: Ventilation / wait 5 minutes after door open
+    type: control
+    origin: in_hira
+    why_needed: Room entry control.
+    depth: detail
+    search_hints:
+    - analyzer room ventilation entry delay
+    found_in:
+      section: 6.0 H1 C4
+      quote: only enter the room after 5 minutes
+  - id: K12
+    term: Gas Cylinder Rules 2016 / SG-01 / SG-18 / Section 36 / Sch II CO
+    type: standard
+    origin: in_hira
+    why_needed: Legal citations.
+    depth: detail
+    search_hints:
+    - Gas Cylinder Rules 2016
+    - Section 36 factories
+    - SG-01 gas cylinders
+    found_in:
+      section: legal verbatim
+      quote: Gas cylinder rules 2016.
+  - id: K13
+    term: QSHE-P-Q-C&I-03 work procedure
+    type: method
+    origin: in_hira
+    why_needed: Named calibration procedure.
+    depth: explain
+    search_hints:
+    - instrument calibration procedure
+    found_in:
+      section: '1.0'
+      quote: 'work procedure vide Ref: QSHE-P-Q-C&I-03'
+  - id: K14
+    term: PPE
+    type: control
+    origin: in_hira
+    why_needed: PPE usage.
+    depth: explain
+    search_hints:
+    - PPE analyzer work
+    found_in:
+      section: '6.0'
+      quote: Usage of PPEs
+  - id: K15
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects including behavior aspects are discussed before start of the job.
+  - id: K16
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: Slip control.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 H3
+      quote: Housekeeping, Caution boards , Training on safe practice
+  - id: K17
+    term: Carbon monoxide
+    type: substance
+    origin: prerequisite
+    why_needed: Named in meter and Sch II.
+    depth: detail
+    search_hints:
+    - carbon monoxide exposure limits
+    needed_by:
+    - K04
+    - K08
+    - K12
+  - id: K20
+    term: Risk ratings method
+    type: method
+    origin: in_hira
+    why_needed: Read ratings without re-rating.
+    depth: explain
+    search_hints:
+    - HIRA RAL likelihood severity
+    found_in:
+      section: '9.0'
+      quote: 'Hazard 1: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4
+
+        Hazard 2: likelihood=Very unlik'
+  - id: K21
+    term: integrated steel plant / Instrumentation Department
+    type: system
+    origin: in_hira
+    why_needed: Plant and department root.
+    depth: explain
+    search_hints:
+    - integrated steel plant C&I
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  - id: K22
+    term: Officers
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Officers).
+    depth: define
+    search_hints:
+    - Officers steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K23
+    term: Chargemen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Chargemen).
+    depth: define
+    search_hints:
+    - Chargemen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K24
+    term: Technicians
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Technicians).
+    depth: define
+    search_hints:
+    - Technicians steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K25
+    term: Khalasis
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Khalasis).
+    depth: define
+    search_hints:
+    - Khalasis steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation dept. employees & Contract workmen.
+  - id: K26
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Named among personnel at risk (Contract workmen).
+    depth: define
+    search_hints:
+    - Contract workmen steel plant role India
+    found_in:
+      section: 3.0 Personnel at risk
+      quote: Instrumentation dept. employees & Contract workmen.
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Gas analyzer maintenance with calibration cylinders
+  type: system
+  one_line: Maintain/replace/calibrate gas analyzers and handle their calibration cylinders.
+  purpose_in_plant: Keeps gas analysis trustworthy for process/safety decisions.
+  where_in_plant: Analyzer rooms/panels across the plant.
+  sources:
+  - &id001
+    url: https://peso.gov.in/web/gas-cylinder-rules-2016
+    publisher: PESO – Gas Cylinder Rules portal
+    date_read: '2026-11-29'
+  - &id003
+    url: https://cdc.gov/niosh/idlh/630080.html
+    publisher: NIOSH / CDC – Carbon monoxide IDLH
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clearances/shutdowns, atmosphere checks, sample isolation, calibrate with cylinders, store
+    cylinders safely.
+  operating_conditions:
+  - value: '5'
+    unit: minutes
+    basis: HIRA administrative wait after opening door before entry
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+  failure_modes:
+  - Entering without atmosphere check
+  - Dropping cylinders
+  hazards_to_people:
+  - Gas poisoning/irritation
+  - Cylinder handling injuries
+  - Slip/fall
+  usual_safeguards:
+  - PTW/clearance, portable gas meter, ventilation, trolley transport, PPE.
+  why_humans_work_on_it: Analyzers drift and cylinders must be changed.
+- id: K02
+  term: Gas analyzers
+  type: equipment
+  one_line: Instruments that measure composition of process or ambient gases.
+  purpose_in_plant: Provide readings for control, compliance or safety.
+  where_in_plant: Analyzer shelters/rooms and field analyzer panels.
+  sources:
+  - url: https://www.epa.gov/emc
+    publisher: US EPA – Emission Measurement Center
+    date_read: '2026-11-29'
+  - &id007
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sample conditioning and detectors measure target gases; calibration gases check accuracy.
+  failure_modes:
+  - Sample leak into room
+  hazards_to_people:
+  - Sample line gases
+  - Calibration gas release in rooms
+  usual_safeguards:
+  - Isolate samples; ventilate; meter checks.
+  why_humans_work_on_it: Calibration and repair.
+- id: K03
+  term: Calibration gas cylinders
+  type: equipment
+  one_line: Pressurised cylinders containing known gas mixtures for analyzer calibration.
+  purpose_in_plant: Provide reference gas to the analyzer.
+  where_in_plant: Cylinder stores and analyzer rooms.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Regulator feeds calibration gas; unused cylinders stored secured.
+  operating_conditions:
+  - value: high
+    unit: bar
+    basis: cylinder fill pressure is cylinder-specific — see stamp/SDS
+    source:
+      url: https://peso.gov.in/web/gas-cylinder-rules-2016
+      publisher: PESO – Gas Cylinder Rules portal
+      date_read: '2026-11-29'
+  failure_modes:
+  - Dropping/rolling cylinders
+  - Heat exposure
+  hazards_to_people:
+  - Physical crush/impact
+  - Gas release
+  - Fire with flammable mixtures
+  usual_safeguards:
+  - Trolley transport, valve closed, leak check, no flames, return to cylinder room.
+  why_humans_work_on_it: Cylinders are changed and moved for calibration.
+- id: K04
+  term: Calibration / sample gases
+  type: substance
+  one_line: Gases such as CO, H2, O2 mixtures used for calibration or present in samples.
+  purpose_in_plant: Enable analyzer verification; may be toxic/flammable.
+  where_in_plant: Cylinders and sample lines.
+  sources:
+  - *id003
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: CO 8-h TWA (Factories Act Sch II / OSHA PEL references)
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Toxic inhalation (e.g. CO)
+  - Flammability (e.g. H2)
+  - Oxygen deficiency/enrichment
+  usual_safeguards:
+  - Metering, ventilation, cylinder discipline.
+  substance_extras:
+    composition: Mixture-specific — confirm cylinder labels/SDS in Part B.
+    toxic_limits:
+    - value: '50'
+      unit: ppm
+      basis: CO TWA commonly cited via Factories Act Sch II / OSHA PEL
+      source:
+        url: https://www.osha.gov/chemicaldata/462
+        publisher: OSHA – Carbon monoxide chemical data
+        date_read: '2026-11-29'
+    flammable_range: Depends on mixture (H2 very wide flammable range) — see SDS.
+    density_vs_air: Mixture-dependent.
+    odour: CO odorless; do not rely on smell.
+    health_effects: CO poisoning; H2 asphyxiant/flammable; O2 enrichment fire risk.
+    first_aid: Fresh air; emergency response for CO poisoning per SDS/medical.
+- id: K05
+  term: Inhalation / gas poisoning
+  type: hazard
+  one_line: Breathing toxic or oxygen-displacing gases in analyzer areas.
+  purpose_in_plant: Unwanted exposure during calibration/maintenance.
+  where_in_plant: Analyzer rooms and near sample points.
+  sources:
+  - *id003
+  - &id004
+    url: https://www.aaptaxlaw.com/factories-act/36-factories-act-precautions-against-dangerous-fumes-gases-etc-section-36-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 36 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Gas poisoning
+  - Eye/nose/throat irritation
+  usual_safeguards:
+  - Portable meter, wait/ventilate, isolate samples, PPE.
+- id: K06
+  term: Cylinder handling injuries
+  type: hazard
+  one_line: Burns, cuts, crush, muscle injuries from cylinder movement/use.
+  purpose_in_plant: Unwanted physical harm while moving/using cylinders.
+  where_in_plant: Between cylinder room and analyzer room.
+  sources:
+  - *id001
+  - url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Crush/cut
+  - Muscle pull
+  - Burns if fire
+  usual_safeguards:
+  - Trolley, no rolling on stairs, valve closed, no flames.
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing or balance causing sprain, cut, fracture or worse.
+  purpose_in_plant: Unwanted event during plant walking, stair use or maintenance access.
+  where_in_plant: Floors, stairs, ladders, platforms and wet chemical areas.
+  sources:
+  - &id005
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprains, cuts, fractures from impact.
+  - Secondary contact with hazards during a fall.
+  usual_safeguards:
+  - 'Typical practice: housekeeping, handrails, suitable footwear, training, proper ladders.'
+- id: K08
+  term: Portable gas meter (CO/H2/O2)
+  type: control
+  one_line: Calibrated portable detector used to check ambient conditions before work.
+  purpose_in_plant: Verifies atmosphere is safe to start.
+  where_in_plant: At analyzer room/job point.
+  sources:
+  - *id003
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Bump-test/calibrate meter; sample air; interpret CO/H2/O2 readings against plant limits.
+  operating_conditions:
+  - value: calibrated
+    unit: n/a
+    basis: HIRA requires appropriate calibrated meter
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+- id: K09
+  term: Clearances, shutdowns, sample isolation
+  type: control
+  one_line: Authorisations and isolation of sample lines as required per analyzer.
+  purpose_in_plant: Prevents unexpected gas release and coordinates with operations.
+  where_in_plant: Before maintenance/calibration.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Obtain clearance/shutdown; isolate samples; proceed per procedure.
+- id: K10
+  term: Cylinder handling controls
+  type: control
+  one_line: Soap leak check, no heat/flames/phones, trolley transport, valve closed, return to store.
+  purpose_in_plant: Prevents cylinder incidents.
+  where_in_plant: During cylinder movement and use.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Follow listed HIRA cylinder rules step by step.
+- id: K11
+  term: Ventilation and delayed entry
+  type: control
+  one_line: Keep door open/ventilated; wait 5 minutes after opening before entry.
+  purpose_in_plant: Allows atmospheres to dilute before occupancy.
+  where_in_plant: Analyzer rooms.
+  sources:
+  - *id004
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Open door, wait 5 minutes as written, ensure ventilation, then enter if meter OK.
+  operating_conditions:
+  - value: '5'
+    unit: minutes
+    basis: HIRA-stated wait after door opened
+    source:
+      url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+      publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+      date_read: '2026-11-29'
+- id: K12
+  term: Gas Cylinder Rules 2016 / Factories Act s.36 / Sch II CO / SG-01 / SG-18
+  type: standard
+  one_line: Bundle of legal/other instruments cited for this HIRA.
+  purpose_in_plant: Provide statutory and guideline backdrop.
+  where_in_plant: Wherever the cited instrument applies in the factory.
+  sources:
+  - *id001
+  - *id004
+  - &id006
+    url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act 1948 Schedule II
+    date_read: '2026-11-29'
+  - *id002
+  confidence: medium
+  plant_to_confirm:
+  - Controlled copy version and file location
+  standard_extras:
+    issuer: PESO / Factories Act / Ministry of Steel
+    version_or_date: Part B controlled copies
+    who_applies: Factory
+    clause_summary: Cylinder rules; dangerous fumes precautions; CO exposure schedule; SG-01 cylinders;
+      SG-18 PPE.
+    link: https://peso.gov.in/web/gas-cylinder-rules-2016
+- id: K13
+  term: Work procedure QSHE-P-Q-C&I-03
+  type: method
+  one_line: Plant procedure referenced for calibration work.
+  purpose_in_plant: Defines how calibration is to be performed.
+  where_in_plant: Used whenever this HIRA activity is done.
+  sources:
+  - *id002
+  confidence: low
+  plant_to_confirm:
+  - Full procedure text and revision
+  how_it_works: Follow the controlled procedure steps (contents are organisation-specific — Part B).
+  method_extras:
+    steps:
+    - Obtain controlled copy
+    - Follow steps
+    - Record results
+    scales: missing
+    how_results_read: Procedure text is Part B; not invented here.
+- id: K14
+  term: Personal protective equipment (PPE)
+  type: control
+  one_line: Clothing and gear that reduce a worker's exposure when higher-order controls cannot fully
+    remove the hazard.
+  purpose_in_plant: Last line of defence for eyes, skin, lungs and feet during maintenance.
+  where_in_plant: At the job point wherever the task risk assessment requires it.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm:
+  - Mandatory PPE list for this activity
+  how_it_works: 'Each item blocks a route: gloves for skin, goggles/face shield for splash, respirator
+    for inhalation, shoes for impact/slip.'
+  hazards_to_people:
+  - Missing or wrong PPE leaves the exposure route open.
+  usual_safeguards:
+  - 'Typical practice: select from SDS and task assessment; inspect before use; train on limits.'
+- id: K15
+  term: Pre-job safety / behaviour discussion
+  type: control
+  one_line: A short briefing covering hazards, controls and expected behaviours before work starts.
+  purpose_in_plant: Aligns the team so administrative controls are actually used.
+  where_in_plant: At the job location or muster point immediately before starting.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Lead walks through task, PPE, isolation and stop-work rules; workers confirm understanding.
+- id: K16
+  term: Housekeeping, caution boards, training on safe practice
+  type: control
+  one_line: Keeping walkways clear/dry, posting warnings, and training to reduce slip/trip mishaps.
+  purpose_in_plant: Administrative and workplace controls against slip, trip and fall.
+  where_in_plant: Floors, stairs and work spots on the maintenance route.
+  sources:
+  - *id005
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Remove debris/spills, mark hazards, reinforce safe walking/climbing practice.
+- id: K17
+  term: Carbon monoxide
+  type: substance
+  one_line: Toxic colorless gas often present in process/calibration contexts.
+  purpose_in_plant: May appear in samples or mixtures; monitored before work.
+  where_in_plant: Analyzer environments and CO-bearing processes.
+  sources:
+  - *id003
+  - url: https://www.osha.gov/chemicaldata/462
+    publisher: OSHA – Carbon monoxide chemical data
+    date_read: '2026-11-29'
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  operating_conditions:
+  - value: '50'
+    unit: ppm
+    basis: CO TWA Factories Act Sch II / OSHA PEL
+    source:
+      url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+      publisher: Factories Act 1948 Schedule II
+      date_read: '2026-11-29'
+  - value: '1200'
+    unit: ppm
+    basis: NIOSH IDLH CO
+    source:
+      url: https://cdc.gov/niosh/idlh/630080.html
+      publisher: NIOSH / CDC – Carbon monoxide IDLH
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Chemical asphyxiation / poisoning
+  usual_safeguards:
+  - Detection, ventilation, exposure limits, PPE as required.
+  substance_extras:
+    composition: CO
+    toxic_limits:
+    - value: '50'
+      unit: ppm
+      basis: TWA Sch II / OSHA PEL
+      source:
+        url: https://www.osha.gov/chemicaldata/462
+        publisher: OSHA – Carbon monoxide chemical data
+        date_read: '2026-11-29'
+    flammable_range: LEL 12.5% UEL 74% (OSHA)
+    density_vs_air: Slightly lighter than air
+    odour: Odorless
+    health_effects: Headache to fatal poisoning with rising dose
+    first_aid: Fresh air; emergency medical care for serious exposure
+- id: K20
+  term: Risk assessment ratings (likelihood, severity, category, RAL)
+  type: method
+  one_line: A structured way to label likelihood and severity, combine them into a risk category, and
+    record an acceptable-level code (RAL).
+  purpose_in_plant: Documents which risks are accepted with existing controls without changing stored
+    ratings (R7).
+  where_in_plant: In HIRA risk registers for each hazard row.
+  sources:
+  - url: https://www.iso.org/standard/63787.html
+    publisher: ISO – ISO 45001
+    date_read: '2026-11-29'
+  - *id002
+  confidence: medium
+  plant_to_confirm:
+  - Likelihood/severity definitions
+  - Matrix
+  - RAL meaning
+  how_it_works: Assign likelihood and severity from organisation scales, read a matrix for category, record
+    RAL; acceptance rules decide further action.
+  method_extras:
+    steps:
+    - Read likelihood and severity exactly as written.
+    - Read category and RAL exactly as written.
+    - Do not recompute or alter ratings; plant scales belong in Part B.
+    scales: Plant-specific definitions are not in Part A.
+    how_results_read: Report stored labels only; never re-rate.
+- id: K21
+  term: integrated steel plant / Instrumentation Department
+  type: system
+  one_line: A large steelworks with a Control & Instrumentation function that maintains field instruments
+    and related systems.
+  purpose_in_plant: Root context for who owns these HIRAs and where the work sits.
+  where_in_plant: Across process units, utilities and mills served by C&I.
+  sources:
+  - *id007
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: C&I teams isolate, maintain, calibrate and restore instruments under department procedures
+    and permits.
+glossary:
+- id: K13
+  term: QSHE-P-Q-C&I-03
+  definition: Plant work procedure referenced for analyzer calibration; contents are Part B.
+  source: *id002
+  expansion: missing
+- id: K22
+  term: Officers
+  definition: Supervisory/technical officers who may oversee or perform the work.
+  source: *id007
+- id: K23
+  term: Chargemen
+  definition: Front-line supervisory trades role coordinating technicians on the job or shift.
+  source: *id007
+- id: K24
+  term: Technicians
+  definition: Skilled instrumentation technicians who execute the maintenance task.
+  source: *id007
+- id: K25
+  term: Khalasis
+  definition: Helper/assistant workmen supporting skilled maintenance tasks.
+  source: *id007
+- id: K26
+  term: Contract workmen
+  definition: Workers engaged through a contractor rather than as direct employees.
+  source: *id007

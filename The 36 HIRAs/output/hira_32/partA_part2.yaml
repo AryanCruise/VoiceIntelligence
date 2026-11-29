@@ -1,0 +1,251 @@
+hira_ref: QSHE-H-C&I-G-32
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-32 | MAINTENANCE OF CRANE  WEIGHING SYSTEMS
+  plain_meaning: HIRA for crane ladle/overload weighing instrument maintenance. Extract is incomplete
+    on scope, personnel, hazards 2–4 text and ratings.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K03.one_line
+  - K17.definition
+  does_not_say:
+  - Scope zones
+  - Personnel list
+  - Full hazard statements
+  - Risk ratings
+  implies:
+  - '[inference from K05.one_line, K07.one_line] Controls for hazards 2–4 imply handling, housekeeping
+    and electrical hazards even where hazard text is missing.'
+- section: 1.0 Activity
+  as_written: Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing
+    and crane overload weighing systems. This includes calibration, replacement of load cells and handling
+    of calibration weights, maintenance of giant displays, ground station transmission system etc.
+  plain_meaning: Maintain/replace crane weighing instruments including load cells, calibration weights,
+    giant displays and ground-station transmission.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K03.one_line
+  does_not_say:
+  - Crane tag list
+- section: 2.0 Scope / applicability
+  as_written: missing
+  plain_meaning: Scope is missing in the extract.
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Zone list
+  implies:
+  - '[inference from K02.where_in_plant] Work is expected wherever ladle/hot-metal cranes with weighing
+    exist.'
+- section: 3.0 Personnel at risk
+  as_written: ':'
+  plain_meaning: Personnel field is effectively blank (':' parse noise).
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Who is at risk
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of Injuries | -----------
+
+    4.3 | Causes | ----------'
+  plain_meaning: Incident fields blank.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Blank meaning
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Exposure to Dust | Irritation of eyes, nose, throat'
+  plain_meaning: Dust can irritate eyes, nose and throat.
+  topics_used:
+  - K04.hazards_to_people
+  - K08.one_line
+  does_not_say:
+  - Dust type
+- section: 5.0 Hazard identification (hazards 2–4 text missing)
+  as_written: Hazard rows 2–4 not present in extract; controls exist for handling, housekeeping and electrical.
+  plain_meaning: Extract only fully captured dust as hazard 1; other hazards are inferred from control
+    blocks for reading only.
+  topics_used:
+  - K05.one_line
+  - K06.one_line
+  - K07.one_line
+  does_not_say:
+  - Authoritative hazard statements for 2–4
+  implies:
+  - '[inference from K10.one_line, K11.one_line] Presence of 50 kg and electrical-rules controls implies
+    handling and electrical hazards were intended.'
+- section: 6.0 Existing controls, hazard 1, control 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Safety aspects including behavior aspects are discussed before start of the job.
+  topics_used:
+  - K12.one_line
+  does_not_say:
+  - Owner
+- section: 6.0 Existing controls, hazard 1, control 2
+  as_written: Shutdown/ Work permit as applicable is to be taken.
+  plain_meaning: Shutdown/ Work permit as applicable is to be taken.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Permit type
+- section: 6.0 Existing controls, hazard 1, control 3
+  as_written: Usage of PPEs like dust masks, etc
+  plain_meaning: Usage of PPEs like dust masks, etc
+  topics_used:
+  - K08.one_line
+  - K15.definition
+  does_not_say:
+  - PPE list
+- section: 6.0 Existing controls, hazard 2, control 1
+  as_written: Use of proper tools/ tackles for the required job
+  plain_meaning: Use of proper tools/ tackles for the required job
+  topics_used:
+  - K05.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 2, control 2
+  as_written: Use of proper tools / tackles for lifting of equipment, instruments, etc
+  plain_meaning: Use of proper tools / tackles for lifting of equipment, instruments, etc
+  topics_used:
+  - K05.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 2, control 3
+  as_written: Weight for lifting should not be more than 50 Kgs per man.
+  plain_meaning: Do not lift more than 50 kg per person.
+  topics_used:
+  - K10.operating_conditions
+  - K05.one_line
+  does_not_say:
+  - Mechanical aid rules
+- section: 6.0 Existing controls, hazard 2, control 4
+  as_written: Safety Training on Material handling
+  plain_meaning: Safety Training on Material handling
+  topics_used:
+  - K05.one_line
+  does_not_say:
+  - Tackle certificates
+- section: 6.0 Existing controls, hazard 3, control 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K06.one_line
+  does_not_say:
+  - Inspection standard
+- section: 6.0 Existing controls, hazard 4, control 1
+  as_written: Work permit or shut down procedure
+  plain_meaning: Work permit or shut down procedure
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Permit type
+- section: 6.0 Existing controls, hazard 4, control 2
+  as_written: ELECTRICAL SAFETY RULES, Electrical safety training.
+  plain_meaning: ELECTRICAL SAFETY RULES, Electrical safety training.
+  topics_used:
+  - K11.one_line
+  - K07.hazards_to_people
+  does_not_say:
+  - LOTO IDs
+- section: 6.0 Existing controls, hazard 4, control 3
+  as_written: Usage of PPE’s
+  plain_meaning: Usage of PPE’s
+  topics_used:
+  - K08.one_line
+  - K15.definition
+  does_not_say:
+  - PPE list
+- section: 7.0 Legal / other requirements
+  as_written: missing
+  plain_meaning: No legal citations extracted.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Any applicable electrical/factories rules used on site
+- section: 8.0 Risk assessment
+  as_written: missing
+  plain_meaning: Risk control action plan missing in extract.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Acceptance decision
+- section: 9.0 Risk ratings
+  as_written: missing
+  plain_meaning: No risk ratings in extract — cannot report numeric ratings; do not invent (R7).
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Completed rating table
+- section: Overall analysis
+  as_written: Incomplete extract crane weighing HIRA.
+  plain_meaning: Best-effort pack from activity + controls. Dust, handling (50 kg), housekeeping and electrical
+    themes are present. Ratings absent — not invented.
+  topics_used:
+  - K01.one_line
+  - K10.operating_conditions
+  - K11.one_line
+  does_not_say:
+  - Full hazard & rating tables
+  implies:
+  - '[inference from K03.how_it_works, K10.operating_conditions] Calibration-weight handling is a credible
+    reason for the 50 kg control.'
+cross_checks:
+- claim: Dust PPE addresses dust irritation.
+  check: K08 vs K04.
+  result: consistent
+- claim: Hazards 2–4 text missing but controls present.
+  check: Extract structure.
+  result: questionable
+- claim: Risk ratings complete.
+  check: Section 9 missing.
+  result: cannot_tell
+employee_questions:
+- id: Q01
+  question: Is this the live controlled revision and who approved it?
+  why_it_matters: Need currency before relying on controls.
+  fills_part_b_field: organisation_context.identity.is_current_version
+  priority: 1
+- id: Q02
+  question: Provide likelihood/severity scales, matrix and RAL meaning.
+  why_it_matters: Ratings lack scale definitions (R7).
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q03
+  question: What does blank incident history mean?
+  why_it_matters: Interpret section 4.0.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q04
+  question: List exact zones/units and equipment tags in scope.
+  why_it_matters: Scope text is coarse or missing.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Describe permit/clearance process and competent authority.
+  why_it_matters: Permission mentioned without workflow.
+  fills_part_b_field: organisation_context.job.permit_process
+  priority: 1
+- id: Q06
+  question: What emergency arrangements apply for this job?
+  why_it_matters: HIRA omits rescue details.
+  fills_part_b_field: organisation_context.emergency.arrangements
+  priority: 2
+- id: Q07
+  question: Provide controlled copies of cited legal/guideline instruments.
+  why_it_matters: Confirm controlled copy in force.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 2
+- id: Q08
+  question: What training and contractor rules are mandatory?
+  why_it_matters: Contract workmen listed.
+  fills_part_b_field: organisation_context.people.training_required
+  priority: 2
+- id: Q09
+  question: Provide missing hazard statements 2–4 and the full risk rating table.
+  why_it_matters: Extract lacks them; agents must not invent ratings (R7).
+  fills_part_b_field: organisation_context.risk_method.rated_by_and_date
+  priority: 1

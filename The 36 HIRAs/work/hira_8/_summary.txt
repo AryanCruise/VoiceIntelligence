@@ -1,0 +1,34 @@
+REF: QSHE-H-C&I-G-08
+TITLE: MAINTENANCE OF FIELD INSTRUMENTS IN OXYGEN SYSTEMS AND SERVICES
+DEPT: Instrumentation Department
+DATE: missing
+ACTIVITY: Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in oxygen service applications like oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc.
+SCOPE: the entire plant, and laboratories, where oxygen service instruments are used repaired or calibrated
+PERSONNEL: Instrumentation Dept. employees & Contract workmen.
+INCIDENTS: {"section_no": "4.1", "with_injury": "missing", "without_injury": "missing", "total": "missing", "nature_of_injuries": "missing", "causes": "missing", "verbatim": "missing"}
+HAZARDS:
+CONTROLS:
+  {"hazard_no": "1", "controls": ["a.Safety aspects including behavior aspects are discussed before start of the job.", "Shut down to be taken to work on instruments, and impulse lines.", "All the first isolation valves are closed before removing the instrument from line.", "Non-Sparking tools are used for the job.", "Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.", "Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.", "Usage of cleaning agent after the job to clean any traces of oil/grease, if required.", "Usage of all applicable PPEs.", "Before replacement we have to ensure that the instruments used for oxygen service are oxygen compatible."]}
+  {"hazard_no": "2", "controls": ["Safety aspects including behavior aspects are discussed before start of the job.", "Before removing the instrument, the instrument is to be electrically isolated at PLC panel.", "The power levels of the oxygen service instruments are ensured to be low (intrinsically safe).", "Usage of all applicable PPEs"]}
+  {"hazard_no": "3", "controls": ["a)Housekeeping, Caution boards , Training on safe practices"]}
+LEGAL: []
+OTHER: []
+RISK_ASSESS: {"action_plan": "For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil.", "ohs_opportunities": "missing", "verbatim": "6.0    Applicable legal and other requirements:\nRule 61E of AP factories Rules 1950 for PPE.\nHandling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III\nOther Requirement:\nSafety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20\nManagement and the use of PPEs. (SG-18)\n7.0Risk Assessment:\n8.0          Risk Control Action Plan :\nFor hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil."}
+RATINGS:
+DEVIATIONS:
+  Standard form field missing or empty: hazard_identification
+  Standard form field missing or empty: legal_or_other
+  Standard form field missing or empty: risk_ratings
+  Controls row for hazard 1 has no matching hazard identification row
+  Controls row for hazard 2 has no matching hazard identification row
+  Controls row for hazard 3 has no matching hazard identification row
+SECTIONS:
+  1.0_activity: {"section": "1.0 Activity", "text": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in oxygen service applications like oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc."}
+  2.0_scope: {"section": "2.0 Scope / applicability", "text": "the entire plant, and laboratories, where oxygen service instruments are used repaired or calibrated"}
+  3.0_personnel: {"section": "3.0 Personnel at risk", "text": "Instrumentation Dept. employees & Contract workmen."}
+  4.0_incidents: {"section": "4.0 Incident history", "text": "4.1 with injury: missing; without injury: missing; total: missing\n4.2 Nature of injuries: missing\n4.3 Causes: missing"}
+  5.0_hazards: {"section": "5.0 Hazard identification", "text": "missing"}
+  6.0_controls: {"section": "6.0 Existing controls", "text": "Hazard 1, control 1: a.Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Shut down to be taken to work on instruments, and impulse lines.\nHazard 1, control 3: All the first isolation valves are closed before removing the instrument from line.\nHazard 1, control 4: Non-Sparking tools are used for the job.\nHazard 1, control 5: Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.\nHazard 1, control 6: Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.\nHazard 1, control 7: Usage of cleaning agent after the job to clean any traces of oil/grease, if required.\nHazard 1, control 8: Usage of all applicable PPEs.\nHazard 1, control 9: Before replacement we have to ensure that the instruments used for oxygen service
+  7.0_legal: {"section": "7.0 Legal / other requirements", "text": "missing"}
+  8.0_risk_assessment: {"section": "8.0 Risk assessment", "text": "Risk Control Action Plan: For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil.\nOH&S Opportunities: missing"}
+  9.0_risk_ratings: {"section": "9.0 Risk ratings", "text": "missing"}

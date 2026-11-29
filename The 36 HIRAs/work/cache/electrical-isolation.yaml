@@ -1,0 +1,15 @@
+term: Electrical isolation / LOTO
+key_facts:
+- Isolate electrical supply and verify zero energy before work on junction boxes,
+  panels or live conductors; use insulated tools and qualified persons.
+sources:
+- url: https://www.osha.gov/electrical-safety
+  publisher: OSHA – Electrical safety overview
+  date_read: '2026-11-29'
+- url: https://www.osha.gov/control-hazardous-energy
+  publisher: OSHA – Control of hazardous energy (lockout/tagout)
+  date_read: '2026-11-29'
+- url: https://cea.nic.in/wp-content/uploads/notification/2020/08/MeasuresRelatingtoSafetyandElectricSupplyRegulations2010.pdf
+  publisher: CEA – Measures relating to Safety and Electric Supply Regulations
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

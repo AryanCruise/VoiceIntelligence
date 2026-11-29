@@ -1,0 +1,16 @@
+term: Profile gauge (rolling mill)
+key_facts:
+- Rolling-mill profile gauges measure product dimensions; maintenance may involve
+  material handling, rotating parts and lasers.
+sources:
+- url: https://www.osha.gov/laser-hazards
+  publisher: OSHA – Laser hazards
+  date_read: '2026-11-29'
+- url: https://www.osha.gov/material-handling
+  publisher: OSHA – Materials handling and storage
+  date_read: '2026-11-29'
+- url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+  publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel
+    Sector
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

@@ -1,0 +1,227 @@
+hira_ref: QSHE-H-C&I-G-20
+sections:
+- section: Overview
+  as_written: 'QSHE-H-C&I-G-20 | MAINTENANCE OF HOOK READING SYSTEM | Instrumentation Department
+
+    1.0 Activity: Maintenance of hook reading system.'
+  plain_meaning: This HIRA covers maintaining the hook reading system used in rolling-mill areas, focusing
+    on slip-and-fall risk to instrumentation staff and contractors.
+  topics_used:
+  - K01.one_line
+  - K02.one_line
+  - K04.one_line
+  - K16.one_line
+  - K19.definition
+  does_not_say:
+  - Whether this is the live current revision
+  - Approver and review interval
+  - Exact equipment tags
+  implies:
+  - '[inference from K01.how_it_works, K04.hazards_to_people] Reaching hook instrumentation often means
+    using stairs/ladders/platforms where footing failures cause the listed injuries.'
+- section: 1.0 Activity
+  as_written: Maintenance of hook reading system.
+  plain_meaning: People will maintain the plant's hook reading system (load/position indication related
+    to crane hooks).
+  topics_used:
+  - K01.how_it_works
+  - K02.purpose_in_plant
+  - K03.one_line
+  does_not_say:
+  - Step-by-step site procedure including restore-to-service
+  - Sensor/display models in scope
+  implies:
+  - '[inference from K02.how_it_works, K07.how_it_works] The job may require temporary ladder access if
+    the device is not reachable from a fixed platform.'
+- section: 2.0 Scope / applicability
+  as_written: WRM 1 & 2 and MMSM and STM (from source doc activity cell; extract scope was missing)
+  plain_meaning: Source document text places applicability in WRM 1 & 2, MMSM and STM; the JSON extract
+    left scope as missing, so this note uses the converted docx activity cell.
+  topics_used:
+  - K03.where_in_plant
+  - K16.one_line
+  does_not_say:
+  - Named sub-areas inside each mill
+  - Any excluded cranes
+  implies:
+  - '[inference from K03.one_line] Scope is mill-specific rather than ''all zones of the plant''.'
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Officers, chargemen, technicians, khalasis and contract workmen can be harmed.
+  topics_used:
+  - K17.definition
+  - K18.definition
+  - K16.one_line
+  does_not_say:
+  - Headcounts
+  - Which tasks contractors may perform
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | -------------------
+
+    4.2 | Causes | -------------------'
+  plain_meaning: Incident count, injury nature and cause fields are blank in the extract (Total '4.2'
+    is parse noise from the next heading).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Whether blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot cross-check the ''Very unlikely'' likelihood
+    label.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: 'Hazard 1: Slip and fall. | Injury/ill-health: Cuts, muscle pull, fracture and sprains'
+  plain_meaning: The identified hazard is slipping or falling; possible harm includes cuts, muscle pull,
+    fractures and sprains.
+  topics_used:
+  - K04.one_line
+  - K04.hazards_to_people
+  does_not_say:
+  - Fall height assumed
+  - Whether from ladder vs same-level slip
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Safety aspects including behavior aspects are discussed before start of the job.
+  plain_meaning: Before starting, the team discusses safety and behavioural expectations for the job.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Who leads the discussion and checklist used
+- section: 6.0 Existing controls, hazard 1, item 2
+  as_written: Hand rails to be used.
+  plain_meaning: Workers are to use handrails while moving on stairs/platforms.
+  topics_used:
+  - K05.one_line
+  - K12.standard_extras
+  does_not_say:
+  - Which routes have handrails verified
+  implies:
+  - '[inference from K12.standard_extras] Handrail use aligns with Factories Act s.32 expectations for
+    substantial handrails where needed.'
+- section: 6.0 Existing controls, hazard 1, item 3
+  as_written: Good housekeeping.
+  plain_meaning: Keep the work area tidy to reduce slip/trip sources.
+  topics_used:
+  - K06.one_line
+  does_not_say:
+  - Housekeeping standard or inspection frequency
+- section: 6.0 Existing controls, hazard 1, item 4
+  as_written: Usage of PPEs
+  plain_meaning: Wear the required personal protective equipment.
+  topics_used:
+  - K08.one_line
+  - K14.definition
+  does_not_say:
+  - Exact PPE list for this job
+- section: 6.0 Existing controls, hazard 1, item 5
+  as_written: Use of proper Ladder
+  plain_meaning: Use a suitable ladder rather than improvised climbing.
+  topics_used:
+  - K07.how_it_works
+  - K13.one_line
+  does_not_say:
+  - Ladder type/inspection regime
+- section: 7.0 Legal / other requirements
+  as_written: 'Section 32 of Factories act 1948 for access/approach.
+
+    Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,  PPE
+    Management- SG 18)'
+  plain_meaning: The HIRA cites Factories Act Section 32 for access, plus Ministry of Steel SG-04 (permit
+    to work) and SG-18 (PPE).
+  topics_used:
+  - K10.one_line
+  - K11.one_line
+  - K12.one_line
+  does_not_say:
+  - Plant controlled-copy versions of each instrument
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    OH & S opportunities:
+
+    Opportunity against Hazard No1: Safe working Environment.'
+  plain_meaning: For hazard 1 the document says the risk is acceptable and no further action is needed
+    beyond maintaining controls; an OH&S opportunity listed is a safe working environment.
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Who accepted the risk and when
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL
+    - 4'
+  plain_meaning: Stored rating for hazard 1 is Very unlikely likelihood, Slight harm severity, Very low
+    risk category, RAL-4. Do not change these labels (R7).
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Definitions of each scale step used by the plant
+- section: Overall analysis
+  as_written: Synthesis across sections 1–9 for maintenance of hook reading system.
+  plain_meaning: The activity is instrument maintenance with a single slip/fall hazard controlled by briefing,
+    handrails, housekeeping, PPE and proper ladders, justified under Factories Act s.32 and MoS SG-04/SG-18;
+    residual risk is recorded as very low / RAL-4 and accepted.
+  topics_used:
+  - K01.one_line
+  - K04.one_line
+  - K07.one_line
+  - K10.one_line
+  - K15.method_extras
+  does_not_say:
+  - Site procedure detail
+  - PPE matrix
+  - Scale definitions
+  implies:
+  - '[inference from K04.hazards_to_people, K07.hazards_to_people] Ladder misuse remains a credible pathway
+    even when ratings are very low—controls must stay in force as the acceptance condition states.'
+cross_checks:
+- claim: Controls 2–5 address the slip/fall injuries listed for hazard 1.
+  check: Compared hazard 1 injuries (cuts/sprain/fracture) with handrails, housekeeping, PPE and ladder
+    controls using K04/K05/K06/K07.
+  result: consistent
+- claim: Section 32 citation matches handrail/access controls.
+  check: K12 clause summary vs control text for hand rails and proper ladder.
+  result: consistent
+- claim: RAL-4 / very low risk acceptance matches 'controls maintained' action plan.
+  check: Section 8 action plan vs section 9 rating labels (no recalculation).
+  result: consistent
+- claim: Extract scope was missing but docx states WRM/MMSM/STM.
+  check: JSON scope vs nested activity cell text.
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL used on this
+    form?
+  why_it_matters: Without scale definitions a reader cannot interpret RAL-4 beyond the printed labels.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step maintenance procedure for the hook reading system including isolation
+    of crane motion?
+  why_it_matters: The HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: Which PPE items are mandatory for this job under SG-18 locally?
+  why_it_matters: Control text only says 'Usage of PPEs'.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm WRM 1 & 2, MMSM and STM zone list and equipment tags in scope.
+  why_it_matters: Extract scope was missing; docx text needs plant confirmation.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of Factories Act s.32, SG-04 and SG-18 kept?
+  why_it_matters: Legal citations need plant document control references.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3

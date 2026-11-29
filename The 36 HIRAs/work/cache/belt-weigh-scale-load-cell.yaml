@@ -1,0 +1,9 @@
+term: Belt weigh scale / load cell
+key_facts:
+- Belt scales and weigh batchers use load cells; calibration uses known weights; tachometers
+  measure belt speed.
+sources:
+- url: https://www.mt.com/dam/non-indexed/po/ind/load-cells/load_cell_handbook.pdf
+  publisher: METTLER TOLEDO – Load cell handbook
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

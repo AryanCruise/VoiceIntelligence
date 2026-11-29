@@ -1,0 +1,35 @@
+REF: QSHE-H-C&I-G-10
+TITLE: MAINTENANCE OF FIELD INSTRUMENTS IN CRYOGENIC SYSTEMS AND SERVICES
+DEPT: Instrumentation Department
+DATE: missing
+ACTIVITY: Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in cryogenic systems and services of Air Separation Plant (ASP).
+SCOPE: Air Separation Plant (ASP)
+PERSONNEL: Instrumentation dept. employees & Contract workmen.
+INCIDENTS: {"section_no": "4.1", "with_injury": "missing", "without_injury": "missing", "total": "4.2", "nature_of_injuries": "missing", "causes": "missing", "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------\n4.3 | Causes | -----------"}
+HAZARDS:
+  {"hazard_no": "1", "source_situation": "Exposure to high level of noise", "ill_health_injury": "Hearing loss (Deafness)"}
+  {"hazard_no": "2", "source_situation": "Contact with cryogenic liquids / gases.", "ill_health_injury": "Cold burns"}
+  {"hazard_no": "3", "source_situation": "Slip & Fall", "ill_health_injury": "Sprain, cut injury, fracture"}
+CONTROLS:
+  {"hazard_no": "1", "controls": ["Safety aspects including behavior aspects are discussed before start of the job.", "Usage of all applicable PPEs."]}
+  {"hazard_no": "2", "controls": ["Safety aspects including behavior aspects are discussed before start of the job.", "Shut down is to be taken to work on these equipment.", "Isolation and draining of impulse line prior to commencement of job.", "Ensure that the work premises is not having any cryogenic liquid leakages.", "Usage of all applicable PPEs"]}
+  {"hazard_no": "3", "controls": ["Housekeeping, Caution boards , Training on safe practice"]}
+  {"applies_to": "all hazards", "controls": []}
+LEGAL: ["Permissible noise level less than 90 dB TWA (Rule 95, Schedule of AP Factories Rules, 1950).", "Rule 61 E of AP factories rules 1950 for PPE.", "Section 36 of Factories act 1948 for  dangerous fumes and gases"]
+OTHER: []
+RISK_ASSESS: {"action_plan": "For hazards 1, 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nNil", "ohs_opportunities": "missing", "verbatim": "Other Requirements:\nd) Safety Guide lines For Iron & Steel Industry( Permit to Work Operation & Maintenance SG-04)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nNil"}
+RATINGS:
+  {"hazard_no": "1", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL - 4"}
+  {"hazard_no": "2", "likelihood": "Very unlikely", "severity": "Slight harm", "risk_category": "Very low risk", "ral": "RAL - 4"}
+  {"hazard_no": "3", "likelihood": "Very unlikely", "severity": "Moderate harm", "risk_category": "Low risk", "ral": "RAL - 4"}
+DEVIATIONS:
+SECTIONS:
+  1.0_activity: {"section": "1.0 Activity", "text": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in cryogenic systems and services of Air Separation Plant (ASP)."}
+  2.0_scope: {"section": "2.0 Scope / applicability", "text": "Air Separation Plant (ASP)"}
+  3.0_personnel: {"section": "3.0 Personnel at risk", "text": "Instrumentation dept. employees & Contract workmen."}
+  4.0_incidents: {"section": "4.0 Incident history", "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------\n4.3 | Causes | -----------"}
+  5.0_hazards: {"section": "5.0 Hazard identification", "text": "Hazard 1: Exposure to high level of noise | Injury/ill-health: Hearing loss (Deafness)\nHazard 2: Contact with cryogenic liquids / gases. | Injury/ill-health: Cold burns\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture"}
+  6.0_controls: {"section": "6.0 Existing controls", "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Usage of all applicable PPEs.\nHazard 2, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 2, control 2: Shut down is to be taken to work on these equipment.\nHazard 2, control 3: Isolation and draining of impulse line prior to commencement of job.\nHazard 2, control 4: Ensure that the work premises is not having any cryogenic liquid leakages.\nHazard 2, control 5: Usage of all applicable PPEs\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"}
+  7.0_legal: {"section": "7.0 Legal / other requirements", "text": "Permissible noise level less than 90 dB TWA (Rule 95, Schedule of AP Factories Rules, 1950).\nRule 61 E of AP factories rules 1950 for PPE.\nSection 36 of Factories act 1948 for  dangerous fumes and gases"}
+  8.0_risk_assessment: {"section": "8.0 Risk assessment", "text": "Risk Control Action Plan: For hazards 1, 2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nNil\nOH&S Opportunities: missing"}
+  9.0_risk_ratings: {"section": "9.0 Risk ratings", "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Moderate harm; category=Low risk; RAL=RAL - 4"}

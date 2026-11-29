@@ -1,0 +1,614 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-06
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance of weighing systems
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - belt weigh scale maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instrument installations in belt weigh scales and weigh batchers.
+        Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration
+        weights, maintenance of tachometer etc.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Belt weigh scale / weigh batcher / weigh bridge
+    type: equipment
+    origin: in_hira
+    why_needed: Weighing equipment.
+    depth: detail
+    search_hints:
+    - belt scale load cell
+    found_in:
+      section: '1.0'
+      quote: belt weigh scales
+  - id: K03
+    term: Load cell
+    type: equipment
+    origin: in_hira
+    why_needed: Replaced during maintenance.
+    depth: detail
+    search_hints:
+    - load cell replacement
+    found_in:
+      section: '1.0'
+      quote: load cells
+  - id: K04
+    term: Calibration weights / tachometer
+    type: equipment
+    origin: in_hira
+    why_needed: Handled in activity.
+    depth: explain
+    search_hints:
+    - calibration weights tachometer
+    found_in:
+      section: '1.0'
+      quote: calibration weights
+  - id: K05
+    term: Exposure to Dust
+    type: hazard
+    origin: in_hira
+    why_needed: H1 irritation.
+    depth: detail
+    search_hints:
+    - dust irritation
+    found_in:
+      section: '5.0'
+      quote: Exposure to Dust
+  - id: K06
+    term: Manual handling (implied H2)
+    type: hazard
+    origin: prerequisite
+    why_needed: H2 lift controls.
+    depth: detail
+    search_hints:
+    - manual handling
+    needed_by:
+    - K12
+  - id: K07
+    term: Slip/housekeeping (implied H3)
+    type: hazard
+    origin: prerequisite
+    why_needed: H3 controls.
+    depth: explain
+    search_hints:
+    - slip fall
+    needed_by:
+    - K16
+  - id: K09
+    term: Pre-job talk
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox
+    found_in:
+      section: 6.0 h1 c1
+      quote: Safety aspects
+  - id: K10
+    term: Shutdown / work permit
+    type: control
+    origin: in_hira
+    why_needed: Permit.
+    depth: explain
+    search_hints:
+    - work permit
+    found_in:
+      section: 6.0 h1 c2
+      quote: Work permit
+  - id: K11
+    term: Dust mask PPE
+    type: control
+    origin: in_hira
+    why_needed: Dust PPE.
+    depth: explain
+    search_hints:
+    - dust mask
+    found_in:
+      section: 6.0 h1 c3
+      quote: dust masks
+  - id: K12
+    term: Tools/tackles / 50 kg / training
+    type: control
+    origin: in_hira
+    why_needed: H2 handling controls.
+    depth: detail
+    search_hints:
+    - 50 kg lift
+    found_in:
+      section: 6.0 h2
+      quote: 50 Kgs
+  - id: K16
+    term: Housekeeping / caution / training
+    type: control
+    origin: in_hira
+    why_needed: H3.
+    depth: explain
+    search_hints:
+    - housekeeping
+    found_in:
+      section: 6.0 h3
+      quote: Housekeeping
+  - id: K20
+    term: Factories Act s.34 / AP Rule 57 / s.32
+    type: standard
+    origin: in_hira
+    why_needed: Legal verbatim.
+    depth: detail
+    search_hints:
+    - excessive weights section 34
+    found_in:
+      section: verbatim
+      quote: 50kg
+  - id: K21
+    term: SG-04
+    type: standard
+    origin: in_hira
+    why_needed: Other requirement.
+    depth: explain
+    search_hints:
+    - SG-04
+    found_in:
+      section: verbatim
+      quote: SG-04
+  - id: K30
+    term: Risk rating method
+    type: method
+    origin: in_hira
+    why_needed: Ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL - 4
+  - id: K26
+    term: integrated steel plant
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K40
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: PPE appears in controls.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: '6.0'
+      quote: PPE
+  - id: K41
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: RAL in ratings.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: RAL
+  - id: K42
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: OH&S opportunities.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: '8.0'
+      quote: OH&S
+  - id: K43
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Doc prefix.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header
+      quote: QSHE
+  - id: K44
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: C&I series.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header
+      quote: C&I
+  - id: K45
+    term: MSDS
+    type: acronym
+    origin: in_hira
+    why_needed: MSDS cited in some controls.
+    depth: define
+    search_hints:
+    - MSDS
+    found_in:
+      section: '6.0'
+      quote: MSDS
+  - id: K46
+    term: competent authority
+    type: role
+    origin: in_hira
+    why_needed: Permission grantor.
+    depth: define
+    search_hints:
+    - competent authority
+    found_in:
+      section: '6.0'
+      quote: competent
+  - id: K47
+    term: contract workmen
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: Contract
+  - id: K48
+    term: Instrumentation employees
+    type: role
+    origin: in_hira
+    why_needed: At risk.
+    depth: define
+    search_hints:
+    - instrumentation employees
+    found_in:
+      section: '3.0'
+      quote: Instrumentation
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Weighing system instrument maintenance
+  type: system
+  one_line: Maintain/replace instruments on belt scales, batchers and weighbridges including load cells,
+    calibration weights and tachometers.
+  purpose_in_plant: Keeps mass-flow and batch weighing accurate and safe to service.
+  where_in_plant: Conveyors, batching plants, weighbridges (dusty bulk-material areas typical).
+  sources:
+  - &id001
+    url: https://www.mt.com/dam/non-indexed/po/ind/load-cells/load_cell_handbook.pdf
+    publisher: METTLER TOLEDO – Load cell handbook
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Permit/shutdown as needed, use dust PPE, handle cells/weights with proper tackle within
+    lift limits, calibrate, restore.
+  hazards_to_people:
+  - Dust irritation
+  - Handling injuries
+  - Slips
+  usual_safeguards:
+  - Permit
+  - Dust masks
+  - Tackles
+  - Housekeeping
+  why_humans_work_on_it: Calibration and component replacement.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Unaided lift limit cited in controls/legal
+    source: &id004
+      url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+      publisher: DGFASLI – Factories Act 1948
+      date_read: '2026-11-29'
+- id: K02
+  term: Belt scale / batcher / weighbridge
+  type: equipment
+  one_line: Industrial weighing systems for continuous or batch mass measurement.
+  purpose_in_plant: Measure material mass for process and commercial control.
+  where_in_plant: On conveyors, hoppers and vehicle weighbridges.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Load cells sense force; electronics compute weight; belt scales also need speed (tachometer).
+  hazards_to_people:
+  - Dust
+  - Pinch on moving belts if not isolated
+  failure_modes:
+  - Load cell drift
+  - Belt tracking issues
+  usual_safeguards:
+  - Shutdown/permit when working in live conveying areas
+  why_humans_work_on_it: Calibration and repairs.
+  operating_conditions: []
+- id: K03
+  term: Load cell
+  type: equipment
+  one_line: Force sensor converting weight into an electrical signal.
+  purpose_in_plant: Primary sensing element of weighing systems.
+  where_in_plant: Under weigh idlers, hoppers, bridge decks.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Elastic element with strain gauges outputs signal proportional to force.
+  hazards_to_people:
+  - Handling heavy assemblies during replacement
+  failure_modes:
+  - Overload
+  - Moisture ingress
+  usual_safeguards:
+  - Support load before removal
+  - Correct torque
+  why_humans_work_on_it: Replacement and calibration.
+  operating_conditions: []
+- id: K04
+  term: Calibration weights / tachometer
+  type: equipment
+  one_line: Reference masses for calibration and a speed sensor for belt scales.
+  purpose_in_plant: Establish measurement accuracy.
+  where_in_plant: Stored calibration kit and belt-speed pickup.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Known weights apply reference force; tachometer measures belt speed for mass-flow.
+  hazards_to_people:
+  - Musculoskeletal injury from heavy weights
+  failure_modes:
+  - Wrong weight class used
+  usual_safeguards:
+  - Tackles
+  - Two-person lifts
+  why_humans_work_on_it: Periodic calibration.
+  operating_conditions: []
+- id: K05
+  term: Dust exposure
+  type: hazard
+  one_line: Airborne dust irritating eyes, nose and throat.
+  purpose_in_plant: Primary health hazard listed.
+  where_in_plant: Bulk material handling areas around scales.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Particles contact mucous membranes causing irritation.
+  hazards_to_people:
+  - Eye/nose/throat irritation
+  usual_safeguards:
+  - Dust masks
+  - Extraction
+  - Housekeeping
+- id: K06
+  term: Manual handling
+  type: hazard
+  one_line: Injury from lifting cells, weights and instruments.
+  purpose_in_plant: Explains H2 controls.
+  where_in_plant: During replacement/calibration.
+  sources:
+  - &id003
+    url: https://www.hse.gov.uk/pubns/indg143.pdf
+    publisher: UK HSE – Manual handling INDG143
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, strain
+  usual_safeguards:
+  - Tackles
+  - 50 kg limit
+  - Training
+- id: K07
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing causing sprain, cut or fracture.
+  purpose_in_plant: Explains housekeeping/caution/training controls.
+  where_in_plant: Walkways, platforms, instrument racks.
+  sources:
+  - *id002
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+  usual_safeguards:
+  - Housekeeping
+  - Caution boards
+  - Handrails
+  - Training
+- id: K09
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short talk covering hazards and expected behaviours before work.
+  purpose_in_plant: Aligns the crew on controls to be used.
+  where_in_plant: At the job site before starting.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Lead reviews hazards/PPE/isolation; crew confirms understanding.
+- id: K10
+  term: Shutdown / work permit
+  type: control
+  one_line: Take shutdown/work permit as applicable before work.
+  purpose_in_plant: Controls energy and access around conveying/weighing equipment.
+  where_in_plant: Permit office / operations.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Request permit, isolate as required, work, close.
+- id: K11
+  term: Dust mask PPE
+  type: control
+  one_line: Wear dust masks (and other PPE) against dust.
+  purpose_in_plant: Reduces inhalation/irritation.
+  where_in_plant: Dusty work areas.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select suitable respirator/mask; fit and wear.
+- id: K12
+  term: Handling controls (tools, 50 kg, training)
+  type: control
+  one_line: Use proper tools/tackles, keep unaided lifts ≤50 kg/man, train on material handling.
+  purpose_in_plant: Prevents handling injuries.
+  where_in_plant: During lifts of cells/weights.
+  sources:
+  - *id003
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Plan lift, use aids, respect mass limit, trained persons only.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Control text / legal citation
+    source: *id004
+- id: K16
+  term: Housekeeping, caution boards, training
+  type: control
+  one_line: Keep the area tidy, warn others, and train safe practice.
+  purpose_in_plant: Reduces slips/trips and improves awareness.
+  where_in_plant: Around the work location.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Clear debris/spills, post caution boards, deliver training.
+- id: K20
+  term: Excessive weights / means of access legal anchors
+  type: standard
+  one_line: Factories Act s.34, AP Rule 57 and s.32 means of access as cited.
+  purpose_in_plant: Legal backdrop for lifting and access.
+  where_in_plant: Factory workplaces.
+  sources:
+  - *id004
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Factories Act / AP Factories Rules
+    version_or_date: as cited in HIRA verbatim
+    who_it_applies_to: Factory workers
+    clause_summary: Unaided lift limits; no injurious loads; means of access.
+    link: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+- id: K21
+  term: SG-04 Permit to work
+  type: standard
+  one_line: Ministry of Steel permit-to-work guideline for O&M.
+  purpose_in_plant: Backs clearance before intrusive maintenance.
+  where_in_plant: Where plant adopts Steel SG suite.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: SG/04 in Steel guidelines PDF
+    who_it_applies_to: O&M PTW
+    clause_summary: Permit-to-work expectations.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K30
+  term: HIRA risk rating method
+  type: method
+  one_line: Combines likelihood and severity into category and RAL.
+  purpose_in_plant: Records whether existing controls leave risk acceptable.
+  where_in_plant: Sections 8–9 of this HIRA form family.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Assign plant-scale labels, read category/RAL, decide accept/further action. Do not re-rate
+    (R7).
+  method_extras:
+    steps:
+    - Identify
+    - Rate
+    - Categorise
+    - Decide
+    scales_note: Part B holds definitions.
+    reading_results: Report stored labels unchanged.
+- id: K26
+  term: Integrated steel plant
+  type: system
+  one_line: Large works making iron and steel with shared utilities.
+  purpose_in_plant: Root context for multi-zone instrument work.
+  where_in_plant: Ironmaking, steelmaking, rolling, power/utilities.
+  sources:
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share steam, gases, power and C&I services.
+glossary:
+- id: K40
+  term: PPE
+  definition: Clothing/equipment reducing residual exposure.
+  source: *id002
+  expansion: Personal Protective Equipment
+- id: K41
+  term: RAL
+  definition: Risk-form acceptability code; plant-defined.
+  source: *id002
+  expansion: Risk Acceptable Level
+- id: K42
+  term: OH&S
+  definition: Occupational health and safety.
+  source: *id002
+  expansion: Occupational Health and Safety
+- id: K43
+  term: QSHE
+  definition: Document prefix for integrated QSHE procedures.
+  source: *id002
+  expansion: Quality, Safety, Health and Environment
+- id: K44
+  term: C&I
+  definition: Control and instrumentation.
+  source: *id002
+  expansion: Control and Instrumentation
+- id: K45
+  term: MSDS
+  definition: Safety data sheet for a substance (also called SDS).
+  source: *id002
+  expansion: Material Safety Data Sheet
+- id: K46
+  term: competent authority
+  definition: Role authorised to grant clearance; plant-specific.
+  source:
+    url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+    publisher: UK HSE – HSG253 safe isolation
+    date_read: '2026-11-29'
+  expansion: missing
+- id: K47
+  term: contract workmen
+  definition: Contractor workers under site rules.
+  source: *id002
+  expansion: missing
+- id: K48
+  term: Instrumentation employees
+  definition: Direct instrumentation/C&I employees.
+  source: *id002
+  expansion: missing

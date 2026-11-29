@@ -1,0 +1,20 @@
+term: Portable CO / multi-gas monitor
+key_facts:
+- 'Typically electrochemical sensor: CO oxidised at electrode; current proportional to concentration.'
+- Must be zeroed and span-calibrated with certified gas; NIOSH guidance emphasises calibration near use
+  conditions.
+- SG/21 requires calibrated portable CO/multi-gas detectors for gas-hazard work (minimum two persons).
+sources:
+- url: https://www.cdc.gov/niosh/docs/2003-154/pdfs/chapter-h.pdf
+  publisher: NIOSH – Portable electrochemical sensor methods (NMAM Chapter H)
+  date_read: '2026-11-29'
+- url: https://www.figarosensor.com/product/docs/tgs5141-p00_technical%20infomation(en)_rev07.pdf
+  publisher: Figaro Engineering – CO electrochemical sensor technical information
+  date_read: '2026-11-29'
+- url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+  date_read: '2026-11-29'
+- url: https://www.osha.gov/chemicaldata/462
+  publisher: OSHA – Carbon monoxide chemical data
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

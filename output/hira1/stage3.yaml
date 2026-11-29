@@ -1,0 +1,380 @@
+hira_ref: QSHE-H-C&I-G-01
+stage: 3
+generated_on: "2026-11-29"
+note: "Part B – all values are 'missing'. Agents NEVER fill Part B. Only RINL-VSP employees fill these fields with plant-specific facts."
+
+# ──────────────────────────────────────────────────────────────────────────────
+organisation_context:
+
+  identity:
+    doc_ref: "QSHE-H-C&I-G-01"
+    # hint: taken from document header; kept as extracted
+    title: "MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES"
+    # hint: taken from document header; kept as extracted
+    department: "Instrumentation Department"
+    # hint: taken from document header; kept as extracted
+    issue_date: "20-01-2024"
+    current_revision: "missing"
+    # hint: revision table was blank in the document; fill with current revision number and date
+    is_current_version: "missing"
+    # hint: confirm with document owner whether the 20-01-2024 version is still live
+    approver: "missing"
+    # hint: who signed off this HIRA – name the role (e.g. Head of QSHE, HOD Instrumentation)
+    review_interval: "missing"
+    # hint: how often must this HIRA be reviewed? what triggers an early review?
+    linked_procedures:
+      - ref: "QSHE-P-S-MRS-01"
+        title: "missing"
+        # hint: MRS procedure is cited in Hazard 1 controls; supply the full title and version
+        type: "missing"
+
+  site:
+    zones:
+      - name: "missing"
+        # hint: list every zone/area where instrument maintenance on gas lines is performed
+        # e.g., COG main near coke ovens, BFG main near blast furnaces, LDG at LD shop
+        description: "missing"
+        active_hazards: "missing"
+    layout_refs:
+      - "missing"
+      # hint: P&ID references or drawing numbers that show the instruments in scope
+    equipment_tags:
+      - "missing"
+      # hint: list the instrument tag numbers (or the naming scheme) of transmitters, switches,
+      # analyzers that this HIRA covers
+
+  job:
+    steps_in_order:
+      - "missing"
+      # hint: write the actual job steps in order:
+      # e.g., 1. obtain work permit from competent authority; 2. conduct toolbox talk (MRS);
+      # 3. close root valve; 4. open drain valve and vent impulse line; 5. measure CO;
+      # 6. remove old instrument; 7. fit new instrument; 8. pressurise and check for leaks;
+      # 9. restore to service; 10. close permit
+    permit_process: "missing"
+    # hint: what permit or clearance is required? who issues it? how long is it valid?
+    # is it an electronic PTW system or paper-based?
+    competent_authority: "missing"
+    # hint: name the role (not an individual) who issues clearance for this work at RINL-VSP
+    team_and_duration: "missing"
+    # hint: how many workers in the team? how long does a typical replacement take?
+    stop_work_triggers:
+      - "missing"
+      # hint: what conditions require stopping work immediately?
+      # e.g., CO reading >= 50 ppm, gas alarm, abnormal smell, sudden pressure drop in main
+
+  people:
+    roles_at_risk:
+      - "missing"
+      # hint: list each role (Instrumentation Technician, Contract Instrument Fitter, etc.)
+      # and indicate whether employee or contractor; include typical headcount if known
+    training_required:
+      - "missing"
+      # hint: what training or certification must each person have before doing this job?
+      # e.g., gas safety induction, BA wearer certificate, specific RINL-VSP gas training
+    contractor_rules: "missing"
+    # hint: how are contract workers inducted and supervised at RINL-VSP for gas system work?
+
+  substances_on_site:
+    - substance_ref: "K02"
+      local_name: "missing"
+      # hint: what is the COG called in plant documentation / signage?
+      co_content_pct: "missing"
+      # hint: actual CO % in RINL-VSP COG mains (may differ from K02 general range)
+      pipeline_pressure_kpa: "missing"
+      # hint: typical operating pressure at instrument tapping points
+      msds_ref: "missing"
+      # hint: controlled document reference for the RINL-VSP COG MSDS/SDS
+
+    - substance_ref: "K03"
+      local_name: "missing"
+      co_content_pct: "missing"
+      pipeline_pressure_kpa: "missing"
+      msds_ref: "missing"
+
+    - substance_ref: "K04"
+      local_name: "missing"
+      co_content_pct: "missing"
+      pipeline_pressure_kpa: "missing"
+      msds_ref: "missing"
+
+    - substance_ref: "K05"
+      local_name: "missing"
+      co_content_pct: "missing"
+      pipeline_pressure_kpa: "missing"
+      msds_ref: "missing"
+
+  controls:
+    - control_id: "C01"
+      hira_ref: "Hazard 1 control a"
+      as_written: "Safety aspects including behavior aspects are discussed before start of the job"
+      control_type: administrative
+      procedure_ref: "QSHE-P-S-MRS-01"
+      who_does_it: "missing"
+      # hint: who conducts the MRS / toolbox talk? the job supervisor? the section head?
+      record_kept: "missing"
+      # hint: is attendance at the TBT recorded and kept on file?
+
+    - control_id: "C02"
+      hira_ref: "Hazard 1 control b"
+      as_written: "Clearance / Permission to be taken from competent authority"
+      control_type: administrative
+      issuing_authority_role: "missing"
+      permit_system_ref: "missing"
+      permit_duration: "missing"
+
+    - control_id: "C03"
+      hira_ref: "Hazard 1 control c"
+      as_written: "Isolate the transmitter from process line before start of the job"
+      control_type: isolation
+      isolation_method: "missing"
+      # hint: root valve? blind flange? LOTO applied? procedure reference?
+      loto_procedure_ref: "missing"
+      verification_method: "missing"
+      # hint: how is isolation verified before work starts?
+
+    - control_id: "C04"
+      hira_ref: "Hazard 1 control d"
+      as_written: "Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement of job"
+      control_type: isolation
+      drain_direction: "missing"
+      # hint: where do impulse lines drain to – open atmosphere, closed recovery, flare?
+      co_check_after_drain: "missing"
+      # hint: is CO measured after draining and before disconnecting?
+
+    - control_id: "C05"
+      hira_ref: "Hazard 1 control e"
+      as_written: "Measuring the concentration of CO gas with properly calibrated portable monitor before and after isolating impulse lines. CO concentration should be less than 50 ppm TWA."
+      control_type: monitoring
+      detector_model_or_type: "missing"
+      calibration_interval: "missing"
+      bump_test_policy: "missing"
+      action_if_co_exceeds_50ppm: "missing"
+      # CRITICAL hint: the HIRA says CO < 50 ppm is required but does NOT say what to do if
+      # CO >= 50 ppm. Fill this with the actual stop-work / evacuation procedure.
+
+    - control_id: "C06"
+      hira_ref: "Hazard 1 control f"
+      as_written: "Limiting the time of exposure to 15 minutes"
+      control_type: administrative
+      clock_starts_when: "missing"
+      # hint: when does the 15-minute clock start – from entering the gas area, or from
+      # opening the drain valve?
+      rest_period_required: "missing"
+      max_exposures_per_shift: "missing"
+
+    - control_id: "C07"
+      hira_ref: "Hazard 1 control g"
+      as_written: "Usage of all applicable PPEs"
+      control_type: ppe
+      ppe_list: "missing"
+      # CRITICAL hint: list the specific PPE items required: respiratory protection type
+      # (SCBA / airline BA / canister respirator?), eye protection, gloves, footwear.
+      # Reference SG-18 and RINL-VSP PPE register.
+      respiratory_type: "missing"
+      # hint: what respiratory protection is required? SCBA mandatory above what CO level?
+
+    - control_id: "C08"
+      hira_ref: "Hazard 2 control"
+      as_written: "Proper tools are to be used (Non-sparking tools or grease applied tools.)"
+      control_type: substitution
+      tool_policy_ref: "missing"
+      # hint: is there a RINL-VSP tool register or controlled list of non-sparking tools?
+
+    - control_id: "C09"
+      hira_ref: "Hazard 3 control"
+      as_written: "Housekeeping, Caution boards, Training on safe practice, hand rails"
+      control_type: engineering
+      housekeeping_standard_ref: "missing"
+      # hint: is there a 5S or housekeeping procedure at RINL-VSP that applies to gas areas?
+
+  risk_method:
+    likelihood_scale:
+      - level: "missing"
+        # hint: list every level from least likely to most likely with its definition
+        # e.g., 1 = Unlikely: occurs less than once in 10 years for this activity
+    severity_scale:
+      - level: "missing"
+        # hint: list every level from least severe to most severe with injury examples
+        # IMPORTANT: clarify whether 'Slight harm' includes reversible illness or only minor injury
+    matrix: "missing"
+    # hint: provide or reference the risk matrix table (5x5 or other); or reference the
+    # controlled document that contains it
+    category_definitions:
+      - level: "missing"
+      # hint: define each risk category (Very Low, Low, Medium, High, Extreme or equivalent)
+    RAL_meaning: "missing"
+    # CRITICAL hint: what does each RAL level mean and what action does each require?
+    # This is needed to verify that RAL-4 'Very Low' justifies 'no further action'.
+    acceptance_rule: "missing"
+    procedure_ref: "missing"
+    # hint: controlled document reference that defines the RINL-VSP HIRA methodology
+    rated_by_and_date: "missing"
+    # hint: who rated the hazards in this HIRA and on what date?
+
+  incidents:
+    summary: "missing"
+    # hint: how many incidents with injury, without injury, in what period?
+    # The HIRA document fields appear blank – confirm whether this means zero or not recorded.
+    blank_means: "missing"
+    # hint: does a blank incident history in the HIRA mean 'none occurred' or 'not recorded'?
+
+# ──────────────────────────────────────────────────────────────────────────────
+hira_to_partB_map:
+
+  mindmap: |
+    mindmap
+      root((HIRA QSHE-H-C&I-G-01))
+        Identity
+          doc_ref
+          title
+          department
+          issue_date
+          current_revision
+          is_current_version
+          approver
+          review_interval
+          linked_procedures
+        Site
+          zones(COG / BFG / LDG / Mixed Gas areas)
+          layout_refs(P&IDs)
+          equipment_tags(Instrument tag numbers)
+        Job
+          steps_in_order
+          permit_process
+          competent_authority
+          team_and_duration
+          stop_work_triggers(CRITICAL: CO >= 50 ppm action)
+        People
+          roles_at_risk
+          training_required
+          contractor_rules
+        Substances
+          COG(K02 - CO %, pressure)
+          BFG(K03 - CO %, pressure)
+          LDG(K04 - CO %, pressure)
+          MixedGas(K05 - CO %, pressure)
+        Controls
+          C01(MRS / Toolbox talk)
+          C02(Work permit)
+          C03(Isolation + LOTO)
+          C04(Impulse line drain)
+          C05(CO monitor - CRITICAL action if >= 50 ppm)
+          C06(15-minute limit)
+          C07(PPE - CRITICAL: respiratory type)
+          C08(Non-sparking tools)
+          C09(Housekeeping)
+        RiskMethod
+          likelihood_scale
+          severity_scale(CRITICAL: Slight harm definition)
+          matrix
+          RAL_meaning(CRITICAL: RAL-4 definition)
+          procedure_ref
+          rated_by_and_date
+        Incidents
+          summary
+          blank_means
+
+  rows:
+    - part_b_field: "organisation_context.job.stop_work_triggers"
+      hira_section: "Controls, Hazard 1, item e"
+      hira_quote: "CO concentration should be less than 50 ppm"
+      gap: "HIRA states the limit but not the action when CO >= 50 ppm"
+      priority: 1
+      fills_question: Q05
+
+    - part_b_field: "organisation_context.controls[C07].respiratory_type"
+      hira_section: "Controls, Hazard 1, item g"
+      hira_quote: "Usage of all applicable PPEs"
+      gap: "PPE items not specified; respiratory protection type unknown"
+      priority: 1
+      fills_question: Q06
+
+    - part_b_field: "organisation_context.risk_method.RAL_meaning"
+      hira_section: "Risk ratings, section 7.4"
+      hira_quote: "RAL - 4"
+      gap: "RAL scale definitions not in public documents"
+      priority: 1
+      fills_question: Q03
+
+    - part_b_field: "organisation_context.risk_method.likelihood_scale"
+      hira_section: "Risk ratings, section 7.1"
+      hira_quote: "Unlikely"
+      gap: "Likelihood scale definitions not in public documents"
+      priority: 1
+      fills_question: Q01
+
+    - part_b_field: "organisation_context.risk_method.severity_scale"
+      hira_section: "Risk ratings, section 7.2"
+      hira_quote: "Slight harm"
+      gap: "Severity scale definitions not in public documents; whether 'Slight harm' could include CO poisoning is unresolved"
+      priority: 1
+      fills_question: Q02
+
+    - part_b_field: "organisation_context.risk_method.procedure_ref"
+      hira_section: "Document metadata"
+      hira_quote: "n/a"
+      gap: "RINL-VSP HIRA procedure reference not stated in document"
+      priority: 1
+      fills_question: Q04
+
+    - part_b_field: "organisation_context.job.competent_authority"
+      hira_section: "Controls, Hazard 1, item b"
+      hira_quote: "Clearance / Permission to be taken from competent authority"
+      gap: "Role of competent authority not named"
+      priority: 2
+      fills_question: Q07
+
+    - part_b_field: "organisation_context.job.steps_in_order"
+      hira_section: "Activity description + controls"
+      hira_quote: "Maintenance / Replacement of instruments"
+      gap: "Job steps not given in HIRA; hazards and controls described but not sequenced"
+      priority: 2
+      fills_question: Q08
+
+    - part_b_field: "organisation_context.identity.linked_procedures[QSHE-P-S-MRS-01].title"
+      hira_section: "Controls, Hazard 1, item a"
+      hira_quote: "as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+      gap: "MRS expansion and procedure content not public"
+      priority: 2
+      fills_question: Q09
+
+    - part_b_field: "organisation_context.site.zones"
+      hira_section: "Scope"
+      hira_quote: "applicable to all zones of the plant"
+      gap: "No zone classification or confined-space designation provided"
+      priority: 2
+      fills_question: Q10
+
+    - part_b_field: "organisation_context.controls[C04].drain_direction"
+      hira_section: "Controls, Hazard 1, item d"
+      hira_quote: "draining of impulse lines prior to commencement of job"
+      gap: "Drain/vent direction and discharge point not stated"
+      priority: 2
+      fills_question: Q11
+
+    - part_b_field: "organisation_context.incidents.blank_means"
+      hira_section: "Incidents history sections 4.1–4.3"
+      hira_quote: "With injury: Without | Without injury: Total: | Nature of injuries: ---------------"
+      gap: "Incident history fields appear to be placeholders; period and zero-vs-unrecorded not stated"
+      priority: 3
+      fills_question: Q12
+
+    - part_b_field: "organisation_context.substances_on_site[*].co_content_pct"
+      hira_section: "Activity description"
+      hira_quote: "systems and services of Coke oven gas, Blast furnace gas, Converter gas, and Mixed gas"
+      gap: "Plant-specific CO content and pipeline pressures not given"
+      priority: 3
+      fills_question: Q13
+
+  fields_not_informed:
+    - "organisation_context.site.layout_refs"
+    # reason: no P&ID or drawing numbers appear in the HIRA
+    - "organisation_context.site.equipment_tags"
+    # reason: no instrument tag numbers appear in the HIRA
+    - "organisation_context.people.contractor_rules"
+    # reason: contract workers are mentioned but their induction/supervision rules are not stated
+    - "organisation_context.risk_method.matrix"
+    # reason: matrix table not included in HIRA document
+    - "organisation_context.risk_method.rated_by_and_date"
+    # reason: not stated in the document

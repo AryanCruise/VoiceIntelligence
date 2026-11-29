@@ -1,0 +1,12 @@
+term: High-pressure steam burns
+key_facts:
+- Escaping steam/hot condensate causes thermal burns; small lines still hold process
+  energy.
+sources:
+- url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/tva-im-p192_11-en.ashx
+  publisher: Spirax Sarco – Steam equipment IM
+  date_read: '2026-11-29'
+- url: https://www.hse.gov.uk/pubns/priced/hsg253.pdf
+  publisher: UK HSE – HSG253 safe isolation
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

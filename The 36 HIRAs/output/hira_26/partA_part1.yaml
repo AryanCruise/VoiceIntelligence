@@ -1,0 +1,465 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-26
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Breakdown and preventive maintenance of Profile Gauges in Rolling Mills
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - rolling mill profile gauge maintenance
+    found_in:
+      section: '1.0'
+      quote: Break down and preventive maintenance of Profile Gauges in Rolling Mills
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Profile Gauges
+    type: equipment
+    origin: in_hira
+    why_needed: Equipment maintained.
+    depth: detail
+    search_hints:
+    - steel rolling mill profile gauge laser
+    found_in:
+      section: '1.0'
+      quote: Profile Gauges
+  - id: K03
+    term: Rolling Mills
+    type: system
+    origin: in_hira
+    why_needed: Location context.
+    depth: explain
+    search_hints:
+    - rolling mill steel plant
+    found_in:
+      section: '1.0'
+      quote: Rolling Mills
+  - id: K04
+    term: Material handling
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 1 (extract mis-parsed).
+    depth: detail
+    search_hints:
+    - material handling crush cut
+    found_in:
+      section: 5.0 H1
+      quote: Material handling | Cut injury, crush injury, muscle pull and sprains
+  - id: K05
+    term: Slip & Fall
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 2.
+    depth: detail
+    search_hints:
+    - slip fall
+    found_in:
+      section: 5.0 H2
+      quote: Slip & Fall | Sprain, cut injury, fracture
+  - id: K06
+    term: Injury from rotating parts of the Gauge
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 3 rotating parts.
+    depth: detail
+    search_hints:
+    - rotating machinery entanglement
+    found_in:
+      section: 5.0 H3
+      quote: Injury from rotating parts of the Gauge | Cut , Fracture of Fingers or hand
+  - id: K07
+    term: Injury from Laser beam
+    type: hazard
+    origin: in_hira
+    why_needed: Hazard 4 laser.
+    depth: detail
+    search_hints:
+    - laser eye injury
+    found_in:
+      section: 5.0 H4
+      quote: Injury from Laser beam | Damage of eye
+  - id: K08
+    term: Proper tools/tackles and material handling training
+    type: control
+    origin: in_hira
+    why_needed: Hazard 1 controls.
+    depth: explain
+    search_hints:
+    - material handling tackles training
+    found_in:
+      section: 6.0 H1
+      quote: Use of proper tools/ tackles for the required job; Use of proper tools / tackles for lifting
+        of equipment, instruments, etc; Safety Training on Material handling is being imparted
+  - id: K09
+    term: Housekeeping / caution boards / behavioural training
+    type: control
+    origin: in_hira
+    why_needed: Hazard 2 controls.
+    depth: explain
+    search_hints:
+    - housekeeping caution boards
+    found_in:
+      section: 6.0 H2
+      quote: Maintain Housekeeping,; Placing of caution boards; Training on safe behavioural aspects
+  - id: K10
+    term: Power Isolation during maintenance
+    type: control
+    origin: in_hira
+    why_needed: Controls for hazards 3 and 4.
+    depth: detail
+    search_hints:
+    - electrical isolation LOTO maintenance
+    found_in:
+      section: 6.0 H3/H4
+      quote: Ensuring Power Isolation during maintenance  work
+  - id: K11
+    term: SG-04 / SG-13 / SG-18
+    type: standard
+    origin: in_hira
+    why_needed: Cited other requirements.
+    depth: detail
+    search_hints:
+    - SG-13 material handling
+    - SG-04 PTW
+    - SG-18 PPE
+    found_in:
+      section: '7.0'
+      quote: 'N.A. for Factories Act list; Other Requirements: SG-04 Permit to Work, SG-13 Mat'
+  - id: K12
+    term: Laser source in profile gauge
+    type: equipment
+    origin: prerequisite
+    why_needed: Needed for eye hazard.
+    depth: explain
+    search_hints:
+    - industrial laser measurement gauge
+    needed_by:
+    - K07
+    stop_reason: one_sentence_explainable
+  - id: K13
+    term: Rotating parts / machine guarding concept
+    type: concept
+    origin: prerequisite
+    why_needed: Needed for hazard 3.
+    depth: explain
+    search_hints:
+    - rotating machinery guarding
+    needed_by:
+    - K06
+    stop_reason: one_sentence_explainable
+  - id: K14
+    term: PPE
+    type: concept
+    origin: prerequisite
+    why_needed: PPE.
+    depth: define
+    search_hints:
+    - PPE
+    needed_by:
+    - K11
+  - id: K15
+    term: HIRA risk rating labels
+    type: method
+    origin: in_hira
+    why_needed: Stored ratings.
+    depth: explain
+    search_hints:
+    - RAL
+    found_in:
+      section: '9.0'
+      quote: H1–H4 Very unlikely; severities Slight/Slight/Moderate/Moderate; categories Very low; RAL-4
+        (from docx ratings table; extract ratings missing)
+  - id: K16
+    term: Personnel roles named in HIRA
+    type: role
+    origin: in_hira
+    why_needed: People at risk.
+    depth: define
+    search_hints:
+    - steel plant roles
+    found_in:
+      section: '3.0'
+      quote: :Employees  and   Contractual  workmen
+  - id: K17
+    term: Contract workmen
+    type: role
+    origin: in_hira
+    why_needed: Contract workers at risk.
+    depth: define
+    search_hints:
+    - contract workmen
+    found_in:
+      section: '3.0'
+      quote: :Employees  and   Contractual  workmen
+  - id: K18
+    term: HIRA
+    type: acronym
+    origin: prerequisite
+    why_needed: Document type.
+    depth: define
+    search_hints:
+    - HIRA meaning
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K19
+    term: Instrumentation Department
+    type: concept
+    origin: in_hira
+    why_needed: Owning department.
+    depth: explain
+    search_hints:
+    - C&I department
+    found_in:
+      section: header
+      quote: Instrumentation Department
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Profile gauge maintenance in rolling mills
+  type: system
+  one_line: Breakdown and preventive maintenance of dimensional profile gauges on rolling mills.
+  purpose_in_plant: Keeps online product-dimension measurement available.
+  where_in_plant: Rolling mill stands/lines.
+  sources:
+  - &id001
+    url: https://www.osha.gov/laser-hazards
+    publisher: OSHA – Laser hazards
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - &id002
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Process%20Based%20Safety%20Guidelines%20_Ministry%20of%20Steel%20Book_25-07-2024_compressed_0.pdf
+    publisher: Ministry of Steel – Process Based Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Gauge models
+  - LOTO procedure
+  how_it_works: Gauge assemblies are inspected, repaired, aligned/calibrated; power isolated as required
+    before invasive work.
+  failure_modes:
+  - misalignment
+  - laser/sensor failure
+  - mechanical jam
+  hazards_to_people:
+  - Material handling injuries
+  - slips
+  - rotating-part injury
+  - laser eye damage
+  usual_safeguards:
+  - Proper tackles/training
+  - housekeeping/cautions
+  - power isolation
+  why_humans_work_on_it: Gauges need PM and breakdown repair.
+- id: K02
+  term: Profile gauges
+  type: equipment
+  one_line: Instruments that measure rolled product profile/dimensions, often with optical/laser sensors
+    and moving mechanisms.
+  purpose_in_plant: Quality control of rolled section/dimensions.
+  where_in_plant: Along the rolling line.
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Sensors scan product cross-section; mechanics position the gauge; outputs go to automation.
+  failure_modes:
+  - dirty optics
+  - drive faults
+  hazards_to_people:
+  - Contact with moving parts
+  - laser exposure during open maintenance
+  why_humans_work_on_it: Cleaning, alignment, module replacement.
+- id: K03
+  term: Rolling Mills
+  type: system
+  one_line: Mills that reduce and shape steel by passing it through rolls.
+  purpose_in_plant: Host environment for profile gauges.
+  where_in_plant: Rolling shops.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+- id: K04
+  term: Material handling
+  type: hazard
+  one_line: Handling gauge parts/tools causing cut/crush/sprain injuries.
+  purpose_in_plant: Hazard 1.
+  where_in_plant: During remove/install.
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Cut, crush, muscle pull, sprains
+- id: K05
+  term: Slip & Fall
+  type: hazard
+  one_line: Slips/falls causing sprain/cut/fracture.
+  purpose_in_plant: Hazard 2.
+  where_in_plant: Mill floors.
+  sources:
+  - &id004
+    url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Sprain, cut, fracture
+- id: K06
+  term: Injury from rotating parts of the Gauge
+  type: hazard
+  one_line: Contact with rotating gauge mechanisms cutting/fracturing fingers/hand.
+  purpose_in_plant: Hazard 3.
+  where_in_plant: At gauge drives/rollers.
+  sources:
+  - &id005
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Cut, fracture of fingers or hand
+- id: K07
+  term: Injury from Laser beam
+  type: hazard
+  one_line: Eye damage from exposure to the gauge laser.
+  purpose_in_plant: Hazard 4.
+  where_in_plant: Near open laser path during maintenance.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  hazards_to_people:
+  - Damage of eye
+- id: K08
+  term: Tools/tackles and MH training
+  type: control
+  one_line: Use suitable tools/tackles and trained material handling.
+  purpose_in_plant: Addresses hazard 1.
+  where_in_plant: Job site.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+- id: K09
+  term: Housekeeping, caution boards, behavioural training
+  type: control
+  one_line: Keep floors clear, warn, train behaviours.
+  purpose_in_plant: Addresses hazard 2.
+  where_in_plant: Mill area.
+  sources:
+  - *id004
+  confidence: medium
+  plant_to_confirm: []
+- id: K10
+  term: Power isolation during maintenance
+  type: control
+  one_line: Remove electrical energy so rotating parts and lasers cannot run unexpectedly.
+  purpose_in_plant: Addresses hazards 3 and 4.
+  where_in_plant: At isolators before work.
+  sources:
+  - *id005
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Identify energy sources, isolate, lock/tag, verify zero energy before work (typical LOTO
+    practice).
+- id: K11
+  term: SG-04 / SG-13 / SG-18
+  type: standard
+  one_line: MoS guidelines for PTW, material handling & storage, and PPE.
+  purpose_in_plant: Cited other requirements.
+  where_in_plant: Steel plant maintenance.
+  sources:
+  - &id006
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  standard_extras:
+    issuer: Ministry of Steel
+    version_or_date: as cited
+    applies_to: PTW, material handling, PPE
+    clause_summary: SG-04 PTW; SG-13 material handling & storage; SG-18 PPE.
+    link: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+- id: K12
+  term: Laser in profile gauges
+  type: equipment
+  one_line: Measurement laser emitter used by some profile gauges.
+  purpose_in_plant: Creates eye hazard if viewed/exposed during open maintenance.
+  where_in_plant: Inside gauge head.
+  sources:
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+- id: K13
+  term: Rotating parts concept
+  type: concept
+  one_line: Driven components that can entangle or strike body parts.
+  purpose_in_plant: Explains hazard 3.
+  where_in_plant: Gauge mechanics.
+  sources:
+  - *id005
+  confidence: medium
+  plant_to_confirm: []
+- id: K15
+  term: HIRA risk rating labels
+  type: method
+  one_line: Stored likelihood, severity, category and RAL labels for each hazard.
+  purpose_in_plant: Communicate assessed risk; never re-rate (R7).
+  where_in_plant: Risk ratings section of the HIRA.
+  sources:
+  - *id006
+  confidence: medium
+  plant_to_confirm: []
+  method_extras:
+    steps:
+    - Read labels as written
+    - Do not recompute
+    scales: Plant definitions in Part B
+    how_results_read: H1–H4 Very unlikely; severities Slight/Slight/Moderate/Moderate; categories Very
+      low; RAL-4 (from docx ratings table; extract ratings missing)
+- id: K19
+  term: Instrumentation Department
+  type: concept
+  one_line: C&I owners.
+  purpose_in_plant: Department.
+  where_in_plant: Rolling mills.
+  sources:
+  - *id002
+  confidence: medium
+  plant_to_confirm: []
+glossary:
+- id: K16
+  term: Personnel roles named in HIRA
+  definition: Officers/chargemen/technicians/khalasis/employees as written.
+  source: *id002
+- id: K17
+  term: Contract workmen
+  definition: Contractor-engaged workers on site.
+  source: *id002
+- id: K18
+  term: HIRA
+  definition: Hazard Identification and Risk Assessment.
+  source: *id006
+  expansion: Hazard Identification and Risk Assessment
+- id: K14
+  term: PPE
+  definition: Personal protective equipment.
+  source: *id006
+  expansion: Personal Protective Equipment

@@ -1,0 +1,14 @@
+term: Cryogenic ASP instruments
+key_facts:
+- Air separation plants handle liquid/gaseous O2/N2/Ar at very low temperatures.
+- Contact with cryogens causes cold burns; oxygen deficiency and enrichment risks
+  exist.
+- Isolate and drain impulse lines; ensure no cryogenic leaks in work area.
+sources:
+- url: https://www.boconline.co.uk/en/images/Cryogenic-Liquids-Safe-Handling_tcm410-397842.pdf
+  publisher: BOC – Safe handling of cryogenic liquids
+  date_read: '2026-11-29'
+- url: https://encyclopedia.airliquide.com/oxygen
+  publisher: Air Liquide – Oxygen encyclopedia
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

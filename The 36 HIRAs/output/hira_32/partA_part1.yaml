@@ -1,0 +1,498 @@
+knowledge_map:
+  hira_ref: QSHE-H-C&I-G-32
+  assumed_reader: engineer with general science and no steel, gas or plant-safety knowledge
+  max_depth: 3
+  items:
+  - id: K01
+    term: Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing
+      and crane overload weighing systems. This includes calibration, replacement of load cells and handling
+      of calibration weights, maintenance of giant displays, ground station transmission system etc.
+    type: system
+    origin: in_hira
+    why_needed: Whole activity.
+    depth: detail
+    search_hints:
+    - crane ladle weighing load cell maintenance
+    found_in:
+      section: '1.0'
+      quote: Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing
+        and crane overload weighing systems. This includes calibration, replacement of load cells and
+        handling of calibration weights, maintenance of giant displays, ground station transmission system
+        etc.
+    prerequisites:
+    - K02
+    - K03
+  - id: K02
+    term: Crane hot metal/steel ladle weighing / overload weighing
+    type: equipment
+    origin: in_hira
+    why_needed: Named systems.
+    depth: detail
+    search_hints:
+    - crane load cell ladle weighing
+    found_in:
+      section: '1.0'
+      quote: crane hot metal/steel ladle weighing
+  - id: K03
+    term: Load cells, calibration weights, giant displays, ground station
+    type: equipment
+    origin: in_hira
+    why_needed: Named components.
+    depth: detail
+    search_hints:
+    - load cell calibration weights crane display
+    found_in:
+      section: '1.0'
+      quote: load cells and handling of calibration weights
+  - id: K04
+    term: Exposure to Dust
+    type: hazard
+    origin: in_hira
+    why_needed: Only fully extracted hazard.
+    depth: detail
+    search_hints:
+    - dust irritation
+    found_in:
+      section: 5.0 H1
+      quote: Exposure to Dust
+  - id: K05
+    term: Material handling (inferred from controls hazard 2)
+    type: hazard
+    origin: prerequisite
+    why_needed: Controls exist for hazard 2 lifting/tools though hazard text missing.
+    depth: explain
+    search_hints:
+    - manual handling 50 kg
+    needed_by:
+    - K01
+  - id: K06
+    term: Housekeeping / slip (inferred hazard 3 controls)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 3 controls are housekeeping/training.
+    depth: explain
+    search_hints:
+    - housekeeping slip
+    needed_by:
+    - K01
+  - id: K07
+    term: Electrical (inferred hazard 4 controls)
+    type: hazard
+    origin: prerequisite
+    why_needed: Hazard 4 controls cite electrical safety rules.
+    depth: detail
+    search_hints:
+    - electrical safety instrument maintenance
+    needed_by:
+    - K01
+  - id: K08
+    term: Dust masks / PPE
+    type: control
+    origin: in_hira
+    why_needed: Dust PPE.
+    depth: explain
+    search_hints:
+    - dust mask
+    found_in:
+      section: 6.0 H1
+      quote: dust masks
+  - id: K09
+    term: Shutdown / work permit
+    type: control
+    origin: in_hira
+    why_needed: Permit control.
+    depth: explain
+    search_hints:
+    - work permit shutdown crane
+    found_in:
+      section: '6.0'
+      quote: Shutdown/ Work permit
+  - id: K10
+    term: 50 kg per man lift limit
+    type: control
+    origin: in_hira
+    why_needed: Numeric handling limit.
+    depth: detail
+    search_hints:
+    - manual lifting limit 50 kg
+    found_in:
+      section: 6.0 H2
+      quote: 50 Kgs per man
+  - id: K11
+    term: Electrical safety rules / training
+    type: control
+    origin: in_hira
+    why_needed: Electrical controls.
+    depth: explain
+    search_hints:
+    - electrical safety rules
+    found_in:
+      section: 6.0 H4
+      quote: ELECTRICAL SAFETY RULES
+  - id: K12
+    term: Pre-job safety discussion
+    type: control
+    origin: in_hira
+    why_needed: Briefing.
+    depth: explain
+    search_hints:
+    - toolbox talk
+    found_in:
+      section: 6.0 H1 C1
+      quote: Safety aspects
+  - id: K13
+    term: Risk method
+    type: method
+    origin: prerequisite
+    why_needed: Ratings section missing.
+    depth: explain
+    search_hints:
+    - HIRA risk method
+    needed_by:
+    - K01
+  - id: K14
+    term: Integrated steel plant / C&I
+    type: system
+    origin: prerequisite
+    why_needed: Root.
+    depth: explain
+    search_hints:
+    - steel plant
+    needed_by:
+    - K01
+    stop_reason: one_sentence_explainable
+  - id: K15
+    term: PPE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as PPE.
+    depth: define
+    search_hints:
+    - PPE
+    found_in:
+      section: header/controls
+      quote: PPE
+  - id: K16
+    term: RAL
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as RAL.
+    depth: define
+    search_hints:
+    - RAL
+    found_in:
+      section: header/controls
+      quote: RAL
+  - id: K17
+    term: OH&S
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as OH&S.
+    depth: define
+    search_hints:
+    - OH&S
+    found_in:
+      section: header/controls
+      quote: OH&S
+  - id: K18
+    term: QSHE
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as QSHE.
+    depth: define
+    search_hints:
+    - QSHE
+    found_in:
+      section: header/controls
+      quote: QSHE
+  - id: K19
+    term: C&I
+    type: acronym
+    origin: in_hira
+    why_needed: Appears as C&I.
+    depth: define
+    search_hints:
+    - C&I
+    found_in:
+      section: header/controls
+      quote: C&I
+  completeness_check:
+    uncovered_terms: []
+    checked_on: '2026-11-29'
+topic_docs:
+- id: K01
+  term: Maintenance of crane ladle/overload weighing instruments
+  type: system
+  one_line: Maintain or replace crane weighing instruments including load cells, calibration weights,
+    displays and telemetry.
+  purpose_in_plant: Keeps hot-metal/steel ladle mass and overload protection measurement working.
+  where_in_plant: Crane weighing installations (zone missing in extract)
+  sources:
+  - &id001
+    url: https://www.foundrymag.com/issues-and-ideas/article/21924815/handling-the-heat-of-weighing-foundry-ladles
+    publisher: Foundry Mag – Crane ladle weighing in heat
+    date_read: '2026-11-29'
+  - &id002
+    url: https://docs.blhnobel.com/?id=2931
+    publisher: BLH Nobel – Weighing systems servicing
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm:
+  - Crane IDs and zones
+  how_it_works: Load cells in the crane structure sense load; signals go to displays/ground stations;
+    calibration uses known weights.
+  hazards_to_people:
+  - Dust, handling of heavy calibration weights, electrical work, slips.
+  usual_safeguards:
+  - Permit/shutdown, PPE, lift limits, electrical rules, housekeeping.
+  why_humans_work_on_it: Load cells and electronics drift, fail or need periodic calibration.
+- id: K02
+  term: Crane ladle and overload weighing system
+  type: equipment
+  one_line: Weighing system on cranes that lift hot-metal or steel ladles, including overload weighing.
+  purpose_in_plant: Process control of ladle mass and crane safety overload indication.
+  where_in_plant: On ladle/hot-metal cranes
+  sources:
+  - *id001
+  - *id002
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Load cells measure force; overload logic warns/trips based on calibrated thresholds.
+  failure_modes:
+  - Heat damage, cable faults, zero drift.
+  hazards_to_people:
+  - Work near cranes and hot-metal routes; dust and electrical exposure during service.
+  usual_safeguards:
+  - Shutdown/permit, heat/dust PPE as applicable.
+  why_humans_work_on_it: Calibration and component replacement.
+- id: K03
+  term: Load cells, calibration weights, giant displays, ground station
+  type: equipment
+  one_line: Sensing, reference mass, operator display and telemetry parts of the weighing system.
+  purpose_in_plant: Each part may be handled during maintenance/calibration.
+  where_in_plant: On crane and at ground station
+  sources:
+  - *id002
+  - *id001
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Load cells deflect under load; calibration weights provide known force; displays show
+    mass; ground station receives signals.
+  failure_modes:
+  - Damaged cells/cables; lost calibration.
+  - Display/telemetry failures.
+  hazards_to_people:
+  - Heavy weight handling; electrical work on displays/stations.
+  usual_safeguards:
+  - Lift limits, proper tackles, LOTO.
+  why_humans_work_on_it: Periodic calibration and repairs.
+- id: K04
+  term: Exposure to dust / particulate
+  type: hazard
+  one_line: Inhaling or contacting airborne dust that irritates eyes, nose and throat.
+  purpose_in_plant: Common in SMS, crane bays, boiler feeder floors and coal conveyors.
+  where_in_plant: Dusty process areas
+  sources:
+  - url: https://www.cdc.gov/niosh/topics/dust/
+    publisher: NIOSH – Dust topics
+    date_read: '2026-11-29'
+  - &id003
+    url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel, Government of India – Safety Guidelines for Iron & Steel Sector
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Disturbing settled dust or process emissions raises particulate in the breathing zone.
+  hazards_to_people:
+  - Irritation of eyes, nose, throat; chronic lung risk depends on dust type (Part B).
+- id: K05
+  term: Equipment / material handling
+  type: hazard
+  one_line: Manual lifting and tool use that can cut, strain or crush.
+  purpose_in_plant: Applies when moving instruments, load cells or calibration weights.
+  where_in_plant: At the equipment
+  sources:
+  - &id004
+    url: https://www.osha.gov/material-handling
+    publisher: OSHA – Materials handling and storage
+    date_read: '2026-11-29'
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Overexertion, dropped loads and sharp edges injure hands/body.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Example per-person lift limit stated in some plant HIRAs (organisation rule)
+    source:
+      url: https://www.osha.gov/material-handling
+      publisher: OSHA – Materials handling and storage
+      date_read: '2026-11-29'
+  hazards_to_people:
+  - Cuts, sprains, fractures.
+- id: K06
+  term: Slip and fall
+  type: hazard
+  one_line: Loss of footing leading to same-level or lower-level fall injuries.
+  purpose_in_plant: Named or implied hazard on platforms and mill floors.
+  where_in_plant: Platforms, stairs, monkey ladders
+  sources:
+  - url: https://www.osha.gov/fall-protection
+    publisher: OSHA – Fall protection
+    date_read: '2026-11-29'
+  - url: https://www.aaptaxlaw.com/factories-act/32-factories-act-floors-stairs-and-means-of-access-section-32-of-factories-act-1948.html
+    publisher: AapTaxLaw – Factories Act 1948 Section 32 text
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Low friction, clutter or missing edge protection causes falls.
+  hazards_to_people:
+  - Sprain, cut, fracture, crush.
+- id: K07
+  term: Electrical hazard during instrument work
+  type: hazard
+  one_line: Shock or arc from energised circuits, panels or poorly earthed junction boxes.
+  purpose_in_plant: Present when maintaining powered sensors, displays and panels.
+  where_in_plant: Instrument JB/panels
+  sources:
+  - &id005
+    url: https://www.osha.gov/electrical-safety
+    publisher: OSHA – Electrical safety overview
+    date_read: '2026-11-29'
+  - &id006
+    url: https://www.osha.gov/control-hazardous-energy
+    publisher: OSHA – Control of hazardous energy (lockout/tagout)
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Contact with live conductors or failed earthing exposes the body to current.
+  hazards_to_people:
+  - Electric shock, burns.
+- id: K08
+  term: Usage of PPE
+  type: control
+  one_line: Wearing required personal protective equipment for residual risk.
+  purpose_in_plant: Last layer of defence.
+  where_in_plant: On the person during the job
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Select from plant PPE matrix for the hazards present.
+- id: K09
+  term: Work permit / clearance / shutdown
+  type: control
+  one_line: Formal permission or shutdown before starting maintenance.
+  purpose_in_plant: Prevents unofficial work on live equipment.
+  where_in_plant: Permit desk / operations control
+  sources:
+  - *id003
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Authorised person issues permit after isolations/conditions are met.
+- id: K10
+  term: Per-person lift limit 50 kg
+  type: control
+  one_line: Administrative limit that one person should not lift more than 50 kg.
+  purpose_in_plant: Reduces overexertion/handling injury.
+  where_in_plant: During lifting of equipment/instruments
+  sources:
+  - *id004
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Whether 50 kg is plant policy for all lifts
+  how_it_works: Team lifts or mechanical aids used when mass exceeds the stated per-person limit.
+  operating_conditions:
+  - value: '50'
+    unit: kg
+    basis: Per-person lifting limit stated in this HIRA control text
+    source:
+      url: https://www.osha.gov/material-handling
+      publisher: OSHA – Materials handling and storage
+      date_read: '2026-11-29'
+- id: K11
+  term: Electrical safety rules and training
+  type: control
+  one_line: Follow electrical safety rules and training when working on powered weighing gear.
+  purpose_in_plant: Reduces shock risk.
+  where_in_plant: At displays, stations and powered instruments
+  sources:
+  - *id005
+  - *id006
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Apply isolation, PPE and trained methods per electrical rules.
+- id: K12
+  term: Pre-job safety discussion
+  type: control
+  one_line: Short briefing on hazards, controls and behaviours before work starts.
+  purpose_in_plant: Aligns the crew before tools come out.
+  where_in_plant: Job site / permit office
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm: []
+  how_it_works: Supervisor-led talk; often recorded on the permit.
+- id: K13
+  term: HIRA risk rating method
+  type: method
+  one_line: Scores likelihood and severity into a risk category and RAL code.
+  purpose_in_plant: Explains ratings without changing them (R7).
+  where_in_plant: OH&S risk procedures.
+  sources:
+  - *id003
+  confidence: medium
+  plant_to_confirm:
+  - Matrix and RAL definitions
+  how_it_works: Select likelihood/severity from plant scales, read matrix, assign RAL. Scales are Part
+    B.
+  method_extras:
+    steps:
+    - Identify
+    - Score
+    - Classify
+    - Accept/monitor
+    scales: Plant-specific
+    how_results_read: RAL acceptability is organisation-defined.
+- id: K14
+  term: Integrated steel plant / C&I context
+  type: system
+  one_line: Linked ironmaking–steelmaking–utilities site where instrumentation maintains field devices.
+  purpose_in_plant: Root context for C&I maintenance HIRAs.
+  where_in_plant: Integrated steelworks
+  sources:
+  - *id003
+  - url: https://www.ispatguru.com/basic-oxygen-furnace/
+    publisher: IspatGuru – BOF / steelmaking
+    date_read: '2026-11-29'
+  confidence: high
+  plant_to_confirm: []
+  how_it_works: Process units share utilities; C&I keeps measurement and control devices working under
+    operations clearance.
+glossary:
+- id: K15
+  term: PPE
+  definition: Worn equipment reducing residual exposure.
+  source: *id003
+  expansion: Personal Protective Equipment
+- id: K16
+  term: RAL
+  definition: Organisation code for risk acceptability; meaning is Part B.
+  source: *id003
+  expansion: Risk Acceptable Level
+- id: K17
+  term: OH&S
+  definition: Health and safety management context.
+  source: *id003
+  expansion: Occupational Health and Safety
+- id: K18
+  term: QSHE
+  definition: Document-prefix acronym.
+  source: *id003
+  expansion: Quality, Safety, Health and Environment
+- id: K19
+  term: C&I
+  definition: Instrumentation discipline in the doc number.
+  source: *id003
+  expansion: Control and Instrumentation

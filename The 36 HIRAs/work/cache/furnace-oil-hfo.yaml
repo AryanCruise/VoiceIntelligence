@@ -1,0 +1,13 @@
+term: Furnace oil / HFO
+key_facts:
+- Heavy fuel/furnace oil is hot when pumped; contact causes burns; flammable liquid
+  hazards apply.
+- Instruments on FO/HSD services need isolation and cool-down of impulse lines.
+sources:
+- url: https://www.ispatguru.com/furnace-oil/
+  publisher: IspatGuru – Furnace oil
+  date_read: '2026-11-29'
+- url: https://www.osha.gov/chemicaldata/101
+  publisher: OSHA – Fuel oil chemical data
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'

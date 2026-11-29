@@ -1,0 +1,250 @@
+hira_ref: QSHE-H-C&I-G-22
+sections:
+- section: Overview
+  as_written: QSHE-H-C&I-G-22 | Flushing of impulse lines for transmitters, switches and other instruments
+    installed in different hazardous liquid medium  , like Acids, Alkalis, Different Benzol products .
+  plain_meaning: Flushing impulse lines on acid/alkali/benzol services in CO&CCP, TPP and similar areas;
+    vapour, liquid-contact and slip hazards.
+  topics_used:
+  - K01.one_line
+  - K03.one_line
+  - K05.one_line
+  - K18.definition
+  does_not_say:
+  - Approver
+  - Exact liquid list
+  implies:
+  - '[inference from K02.how_it_works, K07.hazards_to_people] Opening impulse lines can release vapour
+    and liquid unless isolated and drained carefully.'
+- section: 1.0 Activity
+  as_written: Flushing of impulse lines for transmitters, switches and other instruments installed in
+    different hazardous liquid medium  , like Acids, Alkalis, Different Benzol products .
+  plain_meaning: Flush impulse lines on transmitters/switches in hazardous liquids including acids, alkalis
+    and benzol products.
+  topics_used:
+  - K01.how_it_works
+  - K02.one_line
+  - K05.one_line
+  does_not_say:
+  - Step-by-step flush procedure
+- section: 2.0 Scope / applicability
+  as_written: CO &CCP , TPP, and other areas of plant unit where instruments are used  for hazardous liquid
+    services
+  plain_meaning: CO & CCP, TPP and other hazardous liquid instrument areas.
+  topics_used:
+  - K13.one_line
+  does_not_say:
+  - Exact subunits
+- section: 3.0 Personnel at risk
+  as_written: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+  plain_meaning: Named officers/trade roles and contract workmen.
+  topics_used:
+  - K16.definition
+  - K17.definition
+  does_not_say:
+  - Headcounts
+- section: 4.0 Incident history
+  as_written: '4.1 | Number of incidents | With injury: | Without injury: | Total:
+
+    4.2 | Nature of injuries | ------------------------
+
+    4.3 | Causes | -----------------------'
+  plain_meaning: Incident fields blank in extract (Total '4.2' often parse noise).
+  topics_used:
+  - K15.one_line
+  does_not_say:
+  - Blank means zero or not recorded
+  implies:
+  - '[inference from K15.method_extras] Blank history cannot validate likelihood labels.'
+- section: 5.0 Hazard identification, Hazard 1
+  as_written: Exposure to fumes and vapours of Hazardous liquid | Irritation of eyes, nose and throat
+  plain_meaning: Vapours may irritate eyes/nose/throat.
+  topics_used:
+  - K07.one_line
+  - K03.hazards_to_people
+  does_not_say:
+  - Which liquids present
+- section: 5.0 Hazard identification, Hazard 2
+  as_written: Contact to the hazardous liquid | Burns, Irritation of skin
+  plain_meaning: Liquid contact can burn or irritate skin.
+  topics_used:
+  - K08.one_line
+  - K04.hazards_to_people
+  does_not_say:
+  - First-aid stations
+- section: 5.0 Hazard identification, Hazard 3
+  as_written: Slip & Fall | Sprain, Cut injury, Fracture
+  plain_meaning: Slips/falls can sprain, cut or fracture.
+  topics_used:
+  - K09.one_line
+  does_not_say:
+  - Floor coating/drainage
+- section: 6.0 Existing controls, hazard 1, item 1
+  as_written: Safety aspects including behavior aspects are discussed before the start of the work.
+  plain_meaning: Safety aspects including behavior aspects are discussed before the start of the work.
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 2
+  as_written: Usage of Face shield.
+  plain_meaning: Usage of Face shield.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 3
+  as_written: Use of  nose mask.
+  plain_meaning: Use of  nose mask.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 1, item 4
+  as_written: Following MSDS guide lines for the related liquid.
+  plain_meaning: Following MSDS guide lines for the related liquid.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 1
+  as_written: Use of Hand gloves.
+  plain_meaning: Use of Hand gloves.
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 2
+  as_written: Use of face shield.
+  plain_meaning: Use of face shield.
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 3
+  as_written: Use of Apron..
+  plain_meaning: Use of Apron..
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 2, item 4
+  as_written: Following MSDS guide lines for the related liquid while working
+  plain_meaning: Following MSDS guide lines for the related liquid while working
+  topics_used:
+  - K10.one_line
+  does_not_say:
+  - Owner/verification
+- section: 6.0 Existing controls, hazard 3, item 1
+  as_written: Housekeeping, Caution boards , Training on safe practice
+  plain_meaning: Housekeeping, Caution boards , Training on safe practice
+  topics_used:
+  - K14.one_line
+  does_not_say:
+  - Owner/verification
+- section: 7.0 Legal / other requirements
+  as_written: 'Section 36 of factories act 1948 for dangerous fumes and gases.
+
+    Rule 61E of AP factories rules  1950 for PPE.
+
+    Safety Guidelines for Iron & Steel Industry (Permit to work operation & Maintenance SG-04, PPE Management
+    –SG 18)'
+  plain_meaning: Cites Factories Act s.36, AP Rule 61E PPE, SG-04 and SG-18.
+  topics_used:
+  - K11.one_line
+  - K11.standard_extras
+  does_not_say:
+  - Controlled copies
+- section: 8.0 Risk assessment
+  as_written: 'For hazards 1, 2 and 3:
+
+    These risks are considered acceptable
+
+    No further action is necessary other than to ensure that the controls are maintained.
+
+    9.0  OH & S Opportunities:
+
+    Opportunity against Hazard No1: Compliance to legal &other Requirements.
+
+    Opportunity against Hazard No2: Awareness about safety guidelines.
+
+    Opportunity against Hazard No3: Safe working environment.'
+  plain_meaning: Hazards 1–3 acceptable if controls maintained; OH&S opportunities listed.
+  topics_used:
+  - K15.method_extras
+  does_not_say:
+  - Acceptance authority
+- section: 9.0 Risk ratings
+  as_written: 'Hazard 1: Very unlikely / Slight harm / Very low risk / RAL-4
+
+    Hazard 2: Unlikely / slight harm / Very low risk / RAL-4
+
+    Hazard 3: Unlikely / slight harm / Very low risk / RAL-4'
+  plain_meaning: All hazards very low / RAL-4 as stored. Do not re-rate.
+  topics_used:
+  - K15.one_line
+  - K15.method_extras
+  does_not_say:
+  - Scale definitions
+- section: Overall analysis
+  as_written: Synthesis
+  plain_meaning: Chemical impulse-line flushing combines vapour, contact and slip risks controlled mainly
+    by PPE, MSDS discipline and housekeeping; residual risk recorded very low/RAL-4.
+  topics_used:
+  - K01.one_line
+  - K05.substance_extras
+  - K10.one_line
+  - K15.method_extras
+  does_not_say:
+  - Isolation steps
+  - Waste handling
+  implies:
+  - '[inference from K05.substance_extras, K12.method_extras] Benzol streams need benzene-aware SDS controls
+    beyond generic ''irritation'' wording.'
+cross_checks:
+- claim: PPE controls match vapour/contact hazards
+  check: K07/K08 vs K10
+  result: consistent
+- claim: s.36 citation matches fume hazard
+  check: K11 vs K07
+  result: consistent
+- claim: Extract missed hazards 2–3
+  check: JSON vs docx
+  result: questionable
+employee_questions:
+- id: Q01
+  question: What are the plant definitions for likelihood, severity, risk category and RAL on this form?
+  why_it_matters: Needed to interpret stored ratings without guessing scales.
+  fills_part_b_field: organisation_context.risk_method.matrix
+  priority: 1
+- id: Q02
+  question: What is the step-by-step site procedure for impulse-line flushing including isolation/permit
+    steps?
+  why_it_matters: HIRA names the activity but not the real job sequence.
+  fills_part_b_field: organisation_context.job.steps_in_order
+  priority: 1
+- id: Q03
+  question: What PPE and tools are mandatory for each hazard control locally?
+  why_it_matters: Control text is generic without models/types.
+  fills_part_b_field: organisation_context.controls
+  priority: 2
+- id: Q04
+  question: Confirm zones/equipment tags in scope.
+  why_it_matters: Scope text is coarse or was missing in extract.
+  fills_part_b_field: organisation_context.site.zones
+  priority: 2
+- id: Q05
+  question: Do blank incident fields mean zero incidents or not recorded?
+  why_it_matters: Needed to interpret section 4.
+  fills_part_b_field: organisation_context.incidents.blank_means
+  priority: 2
+- id: Q06
+  question: Where are controlled copies of cited legal/other requirements kept?
+  why_it_matters: Part B legal_copies must be filled by the plant.
+  fills_part_b_field: organisation_context.legal_copies
+  priority: 3
+- id: Q07
+  question: Provide MSDS references and compositions for each acid/alkali/benzol service in scope.
+  why_it_matters: Part A cannot state plant compositions (R4).
+  fills_part_b_field: organisation_context.substances_on_site
+  priority: 1

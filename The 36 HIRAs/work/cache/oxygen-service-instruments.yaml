@@ -1,0 +1,13 @@
+term: Oxygen service instruments
+key_facts:
+- Oxygen enriches combustion; oil/grease in O2 systems can ignite violently.
+- O2-compatible, clean, oil-free tools/parts required (EIGA/CGA practice).
+- Non-sparking tools and no hot work near open O2 systems.
+sources:
+- url: https://www.eiga.eu/uploads/documents/DOC_13_20_Oxygen_Pipeline_and_Piping_Systems.pdf
+  publisher: EIGA Doc 13/20 – Oxygen piping systems
+  date_read: '2026-11-29'
+- url: https://encyclopedia.airliquide.com/oxygen
+  publisher: Air Liquide – Oxygen encyclopedia
+  date_read: '2026-11-29'
+researched_on: '2026-11-29'
