@@ -13,7 +13,7 @@ authors = [
     {name = "Aryan Nair", email = "work23aryan@gmail.com"}
 ]
 dependencies = [
-    "fastapi>=0.110.0",
+    "fastapi>=0.115.0",
     "uvicorn[standard]>=0.27.0",
     "python-multipart>=0.0.9",
     "pydantic>=2.6.0",
@@ -38,3 +38,4 @@ where = ["src"]
 pythonpath = ["src"]
 testpaths = ["tests"]
 addopts = "-q"
+asyncio_default_fixture_loop_scope = "function"
