@@ -227,14 +227,33 @@ class ReasonerPathAgent:
         seen_ids: set[str] = set()
 
         with StageTimer("retrieval", timings=timings):
-            for sub_q in queries:
-                sub_chunks = self.qa_engine.retrieve_relevant_chunks(sub_q, top_k=4)
+            primary_chunks = self.qa_engine.retrieve_relevant_chunks(question, top_k=5)
+            for chunk in primary_chunks:
+                if chunk.chunk_id not in seen_ids:
+                    seen_ids.add(chunk.chunk_id)
+                    merged_chunks.append(chunk)
+
+            primary_doc_id = merged_chunks[0].doc_id if merged_chunks else None
+            if primary_doc_id:
+                doc_siblings = self.qa_engine.store.query(
+                    query_text=question,
+                    top_k=8,
+                    doc_id=primary_doc_id,
+                    source_tier="hira_verbatim",
+                )
+                for sib in doc_siblings:
+                    if sib.chunk_id not in seen_ids:
+                        seen_ids.add(sib.chunk_id)
+                        merged_chunks.append(sib)
+
+            for sub_q in queries[1:]:
+                sub_chunks = self.qa_engine.retrieve_relevant_chunks(sub_q, top_k=3)
                 for chunk in sub_chunks:
                     if chunk.chunk_id not in seen_ids:
                         seen_ids.add(chunk.chunk_id)
                         merged_chunks.append(chunk)
 
-        selected_chunks = merged_chunks[:6]
+        selected_chunks = merged_chunks[:7]
         answer = self.qa_engine.answer_from_chunks(
             question=question,
             chunks=selected_chunks,

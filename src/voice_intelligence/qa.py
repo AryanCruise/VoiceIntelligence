@@ -12,7 +12,10 @@ from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
 NOT_FOUND_MESSAGE = "Not found in documents, ask your supervisor."
 
 _DOC_ID_RE = re.compile(r"\b(QSHE-H-C&I-G-\d{2})\b", re.IGNORECASE)
-_HIRA_NUM_RE = re.compile(r"\bhira[\s_-]*(\d{1,2})\b", re.IGNORECASE)
+_HIRA_NUM_RE = re.compile(
+    r"(?:\b(?:hira|doc(?:ument)?|g)[\s_-]*(\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)\s+(?:hira|doc(?:ument)?)\b)",
+    re.IGNORECASE,
+)
 _WORD_RE = re.compile(r"[a-z0-9]+(?:[-&./][a-z0-9]+)*")
 
 _QUERY_STOPWORDS = frozenset(
@@ -148,9 +151,11 @@ def extract_target_doc_id(question: str) -> str | None:
 
     num_match = _HIRA_NUM_RE.search(question)
     if num_match:
-        num = int(num_match.group(1))
-        if 1 <= num <= 36:
-            return f"QSHE-H-C&I-G-{num:02d}"
+        raw_num = num_match.group(1) or num_match.group(2)
+        if raw_num:
+            num = int(raw_num)
+            if 1 <= num <= 36:
+                return f"QSHE-H-C&I-G-{num:02d}"
     return None
 
 
@@ -209,7 +214,26 @@ class GroundedQAEngine:
                 scored.append((combined, chunk))
 
         scored.sort(key=lambda item: item[0], reverse=True)
-        return [chunk for _, chunk in scored[:top_k]]
+        top_chunks = [chunk for _, chunk in scored[:top_k]]
+
+        if top_chunks and target_doc_id is None:
+            primary_doc_id = top_chunks[0].doc_id
+            sibling_candidates = self.store.query(
+                query_text=question,
+                top_k=8,
+                doc_id=primary_doc_id,
+                source_tier="hira_verbatim",
+            )
+            seen_ids = {c.chunk_id for c in top_chunks}
+            siblings_to_add: list[RetrievedChunk] = []
+            for sib in sibling_candidates:
+                if sib.chunk_id not in seen_ids:
+                    seen_ids.add(sib.chunk_id)
+                    siblings_to_add.append(sib)
+            merged = [top_chunks[0]] + siblings_to_add + top_chunks[1:]
+            return merged[: max(top_k, 5)]
+
+        return top_chunks
 
     def build_user_prompt(self, question: str, chunks: list[RetrievedChunk]) -> str:
         blocks: list[str] = [
