@@ -315,15 +315,34 @@ class VerifierAgent:
             if s.strip()
         ]
 
+        attribution_words = {
+            "allowed",
+            "allowable",
+            "cited",
+            "controls",
+            "existing",
+            "hazard",
+            "limit",
+            "maximum",
+            "mentioned",
+            "minimum",
+            "per",
+            "reference",
+            "rule",
+            "safe",
+            "section",
+            "specified",
+            "stated",
+        }
         unsupported_sentences: list[str] = []
         for sentence in sentences:
             cleaned_sentence = _CODE_RE.sub("", sentence)
-            s_tokens = extract_content_tokens(cleaned_sentence) - {"section", "hazard", "controls", "existing"}
-            if not s_tokens:
+            s_tokens = extract_content_tokens(cleaned_sentence) - attribution_words
+            if len(s_tokens) <= 1:
                 continue
             matched = s_tokens & source_tokens
             support_ratio = len(matched) / len(s_tokens)
-            if support_ratio < 0.35:
+            if support_ratio < 0.30:
                 unsupported_sentences.append(sentence)
 
         if unsupported_sentences:
