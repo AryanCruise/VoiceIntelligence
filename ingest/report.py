@@ -236,7 +236,14 @@ def format_checkpoint_text(report: dict[str, Any]) -> str:
     if report.get("meta"):
         lines.append(f"meta: {json.dumps(report['meta'], default=str)}")
     if report.get("indexes"):
-        lines.append(f"indexes: {json.dumps(report['indexes'], default=str)}")
+        lines.append("indexes:")
+        for idx in report["indexes"]:
+            lines.append(
+                f"  - {idx.get('name')}: label={idx.get('label')} "
+                f"property={idx.get('property')} dim={idx.get('dimension')} "
+                f"sim={idx.get('similarity')} state={idx.get('state')} "
+                f"pop={idx.get('populationPercent')}"
+            )
     lines.append(f"manifest: {report.get('manifest')}")
     lines.append(f"timings: {json.dumps(report.get('timings') or {})}")
     return "\n".join(lines) + "\n"

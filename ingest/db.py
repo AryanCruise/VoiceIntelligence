@@ -17,7 +17,9 @@ log = logging.getLogger(__name__)
 
 META_ID = "meta"
 VECTOR_INDEX = "anchor_embedding"
+DOC_VECTOR_INDEX = "doc_embedding"
 FULLTEXT_INDEX = "anchor_text_ft"
+INDEX_NAMES = (VECTOR_INDEX, DOC_VECTOR_INDEX, FULLTEXT_INDEX)
 
 
 def connect(settings: Settings):
@@ -75,14 +77,79 @@ def read_meta(settings: Settings) -> dict[str, Any] | None:
         driver.close()
 
 
+def _models_compatible(a: str | None, b: str | None) -> bool:
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    return a.split("/")[-1] == b.split("/")[-1]
+
+
 def _meta_matches(settings: Settings, meta: dict[str, Any], model_name: str) -> bool:
     return (
-        meta.get("embedding_model") == model_name
+        _models_compatible(meta.get("embedding_model"), model_name)
         and int(meta.get("dimension") or 0) == settings.embedding_dim
         and meta.get("similarity") == settings.similarity
         and meta.get("tmpl_version") == settings.tmpl_version
         and meta.get("schema_version") == settings.schema_version
+        and meta.get("anchor_embedding_index") == VECTOR_INDEX
+        and meta.get("doc_embedding_index") == DOC_VECTOR_INDEX
     )
+
+
+def _vector_index_config(session, name: str) -> dict[str, Any] | None:
+    """Return dimension/similarity/state for a vector index, or None if missing."""
+    row = session.run(
+        """
+        SHOW VECTOR INDEXES
+        YIELD name, state, populationPercent, options, labelsOrTypes, properties
+        WHERE name = $name
+        RETURN name, state, populationPercent, options, labelsOrTypes, properties
+        """,
+        name=name,
+    ).single()
+    if not row:
+        return None
+    options = row.get("options") or {}
+    cfg = options.get("indexConfig") or options.get("indexProvider") or {}
+    # Neo4j stores config under indexConfig keys like `vector.dimensions`
+    if isinstance(options, dict) and "indexConfig" in options:
+        cfg = options["indexConfig"] or {}
+    dim = cfg.get("`vector.dimensions`")
+    if dim is None:
+        dim = cfg.get("vector.dimensions")
+    sim = cfg.get("`vector.similarity_function`")
+    if sim is None:
+        sim = cfg.get("vector.similarity_function")
+    return {
+        "name": row["name"],
+        "state": row.get("state"),
+        "populationPercent": row.get("populationPercent"),
+        "dimension": int(dim) if dim is not None else None,
+        "similarity": sim,
+        "labels": list(row.get("labelsOrTypes") or []),
+        "properties": list(row.get("properties") or []),
+    }
+
+
+def _assert_vector_index_matches_config(
+    session, name: str, settings: Settings
+) -> None:
+    info = _vector_index_config(session, name)
+    if info is None:
+        return
+    if info.get("dimension") is not None and info["dimension"] != settings.embedding_dim:
+        raise RuntimeError(
+            f"Vector index '{name}' has dimension {info['dimension']} but config "
+            f"has {settings.embedding_dim}. Pass --rebuild to recreate indexes."
+        )
+    if info.get("similarity") is not None and str(info["similarity"]).lower() != str(
+        settings.similarity
+    ).lower():
+        raise RuntimeError(
+            f"Vector index '{name}' has similarity '{info['similarity']}' but config "
+            f"has '{settings.similarity}'. Pass --rebuild to recreate indexes."
+        )
 
 
 def init_schema(
@@ -103,24 +170,47 @@ def init_schema(
         FAKE_MODEL if settings.embed_tier == "fake" else settings.embedding_model
     )
     existing = read_meta(settings)
-    if existing and not _meta_matches(settings, existing, model) and not rebuild:
-        raise RuntimeError(
-            "Configured embedding/schema settings differ from Meta node. "
-            "Pass --rebuild to drop and recreate indexes."
+    # Allow first upgrade from Meta that lacks the new index fields without --rebuild
+    if existing and not rebuild:
+        core_ok = (
+            _models_compatible(existing.get("embedding_model"), model)
+            and int(existing.get("dimension") or 0) == settings.embedding_dim
+            and existing.get("similarity") == settings.similarity
+            and existing.get("tmpl_version") == settings.tmpl_version
+            and existing.get("schema_version") == settings.schema_version
         )
+        if not core_ok:
+            raise RuntimeError(
+                "Configured embedding/schema settings differ from Meta node. "
+                "Pass --rebuild to drop and recreate indexes."
+            )
+        # Preserve the model string already recorded on Meta (e.g. provider slug)
+        model = existing.get("embedding_model") or model
+        # If Meta already records both indexes, full match is required
+        if existing.get("doc_embedding_index") and not _meta_matches(
+            settings, existing, model
+        ):
+            raise RuntimeError(
+                "Configured embedding/schema settings differ from Meta node. "
+                "Pass --rebuild to drop and recreate indexes."
+            )
 
     driver = connect(settings)
     report: dict[str, Any] = {"actions": [], "meta": {}}
     try:
         with driver.session(database=_db(settings)) as session:
             if rebuild:
-                for name in (VECTOR_INDEX, FULLTEXT_INDEX):
+                for name in INDEX_NAMES:
                     session.run(f"DROP INDEX {name} IF EXISTS").consume()
                     report["actions"].append(f"dropped index {name}")
                 session.run(
                     "MATCH (m:Meta {id: $id}) DETACH DELETE m", id=META_ID
                 ).consume()
                 report["actions"].append("deleted Meta")
+
+            # Existing indexes must match config dim/similarity
+            for vname in (VECTOR_INDEX, DOC_VECTOR_INDEX):
+                _assert_vector_index_matches_config(session, vname, settings)
 
             session.run(
                 "CREATE CONSTRAINT anchor_id IF NOT EXISTS "
@@ -150,6 +240,22 @@ def init_schema(
 
             session.run(
                 f"""
+                CREATE VECTOR INDEX {DOC_VECTOR_INDEX} IF NOT EXISTS
+                FOR (d:Document) ON (d.embedding)
+                OPTIONS {{
+                  indexConfig: {{
+                    `vector.dimensions`: $dim,
+                    `vector.similarity_function`: $sim
+                  }}
+                }}
+                """,
+                dim=settings.embedding_dim,
+                sim=settings.similarity,
+            ).consume()
+            report["actions"].append(f"ensured vector index {DOC_VECTOR_INDEX}")
+
+            session.run(
+                f"""
                 CREATE FULLTEXT INDEX {FULLTEXT_INDEX} IF NOT EXISTS
                 FOR (a:Anchor) ON EACH [a.card, a.name, a.aliases_text, a.id]
                 OPTIONS {{
@@ -168,7 +274,9 @@ def init_schema(
                     m.dimension = $dim,
                     m.similarity = $sim,
                     m.tmpl_version = $tmpl,
-                    m.schema_version = $schema
+                    m.schema_version = $schema,
+                    m.anchor_embedding_index = $anchor_idx,
+                    m.doc_embedding_index = $doc_idx
                 """,
                 id=META_ID,
                 model=model,
@@ -176,6 +284,8 @@ def init_schema(
                 sim=settings.similarity,
                 tmpl=settings.tmpl_version,
                 schema=settings.schema_version,
+                anchor_idx=VECTOR_INDEX,
+                doc_idx=DOC_VECTOR_INDEX,
             ).consume()
             report["meta"] = {
                 "id": META_ID,
@@ -184,14 +294,19 @@ def init_schema(
                 "similarity": settings.similarity,
                 "tmpl_version": settings.tmpl_version,
                 "schema_version": settings.schema_version,
+                "anchor_embedding_index": VECTOR_INDEX,
+                "doc_embedding_index": DOC_VECTOR_INDEX,
             }
             report["connectivity"] = {
                 "components": info.get("components"),
                 "database": info.get("database"),
             }
-        return report
+        # Wait outside the write session so population can finish
     finally:
         driver.close()
+
+    report["indexes"] = wait_indexes(settings)
+    return report
 
 
 def _batches(rows: Sequence[Any], size: int) -> Iterable[Sequence[Any]]:
@@ -246,7 +361,10 @@ def load_graph(
         raise RuntimeError(
             "Graph Meta is fake; refusing real embeddings without rebuild"
         )
-    if meta.get("embedding_model") != FAKE_MODEL and model == FAKE_MODEL:
+    if (
+        meta.get("embedding_model") != FAKE_MODEL
+        and model == FAKE_MODEL
+    ):
         raise RuntimeError(
             "Graph Meta is real; refusing fake embeddings without rebuild"
         )
@@ -472,18 +590,79 @@ def _cleanup_and_degrees_tx(tx) -> None:
     )
 
 
-def wait_indexes(settings: Settings) -> list[dict[str, Any]]:
+def list_index_status(
+    settings: Settings, session=None
+) -> list[dict[str, Any]]:
+    """Index status for manifest/report: name, label, property, dim, similarity, state."""
+
+    def _query(sess) -> list[dict[str, Any]]:
+        rows = sess.run(
+            """
+            SHOW INDEXES
+            YIELD name, type, state, populationPercent, labelsOrTypes, properties, options
+            WHERE name IN $names
+            RETURN name, type, state, populationPercent, labelsOrTypes, properties, options
+            """,
+            names=list(INDEX_NAMES),
+        ).data()
+        out: list[dict[str, Any]] = []
+        for row in rows:
+            options = row.get("options") or {}
+            cfg = options.get("indexConfig") or {}
+            dim = cfg.get("`vector.dimensions`")
+            if dim is None:
+                dim = cfg.get("vector.dimensions")
+            sim = cfg.get("`vector.similarity_function`")
+            if sim is None:
+                sim = cfg.get("vector.similarity_function")
+            labels = list(row.get("labelsOrTypes") or [])
+            props = list(row.get("properties") or [])
+            out.append(
+                {
+                    "name": row["name"],
+                    "type": row.get("type"),
+                    "label": labels[0] if labels else None,
+                    "labels": labels,
+                    "property": props[0] if props else None,
+                    "properties": props,
+                    "dimension": int(dim) if dim is not None else None,
+                    "similarity": sim,
+                    "state": row.get("state"),
+                    "populationPercent": row.get("populationPercent"),
+                }
+            )
+        return out
+
+    if session is not None:
+        return _query(session)
     driver = connect(settings)
     try:
-        with driver.session(database=_db(settings)) as session:
-            return session.run(
-                "SHOW INDEXES YIELD name, type, state, populationPercent "
-                "WHERE name IN $names "
-                "RETURN name, type, state, populationPercent",
-                names=[VECTOR_INDEX, FULLTEXT_INDEX],
-            ).data()
+        with driver.session(database=_db(settings)) as sess:
+            return _query(sess)
     finally:
         driver.close()
+
+
+def wait_indexes(settings: Settings) -> list[dict[str, Any]]:
+    """Wait/report status for anchor_embedding, doc_embedding, and fulltext."""
+    import time
+
+    deadline = time.time() + 120
+    last: list[dict[str, Any]] = []
+    while time.time() < deadline:
+        last = list_index_status(settings)
+        by_name = {r["name"]: r for r in last}
+        needed = {VECTOR_INDEX, DOC_VECTOR_INDEX, FULLTEXT_INDEX}
+        if needed <= set(by_name):
+            all_online = all(
+                by_name[n].get("state") == "ONLINE"
+                and float(by_name[n].get("populationPercent") or 0) >= 100.0
+                for n in needed
+            )
+            if all_online:
+                return last
+        time.sleep(0.5)
+    return last
 
 
 def stats(settings: Settings) -> dict[str, Any]:
@@ -628,8 +807,75 @@ def verify(
                     bool(top and top.get("key") == "impulse-line"),
                     str(dict(top) if top else {}),
                 )
+                # Oversampled low-level search: Document nodes must not crowd out the Term
+                oversampled = session.run(
+                    f"""
+                    CALL db.index.vector.queryNodes('{VECTOR_INDEX}', 60, $vec)
+                    YIELD node, score
+                    RETURN node.id AS id, node.key AS key,
+                           labels(node) AS labels, score
+                    """,
+                    vec=impulse_node["e"],
+                ).data()
+                non_docs = [
+                    r for r in oversampled if "Document" not in (r.get("labels") or [])
+                ]
+                found = any(r.get("key") == "impulse-line" for r in oversampled)
+                found_filtered = any(r.get("key") == "impulse-line" for r in non_docs)
+                ok(
+                    "impulse_line_k60_filter_docs",
+                    found and found_filtered,
+                    f"in_k60={found} after_filter_docs={found_filtered} "
+                    f"k60={len(oversampled)} non_docs={len(non_docs)}",
+                )
             else:
                 ok("impulse_line_top1", False, "impulse-line term missing")
+                ok("impulse_line_k60_filter_docs", False, "impulse-line term missing")
+
+            # Document-only vector index
+            doc_idx = _vector_index_config(session, DOC_VECTOR_INDEX)
+            ok(
+                "doc_embedding_online",
+                bool(
+                    doc_idx
+                    and doc_idx.get("state") == "ONLINE"
+                    and float(doc_idx.get("populationPercent") or 0) >= 100.0
+                ),
+                json.dumps(doc_idx, default=str) if doc_idx else "missing",
+            )
+
+            docs = session.run(
+                """
+                MATCH (d:Document)
+                WHERE d.embedding IS NOT NULL
+                RETURN d.id AS id, d.embedding AS embedding
+                """
+            ).data()
+            doc_self = 0
+            non_doc_hits = 0
+            for row in docs:
+                hit = session.run(
+                    f"""
+                    CALL db.index.vector.queryNodes('{DOC_VECTOR_INDEX}', 1, $vec)
+                    YIELD node, score
+                    RETURN node.id AS id, labels(node) AS labels, score
+                    """,
+                    vec=row["embedding"],
+                ).single()
+                if hit and hit["id"] == row["id"]:
+                    doc_self += 1
+                if hit and "Document" not in (hit.get("labels") or []):
+                    non_doc_hits += 1
+            ok(
+                "doc_embedding_self_retrieval",
+                len(docs) > 0 and doc_self == len(docs),
+                f"{doc_self}/{len(docs)} Document top-1 self hits",
+            )
+            ok(
+                "doc_embedding_only_documents",
+                non_doc_hits == 0 and len(docs) > 0,
+                f"non_document_top_hits={non_doc_hits}",
+            )
 
             co = session.run(
                 """
