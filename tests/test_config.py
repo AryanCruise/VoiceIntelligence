@@ -16,7 +16,7 @@ def test_default_settings_load_cleanly(monkeypatch: pytest.MonkeyPatch) -> None:
     assert settings.sarvam_tts_speaker == "shubh"
     assert settings.sarvam_translate_model == "mayura:v1"
     assert settings.llm_provider == "sarvam"
-    assert settings.active_fast_model == "sarvam-105b"
+    assert settings.active_fast_model == "sarvam-105b-conversations"
     assert settings.chroma_collection_name == "hira_knowledge"
     assert settings.hira_data_dir == Path("The 36 HIRAs")
 
@@ -24,8 +24,8 @@ def test_default_settings_load_cleanly(monkeypatch: pytest.MonkeyPatch) -> None:
 def test_provider_model_resolution() -> None:
     sarvam_settings = Settings(_env_file=None, llm_provider="SARVAM")
     assert sarvam_settings.llm_provider == "sarvam"
-    assert sarvam_settings.active_fast_model == "sarvam-105b"
-    assert sarvam_settings.active_reasoner_model == "sarvam-105b"
+    assert sarvam_settings.active_fast_model == "sarvam-105b-conversations"
+    assert sarvam_settings.active_reasoner_model == "sarvam-105b-conversations"
 
     openai_settings = Settings(_env_file=None, llm_provider="OPENAI")
     assert openai_settings.llm_provider == "openai"

@@ -24,8 +24,8 @@ def test_health_endpoint_returns_expected_config() -> None:
     assert payload["version"] == __version__
     assert payload["environment"] == "test"
     assert payload["llm_provider"] == "sarvam"
-    assert payload["fast_model"] == "sarvam-105b"
-    assert payload["reasoner_model"] == "sarvam-105b"
+    assert payload["fast_model"] == "sarvam-105b-conversations"
+    assert payload["reasoner_model"] == "sarvam-105b-conversations"
     assert payload["sarvam_stt_model"] == "saaras:v3"
     assert payload["sarvam_tts_model"] == "bulbul:v3"
     assert payload["sarvam_key_configured"] is True

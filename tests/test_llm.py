@@ -22,7 +22,8 @@ def test_configurable_llm_client_sarvam_and_openai_via_mock_transport() -> None:
         assert request.url.path == "/v1/chat/completions"
         assert request.headers["api-subscription-key"] == "sarvam_test_key"
         body = json.loads(request.content.decode("utf-8"))
-        assert body["model"] == "sarvam-105b"
+        assert body["model"] == "sarvam-105b-conversations"
+        assert body["max_tokens"] == 1024
         return httpx.Response(
             200,
             json={

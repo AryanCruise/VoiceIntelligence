@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     sarvam_translate_model: str = Field(default="mayura:v1")
     sarvam_tts_model: str = Field(default="bulbul:v3")
     sarvam_tts_speaker: str = Field(default="shubh")
-    sarvam_chat_model: str = Field(default="sarvam-105b")
+    sarvam_chat_model: str = Field(default="sarvam-105b-conversations")
 
     llm_provider: LLMProviderType = Field(default="sarvam")
 

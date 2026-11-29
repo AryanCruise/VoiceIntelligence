@@ -110,14 +110,17 @@ class ConfigurableLLMClient:
                 "api-subscription-key": self.settings.sarvam_api_key,
                 "Content-Type": "application/json",
             }
-            payload = {
+            payload: dict[str, Any] = {
                 "model": model,
                 "temperature": 0.0,
+                "max_tokens": 1024,
                 "messages": [
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
                 ],
             }
+            if model == "sarvam-105b":
+                payload["reasoning_effort"] = "low"
             response = self._http_client.post(url, headers=headers, json=payload)
             if response.status_code != 200:
                 raise LLMError(f"Sarvam chat HTTP {response.status_code}: {response.text}")
@@ -126,14 +129,18 @@ class ConfigurableLLMClient:
             return extract_json_object(str(content))
 
         client = SarvamAI(api_subscription_key=self.settings.sarvam_api_key)
-        res = client.chat.completions(
-            model=model,
-            temperature=0.0,
-            messages=[
+        kwargs: dict[str, Any] = {
+            "model": model,
+            "temperature": 0.0,
+            "max_tokens": 1024,
+            "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-        )
+        }
+        if model == "sarvam-105b":
+            kwargs["reasoning_effort"] = "low"
+        res = client.chat.completions(**kwargs)
         content = res.choices[0].message.content or ""
         return extract_json_object(str(content))
 
