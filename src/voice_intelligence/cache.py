@@ -241,16 +241,21 @@ def has_negation(text: str) -> bool:
 
 
 def canonicalize_query_tokens(text: str) -> list[str]:
-    norm_text = normalize_doc_references(text).lower()
-    raw_tokens = _WORD_TOKEN_RE.findall(norm_text)
+    norm_text = normalize_doc_references(text)
+    norm_text = _MACHINE_OR_CODE_ID_RE.sub(" ", norm_text)
+    norm_text = _NUMBER_TOKEN_RE.sub(" ", norm_text)
+    lowered = norm_text.lower()
+    raw_tokens = _WORD_TOKEN_RE.findall(lowered)
     canonical: list[str] = []
     for tok in raw_tokens:
+        if tok in _NEGATION_TOKENS:
+            continue
         mapped = _CANONICAL_SYNONYMS.get(tok, tok)
-        if not mapped or mapped in _SEMANTIC_STOPWORDS:
+        if not mapped or mapped in _SEMANTIC_STOPWORDS or mapped in _NEGATION_TOKENS:
             continue
         canonical.append(mapped)
     if not canonical:
-        return [t for t in raw_tokens if t]
+        return [t for t in raw_tokens if t and t not in _NEGATION_TOKENS]
     return canonical
 
 

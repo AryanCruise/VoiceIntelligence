@@ -1,5 +1,9 @@
 from pathlib import Path
+from typing import Any
 
+from fastapi.testclient import TestClient
+
+from voice_intelligence.agents import HIRAOrchestrator
 from voice_intelligence.cache import (
     DiskEmbeddingCache,
     HIRACacheManager,
@@ -7,8 +11,14 @@ from voice_intelligence.cache import (
     compute_corpus_hash,
     extract_hira_concept_key,
 )
+from voice_intelligence.config import Settings
+from voice_intelligence.ingest import ingest_hiras
+from voice_intelligence.llm import ConfigurableLLMClient
+from voice_intelligence.main import create_app
 from voice_intelligence.qa import NOT_FOUND_MESSAGE, Citation, GroundedAnswer
-from voice_intelligence.store import RetrievedChunk
+from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
+from voice_intelligence.translate import SarvamTranslator
+from voice_intelligence.voice import SarvamVoiceClient
 
 
 def _sample_verified_answer(question: str, doc_id: str = "QSHE-H-C&I-G-01") -> GroundedAnswer:
@@ -160,3 +170,98 @@ def test_corpus_hash_mismatch_and_ttl_expiry_guards() -> None:
     )
     assert expired_res.passed is False
     assert expired_res.reason == "ttl_expired"
+
+
+def test_end_to_end_orchestrator_cache_and_metrics_endpoint(tmp_path: Path) -> None:
+    settings = Settings(_env_file=None, llm_provider="mock", cache_dir=tmp_path)
+    store = HIRAChromaStore(collection_name="test_e2e_cache_orch", in_memory=True)
+    ingest_hiras(data_dir=Path("The 36 HIRAs"), limit=3, store=store)
+
+    llm_call_count = 0
+
+    def counting_responder(sys_prompt: str, user_prompt: str, model: str) -> dict[str, Any]:
+        nonlocal llm_call_count
+        llm_call_count += 1
+        return {
+            "found": True,
+            "answer_en": "In QSHE-H-C&I-G-01, CO concentration should be less than 50 ppm for 15 minutes.",
+            "citations": [
+                {
+                    "doc_id": "QSHE-H-C&I-G-01",
+                    "section": "5.0 Hazard 1",
+                    "quote": "CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).",
+                }
+            ],
+        }
+
+    cache_mgr = HIRACacheManager(
+        cache_dir=tmp_path,
+        data_dir=Path("The 36 HIRAs"),
+        enabled=True,
+        hit_threshold=0.88,
+        safety_threshold="0.90",
+        ttl_hours=24.0,
+        persist=False,
+    )
+    orchestrator = HIRAOrchestrator(
+        store=store,
+        llm_client=ConfigurableLLMClient(settings=settings, custom_responder=counting_responder),
+        cache_manager=cache_mgr,
+    )
+    app = create_app(
+        settings=settings,
+        voice_client=SarvamVoiceClient(settings=settings, mock_mode=True),
+        orchestrator=orchestrator,
+        translator=SarvamTranslator(settings=settings, mock_mode=True),
+        cache_manager=cache_mgr,
+    )
+    client = TestClient(app)
+
+    r1 = client.post(
+        "/qa/ask",
+        json={"question": "What is the Carbon Monoxide (CO) concentration limit in ppm in QSHE-H-C&I-G-01?"},
+    )
+    assert r1.status_code == 200
+    d1 = r1.json()
+    assert d1["cache_status"] == "miss"
+    assert llm_call_count == 1
+
+    r2 = client.post(
+        "/qa/ask",
+        json={"question": "What is the Carbon Monoxide (CO) concentration limit in ppm in QSHE-H-C&I-G-01?"},
+    )
+    assert r2.status_code == 200
+    d2 = r2.json()
+    assert d2["cache_status"] == "hit"
+    assert d2["cache_layer"] == "exact"
+    assert d2["tokens_saved"] > 0
+    assert llm_call_count == 1
+
+    r3 = client.post(
+        "/qa/ask",
+        json={"question": "In HIRA 1, what is the safe CO concentration limit in ppm?"},
+    )
+    assert r3.status_code == 200
+    d3 = r3.json()
+    assert d3["cache_status"] == "hit"
+    assert d3["cache_layer"] == "semantic"
+    assert llm_call_count == 1
+
+    r4 = client.post(
+        "/qa/ask",
+        json={"question": "What is the Carbon Monoxide (CO) concentration limit in ppm in QSHE-H-C&I-G-02?"},
+    )
+    assert r4.status_code == 200
+    d4 = r4.json()
+    assert d4["cache_status"] == "guard_rejected"
+    assert llm_call_count == 2
+
+    metrics_res = client.get("/metrics/cache")
+    assert metrics_res.status_code == 200
+    m = metrics_res.json()
+    assert m["total_requests"] == 4
+    assert m["hits_exact"] == 1
+    assert m["hits_semantic"] == 1
+    assert m["guard_rejections"] == 1
+    assert m["guard_rejection_reasons"]["id_mismatch"] == 1
+    assert m["total_tokens_saved"] > 0

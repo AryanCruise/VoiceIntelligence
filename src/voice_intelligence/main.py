@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 
 from voice_intelligence import __version__
 from voice_intelligence.agents import HIRAOrchestrator
+from voice_intelligence.cache import CacheMetrics, HIRACacheManager
 from voice_intelligence.config import Settings, get_settings
 from voice_intelligence.ingest import ingest_hiras
 from voice_intelligence.llm import ConfigurableLLMClient, LLMError
@@ -52,6 +53,10 @@ class VoiceQAResult(BaseModel):
     agent_path: str
     verified: bool
     verification_reason: str
+    cache_status: str = Field(default="miss")
+    cache_layer: str = Field(default="none")
+    cache_similarity: float = Field(default=0.0)
+    tokens_saved: int = Field(default=0)
     audio_base64: str
     timings_ms: dict[str, float] = Field(default_factory=dict)
 
@@ -92,16 +97,37 @@ def create_app(
     voice_client: SarvamVoiceClient | None = None,
     orchestrator: HIRAOrchestrator | None = None,
     translator: SarvamTranslator | None = None,
+    cache_manager: HIRACacheManager | None = None,
 ) -> FastAPI:
     resolved_settings = settings or get_settings()
     configure_logging(resolved_settings.log_level)
     logger = get_logger("app")
+
+    shared_cache = cache_manager or HIRACacheManager(
+        cache_dir=resolved_settings.cache_dir,
+        data_dir=resolved_settings.hira_data_dir,
+        enabled=resolved_settings.cache_enabled,
+        hit_threshold=resolved_settings.cache_hit_threshold,
+        safety_threshold=resolved_settings.cache_safety_threshold,
+        ttl_hours=resolved_settings.cache_ttl_hours,
+        persist=(settings is None),
+    )
+
+    if orchestrator is not None and orchestrator.cache_manager is None and cache_manager is not None:
+        orchestrator.cache_manager = shared_cache
 
     app = FastAPI(
         title="Plant Voice Intelligence",
         description="Voice-first HIRA/SOP safety assistant for manufacturing plant workers",
         version=__version__,
     )
+
+    def _default_orchestrator_with_cache(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
+        orch = get_orchestrator(cfg)
+        orch.cache_manager = shared_cache
+        return orch
+
+    app.dependency_overrides[get_orchestrator] = _default_orchestrator_with_cache
 
     if settings is not None:
         app.dependency_overrides[get_settings] = lambda: resolved_settings
@@ -111,6 +137,10 @@ def create_app(
         app.dependency_overrides[get_orchestrator] = lambda: orchestrator
     if translator is not None:
         app.dependency_overrides[get_translator] = lambda: translator
+
+    @app.get("/metrics/cache", response_model=CacheMetrics, tags=["system", "cache"])
+    def cache_metrics_endpoint() -> CacheMetrics:
+        return shared_cache.get_metrics()
 
     @app.get("/", response_class=HTMLResponse, tags=["frontend"])
     def serve_frontend() -> HTMLResponse:
@@ -309,6 +339,10 @@ def create_app(
                 agent_path=qa_res.agent_path,
                 verified=qa_res.verified,
                 verification_reason=qa_res.verification_reason,
+                cache_status=qa_res.cache_status,
+                cache_layer=qa_res.cache_layer,
+                cache_similarity=qa_res.cache_similarity,
+                tokens_saved=qa_res.tokens_saved,
                 audio_base64=tts_res.audio_base64,
                 timings_ms=timings,
             )

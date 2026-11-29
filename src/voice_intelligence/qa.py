@@ -131,6 +131,10 @@ class GroundedAnswer(BaseModel):
     agent_path: Literal["fast", "reasoner"] = Field(default="fast")
     verified: bool = Field(default=True)
     verification_reason: str = Field(default="verified")
+    cache_status: str = Field(default="miss")
+    cache_layer: str = Field(default="none")
+    cache_similarity: float = Field(default=0.0)
+    tokens_saved: int = Field(default=0)
     rules_checked: list[str] = Field(
         default_factory=lambda: ["R1", "R3", "R4", "R5", "R6", "R7"]
     )
