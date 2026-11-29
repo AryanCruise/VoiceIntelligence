@@ -120,6 +120,9 @@ class GroundedAnswer(BaseModel):
     question: str
     found: bool
     answer_en: str
+    translated_answer: str = Field(default="")
+    detected_language_code: str = Field(default="en-IN")
+    protected_terms: list[str] = Field(default_factory=list)
     citations: list[Citation] = Field(default_factory=list)
     agent_path: Literal["fast", "reasoner"] = Field(default="fast")
     verified: bool = Field(default=True)

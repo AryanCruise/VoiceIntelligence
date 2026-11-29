@@ -1,4 +1,5 @@
 import base64
+import json
 from pathlib import Path
 from typing import Any
 
@@ -12,10 +13,11 @@ from voice_intelligence.llm import ConfigurableLLMClient
 from voice_intelligence.main import create_app
 from voice_intelligence.qa import NOT_FOUND_MESSAGE
 from voice_intelligence.store import HIRAChromaStore
+from voice_intelligence.translate import SarvamTranslator
 from voice_intelligence.voice import SarvamVoiceClient, generate_silent_wav_bytes
 
 
-def _build_test_dependencies() -> tuple[SarvamVoiceClient, HIRAOrchestrator]:
+def _build_test_dependencies() -> tuple[SarvamVoiceClient, HIRAOrchestrator, SarvamTranslator]:
     sample_wav = generate_silent_wav_bytes(duration_ms=50)
     encoded_wav = base64.b64encode(sample_wav).decode("ascii")
 
@@ -29,6 +31,16 @@ def _build_test_dependencies() -> tuple[SarvamVoiceClient, HIRAOrchestrator]:
                     "language_code": "hi-IN",
                 },
             )
+        if request.url.path == "/translate":
+            body = json.loads(request.content.decode("utf-8"))
+            return httpx.Response(
+                200,
+                json={
+                    "request_id": "req_tr_qa",
+                    "translated_text": f"अनुवाद: {body['input']}",
+                    "source_language_code": "en-IN",
+                },
+            )
         if request.url.path == "/text-to-speech":
             return httpx.Response(
                 200,
@@ -37,10 +49,9 @@ def _build_test_dependencies() -> tuple[SarvamVoiceClient, HIRAOrchestrator]:
         return httpx.Response(404)
 
     settings = Settings(_env_file=None, sarvam_api_key="test_key", llm_provider="mock")
-    voice_client = SarvamVoiceClient(
-        settings=settings,
-        http_client=httpx.Client(transport=httpx.MockTransport(sarvam_handler)),
-    )
+    http_client = httpx.Client(transport=httpx.MockTransport(sarvam_handler))
+    voice_client = SarvamVoiceClient(settings=settings, http_client=http_client)
+    translator = SarvamTranslator(settings=settings, http_client=http_client)
 
     store = HIRAChromaStore(collection_name="test_endpoint_qa", in_memory=True)
     ingest_hiras(data_dir=Path("The 36 HIRAs"), limit=3, store=store)
@@ -60,15 +71,16 @@ def _build_test_dependencies() -> tuple[SarvamVoiceClient, HIRAOrchestrator]:
 
     llm_client = ConfigurableLLMClient(settings=settings, custom_responder=llm_responder)
     orchestrator = HIRAOrchestrator(store=store, llm_client=llm_client)
-    return voice_client, orchestrator
+    return voice_client, orchestrator, translator
 
 
 def test_post_qa_ask_endpoint_returns_verified_answer_and_citations() -> None:
-    voice_client, orchestrator = _build_test_dependencies()
+    voice_client, orchestrator, translator = _build_test_dependencies()
     app = create_app(
         settings=Settings(_env_file=None, sarvam_api_key="test_key"),
         voice_client=voice_client,
         orchestrator=orchestrator,
+        translator=translator,
     )
     client = TestClient(app)
 
@@ -86,11 +98,12 @@ def test_post_qa_ask_endpoint_returns_verified_answer_and_citations() -> None:
 
 
 def test_post_qa_ask_endpoint_returns_not_found_on_unprovided_part_b_question() -> None:
-    voice_client, orchestrator = _build_test_dependencies()
+    voice_client, orchestrator, translator = _build_test_dependencies()
     app = create_app(
         settings=Settings(_env_file=None, sarvam_api_key="test_key"),
         voice_client=voice_client,
         orchestrator=orchestrator,
+        translator=translator,
     )
     client = TestClient(app)
 
@@ -106,11 +119,12 @@ def test_post_qa_ask_endpoint_returns_not_found_on_unprovided_part_b_question() 
 
 
 def test_post_voice_ask_endpoint_runs_stt_agents_verifier_and_tts() -> None:
-    voice_client, orchestrator = _build_test_dependencies()
+    voice_client, orchestrator, translator = _build_test_dependencies()
     app = create_app(
         settings=Settings(_env_file=None, sarvam_api_key="test_key"),
         voice_client=voice_client,
         orchestrator=orchestrator,
+        translator=translator,
     )
     client = TestClient(app)
 
@@ -127,4 +141,5 @@ def test_post_voice_ask_endpoint_runs_stt_agents_verifier_and_tts() -> None:
     assert data["verified"] is True
     assert data["agent_path"] == "reasoner"
     assert "50 ppm" in data["answer_en"]
+    assert "50 ppm" in data["translated_answer"]
     assert base64.b64decode(data["audio_base64"]).startswith(b"RIFF")
