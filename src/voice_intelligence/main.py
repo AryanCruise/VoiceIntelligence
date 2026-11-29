@@ -30,7 +30,17 @@ from voice_intelligence.validation import (
 from voice_intelligence.vision import ImageVectorAnalyzer, ImageVectorContext
 from voice_intelligence.voice import SarvamAPIError, SarvamVoiceClient, VoiceLoopResult
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
 STATIC_DIR = Path(__file__).parent / "static"
+
+
+def _resolve_hira_data_dir(configured_dir: Path) -> Path:
+    if configured_dir.exists():
+        return configured_dir
+    fallback = REPO_ROOT / configured_dir
+    if fallback.exists():
+        return fallback
+    return configured_dir
 
 
 class QARequest(BaseModel):
@@ -76,8 +86,9 @@ def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
         persist_dir=cfg.chroma_persist_dir,
         collection_name=cfg.chroma_collection_name,
     )
-    if store.count() == 0 and cfg.hira_data_dir.exists():
-        ingest_hiras(data_dir=cfg.hira_data_dir, store=store)
+    data_dir = _resolve_hira_data_dir(cfg.hira_data_dir)
+    if store.count() < 200 and data_dir.exists():
+        ingest_hiras(data_dir=data_dir, store=store)
     llm_client = ConfigurableLLMClient(settings=cfg)
     return HIRAOrchestrator(store=store, llm_client=llm_client)
 
@@ -150,7 +161,10 @@ def create_app(
         return HTMLResponse(content=index_path.read_text(encoding="utf-8"))
 
     @app.get("/health", tags=["system"])
-    def health_check(cfg: Settings = Depends(get_settings)) -> dict[str, object]:
+    def health_check(
+        cfg: Settings = Depends(get_settings),
+        agent_orchestrator: HIRAOrchestrator = Depends(get_orchestrator),
+    ) -> dict[str, object]:
         logger.debug("Health check requested")
         return {
             "status": "ok",
@@ -165,6 +179,7 @@ def create_app(
             "sarvam_key_configured": cfg.has_sarvam_key(),
             "openai_key_configured": cfg.has_openai_key(),
             "chroma_collection": cfg.chroma_collection_name,
+            "chroma_chunk_count": agent_orchestrator.store.count(),
         }
 
     @app.post("/voice/echo", response_model=VoiceLoopResult, tags=["voice"])
@@ -234,7 +249,12 @@ def create_app(
         )
 
         try:
-            answer = agent_orchestrator.answer_question(question, image_context=img_ctx)
+            query_en = tr_client.translate_query_to_english(
+                question,
+                source_language_code=target_lang,
+            )
+            answer = agent_orchestrator.answer_question(query_en, image_context=img_ctx)
+            answer.question = question
             answer.timings_ms.update(image_timings)
             with StageTimer("translate_back", timings=answer.timings_ms):
                 tr_res = tr_client.translate_answer(

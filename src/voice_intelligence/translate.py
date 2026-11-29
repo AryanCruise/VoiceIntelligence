@@ -229,6 +229,44 @@ class SarvamTranslator:
         self._http_client = http_client
         self.mock_mode = mock_mode
 
+    def translate_query_to_english(
+        self,
+        text_indic: str,
+        source_language_code: str = "auto",
+    ) -> str:
+        cleaned = text_indic.strip()
+        if not cleaned or all(ord(ch) < 128 for ch in cleaned):
+            return cleaned
+        if self.mock_mode or not self.settings.has_sarvam_key():
+            return cleaned
+
+        url = f"{self.settings.sarvam_base_url.rstrip('/')}/translate"
+        headers = {
+            "api-subscription-key": self.settings.sarvam_api_key,
+            "Content-Type": "application/json",
+        }
+        norm_src = "auto" if source_language_code == "auto" else normalize_language_code(source_language_code)
+        payload: dict[str, Any] = {
+            "input": cleaned,
+            "source_language_code": norm_src,
+            "target_language_code": "en-IN",
+            "model": self.settings.sarvam_translate_model,
+            "numerals_format": "international",
+        }
+        try:
+            if self._http_client is not None:
+                response = request_with_retry(self._http_client, "POST", url, headers=headers, json=payload)
+            else:
+                with httpx.Client(timeout=30.0) as client:
+                    response = request_with_retry(client, "POST", url, headers=headers, json=payload)
+            if response.status_code == 200:
+                tr_text = str(response.json().get("translated_text") or "").strip()
+                if tr_text:
+                    return tr_text
+        except Exception as exc:
+            logger.warning("Query-to-English pre-translation skipped: %s", exc)
+        return cleaned
+
     def translate_answer(
         self,
         text_en: str,

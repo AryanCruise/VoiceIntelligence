@@ -77,6 +77,46 @@ _QUERY_STOPWORDS = frozenset(
         "with",
         "work",
         "worker",
+        "aahe",
+        "aahet",
+        "agar",
+        "ahe",
+        "ani",
+        "aur",
+        "batao",
+        "bhai",
+        "chahiye",
+        "hai",
+        "hain",
+        "ho",
+        "hona",
+        "ka",
+        "kaise",
+        "kar",
+        "karna",
+        "karte",
+        "kay",
+        "ke",
+        "ki",
+        "kiti",
+        "kitna",
+        "kitne",
+        "ko",
+        "konte",
+        "kya",
+        "lagana",
+        "lena",
+        "liye",
+        "madhe",
+        "mein",
+        "mujhe",
+        "par",
+        "pe",
+        "sakta",
+        "sathi",
+        "se",
+        "toh",
+        "waqt",
     }
 )
 
@@ -276,7 +316,7 @@ class GroundedQAEngine:
             )
 
         best_overlap = max(compute_lexical_overlap(question, c.text) for c in chunks)
-        if best_overlap < 0.15 and extract_target_doc_id(question) is None:
+        if best_overlap < 0.12 and extract_target_doc_id(question) is None:
             return GroundedAnswer(
                 question=question,
                 found=False,
@@ -301,10 +341,12 @@ class GroundedQAEngine:
         raw_citations = raw_json.get("citations") or []
 
         citations: list[Citation] = []
-        valid_doc_ids = {c.doc_id for c in chunks}
+        valid_doc_ids = {c.doc_id.upper() for c in chunks}
         for item in raw_citations:
             if isinstance(item, dict):
-                c_doc = str(item.get("doc_id") or "").strip()
+                c_doc_raw = str(item.get("doc_id") or "").strip().upper()
+                doc_match = _DOC_ID_RE.search(c_doc_raw)
+                c_doc = doc_match.group(1).upper() if doc_match else c_doc_raw
                 c_sec = str(item.get("section") or "").strip()
                 c_quote = str(item.get("quote") or "").strip()
                 if c_doc in valid_doc_ids and c_sec:
