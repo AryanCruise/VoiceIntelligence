@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Voice Intelligence — HIRA & SOP Voice Assistant</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-active: #ef4444;
+      --ok: #10b981;
+      --err: #f43f5e;
+      --fast: #38bdf8;
+      --reasoner: #a855f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.25rem;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.25rem;
+    }
+    header {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+    .subtitle {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .controls-card, .result-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .ptt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ptt-btn {
+      flex: 1 1 260px;
+      min-height: 72px;
+      border-radius: 12px;
+      border: 2px solid var(--accent);
+      background: rgba(245, 158, 11, 0.14);
+      color: var(--text);
+      font-size: 1.15rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .ptt-btn.recording {
+      border-color: var(--accent-active);
+      background: rgba(239, 68, 68, 0.28);
+      transform: scale(0.99);
+    }
+    .ptt-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+    .lang-select {
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+    .text-form {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .text-input {
+      flex: 1 1 320px;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+    .text-input:is(:user-invalid, .user-invalid-fallback) {
+      border-color: var(--err);
+    }
+    .ask-btn {
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      border: none;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .error-banner {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--err);
+      background: rgba(244, 63, 94, 0.15);
+      color: #fecdd3;
+      font-weight: 600;
+    }
+    .error-banner.visible {
+      display: block;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .badge {
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      border: 1px solid var(--border);
+    }
+    .badge.fast { color: var(--fast); border-color: var(--fast); }
+    .badge.reasoner { color: var(--reasoner); border-color: var(--reasoner); }
+    .badge.verified { color: var(--ok); border-color: var(--ok); }
+    .badge.rejected { color: var(--err); border-color: var(--err); }
+    .section-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    .box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 1rem;
+    }
+    .citation-item {
+      border-left: 3px solid var(--accent);
+      padding-left: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .citation-header {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+    .citation-quote {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.2rem;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .chip {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #bae6fd;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-family: monospace;
+    }
+    audio {
+      width: 100%;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Plant Voice Intelligence</h1>
+        <p class="subtitle">Hands-Free Grounded HIRA & SOP Assistant (RINL-VSP Instrumentation)</p>
+      </div>
+      <div>
+        <label for="langSelect" class="section-label">Worker Language</label><br>
+        <select id="langSelect" class="lang-select">
+          <option value="">Auto-Detect Language</option>
+          <option value="hi-IN">Hindi (hi-IN)</option>
+          <option value="mr-IN">Marathi (mr-IN)</option>
+          <option value="ta-IN">Tamil (ta-IN)</option>
+          <option value="te-IN">Telugu (te-IN)</option>
+          <option value="kn-IN">Kannada (kn-IN)</option>
+          <option value="bn-IN">Bengali (bn-IN)</option>
+          <option value="en-IN">English (en-IN)</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="controls-card" aria-label="Voice and Text Controls">
+      <div class="ptt-row">
+        <button id="pttBtn" type="button" class="ptt-btn">
+          Click to Start Recording (Push-to-Talk)
+        </button>
+      </div>
+
+      <form id="textForm" class="text-form">
+        <input
+          id="questionInput"
+          type="text"
+          class="text-input"
+          placeholder="Or type / Wispr Flow dictate a HIRA question (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
+          required
+          aria-invalid="false"
+        >
+        <button id="askBtn" type="submit" class="ask-btn">Ask HIRA</button>
+      </form>
+
+      <div id="errorBanner" class="error-banner" role="alert" aria-live="polite"></div>
+    </section>
+
+    <section class="result-card" aria-label="Grounded Response">
+      <div class="badges">
+        <span id="pathBadge" class="badge fast">Agent Path: Waiting</span>
+        <span id="verifyBadge" class="badge verified">Verifier: Ready</span>
+        <span id="langBadge" class="badge">Language: --</span>
+        <span id="latencyBadge" class="badge">Latency: --</span>
+      </div>
+
+      <div class="section-label">Transcript (English Translation)</div>
+      <div id="transcriptBox" class="box">Speak or submit a question above.</div>
+
+      <div class="section-label">Localized Answer (Worker Language)</div>
+      <div id="localizedAnswerBox" class="box">--</div>
+
+      <div class="section-label">Grounded English Answer (Verified R1–R7)</div>
+      <div id="englishAnswerBox" class="box">--</div>
+
+      <div class="section-label">Spoken Audio Response (Sarvam Bulbul v3)</div>
+      <div class="box">
+        <audio id="audioPlayer" controls></audio>
+      </div>
+
+      <div class="section-label">Verbatim Citations</div>
+      <div id="citationsBox" class="box">No citations yet.</div>
+
+      <div class="section-label">Protected Glossary Terms</div>
+      <div id="glossaryBox" class="box"><div class="chips" id="glossaryChips">--</div></div>
+    </section>
+  </div>
+
+  <script>
+    const pttBtn = document.getElementById("pttBtn");
+    const langSelect = document.getElementById("langSelect");
+    const textForm = document.getElementById("textForm");
+    const questionInput = document.getElementById("questionInput");
+    const errorBanner = document.getElementById("errorBanner");
+    const pathBadge = document.getElementById("pathBadge");
+    const verifyBadge = document.getElementById("verifyBadge");
+    const langBadge = document.getElementById("langBadge");
+    const latencyBadge = document.getElementById("latencyBadge");
+    const transcriptBox = document.getElementById("transcriptBox");
+    const localizedAnswerBox = document.getElementById("localizedAnswerBox");
+    const englishAnswerBox = document.getElementById("englishAnswerBox");
+    const audioPlayer = document.getElementById("audioPlayer");
+    const citationsBox = document.getElementById("citationsBox");
+    const glossaryChips = document.getElementById("glossaryChips");
+
+    let mediaRecorder = null;
+    let recordedChunks = [];
+    let isRecording = false;
+
+    function showError(msg) {
+      errorBanner.textContent = msg;
+      errorBanner.classList.add("visible");
+    }
+
+    function clearError() {
+      errorBanner.textContent = "";
+      errorBanner.classList.remove("visible");
+    }
+
+    function renderResponse(data) {
+      const path = (data.agent_path || "fast").toLowerCase();
+      pathBadge.textContent = "Agent Path: " + path.toUpperCase();
+      pathBadge.className = "badge " + (path === "reasoner" ? "reasoner" : "fast");
+
+      const ok = Boolean(data.verified && data.found);
+      verifyBadge.textContent = data.verified
+        ? (data.found ? "Verifier: Verified (R1-R7)" : "Verifier: Not in HIRA (R6)")
+        : "Verifier: Rejected (" + (data.verification_reason || "unsupported") + ")";
+      verifyBadge.className = "badge " + (ok ? "verified" : "rejected");
+
+      langBadge.textContent = "Language: " + (data.detected_language_code || "en-IN");
+
+      const timings = data.timings_ms || {};
+      const totalMs = Object.values(timings).reduce((acc, v) => acc + Number(v || 0), 0);
+      latencyBadge.textContent = "Latency: " + Math.round(totalMs) + " ms";
+
+      transcriptBox.textContent = data.transcript_en || data.question || "--";
+      localizedAnswerBox.textContent = data.translated_answer || data.answer_en || "--";
+      englishAnswerBox.textContent = data.answer_en || "--";
+
+      const citations = data.citations || [];
+      if (citations.length === 0) {
+        citationsBox.textContent = "No citations (Refused or not found in documents).";
+      } else {
+        citationsBox.innerHTML = "";
+        citations.forEach((c) => {
+          const item = document.createElement("div");
+          item.className = "citation-item";
+          const hdr = document.createElement("div");
+          hdr.className = "citation-header";
+          hdr.textContent = c.doc_id + " — " + c.section;
+          const qt = document.createElement("div");
+          qt.className = "citation-quote";
+          qt.textContent = c.quote;
+          item.appendChild(hdr);
+          item.appendChild(qt);
+          citationsBox.appendChild(item);
+        });
+      }
+
+      const terms = data.protected_terms || [];
+      glossaryChips.innerHTML = "";
+      if (terms.length === 0) {
+        glossaryChips.textContent = "None";
+      } else {
+        terms.forEach((t) => {
+          const span = document.createElement("span");
+          span.className = "chip";
+          span.textContent = t;
+          glossaryChips.appendChild(span);
+        });
+      }
+
+      if (data.audio_base64) {
+        audioPlayer.src = "data:audio/wav;base64," + data.audio_base64;
+        audioPlayer.play().catch(() => {});
+      }
+    }
+
+    async function sendAudioBlob(blob) {
+      clearError();
+      pttBtn.disabled = true;
+      pttBtn.textContent = "Processing Voice Query...";
+      try {
+        const formData = new FormData();
+        formData.append("file", blob, "recording.webm");
+        if (langSelect.value) {
+          formData.append("language_code", langSelect.value);
+        }
+        const res = await fetch("/voice/ask", {
+          method: "POST",
+          body: formData,
+        });
+        const payload = await res.json();
+        if (!res.ok) {
+          throw new Error(payload.detail || "Voice request failed with HTTP " + res.status);
+        }
+        renderResponse(payload);
+      } catch (err) {
+        showError("Voice Query Error: " + (err.message || String(err)));
+      } finally {
+        pttBtn.disabled = false;
+        pttBtn.textContent = "Click to Start Recording (Push-to-Talk)";
+      }
+    }
+
+    pttBtn.addEventListener("click", async () => {
+      clearError();
+      if (!isRecording) {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          showError("Microphone API is not available in this browser context. Use HTTPS/localhost or type your query below.");
+          return;
+        }
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            audio: {
+              echoCancellation: true,
+              noiseSuppression: true,
+              autoGainControl: true,
+            }
+          });
+          recordedChunks = [];
+          mediaRecorder = new MediaRecorder(stream);
+          mediaRecorder.ondataavailable = (evt) => {
+            if (evt.data && evt.data.size > 0) {
+              recordedChunks.push(evt.data);
+            }
+          };
+          mediaRecorder.onstop = () => {
+            stream.getTracks().forEach((track) => track.stop());
+            const blob = new Blob(recordedChunks, { type: mediaRecorder.mimeType || "audio/webm" });
+            if (blob.size === 0) {
+              showError("Recorded audio was empty. Please speak clearly while recording.");
+              return;
+            }
+            sendAudioBlob(blob);
+          };
+          mediaRecorder.start();
+          isRecording = true;
+          pttBtn.classList.add("recording");
+          pttBtn.textContent = "Recording... Click to Stop & Send";
+        } catch (err) {
+          if (err.name === "NotAllowedError" || err.name === "PermissionDeniedError") {
+            showError("Microphone permission was denied. Please allow microphone access in your browser address bar or use the text box below.");
+          } else if (err.name === "NotFoundError") {
+            showError("No microphone device was detected. Please connect a mic or use the text box below.");
+          } else {
+            showError("Could not access microphone: " + (err.message || String(err)));
+          }
+        }
+      } else {
+        isRecording = false;
+        pttBtn.classList.remove("recording");
+        if (mediaRecorder && mediaRecorder.state !== "inactive") {
+          mediaRecorder.stop();
+        }
+      }
+    });
+
+    textForm.addEventListener("submit", async (evt) => {
+      evt.preventDefault();
+      clearError();
+      const q = questionInput.value.trim();
+      if (!q) {
+        questionInput.setAttribute("aria-invalid", "true");
+        showError("Please enter a question.");
+        return;
+      }
+      questionInput.setAttribute("aria-invalid", "false");
+      try {
+        const res = await fetch("/qa/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            question: q,
+            language_code: langSelect.value || null,
+            include_audio: true,
+          }),
+        });
+        const payload = await res.json();
+        if (!res.ok) {
+          throw new Error(payload.detail || "Request failed with HTTP " + res.status);
+        }
+        renderResponse(payload);
+      } catch (err) {
+        showError("Query Error: " + (err.message || String(err)));
+      }
+    });
+  </script>
+</body>
+</html>
