@@ -1,0 +1,507 @@
+terms:
+- key: integrated-steel-plant
+  name: integrated steel plant
+  kind: system
+  aliases:
+  - ISP
+  - shore-based integrated steel plant
+- key: fuel-gas-system
+  name: fuel gas system
+  kind: system
+  aliases:
+  - poisonous / hazardous gas systems
+  - fuel gas services
+- key: pressure-transmitter
+  name: pressure transmitter
+  kind: equipment
+  aliases:
+  - PT
+  - pressure transmitters
+- key: differential-pressure-transmitter
+  name: differential pressure transmitter
+  kind: equipment
+  aliases:
+  - DP transmitter
+  - DPT
+  - differential pressure transmitters
+  - d/p transmitter
+- key: process-switch
+  name: process switch
+  kind: equipment
+  aliases:
+  - switches
+  - instrument switch
+- key: process-analyzer
+  name: process analyzer
+  kind: equipment
+  aliases:
+  - Analyzer
+  - analyser
+  - gas analyzer
+- key: impulse-line
+  name: impulse line
+  kind: equipment
+  aliases:
+  - impulse lines
+  - impulse piping
+  - impulse tubing
+- key: portable-co-monitor
+  name: portable carbon monoxide monitor
+  kind: equipment
+  aliases:
+  - portable monitor
+  - portablemonitor
+  - portable CO monitor
+  - CO detector
+- key: coke-oven-gas
+  name: coke oven gas
+  kind: substance
+  aliases:
+  - COG
+  - CO gas
+  - coke-oven gas
+- key: blast-furnace-gas
+  name: blast furnace gas
+  kind: substance
+  aliases:
+  - BFG
+  - BF gas
+  - blast-furnace gas
+- key: converter-gas
+  name: converter gas
+  kind: substance
+  aliases:
+  - LDG
+  - LD gas
+  - BOF gas
+  - BOFG
+  - basic oxygen furnace gas
+- key: mixed-gas
+  name: mixed gas
+  kind: substance
+  aliases:
+  - MG
+  - mixed enhanced gas
+  - MEG
+  - fuel gas mixture
+- key: carbon-monoxide
+  name: carbon monoxide
+  kind: substance
+  aliases:
+  - CO
+  - Carbon Monoxide
+  - Carbon Mono Oxide
+  - monoxide
+- key: slip-and-fall
+  name: slip and fall
+  kind: hazard
+  aliases:
+  - Slip & Fall
+  - slip
+  - fall
+- key: instrument-isolation
+  name: instrument isolation
+  kind: method
+  aliases:
+  - isolate the transmitter
+  - isolation from process line
+- key: time-weighted-average
+  name: time-weighted average
+  kind: acronym
+  aliases:
+  - TWA
+  - Time Weighted Average
+  - Time WeightedAverage
+  - 8-hour TWA
+- key: non-sparking-tool
+  name: non-sparking tool
+  kind: equipment
+  aliases:
+  - Non-sparking tools
+  - spark-resistant tools
+  - grease applied tools
+- key: factories-act-second-schedule
+  name: Factories Act Second Schedule
+  kind: standard
+  aliases:
+  - second Schedule
+  - Schedule II
+  - Second Schedule of the Factories Act 1948
+- key: factories-act-section-36
+  name: Factories Act Section 36
+  kind: standard
+  aliases:
+  - Section 36 of factories act 1948
+- key: sg-21-fuel-gases
+  name: SG-21 Handling of Fuel Gases
+  kind: standard
+  aliases:
+  - SG-21
+  - SG/21
+  - Handling of Fuel Gases
+- key: instrumentation-department
+  name: Instrumentation Department
+  kind: role
+  aliases:
+  - Instrumentation department
+  - Instrumentation department employees
+- key: work-clearance
+  name: work clearance
+  kind: method
+  aliases:
+  - Clearance
+  - Permission
+  - clearance / permission
+- key: personal-protective-equipment
+  name: personal protective equipment
+  kind: control
+  aliases:
+  - PPE
+  - PPEs
+- key: safety-data-sheet
+  name: safety data sheet
+  kind: method
+  aliases:
+  - MSDS
+  - SDS
+  - material safety data sheet
+- key: sg-18-ppe
+  name: SG-18 PPE Management
+  kind: standard
+  aliases:
+  - SG-18
+  - SG/18
+  - Management & use of PPEs
+- key: ral
+  name: RAL
+  kind: acronym
+  aliases:
+  - RAL - 4
+  - risk assessment level
+- key: process-line
+  name: process line
+  kind: equipment
+  aliases:
+  - process pipe
+  - process piping
+- key: occupational-health-and-safety
+  name: occupational health and safety
+  kind: acronym
+  aliases:
+  - OH&S
+  - OHS
+- key: qshe
+  name: QSHE
+  kind: acronym
+  aliases:
+  - QSHE document prefix
+- key: c-and-i
+  name: C&I
+  kind: acronym
+  aliases:
+  - C and I
+  - control and instrumentation
+- key: competent-authority
+  name: competent authority
+  kind: role
+  aliases:
+  - competent  authority
+- key: contract-workman
+  name: contract workman
+  kind: role
+  aliases:
+  - contract workmen
+  - contractor worker
+- key: rinl-vsp
+  name: RINL - VSP
+  kind: system
+  aliases:
+  - RINL
+  - VSP
+  - Rashtriya Ispat Nigam Limited
+  - Visakhapatnam Steel Plant
+  - Vizag Steel
+- key: hira
+  name: HIRA
+  kind: method
+  aliases:
+  - Hazard Identification and Risk Assessment
+  - hazard identification and assessment of risks and opportunities
+- key: parts-per-million
+  name: parts per million
+  kind: acronym
+  aliases:
+  - ppm
+- key: short-term-exposure-limit
+  name: short-term exposure limit
+  kind: acronym
+  aliases:
+  - STEL
+  - 15-minute STEL
+- key: factories-act-1948
+  name: Factories Act 1948
+  kind: standard
+  aliases:
+  - factories act 1948
+  - The Factories Act, 1948
+- key: oshwc-code-2020
+  name: Occupational Safety, Health and Working Conditions Code 2020
+  kind: standard
+  aliases:
+  - OSHWC Code 2020
+  - OSH Code 2020
+- key: gas-poisoning
+  name: gas poisoning
+  kind: hazard
+  aliases:
+  - Carbon monoxide poisoning
+  - CO poisoning
+- key: field-instrument
+  name: field instrument
+  kind: equipment
+  aliases:
+  - field instruments
+  - different field instruments
+- key: high-pressure-steam
+  name: high-pressure steam
+  kind: substance
+  aliases:
+  - steam
+  - Steam services
+  - high pressure steam
+- key: occupational-noise
+  name: occupational noise
+  kind: hazard
+  aliases:
+  - Noise
+  - noise
+  - hearing loss
+  - deafness
+- key: ear-plug
+  name: ear plug
+  kind: control
+  aliases:
+  - ear plugs
+  - ear plugsetc
+  - hearing protection
+- key: decibel
+  name: decibel
+  kind: acronym
+  aliases:
+  - dB
+  - dBA
+  - dB TWA
+- key: root-valve
+  name: root valve
+  kind: equipment
+  aliases:
+  - Root valves
+  - root valves
+  - Isolation valves
+  - isolation valve
+- key: ap-factories-rules-1950-rule-95
+  name: AP Factories Rules 1950 Rule 95
+  kind: standard
+  aliases:
+  - Rule 95
+  - Schedule of AP Factories Rules
+  - 1950
+  - Andhra Pradesh Factories Rules 1950
+- key: sg-04-permit-to-work
+  name: SG-04 Permit to Work
+  kind: standard
+  aliases:
+  - SG-04
+  - SG/04
+  - Permit to work operation & maintenance
+  - Permit to Work
+- key: sudden-movement
+  name: Sudden movement
+  kind: hazard
+  aliases:
+  - Sudden movement
+- key: of-valve-damper
+  name: of valve / damper
+  kind: hazard
+  aliases:
+  - of valve / damper
+- key: 3-exposure-to-hazardous-gase
+  name: 3.  Exposure to hazardous Gases
+  kind: hazard
+  aliases:
+  - 3.  Exposure to hazardous Gases
+- key: exposure-to-poisonous-ga
+  name: Exposure to poisonous gas
+  kind: hazard
+  aliases:
+  - Exposure to poisonous gas
+- key: hazards-of-material-handling
+  name: Hazards of material handling
+  kind: hazard
+  aliases:
+  - Hazards of material handling
+- key: radiation-hazard
+  name: Radiation hazard
+  kind: hazard
+  aliases:
+  - Radiation hazard
+- key: material-handling-hazard
+  name: Material Handling hazard
+  kind: hazard
+  aliases:
+  - Material Handling hazard
+- key: hazard-2
+  name: Hazard 2
+  kind: hazard
+  aliases:
+  - Hazard 2
+- key: missing
+  name: missing
+  kind: hazard
+  aliases:
+  - missing
+- key: hazard-3
+  name: Hazard 3
+  kind: hazard
+  aliases:
+  - Hazard 3
+- key: hazard-4
+  name: Hazard 4
+  kind: hazard
+  aliases:
+  - Hazard 4
+- key: process-fluid
+  name: process fluid
+  kind: substance
+  aliases:
+  - process fluid
+- key: exposure-to-dust
+  name: Exposure to Dust
+  kind: hazard
+  aliases:
+  - Exposure to Dust
+- key: heat
+  name: Heat
+  kind: hazard
+  aliases:
+  - Heat
+- key: inhaling-of-particulate-matter-dust
+  name: Inhaling of Particulate matter (Dusts)
+  kind: hazard
+  aliases:
+  - Inhaling of Particulate matter (Dusts)
+- key: contact-with-live-wire
+  name: Contact with Live wires.
+  kind: hazard
+  aliases:
+  - Contact with Live wires.
+- key: contact-with-acid
+  name: Contact with acids.
+  kind: hazard
+  aliases:
+  - Contact with acids.
+- key: inhalation-of-gases-and-vapor
+  name: Inhalation of gases and vapors.
+  kind: hazard
+  aliases:
+  - Inhalation of gases and vapors.
+- key: fire-and-explosion
+  name: Fire and explosion.
+  kind: hazard
+  aliases:
+  - Fire and explosion.
+- key: surrounding-rotating-running-equipment-machinery
+  name: Surrounding  rotating / running equipment/Machinery
+  kind: hazard
+  aliases:
+  - Surrounding  rotating / running equipment/Machinery
+- key: gas-cylinders-oxygen-cylinder
+  name: Gas cylinders/Oxygen cylinder
+  kind: hazard
+  aliases:
+  - Gas cylinders/Oxygen cylinder
+- key: gas-cylinder-handling-and-usage
+  name: Gas cylinder handling and usage
+  kind: hazard
+  aliases:
+  - Gas cylinder handling and usage
+- key: inhaling-cleansing-sprays-orion-77-contact-cleaners-etc
+  name: Inhaling cleansing sprays (Orion 77, Contact cleaners etc)
+  kind: hazard
+  aliases:
+  - Inhaling cleansing sprays (Orion 77, Contact cleaners etc)
+- key: material-handling
+  name: Material handling.
+  kind: hazard
+  aliases:
+  - Material handling.
+- key: contact-to-the-hazardous-liquid
+  name: Contact to the hazardous liquid
+  kind: hazard
+  aliases:
+  - Contact to the hazardous liquid
+- key: inhalation-gases-vapor
+  name: Inhalation gases/vapors
+  kind: hazard
+  aliases:
+  - Inhalation gases/vapors
+- key: inhalation-of-particulate-matter
+  name: Inhalation of particulate matter
+  kind: hazard
+  aliases:
+  - Inhalation of particulate matter
+- key: exposure-to-honey-bee
+  name: Exposure to honey bees
+  kind: hazard
+  aliases:
+  - Exposure to honey bees
+- key: equipment-handling
+  name: Equipment Handling.
+  kind: hazard
+  aliases:
+  - Equipment Handling.
+- key: 2-material-handling
+  name: 2. Material handling
+  kind: hazard
+  aliases:
+  - 2. Material handling
+- key: 5-contact-with-moving-parts-like-rope-drum
+  name: 5. Contact with moving parts like rope drum
+  kind: hazard
+  aliases:
+  - 5. Contact with moving parts like rope drum
+- key: 6-gas-leakage-at-crane-walkway
+  name: 6. Gas leakage at crane walkways
+  kind: hazard
+  aliases:
+  - 6. Gas leakage at crane walkways
+- key: lack-of-oxygen-and-dehydration
+  name: Lack of Oxygen and Dehydration.
+  kind: hazard
+  aliases:
+  - Lack of Oxygen and Dehydration.
+- key: not-stated
+  name: not stated
+  kind: hazard
+  aliases:
+  - not stated
+- key: close-contact-with-the-persons-with-covid-19-like-symptom
+  name: Close contact with the persons with Covid-19 like symptoms
+  kind: hazard
+  aliases:
+  - Close contact with the persons with Covid-19 like symptoms
+- key: gatherings-meetings-training-programme
+  name: Gatherings/meetings/training programmes
+  kind: hazard
+  aliases:
+  - Gatherings/meetings/training programmes
+- key: injury-from-rotating-parts-of-the-gauge
+  name: Injury from rotating parts of the Gauge
+  kind: hazard
+  aliases:
+  - Injury from rotating parts of the Gauge
+- key: injury-from-laser-beam
+  name: Injury from Laser beam
+  kind: hazard
+  aliases:
+  - Injury from Laser beam

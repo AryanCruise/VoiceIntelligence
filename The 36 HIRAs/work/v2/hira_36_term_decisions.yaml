@@ -1,0 +1,194 @@
+hira: hira_36
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Exposure to dust
+  decision: KEEP
+  as: T11
+  key: exposure-to-dust
+  reason: hazard concept
+- term: Material handling
+  decision: KEEP
+  as: T12
+  key: hazards-of-material-handling
+  reason: hazard concept
+- term: Slip and fall
+  decision: KEEP
+  as: T13
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: personal protective equipment
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: ppe
+- term: QSHE-P-Q-C
+  decision: KEEP
+  as: T14
+  key: qshe
+  reason: proc
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: proc
+- term: SG-04 Permit to Work
+  decision: KEEP
+  as: T15
+  key: sg-04-permit-to-work
+  reason: sg04
+- term: QSHE-P-Q-C
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which includes
+    handling and of calibration of Load cel...
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K02
+  term: Belt Scales of Coal Conveyor CC63 and CC64
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K03
+  term: Load cells and Tachometer
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: QSHE-P-Q-C&I-03
+  decision: MERGE
+  into_key: qshe
+  reason: from K04
+- term: Exposure to dust
+  decision: MERGE
+  into_key: exposure-to-dust
+  reason: from K05
+- term: Material handling (hazard 2 controls)
+  decision: KEEP
+  as: T16
+  key: hazard-2
+  reason: from K06
+- old_id: K07
+  term: Housekeeping/slip (hazard 3)
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- term: Conveyor motion / energy (implied by shutdown & ratings hazard 4)
+  decision: KEEP
+  as: T17
+  key: hazard-4
+  reason: from K08
+- old_id: K09
+  term: Dust mask / goggles PPE
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K10
+  term: Shutdown / work permit
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K11
+  term: Proper tools/tackles / material handling training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K12
+  term: Housekeeping / caution / training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K13
+  term: Risk method / RAL
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K14
+  term: TPP / all areas of plant
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Instrumentation / contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K15
+- old_id: K16
+  term: Integrated plant / TPP coal handling
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K17
+- term: RAL
+  decision: MERGE
+  into_key: ral
+  reason: from K18
+- term: OH&S
+  decision: MERGE
+  into_key: occupational-health-and-safety
+  reason: from K19
+- term: QSHE
+  decision: MERGE
+  into_key: qshe
+  reason: from K20
+- term: C&I
+  decision: KEEP
+  as: T18
+  key: c-and-i
+  reason: from K21
+- old_id: K22
+  term: TPP
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: process fluid
+  decision: KEEP
+  as: T19
+  key: process-fluid
+  reason: ensure substances

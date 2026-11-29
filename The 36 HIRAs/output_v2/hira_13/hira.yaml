@@ -1,0 +1,184 @@
+hira:
+  id: hira_13
+  ref: QSHE-H-C&I-G-13
+  title: WALKING ON FLOOR AND CLIMBING UP AND DOWN THE STAIRS AND WHILE DOING MAINTENANCE JOBS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-13) covers: Walking in the plant, shop floor etc. and climbing up
+      and down staircases and ladders and while doing maintenance jobs. It applies to all zones of the
+      plant, for Officers, Chargemen, Technicians, Khalasis & Contract workmen.. Main hazards assessed:
+      Slip and Fall (Muscle pull /sprains/fracture/cut.); Surrounding  rotating / running equipment/Machinery
+      (Fatal / Fracture / Cut or other physical injury). The document''s risk conclusion is that listed
+      risks are addressed by the existing controls as stated in the action plan.'
+    activity: Walking in the plant, shop floor etc. and climbing up and down staircases and ladders and
+      while doing maintenance jobs.
+    scope: all zones of the plant
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T16
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Slip and Fall
+    harm: Muscle pull /sprains/fracture/cut.
+    explanation: In this job (Walking in the plant, shop floor etc. and climbing up and down staircases
+      and ladders and while doing maintenance jobs), the situation 'Slip and Fall' can lead to 'Muscle
+      pull /sprains/fracture/cut.'. The HIRA lists controls against this outcome; follow those controls
+      as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Surrounding  rotating / running equipment/Machinery
+    harm: Fatal / Fracture / Cut or other physical injury
+    explanation: In this job (Walking in the plant, shop floor etc. and climbing up and down staircases
+      and ladders and while doing maintenance jobs), the situation 'Surrounding  rotating / running equipment/Machinery'
+      can lead to 'Fatal / Fracture / Cut or other physical injury'. The HIRA lists controls against this
+      outcome; follow those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Severe Harm
+      category: Very Low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Use of PPEs.
+    explanation: 'This control requires: Use of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Good housekeeping.
+    explanation: 'This control requires: Good housekeeping. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Hand rails to be held while climbing up/down staircases/ ladders.
+    explanation: 'This control requires: Hand rails to be held while climbing up/down staircases/ ladders.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Torch light to be carried wherever required.
+    explanation: 'This control requires: Torch light to be carried wherever required. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Use of permit to work.
+    explanation: 'This control requires: Use of permit to work. It reduces the chance that the linked
+      hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 32 of factories act 1948 for access
+    source_ref: 7.0 legal 1
+    text: Section 32 of factories act 1948 for access
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: the guidelines given in the MRS procedure no. QSHE…
+    source_ref: 7.0 other 1
+    text: the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-02
+    source_ref: 7.0 other 2
+    text: Safety Guide lines for Iron & Steel Industry (Working at height SG-02), SG-18(PPE Management).
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: 'Risk assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk control action plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk control action plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: For hazard 1 and 2
+    source_ref: 7.0 other 5
+    text: For hazard 1 and 2
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities:'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Opportunity against Hazard 1. Safe working environ…
+    source_ref: 7.0 other 9
+    text: Opportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard 2 : Adherence to Work p…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard 2 : Adherence to Work permit system'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazard 1 and 2
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities:
+
+      Opportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.
+
+      Opportunity against Hazard 2 : Adherence to Work permit system'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Linked procedure IDs
+  - Step-by-step site procedure
+  - Concrete zone inventory
+  - Headcounts
+  - Training requirements
+  - Blank means zero vs not recorded
+  - Fall height assumptions
+  - Owner/verification
+  - Controlled copy versions
+  - Who accepted risks and when
+  - Plant scale definitions
+  - Site procedure detail
+  - Scale definitions

@@ -1,0 +1,229 @@
+hira:
+  id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: This HIRA covers maintenance or replacement of field instruments (pressure transmitters,
+      differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas,
+      converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat
+      irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall
+      are also assessed. With the listed controls kept in place, the document rates all three hazards
+      very low (RAL - 4) and states the risks are acceptable.
+    activity: Workers maintain or replace instruments such as pressure transmitters, differential pressure
+      transmitters, switches and analyzers that are connected to systems and services carrying coke oven
+      gas, blast furnace gas, converter gas and mixed gas. The HIRA does not list step-by-step job steps
+      beyond the controls (clearance, isolation from the process line, impulse-line shutdown/drain, carbon
+      monoxide checks, exposure-time limit, personal protective equipment and safety data sheet use).
+    scope: Applies in all zones of the plant, for Instrumentation Department employees and contract workmen,
+      on poisonous/hazardous fuel-gas instrument services named in the activity.
+    people_at_risk: Instrumentation department employees & contract workmen.
+    systems:
+    - T01
+    - T02
+    - T33
+    equipment:
+    - T03
+    - T04
+    - T05
+    - T06
+    - T07
+    - T08
+    - T27
+    substances:
+    - T09
+    - T10
+    - T11
+    - T12
+    - T13
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Exposure to leakage of gases
+    harm: Gas poisoning, Irritation of eyes, nose, throat
+    explanation: During maintenance or replacement, opening or disturbing transmitters, impulse lines
+      or fittings on coke oven gas, blast furnace gas, converter gas or mixed gas can release process
+      gas into the breathing zone. Those fuel gases contain carbon monoxide, which can poison a person,
+      and other constituents that can irritate eyes, nose and throat.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    - C1f
+    - C1g
+    - C1h
+    - C1i
+    rating:
+      likelihood: Un Likely
+      severity: Slight harm
+      category: Very Low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Equipment Handling.
+    harm: Cuts. Fracture, sprain
+    explanation: Moving, supporting or working on instruments and related hardware can cut skin or cause
+      fractures and sprains if tools, edges or awkward handling injure the worker. The listed control
+      requires proper tools, including non-sparking or grease-applied tools.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: Losing footing at the worksite can lead to a slip or fall that causes sprain, cut injury
+      or fracture. Controls named are housekeeping, caution boards, training on safe practice and hand
+      rails.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: Before work starts, the team talks through safety and expected safe behaviour for this
+      gas-instrument job so people know the hazards and controls.
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Clearance /Permission to be taken from competent  authority.
+    explanation: Work must not begin until the competent authority gives clearance or permission for the
+      job.
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Isolate the transmitter from process line before start of the job.
+    explanation: Disconnect or shut off the instrument from the live process line so process gas cannot
+      feed into the device while it is opened or removed.
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+      of job.
+    explanation: Take the impulse lines out of service and drain them so trapped gas or fluid is removed
+      before the system is opened.
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor
+      before and after isolating impulse lines.
+    explanation: Use a calibrated portable carbon monoxide monitor to check the air before and after impulse-line
+      isolation so workers know whether carbon monoxide is present around the job.
+  - id: C1f
+    hazard: H1
+    source_ref: 6.0 f
+    text: CO concentration should be less than 50 ppm, for 8 hours working Time WeightedAverage (TWA).
+    explanation: The accepted carbon monoxide level for this control is below 50 parts per million on
+      an eight-hour time-weighted-average basis, matching the Factories Act Second Schedule figure cited
+      in the legal section.
+    values:
+    - value: '50'
+      unit: ppm
+      meaning: Upper carbon monoxide concentration stated for 8-hour TWA working
+    - value: '8'
+      unit: hours
+      meaning: TWA averaging period stated in the control
+  - id: C1g
+    hazard: H1
+    source_ref: 6.0 g
+    text: Limiting the time of exposure to 15 minutes
+    explanation: Time spent in the exposure situation is capped at 15 minutes. The HIRA does not say how
+      this duration limit combines with the 50 ppm eight-hour TWA rule or with the Second Schedule 400
+      ppm fifteen-minute STEL.
+    values:
+    - value: '15'
+      unit: minutes
+      meaning: Maximum exposure duration stated in this control
+  - id: C1h
+    hazard: H1
+    source_ref: 6.0 h
+    text: Usage of all applicable PPEs.
+    explanation: Workers must use all personal protective equipment that applies to this job and the gases
+      present. The HIRA does not list the items.
+  - id: C1i
+    hazard: H1
+    source_ref: 6.0 i
+    text: Following guidelines of MSDS for related gas.
+    explanation: Follow the material safety data sheet (safety data sheet) for the fuel gas in the line
+      being worked.
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Proper tools are to be used (Non-sparking tools or grease applied tools.)
+    explanation: Use suitable tools for the handling task, specifically non-sparking tools or tools with
+      grease applied, which reduces hot friction sparks near flammable fuel gas as well as supporting
+      safer mechanical handling.
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice, hand rails
+    explanation: Keep the area tidy, post caution boards, train people in safe practice, and provide hand
+      rails so people are less likely to slip or fall.
+  legal:
+  - ref: Factories Act 1948 Second Schedule
+    source_ref: 7.0 legal 1
+    text: The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.
+    requires: 'The Second Schedule (under Section 41F) lists workplace exposure limits. For carbon monoxide
+      it sets an 8-hour time-weighted average of 50 ppm (55 mg/m3) and a 15-minute short-term exposure
+      limit of 400 ppm (440 mg/m3). Note: The Occupational Safety, Health and Working Conditions Code
+      2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings;
+      this HIRA still cites the Factories Act text as written.'
+  - ref: Factories Act 1948 Section 36
+    source_ref: 7.0 legal 2
+    text: Section 36 of factories act 1948 for dangerous fumes and gases.
+    requires: 'Section 36 deals with precautions against dangerous fumes, gases and similar atmospheres
+      in confined spaces: safe means of egress, practicable measures to bring the atmosphere within permissible
+      limits, and either a competent-person written certificate after testing or suitable breathing apparatus
+      with a lifeline held outside. Note: The Occupational Safety, Health and Working Conditions Code
+      2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings;
+      this HIRA still cites Section 36 as written.'
+  - ref: SG-21
+    source_ref: 7.0 a)
+    text: 'a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)'
+    requires: Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) sets basic safety
+      requirements for blast furnace gas, coke oven gas, LD/converter gas, mixed gas and LPG/propane,
+      covering fire, explosion and gas poisoning controls, including carbon monoxide awareness, non-sparking
+      tools and monitoring practices.
+  - ref: SG-18
+    source_ref: 7.0 b)
+    text: b). Management & use of PPEs. (SG-18)
+    requires: Ministry of Steel guideline SG/18 (Personal Protective Equipment Management, effective 14.10.2019)
+      outlines selection, use, handling and maintenance of personal protective equipment for iron and
+      steel workplaces.
+  conclusion:
+    action_plan: 'For hazards 1 and 2 and 3 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.'
+    incident_history: blank
+    opportunities: Nil.
+  not_stated:
+  - Whether this issue (20-01-2024) is the live current revision; approver and review interval
+  - Step-by-step site procedure for isolate, drain, restore and stop-work triggers
+  - Identity of the competent authority and the clearance/permit form ID
+  - Exact personal protective equipment list including any respirator or gas mask
+  - Controlled safety data sheet references and plant-specific compositions for each gas
+  - How portable monitor readings are judged against the 8-hour 50 ppm TWA wording together with the 15-minute
+    exposure cap
+  - Whether blank incident history means zero incidents or not recorded, and for what period
+  - Definitions of likelihood/severity labels and the meaning of RAL - 4
+  - Named zone list under 'all zones of the plant' and which gas systems run in each
+  - Analyzer and switch types in scope
+  - Emergency response specific to carbon monoxide incidents on this job
+  - Expansion of QSHE and C&I beyond the document ID characters

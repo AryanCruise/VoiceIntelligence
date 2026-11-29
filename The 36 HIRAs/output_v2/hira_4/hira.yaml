@@ -1,0 +1,204 @@
+hira:
+  id: hira_4
+  ref: QSHE-H-C&I-G-04
+  title: MAINTENANCE OF ELECTRICAL ACTUATORS OF CONTROL VALVES / DAMPERS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-04) covers: Maintenance / Replacement of actuators of electrical
+      control valves and Dampers. It applies to all the zones of Plant, for : Officers, Chargemen, Technicians,
+      Khalasis & Contract workmen.. Main hazards assessed: Noise (Hearing loss (Deafness)); Sudden movement
+      of valve/damper (Cut injury, crush injury, muscle pull and sprains); Contact with live wires / equipment
+      (Shock, burns). The document''s risk conclusion is that listed risks are addressed by the existing
+      controls as stated in the action plan.'
+    activity: Maintenance / Replacement of actuators of electrical control valves and Dampers.
+    scope: all the zones of Plant
+    people_at_risk: ': Officers, Chargemen, Technicians, Khalasis & Contract workmen.'
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T15
+    - T19
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Noise
+    harm: Hearing loss (Deafness)
+    explanation: In this job (Maintenance / Replacement of actuators of electrical control valves and
+      Dampers), the situation 'Noise' can lead to 'Hearing loss (Deafness)'. The HIRA lists controls against
+      this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H2
+    source_ref: '5.0'
+    situation: Sudden movement of valve/damper
+    harm: Cut injury, crush injury, muscle pull and sprains
+    explanation: In this job (Maintenance / Replacement of actuators of electrical control valves and
+      Dampers), the situation 'Sudden movement of valve/damper' can lead to 'Cut injury, crush injury,
+      muscle pull and sprains'. The HIRA lists controls against this outcome; follow those controls as
+      written.
+    controls:
+    - C2a
+    - C2b
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H3
+    source_ref: '5.0'
+    situation: Contact with live wires / equipment
+    harm: Shock, burns
+    explanation: In this job (Maintenance / Replacement of actuators of electrical control valves and
+      Dampers), the situation 'Contact with live wires / equipment' can lead to 'Shock, burns'. The HIRA
+      lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    - C3b
+    - C3c
+    - C3d
+    - C3e
+    - C3f
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before the start of the work.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      the start of the work. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Usage of PPEs like ear plugs, etc.
+    explanation: 'This control requires: Usage of PPEs like ear plugs, etc. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Isolation of the control valve from actuator.
+    explanation: 'This control requires: Isolation of the control valve from actuator. It reduces the
+      chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Usage of PPEs like hand gloves, etc.
+    explanation: 'This control requires: Usage of PPEs like hand gloves, etc. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Electrical supply is to be isolated.
+    explanation: 'This control requires: Electrical supply is to be isolated. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3b
+    hazard: H3
+    source_ref: 6.0 b
+    text: Clearance/Permit to be taken from competent authority
+    explanation: 'This control requires: Clearance/Permit to be taken from competent authority. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C3c
+    hazard: H3
+    source_ref: 6.0 c
+    text: PPEs to be used.
+    explanation: 'This control requires: PPEs to be used. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C3d
+    hazard: H3
+    source_ref: 6.0 d
+    text: Qualified people only to be allowed to work on electrical installations.
+    explanation: 'This control requires: Qualified people only to be allowed to work on electrical installations.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3e
+    hazard: H3
+    source_ref: 6.0 e
+    text: Proper earthling of equipment is to be ensured.
+    explanation: 'This control requires: Proper earthling of equipment is to be ensured. It reduces the
+      chance that the linked hazard harms someone during the job.'
+  - id: C3f
+    hazard: H3
+    source_ref: 6.0 f
+    text: Usage of insulated tools to be ensured.
+    explanation: 'This control requires: Usage of insulated tools to be ensured. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  legal:
+  - ref: AP Factories Rules 1950 Rule 95
+    source_ref: 7.0 legal 1
+    text: Permissible noise level less than 90 dB TWA (Rule 95, Schedule of AP
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: Factories Rules, 1950)
+    source_ref: 7.0 legal 2
+    text: Factories Rules, 1950)
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Handling of electric supply lines and apparatus (C…
+    source_ref: 7.0 legal 3
+    text: Handling of electric supply lines and apparatus (CEA Regulations clause 3,, 19(1,2,3,5,6),28,37,41
+      of chapter III.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Second Schedule
+    source_ref: 7.0 legal 4
+    text: Carbon Mono oxide  gas 50 ppm  TWA  Second Schedule of the Factories Act
+    requires: 'The Factories Act 1948 Second Schedule lists a carbon monoxide 8-hour TWA of 50 ppm. Note:
+      The Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November
+      2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites the Factories
+      Act as written.'
+  - ref: SG-15
+    source_ref: 7.0 other 1
+    text: Safety guidelines for Iron & Steel Industry(Electrical safety SG-15,Permit to work & maintenance
+      SG-04)
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 2
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: as per the guidelines given in the MRS procedure n…
+    source_ref: 7.0 other 3
+    text: as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: missing
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision confirmation
+  - Approver / review interval
+  - Step-by-step site procedure
+  - Concrete zone/unit list
+  - Training/competency requirements
+  - Whether blank means zero or not recorded
+  - dB measurements
+  - Authoritative hazard text
+  - Risk ratings
+  - Checklist
+  - Spec
+  - Coupling method
+  - Glove type
+  - Isolator ID
+  - Permit form
+  - PPE list
+  - Competency standard
+  - Earthing method
+  - Tool standard
+  - Plant-controlled copies and versions

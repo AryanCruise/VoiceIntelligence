@@ -1,0 +1,305 @@
+hira: hira_1
+decisions:
+- old_id: K01
+  term: Maintenance / Replacement of field instruments in poisonous / hazardous gas systems
+  decision: DROP
+  reason: Whole-activity sentence lives in hira.yaml context; not a reusable concept term.
+- old_id: K02
+  term: Steel plant fuel gas systems
+  decision: KEEP
+  as: T02
+  key: fuel-gas-system
+  reason: Reusable system concept linking the four gases.
+- old_id: K03
+  term: pressure transmitters
+  decision: KEEP
+  as: T03
+  key: pressure-transmitter
+  reason: Named equipment.
+- old_id: K04
+  term: differential pressure transmitters
+  decision: KEEP
+  as: T04
+  key: differential-pressure-transmitter
+  reason: Named equipment.
+- old_id: K05
+  term: switches
+  decision: KEEP
+  as: T05
+  key: process-switch
+  reason: Named equipment class in activity.
+- old_id: K06
+  term: Analyzer
+  decision: KEEP
+  as: T06
+  key: process-analyzer
+  reason: Named equipment; plant type not stated.
+- old_id: K07
+  term: impulse lines
+  decision: KEEP
+  as: T07
+  key: impulse-line
+  reason: Central to isolation/drain controls.
+- old_id: K08
+  term: portable monitor
+  decision: KEEP
+  as: T08
+  key: portable-co-monitor
+  reason: Named control equipment for CO.
+- old_id: K09
+  term: Coke oven gas
+  decision: KEEP
+  as: T09
+  key: coke-oven-gas
+  reason: Named substance.
+- old_id: K10
+  term: Blast furnace gas
+  decision: KEEP
+  as: T10
+  key: blast-furnace-gas
+  reason: Named substance.
+- old_id: K11
+  term: Converter gas
+  decision: KEEP
+  as: T11
+  key: converter-gas
+  reason: Named substance.
+- old_id: K12
+  term: Mixed gas
+  decision: KEEP
+  as: T12
+  key: mixed-gas
+  reason: Named substance.
+- old_id: K13
+  term: Carbon Monoxide (CO)
+  decision: KEEP
+  as: T13
+  key: carbon-monoxide
+  reason: Core toxic component.
+- old_id: K14
+  term: Exposure to leakage of gases
+  decision: DROP
+  reason: Hazard sentence lives in hira.yaml H1.
+- old_id: K15
+  term: Equipment Handling
+  decision: DROP
+  reason: Hazard sentence lives in hira.yaml H2.
+- old_id: K16
+  term: Slip & Fall
+  decision: KEEP
+  as: T14
+  key: slip-and-fall
+  reason: Reusable hazard concept beyond one HIRA sentence.
+- old_id: K17
+  term: Isolate the transmitter from process line
+  decision: KEEP
+  as: T15
+  key: instrument-isolation
+  reason: Reusable control method.
+- old_id: K18
+  term: Shutdown / isolation of the impulse lines and draining
+  decision: MERGE
+  into: T07/T15
+  reason: Covered by impulse-line + instrument-isolation concepts.
+- old_id: K19
+  term: Measuring CO with portable monitor
+  decision: MERGE
+  into: T08
+  reason: Method of using portable CO monitor.
+- old_id: K20
+  term: CO concentration less than 50 ppm TWA
+  decision: MERGE
+  into: T13/T16
+  reason: Numeric limit belongs on CO and TWA terms.
+- old_id: K21
+  term: Limiting exposure to 15 minutes
+  decision: DROP
+  reason: HIRA-specific control text in C1g; not a standalone concept beyond STEL note.
+- old_id: K22
+  term: Non-sparking tools or grease applied tools
+  decision: KEEP
+  as: T17
+  key: non-sparking-tool
+  reason: Reusable control concept.
+- old_id: K23
+  term: Second Schedule Factories Act CO 50 ppm TWA
+  decision: KEEP
+  as: T18
+  key: factories-act-second-schedule
+  reason: Legal standard.
+- old_id: K24
+  term: Section 36 Factories Act
+  decision: KEEP
+  as: T19
+  key: factories-act-section-36
+  reason: Legal standard.
+- old_id: K25
+  term: SG-21
+  decision: KEEP
+  as: T20
+  key: sg-21-fuel-gases
+  reason: Cited guideline.
+- old_id: K26
+  term: integrated steel plant
+  decision: KEEP
+  as: T01
+  key: integrated-steel-plant
+  reason: Plant context for RINL/VSP.
+- old_id: K27
+  term: Instrumentation Department / C&I
+  decision: KEEP
+  as: T21
+  key: instrumentation-department
+  reason: Department named; C&I plant-internal.
+- old_id: K28
+  term: Safety aspects including behavior aspects discussed
+  decision: DROP
+  reason: Control sentence in C1a.
+- old_id: K29
+  term: Clearance / Permission from competent authority
+  decision: KEEP
+  as: T22
+  key: work-clearance
+  reason: Reusable permission concept; competent authority plant-internal.
+- old_id: K30
+  term: Usage of all applicable PPEs
+  decision: MERGE
+  into: T23
+  reason: PPE term covers this.
+- old_id: K31
+  term: Following guidelines of MSDS
+  decision: MERGE
+  into: T24
+  reason: MSDS/SDS term covers this.
+- old_id: K32
+  term: Housekeeping, Caution boards, Training, hand rails
+  decision: DROP
+  reason: Control sentence in C3a; keep caution-board/handrail as needed via slip term.
+- old_id: K33
+  term: SG-18
+  decision: KEEP
+  as: T25
+  key: sg-18-ppe
+  reason: Cited guideline.
+- old_id: K34
+  term: MSDS
+  decision: KEEP
+  as: T24
+  key: safety-data-sheet
+  reason: Method/document type.
+- old_id: K35
+  term: Risk assessment ratings / RAL
+  decision: KEEP
+  as: T26
+  key: ral
+  reason: Acronym in ratings; plant-internal meaning.
+- old_id: K36
+  term: process line
+  decision: KEEP
+  as: T27
+  key: process-line
+  reason: Needed for isolation wording.
+- old_id: K37
+  term: TWA
+  decision: KEEP
+  as: T16
+  key: time-weighted-average
+  reason: Acronym in control/legal.
+- old_id: K38
+  term: PPE
+  decision: KEEP
+  as: T23
+  key: personal-protective-equipment
+  reason: Acronym/control.
+- old_id: K39
+  term: CO
+  decision: MERGE
+  into: T13
+  reason: Alias of carbon monoxide.
+- old_id: K40
+  term: MSDS acronym
+  decision: MERGE
+  into: T24
+  reason: Same as SDS/MSDS term.
+- old_id: K41
+  term: RAL
+  decision: MERGE
+  into: T26
+  reason: Same as RAL term.
+- old_id: K42
+  term: OH&S
+  decision: KEEP
+  as: T28
+  key: occupational-health-and-safety
+  reason: Acronym in conclusion.
+- old_id: K43
+  term: QSHE
+  decision: KEEP
+  as: T29
+  key: qshe
+  reason: Document prefix; plant-internal expansion.
+- old_id: K44
+  term: C&I
+  decision: KEEP
+  as: T30
+  key: c-and-i
+  reason: In document ID; plant-internal.
+- old_id: K45
+  term: competent authority
+  decision: KEEP
+  as: T31
+  key: competent-authority
+  reason: Role named; identity not stated.
+- old_id: K46
+  term: contract workmen
+  decision: KEEP
+  as: T32
+  key: contract-workman
+  reason: People at risk.
+- old_id: K47
+  term: Instrumentation department employees
+  decision: MERGE
+  into: T21
+  reason: Covered by department term.
+- old_id: NEW
+  term: RINL / VSP
+  decision: ADD
+  as: T33
+  key: rinl-vsp
+  reason: Organisation header.
+- old_id: NEW
+  term: HIRA
+  decision: ADD
+  as: T34
+  key: hira
+  reason: Document type jargon.
+- old_id: NEW
+  term: ppm
+  decision: ADD
+  as: T35
+  key: parts-per-million
+  reason: Unit in controls/legal.
+- old_id: NEW
+  term: STEL
+  decision: ADD
+  as: T36
+  key: short-term-exposure-limit
+  reason: Needed to explain Second Schedule 15-min limit vs HIRA 15-min cap.
+- old_id: NEW
+  term: Factories Act 1948
+  decision: ADD
+  as: T37
+  key: factories-act-1948
+  reason: Cited Act; status note vs OSHWC Code.
+- old_id: NEW
+  term: OSHWC Code 2020
+  decision: ADD
+  as: T38
+  key: oshwc-code-2020
+  reason: Current-status note for Factories Act citations.
+- old_id: NEW
+  term: gas poisoning
+  decision: ADD
+  as: T39
+  key: gas-poisoning
+  reason: Harm wording / user vocabulary.

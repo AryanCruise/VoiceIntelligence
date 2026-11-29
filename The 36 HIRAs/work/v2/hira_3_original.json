@@ -1,0 +1,317 @@
+{
+  "source_file": "QSHE-H-C&I-G-03.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-03",
+    "title": "MAINTENANCE OF PNEUMATIC ACTUATORS OF CONTROL VALVES/ DAMPERS",
+    "department": "Instrumentation Department",
+    "issue_date": "missing",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of pneumatic actuators of control valves and dampers."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all the zones in the plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------\n4.3 | Causes | --------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Noise | Injury/ill-health: Hearing loss (Deafness)\nHazard 2: Sudden movement of valve / damper | Injury/ill-health: Cut injury, crush injury, muscle pull and sprains\nHazard 3: Exposure to hazardous Gases | Injury/ill-health: Irritation of eyes, nose and  throat\nHazard 4: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Usage of PPEs like ear plugs, etc.\nHazard 2, control 1: Moving parts of the valve / damper should not be touched\nHazard 2, control 2: Isolation the Pneumatic supply line before start of the job.\nHazard 2, control 3: Isolation of the control valve and depressurizing.\nHazard 3, control 1: Usage of PPEs .\nHazard 3, control 2: Following guidelines of MSDS for related gas\nHazard 4, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "a). Permissible noise level less than 90 dB TWA Rule 95, Schedule of AP Factories Rules, 1950\nb). Carbon Mono oxide  gas 50 ppm  TWA Second Schedule of the Factories Act\n1948.\nc). Benzene exposure to 10 ppm TWA. Second Schedule of the Factories Act 1948.\nd). Section 36  of factories act 1948 for dangerous fumes and gases\nas per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.\na) Safety Guide lines for Iron & Steel Industry (Permit to work Operation & maintenance (SG-04).\nb). Management of use of PPEs. (SG-18).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2 , 3 and 4 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1, 2 , 3 and 4 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 4: likelihood=Unlikely; severity=Moderate harm; category=low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement of pneumatic actuators of control valves and dampers.",
+  "scope": "all the zones in the plant",
+  "personnel_at_risk": "Instrumentation employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------\n4.3 | Causes | --------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Noise",
+      "ill_health_injury": "Hearing loss (Deafness)"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Sudden movement of valve / damper",
+      "ill_health_injury": "Cut injury, crush injury, muscle pull and sprains"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Exposure to hazardous Gases",
+      "ill_health_injury": "Irritation of eyes, nose and  throat"
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Usage of PPEs like ear plugs, etc."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Moving parts of the valve / damper should not be touched",
+        "Isolation the Pneumatic supply line before start of the job.",
+        "Isolation of the control valve and depressurizing."
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Usage of PPEs .",
+        "Following guidelines of MSDS for related gas"
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "a). Permissible noise level less than 90 dB TWA Rule 95, Schedule of AP Factories Rules, 1950",
+    "b). Carbon Mono oxide  gas 50 ppm  TWA Second Schedule of the Factories Act",
+    "1948.",
+    "c). Benzene exposure to 10 ppm TWA. Second Schedule of the Factories Act 1948.",
+    "d). Section 36  of factories act 1948 for dangerous fumes and gases"
+  ],
+  "other_requirements": [
+    "as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.",
+    "a) Safety Guide lines for Iron & Steel Industry (Permit to work Operation & maintenance (SG-04).",
+    "b). Management of use of PPEs. (SG-18).",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1, 2 , 3 and 4 :",
+    "These risks are considered acceptable",
+    "Since the risk level is very low, existing controls are adequate and monitored.",
+    "OH & S Opportunities :",
+    "Nil."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1, 2 , 3 and 4 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable Legal And Other Requirements:\na). Permissible noise level less than 90 dB TWA Rule 95, Schedule of AP Factories Rules, 1950\nb). Carbon Mono oxide  gas 50 ppm  TWA Second Schedule of the Factories Act\n1948.\nc). Benzene exposure to 10 ppm TWA. Second Schedule of the Factories Act 1948.\nd). Section 36  of factories act 1948 for dangerous fumes and gases\nOther Requirements:\na) Safety Guide lines for Iron & Steel Industry (Permit to work Operation & maintenance (SG-04).\nb). Management of use of PPEs. (SG-18).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2 , 3 and 4 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH & S Opportunities :\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Hazard 5 has no dedicated controls row"
+  ],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before the start of the work.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before the start of the work."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Usage of PPEs like ear plugs, etc.",
+      "text_raw": "Usage of PPEs like ear plugs, etc."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Moving parts of the valve / damper should not be touched",
+      "text_raw": "Moving parts of the valve / damper should not be touched"
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Isolation the Pneumatic supply line before start of the job.",
+      "text_raw": "Isolation the Pneumatic supply line before start of the job."
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Isolation of the control valve and depressurizing.",
+      "text_raw": "Isolation of the control valve and depressurizing."
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Usage of PPEs .",
+      "text_raw": "Usage of PPEs ."
+    },
+    {
+      "id": "C3b",
+      "hazard_no": "3",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Following guidelines of MSDS for related gas",
+      "text_raw": "Following guidelines of MSDS for related gas"
+    },
+    {
+      "id": "C4a",
+      "hazard_no": "4",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "a). Permissible noise level less than 90 dB TWA Rule 95, Schedule of AP Factories Rules, 1950"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "b). Carbon Mono oxide  gas 50 ppm  TWA Second Schedule of the Factories Act"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "1948."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 4",
+      "text": "c). Benzene exposure to 10 ppm TWA. Second Schedule of the Factories Act 1948."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 5",
+      "text": "d). Section 36  of factories act 1948 for dangerous fumes and gases"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 a)",
+      "text": "a) Safety Guide lines for Iron & Steel Industry (Permit to work Operation & maintenance (SG-04)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 b)",
+      "text": "b). Management of use of PPEs. (SG-18)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "For hazards 1, 2 , 3 and 4 :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "Since the risk level is very low, existing controls are adequate and monitored."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Nil."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_3\\QSHE-H-C&I-G-03.docx"
+}

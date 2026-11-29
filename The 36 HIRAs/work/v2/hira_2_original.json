@@ -1,0 +1,238 @@
+{
+  "source_file": "QSHE-H-C&I-G-02.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-02",
+    "title": "MAINTENANCE OF FIELD INSTRUMENTS IN STEAM SERVICES",
+    "department": "Instrumentation Department",
+    "issue_date": "20-01-2024",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / replacement of different field instruments installed in Steam services ."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all the zones in the plant where steam is in use"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation dept. Employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | --------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Contact with high pressure steam | Injury/ill-health: Burns.\nHazard 2: Noise | Injury/ill-health: Hearing loss (deafness)\nHazard 3: Slip &  Fall | Injury/ill-health: Sprain, cut injury, fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Clearance /Permission to be taken from competent  authority.\nHazard 1, control 3: Check heartiness of the Root valves/Isolation valves before start of the job.\nHazard 1, control 4: Isolation and draining of impulse line prior to commencement of job.\nHazard 1, control 5: Usage of PPEs like gloves, etc.\nHazard 2, control 1: Usage of PPEs like ear plugsetc.\nHazard 2, control 2: Limited exposure\nHazard 3, control 1: Housekeeping, Caution boards, Training on safe practice."
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Permissible noise level less than 90 dB TWARule 95, Schedule of AP Factories Rules, 1950.\nSection 36 of factories act 1948 for dangerous fumes and gases.\na)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04).\nb)    Management of PPEs (SG-18)\nper the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH&S Opportunities: Nil"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Moderate harm; category=Low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / replacement of different field instruments installed in Steam services .",
+  "scope": "all the zones in the plant where steam is in use",
+  "personnel_at_risk": "Instrumentation dept. Employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | --------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Contact with high pressure steam",
+      "ill_health_injury": "Burns."
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Noise",
+      "ill_health_injury": "Hearing loss (deafness)"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip &  Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Clearance /Permission to be taken from competent  authority.",
+        "Check heartiness of the Root valves/Isolation valves before start of the job.",
+        "Isolation and draining of impulse line prior to commencement of job.",
+        "Usage of PPEs like gloves, etc."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Usage of PPEs like ear plugsetc.",
+        "Limited exposure"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards, Training on safe practice."
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Permissible noise level less than 90 dB TWARule 95, Schedule of AP Factories Rules, 1950.",
+    "Section 36 of factories act 1948 for dangerous fumes and gases."
+  ],
+  "other_requirements": [
+    "a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04).",
+    "b)    Management of PPEs (SG-18)",
+    "per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.",
+    "ohs_opportunities": "Nil",
+    "verbatim": "Risk Assessment:\nRisk Control Action Plan :\nFor hazards 1 ,2 and 3:\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\nOH&S  Opportunities:\nNil"
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "Low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before the start of the work.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before the start of the work."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Clearance /Permission to be taken from competent  authority.",
+      "text_raw": "Clearance /Permission to be taken from competent  authority."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Check heartiness of the Root valves/Isolation valves before start of the job.",
+      "text_raw": "Check heartiness of the Root valves/Isolation valves before start of the job."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Isolation and draining of impulse line prior to commencement of job.",
+      "text_raw": "Isolation and draining of impulse line prior to commencement of job."
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Usage of PPEs like gloves, etc.",
+      "text_raw": "Usage of PPEs like gloves, etc."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Usage of PPEs like ear plugsetc.",
+      "text_raw": "Usage of PPEs like ear plugsetc."
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Limited exposure",
+      "text_raw": "Limited exposure"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards, Training on safe practice.",
+      "text_raw": "Housekeeping, Caution boards, Training on safe practice."
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Permissible noise level less than 90 dB TWARule 95, Schedule of AP Factories Rules, 1950."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "Section 36 of factories act 1948 for dangerous fumes and gases."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 a)",
+      "text": "a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 b)",
+      "text": "b)    Management of PPEs (SG-18)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_2\\QSHE-H-C&I-G-02.docx"
+}

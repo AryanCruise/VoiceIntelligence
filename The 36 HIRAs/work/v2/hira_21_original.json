@@ -1,0 +1,262 @@
+{
+  "source_file": "QSHE-H-C&I-G-21.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-21",
+    "title": "MAINTENANCE OF PANEL  INSTRUMENTS/PLC/DCS/ & OTHER SECONDARY INSTRUMENTS",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of different secondary instruments which are installed in panels, different type  of cards and modules of PLC/DCS."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all the zones of Plant "
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | -------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Contact with live wires / equipment | Injury/ill-health: Shock, burns\nHazard 2: Material handling | Injury/ill-health: Cuts, Crush injury, Sprains.\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury , Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Usage of properly insulated tools.\nHazard 2, control 1: Use of proper tools/ tackles for the required job.\nHazard 2, control 2: Use of proper PPEs.\nHazard 2, control 3: Safety training on material handling\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6) ,28,37,41of chapter III\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guidelines for Iron & Steel Industry (Electrical Safety SG-15)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1,  2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal & other Requirements.\nOpportunity against Hazard No2: Improvement of Skills and Competence.\nOpportunity against Hazard No3: Safe working environment"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1,  2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal & other Requirements.\nOpportunity against Hazard No2: Improvement of Skills and Competence.\nOpportunity against Hazard No3: Safe working environment\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement of different secondary instruments which are installed in panels, different type  of cards and modules of PLC/DCS.",
+  "scope": "all the zones of Plant ",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | -------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Contact with live wires / equipment",
+      "ill_health_injury": "Shock, burns"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Material handling",
+      "ill_health_injury": "Cuts, Crush injury, Sprains."
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut injury , Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Usage of properly insulated tools."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Use of proper tools/ tackles for the required job.",
+        "Use of proper PPEs.",
+        "Safety training on material handling"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6) ,28,37,41of chapter III"
+  ],
+  "other_requirements": [
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guidelines for Iron & Steel Industry (Electrical Safety SG-15)",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1,  2 and 3:",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities :",
+    "Opportunity against Hazard No1: Compliance to legal & other Requirements.",
+    "Opportunity against Hazard No2: Improvement of Skills and Competence.",
+    "Opportunity against Hazard No3: Safe working environment"
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1,  2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal & other Requirements.\nOpportunity against Hazard No2: Improvement of Skills and Competence.\nOpportunity against Hazard No3: Safe working environment",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nHandling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6) ,28,37,41of chapter III\nOther Requirements:\nSafety Guidelines for Iron & Steel Industry (Electrical Safety SG-15)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1,  2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal & other Requirements.\nOpportunity against Hazard No2: Improvement of Skills and Competence.\nOpportunity against Hazard No3: Safe working environment"
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before the start of the work.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before the start of the work."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Usage of properly insulated tools.",
+      "text_raw": "Usage of properly insulated tools."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of proper tools/ tackles for the required job.",
+      "text_raw": "Use of proper tools/ tackles for the required job."
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of proper PPEs.",
+      "text_raw": "Use of proper PPEs."
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Safety training on material handling",
+      "text_raw": "Safety training on material handling"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6) ,28,37,41of chapter III"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guidelines for Iron & Steel Industry (Electrical Safety SG-15)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "For hazards 1,  2 and 3:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "Opportunity against Hazard No1: Compliance to legal & other Requirements."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No2: Improvement of Skills and Competence."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Opportunity against Hazard No3: Safe working environment"
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_21\\QSHE-H-C&I-G-21.docx"
+}

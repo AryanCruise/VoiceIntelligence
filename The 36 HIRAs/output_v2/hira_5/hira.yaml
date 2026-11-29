@@ -1,0 +1,206 @@
+hira:
+  id: hira_5
+  ref: QSHE-H-C&I-G-05
+  title: MAINTENANCE OF RADIOACTIVE SOURCES AND DETECTOR
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-05) covers: Maintenance / Replacement of radioactive sources and
+      detectors. It applies to missing, for Officers, Chargemen, Technicians, Khalasees & Contract workmen..
+      Main hazards assessed: Radiation hazard (Nausea.); Material Handling hazard (Cuts, crush, muscle
+      pull and sprains); Accidental fall of source (Contamination of product/by product); Slip & Fall
+      (Sprain, cut injury, fracture). The document''s risk conclusion is that listed risks are addressed
+      by the existing controls as stated in the action plan.'
+    activity: Maintenance / Replacement of radioactive sources and detectors.
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T18
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Radiation hazard
+    harm: Nausea.
+    explanation: In this job (Maintenance / Replacement of radioactive sources and detectors), the situation
+      'Radiation hazard' can lead to 'Nausea.'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls: []
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL-4
+  - id: H2
+    source_ref: '5.0'
+    situation: Material Handling hazard
+    harm: Cuts, crush, muscle pull and sprains
+    explanation: In this job (Maintenance / Replacement of radioactive sources and detectors), the situation
+      'Material Handling hazard' can lead to 'Cuts, crush, muscle pull and sprains'. The HIRA lists controls
+      against this outcome; follow those controls as written.
+    controls: []
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL-4
+  - id: H3
+    source_ref: '5.0'
+    situation: Accidental fall of source
+    harm: Contamination of product/by product
+    explanation: In this job (Maintenance / Replacement of radioactive sources and detectors), the situation
+      'Accidental fall of source' can lead to 'Contamination of product/by product'. The HIRA lists controls
+      against this outcome; follow those controls as written.
+    controls: []
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL-4
+  - id: H4
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: In this job (Maintenance / Replacement of radioactive sources and detectors), the situation
+      'Slip & Fall' can lead to 'Sprain, cut injury, fracture'. The HIRA lists controls against this outcome;
+      follow those controls as written.
+    controls: []
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL-4
+  controls: []
+  legal:
+  - ref: Radiation levels less than 2 mR/hr at 1m distance…
+    source_ref: 7.0 legal 1
+    text: Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from
+      source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page
+      72 clause S 72)
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No adult male unaided by other person, lift, carry…
+    source_ref: 7.0 legal 2
+    text: No adult male unaided by other person, lift, carry or move by hand any material
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: more than 50kg and no woman more than 30kg, Excess…
+    source_ref: 7.0 legal 3
+    text: more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: A.P  Factories Rules - 1950
+    source_ref: 7.0 legal 4
+    text: A.P  Factories Rules - 1950
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Section 34(a)
+    source_ref: 7.0 legal 5
+    text: No person shall be employed in any factory to lift, carry or move any load so heavy as to cause
+      him injury., Excessive weights, Section 34(a),The Factories
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Act –1948.
+    source_ref: 7.0 legal 6
+    text: Act –1948.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 1
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-16
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Hazards 1 , 2, 3 and 4:'
+    source_ref: 7.0 other 5
+    text: 'Hazards 1 , 2, 3 and 4:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk levels are trivial, the existing co…
+    source_ref: 7.0 other 6
+    text: Since the risk levels are trivial, the existing control measures are adequate and they
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Will be monitored on each occasion.
+    source_ref: 7.0 other 7
+    text: Will be monitored on each occasion.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '9.0   OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: '9.0   OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No: 1: Use of Radiation…'
+    source_ref: 7.0 other 9
+    text: 'Opportunity against Hazard No: 1: Use of Radiation survey meter.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No: 2: Improvement of s…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No: 2: Improvement of skills and competence.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No: 3: Compliance to le…'
+    source_ref: 7.0 other 11
+    text: 'Opportunity against Hazard No: 3: Compliance to legal and other requirements.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No: 4: Safe Working Environment.'
+    source_ref: 7.0 other 12
+    text: 'Opportunity against Hazard No: 4: Safe Working Environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'Hazards 1 , 2, 3 and 4:
+
+      Since the risk levels are trivial, the existing control measures are adequate and they
+
+      Will be monitored on each occasion.
+
+      9.0   OH & S Opportunities :
+
+      Opportunity against Hazard No: 1: Use of Radiation survey meter.
+
+      Opportunity against Hazard No: 2: Improvement of skills and competence.
+
+      Opportunity against Hazard No: 3: Compliance to legal and other requirements.
+
+      Opportunity against Hazard No: 4: Safe Working Environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision confirmation
+  - Approver / review interval
+  - Step-by-step site procedure
+  - Concrete zone/unit list
+  - Training/competency requirements
+  - Whether blank means zero or not recorded
+  - Clean hazard vs control split from controlled document
+  - Scope of which gauges
+  - Authoritative control list per hazard
+  - Plant-controlled copies and versions
+  - Written acceptance rule / signer
+  - Scale definitions and matrix
+  - End-to-end verified procedure
+  - Emergency arrangements

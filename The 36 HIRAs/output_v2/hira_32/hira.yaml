@@ -1,0 +1,258 @@
+hira:
+  id: hira_32
+  ref: QSHE-H-C&I-G-32
+  title: MAINTENANCE OF CRANE  WEIGHING SYSTEMS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-32) covers: Maintenance / Replacement of instrument installations
+      in crane hot metal/steel ladle weighing and crane overload weighing systems. This includes calibration,
+      replacement of load cells and handling of calibration weights, maintenance of giant displays, ground
+      station transmission system etc. It applies to missing, for :. Main hazards assessed: Exposure to
+      Dust (Irritation of eyes, nose, throat); Material handling (Cut injury, crush injury, muscle pull
+      and sprains); Slip & Fall (Sprain, cut injury, fracture); Contact with live equipment (Electric
+      shock / flash over /). The document''s risk conclusion is that listed risks are addressed by the
+      existing controls as stated in the action plan.'
+    activity: Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing
+      and crane overload weighing systems. This includes calibration, replacement of load cells and handling
+      of calibration weights, maintenance of giant displays, ground station transmission system etc.
+    scope: missing
+    people_at_risk: ':'
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T19
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Exposure to Dust
+    harm: Irritation of eyes, nose, throat
+    explanation: In this job (Maintenance / Replacement of instrument installations in crane hot metal/steel
+      ladle weighing and crane overload weighin), the situation 'Exposure to Dust' can lead to 'Irritation
+      of eyes, nose, throat'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H2
+    source_ref: '5.0'
+    situation: Material handling
+    harm: Cut injury, crush injury, muscle pull and sprains
+    explanation: In this job (Maintenance / Replacement of instrument installations in crane hot metal/steel
+      ladle weighing and crane overload weighin), the situation 'Material handling' can lead to 'Cut injury,
+      crush injury, muscle pull and sprains'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: In this job (Maintenance / Replacement of instrument installations in crane hot metal/steel
+      ladle weighing and crane overload weighin), the situation 'Slip & Fall' can lead to 'Sprain, cut
+      injury, fracture'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H4
+    source_ref: '5.0'
+    situation: Contact with live equipment
+    harm: Electric shock / flash over /
+    explanation: In this job (Maintenance / Replacement of instrument installations in crane hot metal/steel
+      ladle weighing and crane overload weighin), the situation 'Contact with live equipment' can lead
+      to 'Electric shock / flash over /'. The HIRA lists controls against this outcome; follow those controls
+      as written.
+    controls:
+    - C4a
+    - C4b
+    - C4c
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Shutdown/ Work permit as applicable is to be taken.
+    explanation: 'This control requires: Shutdown/ Work permit as applicable is to be taken. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs like dust masks, etc
+    explanation: 'This control requires: Usage of PPEs like dust masks, etc. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Use of proper tools/ tackles for the required job
+    explanation: 'This control requires: Use of proper tools/ tackles for the required job. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Use of proper tools / tackles for lifting of equipment, instruments, etc
+    explanation: 'This control requires: Use of proper tools / tackles for lifting of equipment, instruments,
+      etc. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: Weight for lifting should not be more than 50 Kgs per man.
+    explanation: 'This control requires: Weight for lifting should not be more than 50 Kgs per man. It
+      reduces the chance that the linked hazard harms someone during the job.'
+    values:
+    - value: '50'
+      unit: Kg
+      meaning: value stated in control text
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Safety Training on Material handling
+    explanation: 'This control requires: Safety Training on Material handling. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  - id: C4a
+    hazard: H4
+    source_ref: 6.0 a
+    text: Work permit or shut down procedure
+    explanation: 'This control requires: Work permit or shut down procedure. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C4b
+    hazard: H4
+    source_ref: 6.0 b
+    text: ELECTRICAL SAFETY RULES, Electrical safety training.
+    explanation: 'This control requires: ELECTRICAL SAFETY RULES, Electrical safety training. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C4c
+    hazard: H4
+    source_ref: 6.0 c
+    text: Usage of PPE’s
+    explanation: 'This control requires: Usage of PPE’s. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  legal:
+  - ref: No adult male unaided by other person, lift, carry…
+    source_ref: 7.0 legal 1
+    text: No adult male unaided by other person, lift, carry or move by hand any material more than 50kg
+      and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Section 34(a)
+    source_ref: 7.0 legal 2
+    text: No person shall be employed in any factory to lift, carry or move any load so heavy as to be
+      likely to cause him injury, Excessive weights, Section 34(a),The Factories Act
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: –1948.
+    source_ref: 7.0 legal 3
+    text: –1948.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Section 32 of Factories act 1948 for means to access.
+    source_ref: 7.0 legal 4
+    text: Section 32 of Factories act 1948 for means to access.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: CEA Regulations, 2010
+    source_ref: 7.0 legal 5
+    text: CEA Regulations, 2010
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Designating person(s) to operate and carry out the…
+    source_ref: 7.0 legal 6
+    text: Designating person(s) to operate and carry out the work on electrical lines and
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: apparatus.(3.1 Regulation 3 of CEA)
+    source_ref: 7.0 legal 7
+    text: apparatus.(3.1 Regulation 3 of CEA)
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Handling of electric supply lines and apparatus (3…
+    source_ref: 7.0 legal 8
+    text: Handling of electric supply lines and apparatus (3.4 Regulation 19 of CEA )
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Connection to Earth (3.11 Regulation 41 of CEA )
+    source_ref: 7.0 legal 9
+    text: Connection to Earth (3.11 Regulation 41 of CEA )
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-15
+    source_ref: 7.0 a)
+    text: "a)\tSafety Guide lines For Iron & Steel Industry (Electrical Safety : SG-15,Permit to Work\
+      \ Operation & Maintenance SG-04)"
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: '7.0  Risk assessment :'
+    source_ref: 7.0 other 2
+    text: '7.0  Risk assessment :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 3
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: missing
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Scope zones
+  - Personnel list
+  - Full hazard statements
+  - Risk ratings
+  - Crane tag list
+  - Zone list
+  - Who is at risk
+  - Blank meaning
+  - Dust type
+  - Authoritative hazard statements for 2–4
+  - Owner
+  - Permit type
+  - PPE list
+  - Tackle certificates
+  - Mechanical aid rules
+  - Inspection standard
+  - LOTO IDs
+  - Any applicable electrical/factories rules used on site
+  - Acceptance decision
+  - Completed rating table

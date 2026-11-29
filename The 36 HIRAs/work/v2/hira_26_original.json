@@ -1,0 +1,294 @@
+{
+  "source_file": "QSHE-H-C&I-G-26.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-26",
+    "title": "RECORD OF REVISIONS WITH THE APPROVAL OF DOCUMENT CONTROLLING AUTHORITY",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Break down and preventive maintenance of Profile Gauges in Rolling Mills"
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": ":Employees  and   Contractual  workmen"
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | -----------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Material handling | Injury/ill-health: not stated\nHazard 2: Slip & Fall | Injury/ill-health: not stated\nHazard 3: Injury from rotating parts of the Gauge | Injury/ill-health: not stated\nHazard 4: Injury from Laser beam | Injury/ill-health: not stated"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Use of proper tools/ tackles for the required job\nHazard 1, control 2: Use of proper tools / tackles for lifting of equipment, instruments, etc\nHazard 1, control 3: Safety Training on Material handling is being imparted\nHazard 2, control 1: Maintain Housekeeping,\nHazard 2, control 2: Placing of caution boards\nHazard 2, control 3: Training on safe behavioural aspects\nHazard 3, control 1: Ensuring Power Isolation during maintenance  work\nHazard 4, control 1: Ensuring Power Isolation during maintenance  work"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Health &Safety aspects including behavioral aspects are discussed before the start of the work as per work procedure QSHE-P-S-MRS-01\nSafety Guide lines For Iron & Steel Industry (Permit to Work Operation &\nMaintenance SG-04, SG-13 Material handling & Storage, PPE Management – SG 18).\n7.0 ASSESSMENT OF RISK :-\n8.0 RISK CONTROL ACTION PLAN\nFor hazards 1, 2, 3,4 the risk levels are acceptable.\nExisting controls are adequate.\nAll the controls are monitored No further action is necessary other than to ensure that the controls are maintained.\nOH&S Opportunities:\n1. Use of improvised tools, suitable for the equipment.\n2. Possibility of checking the equipment offline by removing from the process line."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: missing\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 2: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 3: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 4: likelihood=missing; severity=missing; category=missing; RAL=missing"
+    }
+  },
+  "activity": "Break down and preventive maintenance of Profile Gauges in Rolling Mills",
+  "scope": "missing",
+  "personnel_at_risk": ":Employees  and   Contractual  workmen",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | -----------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Material handling",
+      "ill_health_injury": "not stated"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "not stated"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Injury from rotating parts of the Gauge",
+      "ill_health_injury": "not stated"
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Injury from Laser beam",
+      "ill_health_injury": "not stated"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Use of proper tools/ tackles for the required job",
+        "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+        "Safety Training on Material handling is being imparted"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Maintain Housekeeping,",
+        "Placing of caution boards",
+        "Training on safe behavioural aspects"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Ensuring Power Isolation during maintenance  work"
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        "Ensuring Power Isolation during maintenance  work"
+      ]
+    }
+  ],
+  "legal_requirements": [],
+  "other_requirements": [
+    "Health &Safety aspects including behavioral aspects are discussed before the start of the work as per work procedure QSHE-P-S-MRS-01",
+    "Safety Guide lines For Iron & Steel Industry (Permit to Work Operation &",
+    "Maintenance SG-04, SG-13 Material handling & Storage, PPE Management – SG 18).",
+    "7.0 ASSESSMENT OF RISK :-",
+    "8.0 RISK CONTROL ACTION PLAN",
+    "For hazards 1, 2, 3,4 the risk levels are acceptable.",
+    "Existing controls are adequate.",
+    "All the controls are monitored No further action is necessary other than to ensure that the controls are maintained.",
+    "OH&S Opportunities:",
+    "1. Use of improvised tools, suitable for the equipment.",
+    "2. Possibility of checking the equipment offline by removing from the process line."
+  ],
+  "risk_assessment": {
+    "action_plan": "missing",
+    "ohs_opportunities": "missing",
+    "verbatim": "missing"
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope",
+    "Standard form field missing or empty: risk_assessment",
+    "Standard form field missing or empty: risk_ratings"
+  ],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of proper tools/ tackles for the required job",
+      "text_raw": "Use of proper tools/ tackles for the required job"
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+      "text_raw": "Use of proper tools / tackles for lifting of equipment, instruments, etc"
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Safety Training on Material handling is being imparted",
+      "text_raw": "Safety Training on Material handling is being imparted"
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Maintain Housekeeping,",
+      "text_raw": "Maintain Housekeeping,"
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Placing of caution boards",
+      "text_raw": "Placing of caution boards"
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Training on safe behavioural aspects",
+      "text_raw": "Training on safe behavioural aspects"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Ensuring Power Isolation during maintenance  work",
+      "text_raw": "Ensuring Power Isolation during maintenance  work"
+    },
+    {
+      "id": "C4a",
+      "hazard_no": "4",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Ensuring Power Isolation during maintenance  work",
+      "text_raw": "Ensuring Power Isolation during maintenance  work"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "Health &Safety aspects including behavioral aspects are discussed before the start of the work as per work procedure QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guide lines For Iron & Steel Industry (Permit to Work Operation &"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Maintenance SG-04, SG-13 Material handling & Storage, PPE Management – SG 18)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "7.0 ASSESSMENT OF RISK :-"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "8.0 RISK CONTROL ACTION PLAN"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "For hazards 1, 2, 3,4 the risk levels are acceptable."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "Existing controls are adequate."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "All the controls are monitored No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "OH&S Opportunities:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "1. Use of improvised tools, suitable for the equipment."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "2. Possibility of checking the equipment offline by removing from the process line."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_26\\QSHE-H-C&I-G-26.docx"
+}

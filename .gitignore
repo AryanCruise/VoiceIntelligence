@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+!.env.example
+key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Word / Office lock and temp files
+~$*
+*.tmp
+
+# Conversion cache from HIRA .doc ingest (regenerable)
+The 36 HIRAs/work/v2/_docx_cache/
+**/_docx_cache/
+
+# Agent / local scratch
+.cursor/
+agent-tools/
+*.log
+
+# Graph ingest build outputs (regenerable)
+build/

@@ -1,0 +1,124 @@
+hira:
+  id: hira_20
+  ref: QSHE-H-C&I-G-20
+  title: MAINTENANCE OF HOOK READING SYSTEM
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-20) covers: Maintenance of hook reading system. It applies to missing,
+      for Officers, Chargemen, Technicians, Khalasis & Contract workmen.. Main hazards assessed: Slip
+      and fall. (Cuts, muscle pull, fracture and sprains). The document''s risk conclusion is that listed
+      risks are addressed by the existing controls as stated in the action plan.'
+    activity: Maintenance of hook reading system.
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T17
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Slip and fall.
+    harm: Cuts, muscle pull, fracture and sprains
+    explanation: In this job (Maintenance of hook reading system), the situation 'Slip and fall.' can
+      lead to 'Cuts, muscle pull, fracture and sprains'. The HIRA lists controls against this outcome;
+      follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Hand rails to be used.
+    explanation: 'This control requires: Hand rails to be used. It reduces the chance that the linked
+      hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Good housekeeping.
+    explanation: 'This control requires: Good housekeeping. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Usage of PPEs
+    explanation: 'This control requires: Usage of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Use of proper Ladder
+    explanation: 'This control requires: Use of proper Ladder. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 32 of Factories act 1948 for access/approach.
+    source_ref: 7.0 legal 1
+    text: Section 32 of Factories act 1948 for access/approach.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: SG-04
+    source_ref: 7.0 other 1
+    text: Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,  PPE
+      Management- SG 18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 2
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1:
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S opportunities:
+
+      Opportunity against Hazard No1: Safe working Environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Whether this is the live current revision
+  - Approver and review interval
+  - Exact equipment tags
+  - Step-by-step site procedure including restore-to-service
+  - Sensor/display models in scope
+  - Named sub-areas inside each mill
+  - Any excluded cranes
+  - Headcounts
+  - Which tasks contractors may perform
+  - Whether blank means zero or not recorded
+  - Fall height assumed
+  - Whether from ladder vs same-level slip
+  - Who leads the discussion and checklist used
+  - Which routes have handrails verified
+  - Housekeeping standard or inspection frequency
+  - Exact PPE list for this job
+  - Ladder type/inspection regime
+  - Plant controlled-copy versions of each instrument
+  - Who accepted the risk and when
+  - Definitions of each scale step used by the plant

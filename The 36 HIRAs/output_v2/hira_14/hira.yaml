@@ -1,0 +1,200 @@
+hira:
+  id: hira_14
+  ref: QSHE-H-C&I-G-14
+  title: INSTALLATION/FABRICATION/REPAIR WORK RELATED TO INSTRUMENTATION ITEMS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-14) covers: Laying/repair of impulse lines, Junction box, pull box,
+      canopy, instrument stand and It applies to all sections including, for Officers, Chargemen, Technicians,
+      Khalasis & Contract workmen.. Main hazards assessed: Slip and Fall (Muscle pull /sprains/fracture);
+      Contact with live wires (Shock, burns). The document''s risk conclusion is that listed risks are
+      addressed by the existing controls as stated in the action plan.'
+    activity: Laying/repair of impulse lines, Junction box, pull box, canopy, instrument stand and
+    scope: all sections including
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T18
+    substances:
+    - T13
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Slip and Fall
+    harm: Muscle pull /sprains/fracture
+    explanation: In this job (Laying/repair of impulse lines, Junction box, pull box, canopy, instrument
+      stand and), the situation 'Slip and Fall' can lead to 'Muscle pull /sprains/fracture'. The HIRA
+      lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H2
+    source_ref: '5.0'
+    situation: Contact with live wires
+    harm: Shock, burns
+    explanation: In this job (Laying/repair of impulse lines, Junction box, pull box, canopy, instrument
+      stand and), the situation 'Contact with live wires' can lead to 'Shock, burns'. The HIRA lists controls
+      against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    - C2e
+    - C2f
+    - C2g
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Use of PPEs like shoes, hand gloves, dust mask, etc.
+    explanation: 'This control requires: Use of PPEs like shoes, hand gloves, dust mask, etc. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Ensuring good housekeeping at the work spot.
+    explanation: 'This control requires: Ensuring good housekeeping at the work spot. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Use of hand rails while climbing up/down the stairs
+    explanation: 'This control requires: Use of hand rails while climbing up/down the stairs. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Electrical supply is to be isolated.
+    explanation: 'This control requires: Electrical supply is to be isolated. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Proper clearance/Permit to be taken from competent authority as applicable.
+    explanation: 'This control requires: Proper clearance/Permit to be taken from competent authority
+      as applicable. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: PPEs to be used.
+    explanation: 'This control requires: PPEs to be used. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Qualified people only to be allowed to work on electrical installations.
+    explanation: 'This control requires: Qualified people only to be allowed to work on electrical installations.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2e
+    hazard: H2
+    source_ref: 6.0 e
+    text: Proper earthling of JBs and control panels to be ensured or of the supply source when electrical
+      supply is necessary for the job.
+    explanation: 'This control requires: Proper earthling of JBs and control panels to be ensured or of
+      the supply source when electrical supply is necessary for the job. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C2f
+    hazard: H2
+    source_ref: 6.0 f
+    text: Usage of insulated tools to be ensured.
+    explanation: 'This control requires: Usage of insulated tools to be ensured. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C2g
+    hazard: H2
+    source_ref: 6.0 g
+    text: Rubber gloves to be used to avoid shock.
+    explanation: 'This control requires: Rubber gloves to be used to avoid shock. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Handling of electric supply lines and apparatus (C…
+    source_ref: 7.0 legal 1
+    text: Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41
+      of chapter III.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No adult male unaided by other person, lift, carry…
+    source_ref: 7.0 legal 2
+    text: No adult male unaided by other person, lift, carry or move by hand any material more than 50kg
+      and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Section 34(a)
+    source_ref: 7.0 legal 3
+    text: No person shall be employed in any factory to lift, carry or move any load so heavy as to be
+      likely to cause him injury, Excessive weights, Section 34(a), The Factories Act – 1948.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: Rule 61 G ( 57 & 58 ) of AP factories rules 1950 f…
+    source_ref: 7.0 legal 4
+    text: Rule 61 G ( 57 & 58 ) of AP factories rules 1950 for welding works
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: Safety Guidelines for Iron & Steel Industry (Permi…
+    source_ref: 7.0 other 1
+    text: Safety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: SG-04).
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: 'Risk assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 4
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: missing
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Linked procedure IDs
+  - Step-by-step site procedure
+  - Concrete zone inventory
+  - Headcounts
+  - Training requirements
+  - Blank means zero vs not recorded
+  - Routes used
+  - Voltage levels
+  - Weight limits practiced
+  - Which gases used on these jobs
+  - Owner/verification
+  - Controlled copy versions
+  - Who accepted risks and when
+  - Plant scale definitions
+  - Site procedure detail
+  - Scale definitions

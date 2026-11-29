@@ -1,0 +1,79 @@
+# Verified reusable term bodies (key -> fields). role_here is filled per HIRA.
+# sources must match verification log URLs when used.
+terms:
+  high-pressure-steam:
+    name: high-pressure steam
+    aliases: [steam, Steam services, high pressure steam]
+    kind: substance
+    meaning: High-pressure steam is water vapour held above atmospheric pressure in industrial piping. It can release large amounts of heat and energy if it escapes.
+    explanation: Opening instrument connections on steam services without isolation and draining can release steam or hot condensate that causes burns. Allow systems to cool after isolation.
+    hazards: Contact with escaping steam or hot condensate causes thermal burns, sometimes severe, even from small instrument lines.
+    sources:
+      - {url: "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba", publisher: Spirax Sarco}
+      - {url: "https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters", publisher: Industrial Monitor Direct}
+  root-valve:
+    name: root valve
+    aliases: [Root valves, root valves, Isolation valves, isolation valve]
+    kind: equipment
+    meaning: A root valve is the first isolation valve at a process pressure tap, used to separate the instrument hook-up from the live process line.
+    explanation: For steam instruments, the root or isolation valve must be confirmed healthy before work so the process can be shut off and the impulse line drained safely.
+    sources:
+      - {url: "https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters", publisher: Industrial Monitor Direct}
+  occupational-noise:
+    name: occupational noise
+    aliases: [Noise, noise, hearing loss, deafness]
+    kind: hazard
+    meaning: Occupational noise is unwanted workplace sound loud enough to damage hearing over time or at high levels.
+    hazards: Loud noise can cause permanent noise-induced hearing loss. Hearing protectors and limiting exposure time reduce risk.
+    sources:
+      - {url: "https://www.cdc.gov/niosh/topics/noise/", publisher: NIOSH / CDC}
+      - {url: "https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf", publisher: Andhra Pradesh Factories Rules 1950}
+  ear-plug:
+    name: ear plug
+    aliases: [ear plugs, ear plugsetc, hearing protection]
+    kind: control
+    meaning: Ear plugs are hearing protectors inserted in the ear canal to reduce the sound reaching the eardrum.
+    sources:
+      - {url: "https://www.cdc.gov/niosh/topics/noise/", publisher: NIOSH / CDC}
+  sg-04-permit-to-work:
+    name: SG-04 Permit to Work
+    aliases: [SG-04, SG/04, Permit to work operation & maintenance, Permit to Work]
+    kind: standard
+    meaning: SG/04 is the Ministry of Steel safety guideline for Permit to Work (Operation and Maintenance), effective 14 October 2019. It describes documented authorisation for higher-risk work.
+    sources:
+      - {url: "https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf", publisher: Ministry of Steel}
+      - {url: "https://steel.gov.in/safety-guidelines-iron-steel-sector", publisher: Ministry of Steel}
+  ap-factories-rules-1950-rule-95:
+    name: AP Factories Rules 1950 Rule 95
+    aliases: [Rule 95, Schedule of AP Factories Rules, 1950, Andhra Pradesh Factories Rules 1950]
+    kind: standard
+    meaning: Rule 95 of the Andhra Pradesh Factories Rules, 1950, and its Schedule address dangerous operations including high noise. High noise level is defined as 90 dB(A) or above, and factories must keep worker exposure within the Schedule limits.
+    sources:
+      - {url: "https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf", publisher: Government of Andhra Pradesh}
+  steam-services:
+    name: steam services
+    aliases: [Steam services, steam service, steam distribution]
+    kind: system
+    meaning: Steam services are the plant piping and consumers that distribute steam for process heating and utility use.
+    sources:
+      - {url: "https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba", publisher: Spirax Sarco}
+  field-instrument:
+    name: field instrument
+    aliases: [field instruments, different field instruments]
+    kind: equipment
+    meaning: A field instrument is a measuring or sensing device installed on plant equipment or piping, away from the control room.
+    sources:
+      - {url: "https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf", publisher: Yokogawa}
+  qshe-p-s-mrs-01:
+    name: QSHE-P-S-MRS-01
+    aliases: [MRS procedure no. QSHE-P-S-MRS-01, MRS procedure]
+    kind: method
+    meaning: QSHE-P-S-MRS-01 is a plant-internal MRS procedure referenced for discussing safety and behavioural safety aspects before work. The HIRA does not reproduce the procedure text.
+    sources: []
+  decibel:
+    name: decibel
+    aliases: [dB, dBA, dB TWA]
+    kind: acronym
+    meaning: The decibel (dB) is a logarithmic unit for sound level. dB(A) means A-weighted sound level used for workplace noise assessment.
+    sources:
+      - {url: "https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf", publisher: Government of Andhra Pradesh}

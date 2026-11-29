@@ -1,0 +1,334 @@
+{
+  "source_file": "QSHE-H-C&I-G-08.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-08",
+    "title": "MAINTENANCE OF FIELD INSTRUMENTS IN OXYGEN SYSTEMS AND SERVICES",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in oxygen service applications like oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "the entire plant, and laboratories, where oxygen service instruments are used repaired or calibrated"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation Dept. employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 with injury: missing; without injury: missing; total: missing\n4.2 Nature of injuries: missing\n4.3 Causes: missing"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: not stated | Injury/ill-health: not stated\nHazard 2: not stated | Injury/ill-health: not stated\nHazard 3: not stated | Injury/ill-health: not stated"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: a.Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Shut down to be taken to work on instruments, and impulse lines.\nHazard 1, control 3: All the first isolation valves are closed before removing the instrument from line.\nHazard 1, control 4: Non-Sparking tools are used for the job.\nHazard 1, control 5: Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.\nHazard 1, control 6: Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.\nHazard 1, control 7: Usage of cleaning agent after the job to clean any traces of oil/grease, if required.\nHazard 1, control 8: Usage of all applicable PPEs.\nHazard 1, control 9: Before replacement we have to ensure that the instruments used for oxygen service are oxygen compatible.\nHazard 2, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 2, control 2: Before removing the instrument, the instrument is to be electrically isolated at PLC panel.\nHazard 2, control 3: The power levels of the oxygen service instruments are ensured to be low (intrinsically safe).\nHazard 2, control 4: Usage of all applicable PPEs\nHazard 3, control 1: a)Housekeeping, Caution boards , Training on safe practices"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Rule 61E of AP factories Rules 1950 for PPE.\nFor all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20\nManagement and the use of PPEs. (SG-18)\n7.0\tRisk Assessment:\n8.0          Risk Control Action Plan :\nFor hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 2: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 3: likelihood=missing; severity=missing; category=missing; RAL=missing"
+    }
+  },
+  "activity": "Maintenance / Replacement of instruments like pressure transmitters, differential pressure transmitters, switches and other instruments which are used in oxygen service applications like oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc.",
+  "scope": "the entire plant, and laboratories, where oxygen service instruments are used repaired or calibrated",
+  "personnel_at_risk": "Instrumentation Dept. employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "missing",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "missing"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "not stated",
+      "ill_health_injury": "not stated"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "not stated",
+      "ill_health_injury": "not stated"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "not stated",
+      "ill_health_injury": "not stated"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "a.Safety aspects including behavior aspects are discussed before start of the job.",
+        "Shut down to be taken to work on instruments, and impulse lines.",
+        "All the first isolation valves are closed before removing the instrument from line.",
+        "Non-Sparking tools are used for the job.",
+        "Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.",
+        "Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.",
+        "Usage of cleaning agent after the job to clean any traces of oil/grease, if required.",
+        "Usage of all applicable PPEs.",
+        "Before replacement we have to ensure that the instruments used for oxygen service are oxygen compatible."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Before removing the instrument, the instrument is to be electrically isolated at PLC panel.",
+        "The power levels of the oxygen service instruments are ensured to be low (intrinsically safe).",
+        "Usage of all applicable PPEs"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "a)Housekeeping, Caution boards , Training on safe practices"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Rule 61E of AP factories Rules 1950 for PPE."
+  ],
+  "other_requirements": [
+    "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20",
+    "Management and the use of PPEs. (SG-18)",
+    "7.0\tRisk Assessment:",
+    "8.0          Risk Control Action Plan :",
+    "For hazards 1 , 2 and 3 :",
+    "These risks are considered acceptable",
+    "Since the risk level is very  low, existing controls are adequate and monitored.",
+    "9.0         OH & S Opportunities :",
+    "Nil."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil.",
+    "ohs_opportunities": "missing",
+    "verbatim": "6.0    Applicable legal and other requirements:\nRule 61E of AP factories Rules 1950 for PPE.\nHandling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III\nOther Requirement:\nSafety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20\nManagement and the use of PPEs. (SG-18)\n7.0Risk Assessment:\n8.0          Risk Control Action Plan :\nFor hazards 1 , 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very  low, existing controls are adequate and monitored.\n9.0         OH & S Opportunities :\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: hazard_identification",
+    "Standard form field missing or empty: risk_ratings",
+    "Controls row for hazard 1 has no matching hazard identification row",
+    "Controls row for hazard 2 has no matching hazard identification row",
+    "Controls row for hazard 3 has no matching hazard identification row"
+  ],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "a.Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "a.Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Shut down to be taken to work on instruments, and impulse lines.",
+      "text_raw": "Shut down to be taken to work on instruments, and impulse lines."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "All the first isolation valves are closed before removing the instrument from line.",
+      "text_raw": "All the first isolation valves are closed before removing the instrument from line."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Non-Sparking tools are used for the job.",
+      "text_raw": "Non-Sparking tools are used for the job."
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.",
+      "text_raw": "Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity."
+    },
+    {
+      "id": "C1f",
+      "hazard_no": "1",
+      "letter": "f",
+      "source_ref": "6.0 f",
+      "text": "Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.",
+      "text_raw": "Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free."
+    },
+    {
+      "id": "C1g",
+      "hazard_no": "1",
+      "letter": "g",
+      "source_ref": "6.0 g",
+      "text": "Usage of cleaning agent after the job to clean any traces of oil/grease, if required.",
+      "text_raw": "Usage of cleaning agent after the job to clean any traces of oil/grease, if required."
+    },
+    {
+      "id": "C1h",
+      "hazard_no": "1",
+      "letter": "h",
+      "source_ref": "6.0 h",
+      "text": "Usage of all applicable PPEs.",
+      "text_raw": "Usage of all applicable PPEs."
+    },
+    {
+      "id": "C1i",
+      "hazard_no": "1",
+      "letter": "i",
+      "source_ref": "6.0 i",
+      "text": "Before replacement we have to ensure that the instruments used for oxygen service are oxygen compatible.",
+      "text_raw": "Before replacement we have to ensure that the instruments used for oxygen service are oxygen compatible."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Before removing the instrument, the instrument is to be electrically isolated at PLC panel.",
+      "text_raw": "Before removing the instrument, the instrument is to be electrically isolated at PLC panel."
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "The power levels of the oxygen service instruments are ensured to be low (intrinsically safe).",
+      "text_raw": "The power levels of the oxygen service instruments are ensured to be low (intrinsically safe)."
+    },
+    {
+      "id": "C2d",
+      "hazard_no": "2",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Usage of all applicable PPEs",
+      "text_raw": "Usage of all applicable PPEs"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practices",
+      "text_raw": "a)Housekeeping, Caution boards , Training on safe practices"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Rule 61E of AP factories Rules 1950 for PPE."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Management and the use of PPEs. (SG-18)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "7.0\tRisk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "8.0          Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "For hazards 1 , 2 and 3 :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "Since the risk level is very  low, existing controls are adequate and monitored."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "9.0         OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Nil."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_8\\QSHE-H-C&I-G-08.docx"
+}

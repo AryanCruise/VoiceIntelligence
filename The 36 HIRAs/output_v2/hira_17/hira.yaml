@@ -1,0 +1,125 @@
+hira:
+  id: hira_17
+  ref: QSHE-H-C&I-G-17
+  title: MAINTENANCE / REPLACEMENT OF SENSORS  IN HIGH TEMPERATURE  PROCESS MEDIUM
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-17) covers: Maintenance / replacement of thermocouples/Temperature
+      sensors in different process lines with high temperature of the medium. It applies to all the areas
+      of the plant wherever   thermocouples are used for measuring high temperature, for Officers, Chargemen,
+      Technicians, Khalasis & Contract workmen.. Main hazards assessed: Heat (Burns); Slip and Fall while
+      climbing steps of Furnace (Muscle pull /sprains/fracture/cuts). The document''s risk conclusion
+      is that listed risks are addressed by the existing controls as stated in the action plan.'
+    activity: Maintenance / replacement of thermocouples/Temperature sensors in different process lines
+      with high temperature of the medium.
+    scope: all the areas of the plant wherever   thermocouples are used for measuring high temperature
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T12
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Heat
+    harm: Burns
+    explanation: In this job (Maintenance / replacement of thermocouples/Temperature sensors in different
+      process lines with high temperature of the m), the situation 'Heat' can lead to 'Burns'. The HIRA
+      lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Slip and Fall while climbing steps of Furnace
+    harm: Muscle pull /sprains/fracture/cuts
+    explanation: In this job (Maintenance / replacement of thermocouples/Temperature sensors in different
+      process lines with high temperature of the m), the situation 'Slip and Fall while climbing steps
+      of Furnace' can lead to 'Muscle pull /sprains/fracture/cuts'. The HIRA lists controls against this
+      outcome; follow those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Use of PPEs
+    explanation: 'This control requires: Use of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Use of hand rails while climbing and getting down the stairs
+    explanation: 'This control requires: Use of hand rails while climbing and getting down the stairs.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 13 and 14 of factories act 1948.
+    source_ref: 7.0 legal 1
+    text: Section 13 and 14 of factories act 1948.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: Rule 61 E of AP factories rules 1950 for PPE.
+    source_ref: 7.0 legal 2
+    text: Rule 61 E of AP factories rules 1950 for PPE.
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: SG-04
+    source_ref: 7.0 other 1
+    text: Safety Guidelines for Iron & Steel Industry (Permit to work Operation and Maintenance SG-04,
+      PPE Management- SG 18).
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  conclusion:
+    action_plan: 'For hazards 1 and 2 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities:
+
+      Opportunity against Hazard No1: Compliance to legal and Other Requirements.
+
+      Opportunity against Hazard No2:  Safe Working Environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Linked procedure IDs
+  - Step-by-step site procedure
+  - Concrete zone inventory
+  - Headcounts
+  - Training requirements
+  - Blank means zero vs not recorded
+  - Cool-down rules
+  - Stair condition
+  - Owner/verification
+  - Controlled copy versions
+  - Who accepted risks and when
+  - Plant scale definitions
+  - Site procedure detail
+  - Scale definitions

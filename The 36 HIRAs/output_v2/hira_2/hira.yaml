@@ -1,0 +1,183 @@
+hira:
+  id: hira_2
+  ref: QSHE-H-C&I-G-02
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN STEAM SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-02) covers: Maintenance / replacement of different field instruments
+      installed in Steam services . It applies to all the zones in the plant where steam is in use, for
+      Instrumentation dept. Employees & Contract workmen.. Main hazards assessed: Contact with high pressure
+      steam (Burns.); Noise (Hearing loss (deafness)); Slip &  Fall (Sprain, cut injury, fracture). The
+      document''s risk conclusion is that listed risks are addressed by the existing controls as stated
+      in the action plan.'
+    activity: Maintenance / replacement of different field instruments installed in Steam services .
+    scope: all the zones in the plant where steam is in use
+    people_at_risk: Instrumentation dept. Employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T17
+    - T18
+    substances:
+    - T11
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Contact with high pressure steam
+    harm: Burns.
+    explanation: In this job (Maintenance / replacement of different field instruments installed in Steam
+      services ), the situation 'Contact with high pressure steam' can lead to 'Burns.'. The HIRA lists
+      controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Noise
+    harm: Hearing loss (deafness)
+    explanation: In this job (Maintenance / replacement of different field instruments installed in Steam
+      services ), the situation 'Noise' can lead to 'Hearing loss (deafness)'. The HIRA lists controls
+      against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip &  Fall
+    harm: Sprain, cut injury, fracture
+    explanation: In this job (Maintenance / replacement of different field instruments installed in Steam
+      services ), the situation 'Slip &  Fall' can lead to 'Sprain, cut injury, fracture'. The HIRA lists
+      controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before the start of the work.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      the start of the work. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Clearance /Permission to be taken from competent  authority.
+    explanation: 'This control requires: Clearance /Permission to be taken from competent  authority.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Check heartiness of the Root valves/Isolation valves before start of the job.
+    explanation: 'This control requires: Check heartiness of the Root valves/Isolation valves before start
+      of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Isolation and draining of impulse line prior to commencement of job.
+    explanation: 'This control requires: Isolation and draining of impulse line prior to commencement
+      of job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Usage of PPEs like gloves, etc.
+    explanation: 'This control requires: Usage of PPEs like gloves, etc. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Usage of PPEs like ear plugsetc.
+    explanation: 'This control requires: Usage of PPEs like ear plugsetc. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Limited exposure
+    explanation: 'This control requires: Limited exposure. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards, Training on safe practice.
+    explanation: 'This control requires: Housekeeping, Caution boards, Training on safe practice. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: AP Factories Rules 1950 Rule 95
+    source_ref: 7.0 legal 1
+    text: Permissible noise level less than 90 dB TWARule 95, Schedule of AP Factories Rules, 1950.
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: Factories Act 1948 Section 36 of factories act 1948 for dangerous fumes and gases.
+    source_ref: 7.0 legal 2
+    text: Section 36 of factories act 1948 for dangerous fumes and gases.
+    requires: 'Section 36 of the Factories Act 1948 set confined-space precautions against dangerous fumes
+      and gases. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force
+      on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites
+      Section 36 as written.'
+  - ref: SG-04
+    source_ref: 7.0 a)
+    text: 'a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance:
+      SG-04).'
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: SG-18
+    source_ref: 7.0 b)
+    text: b)    Management of PPEs (SG-18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: per the guidelines given in the MRS procedure no.…
+    source_ref: 7.0 other 3
+    text: per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 ,2 and 3:
+
+      These risks are considered acceptable
+
+      Since the risk level is very low, existing controls are adequate and monitored.'
+    incident_history: blank
+    opportunities: Nil
+  not_stated:
+  - Live revision confirmation
+  - Approver / review interval
+  - Step-by-step site procedure
+  - Concrete zone/unit list
+  - Training/competency requirements
+  - Whether blank means zero or not recorded
+  - Whether condensate flash is included
+  - Authoritative hazard 2–3 wording
+  - Briefing checklist
+  - Authority role / PTW form
+  - Prove-isolation method
+  - Drain destination
+  - Exact PPE list
+  - Ear-plug spec
+  - Numeric time limit
+  - Training ID
+  - Plant-controlled copies
+  - Written acceptance rule / signer
+  - Scale definitions and matrix
+  - End-to-end verified procedure

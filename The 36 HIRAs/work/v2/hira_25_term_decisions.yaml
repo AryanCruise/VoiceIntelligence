@@ -1,0 +1,140 @@
+hira: hira_25
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Close contact with the persons with Covid-19 like symptoms
+  decision: ADD
+  as: T11
+  key: close-contact-with-the-persons-with-covid-19-like-symptom
+  reason: hazard concept
+- term: Gatherings/meetings/training programmes
+  decision: ADD
+  as: T12
+  key: gatherings-meetings-training-programme
+  reason: hazard concept
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T13
+  key: qshe
+  reason: proc
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or an asymptomatic
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K02
+  term: COVID-19 / SARS-CoV-2 infection
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Close contact with the persons with Covid-19 like symptoms
+  decision: MERGE
+  into_key: close-contact-with-the-persons-with-covid-19-like-symptom
+  reason: from K03
+- old_id: K04
+  term: SARS-CoV-2 virus
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K05
+  term: Gatherings/ meetings/training programmes
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K06
+  term: Existing controls (not listed in extract)
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Instrumentation Department workplace
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K07
+- old_id: K08
+  term: RAL-2 medium risk acceptance rule
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K09
+  term: Asymptomatic infection concept
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K10
+  term: Fever, cold, cough, breathlessness
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K11
+  term: Legal requirements N.A.
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K12
+  term: Employees and contractual workmen
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K13
+- old_id: K14
+  term: Physical distancing / hygiene controls (general knowledge)
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: HIRA risk rating labels
+  decision: MERGE
+  into_key: hira
+  reason: from K15
+- term: Instrumentation Department
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K16
+- term: process fluid
+  decision: KEEP
+  as: T14
+  key: process-fluid
+  reason: ensure substances

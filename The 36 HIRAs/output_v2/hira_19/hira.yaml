@@ -1,0 +1,202 @@
+hira:
+  id: hira_19
+  ref: QSHE-H-C&I-G-19
+  title: RECORD OF REVISIONS WITH THE APPROVAL OF DOCUMENT CONTROLLING AUTHORITY
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-19) covers: Maintenance of Hot Metal Detectors (HMDs). It applies
+      to missing, for Officers, Chargemen, Technicians, Khalasis & Contract workmen.. Main hazards assessed:
+      Slip and fall. (Cuts, muscle pull, fracture and sprains); Material handling (Cut injury, crush injury,
+      muscle pull and sprains). The document''s risk conclusion is that listed risks are addressed by
+      the existing controls as stated in the action plan.'
+    activity: Maintenance of Hot Metal Detectors (HMDs).
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T18
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Slip and fall.
+    harm: Cuts, muscle pull, fracture and sprains
+    explanation: In this job (Maintenance of Hot Metal Detectors (HMDs)), the situation 'Slip and fall.'
+      can lead to 'Cuts, muscle pull, fracture and sprains'. The HIRA lists controls against this outcome;
+      follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Material handling
+    harm: Cut injury, crush injury, muscle pull and sprains
+    explanation: In this job (Maintenance of Hot Metal Detectors (HMDs)), the situation 'Material handling'
+      can lead to 'Cut injury, crush injury, muscle pull and sprains'. The HIRA lists controls against
+      this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    - C2e
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job..
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Good housekeeping.
+    explanation: 'This control requires: Good housekeeping. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs
+    explanation: 'This control requires: Usage of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: HMD box to be kept at designated place with proper support
+    explanation: 'This control requires: HMD box to be kept at designated place with proper support. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Usage of PPEs during maintenance of HMDs
+    explanation: 'This control requires: Usage of PPEs during maintenance of HMDs. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: Stoppage  of rolling to be ensured.
+    explanation: 'This control requires: Stoppage  of rolling to be ensured. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Clearance is to be taken from Operation in-charge of respective area before start of work.
+    explanation: 'This control requires: Clearance is to be taken from Operation in-charge of respective
+      area before start of work. It reduces the chance that the linked hazard harms someone during the
+      job.'
+  - id: C2e
+    hazard: H2
+    source_ref: 6.0 e
+    text: Safety training on material handling
+    explanation: 'This control requires: Safety training on material handling. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 32 of Factories act 1948 for access/approach.
+    source_ref: 7.0 legal 1
+    text: Section 32 of Factories act 1948 for access/approach.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: Rule 61 E of AP factories rules 1950 for PPE
+    source_ref: 7.0 legal 2
+    text: Rule 61 E of AP factories rules 1950 for PPE
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 1
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,
+      PPE Management – SG -18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1 and2 :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1 and2 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities:'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No1: Safe working Environment.'
+    source_ref: 7.0 other 9
+    text: 'Opportunity against Hazard No1: Safe working Environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No2: Improvement of Ski…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No2: Improvement of Skills and Competence.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 and2 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities:
+
+      Opportunity against Hazard No1: Safe working Environment.
+
+      Opportunity against Hazard No2: Improvement of Skills and Competence.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Linked procedure IDs
+  - Step-by-step site procedure
+  - Concrete zone inventory
+  - Headcounts
+  - Training requirements
+  - Blank means zero vs not recorded
+  - Access routes to HMDs
+  - Owner/verification
+  - Controlled copy versions
+  - Who accepted risks and when
+  - Plant scale definitions
+  - Site procedure detail
+  - Scale definitions

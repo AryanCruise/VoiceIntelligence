@@ -1,0 +1,206 @@
+hira:
+  id: hira_7
+  ref: QSHE-H-C&I-G-07
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN OIL APPLICATIONS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-07) covers: Maintenance / Replacement of field instruments in Furnace
+      Oil, High Speed It applies to missing, for Officers, Chargemen, Technicians, Khalasis & Contract
+      workmen.. Main hazards assessed: Heat (Burns); Exposure to High pressure liquid (Physical injury
+      to body parts); Slip & Fall (Sprain, cut injury, fracture). The document''s risk conclusion is that
+      listed risks are addressed by the existing controls as stated in the action plan.'
+    activity: Maintenance / Replacement of field instruments in Furnace Oil, High Speed
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T14
+    substances:
+    - T12
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Heat
+    harm: Burns
+    explanation: In this job (Maintenance / Replacement of field instruments in Furnace Oil, High Speed),
+      the situation 'Heat' can lead to 'Burns'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Exposure to High pressure liquid
+    harm: Physical injury to body parts
+    explanation: In this job (Maintenance / Replacement of field instruments in Furnace Oil, High Speed),
+      the situation 'Exposure to High pressure liquid' can lead to 'Physical injury to body parts'. The
+      HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, cut injury, fracture
+    explanation: In this job (Maintenance / Replacement of field instruments in Furnace Oil, High Speed),
+      the situation 'Slip & Fall' can lead to 'Sprain, cut injury, fracture'. The HIRA lists controls
+      against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Isolation of impulse lines to cool them
+    explanation: 'This control requires: Isolation of impulse lines to cool them. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs like gloves, etc
+    explanation: 'This control requires: Usage of PPEs like gloves, etc. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: a.   Isolation from high pressure line and depressurization before
+    explanation: 'This control requires: a.   Isolation from high pressure line and depressurization before.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Work.
+    explanation: 'This control requires: Work. It reduces the chance that the linked hazard harms someone
+      during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Rule 61 E of AP factories rule 1950 for PPE
+    source_ref: 7.0 legal 1
+    text: Rule 61 E of AP factories rule 1950 for PPE
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 1
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1, 2  and 3 :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1, 2  and 3 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Opportunity against Hazard No:1:. Improvement of S…
+    source_ref: 7.0 other 9
+    text: Opportunity against Hazard No:1:. Improvement of Skills and Competence.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:2: Compliance to Leg…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No:2: Compliance to Legal & Other requirements.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:3:  Safe working Environment.'
+    source_ref: 7.0 other 11
+    text: 'Opportunity against Hazard No:3:  Safe working Environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1, 2  and 3 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities :
+
+      Opportunity against Hazard No:1:. Improvement of Skills and Competence.
+
+      Opportunity against Hazard No:2: Compliance to Legal & Other requirements.
+
+      Opportunity against Hazard No:3:  Safe working Environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision confirmation
+  - Approver / review interval
+  - Step-by-step site procedure
+  - Concrete zone/unit list
+  - Training/competency requirements
+  - Whether blank means zero or not recorded
+  - Oil temperatures in scope
+  - Authoritative H2/H3 wording
+  - Checklist
+  - Cool-down criterion
+  - Glove type
+  - Isolation scheme
+  - Parse note
+  - Owner
+  - Plant-controlled copies and versions
+  - Written acceptance rule / signer
+  - Scale definitions and matrix
+  - End-to-end verified procedure
+  - Emergency arrangements

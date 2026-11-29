@@ -1,0 +1,191 @@
+hira: hira_24
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Falling from height
+  decision: KEEP
+  as: T11
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: Inhalation gases/vapors
+  decision: ADD
+  as: T12
+  key: inhalation-gases-vapor
+  reason: hazard concept
+- term: Inhalation of particulate matter
+  decision: ADD
+  as: T13
+  key: inhalation-of-particulate-matter
+  reason: hazard concept
+- term: Exposure to honey bees
+  decision: ADD
+  as: T14
+  key: exposure-to-honey-bee
+  reason: hazard concept
+- term: safety data sheet
+  decision: KEEP
+  as: T15
+  key: safety-data-sheet
+  reason: sds
+- term: AP Factories Rules 1950 Rule 95
+  decision: KEEP
+  as: T16
+  key: ap-factories-rules-1950-rule-95
+  reason: rule95
+- term: Factories Act Section 36
+  decision: KEEP
+  as: T17
+  key: factories-act-section-36
+  reason: s36
+- term: Factories Act 1948
+  decision: KEEP
+  as: T18
+  key: factories-act-1948
+  reason: fa
+- term: Occupational Safety, Health and Working Conditions Code 2020
+  decision: KEEP
+  as: T19
+  key: oshwc-code-2020
+  reason: oshwc
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T20
+  key: qshe
+  reason: proc
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Stack emission sampling and stack instrument maintenance
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K02
+  term: chimney / stack monitoring instruments
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Falling from height
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: from K03
+- term: Inhalation gases/vapors
+  decision: MERGE
+  into_key: inhalation-gases-vapor
+  reason: from K04
+- term: Inhalation of particulate matter
+  decision: MERGE
+  into_key: inhalation-of-particulate-matter
+  reason: from K05
+- term: Exposure to honey bees
+  decision: MERGE
+  into_key: exposure-to-honey-bee
+  reason: from K06
+- term: Safety belt / fall protection
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: from K07
+- term: Nose mask / face shield / MSDS for gas-vapor
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K08
+- old_id: K09
+  term: Visual inspection before attending (bees)
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K10
+  term: Pre-job safety discussion
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K11
+  term: Factories Act s.32/s.36/s.61J / AP dust rules / SG-02
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K12
+  term: Working at height
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K13
+  term: Stack flue gas / particulate
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K14
+- term: HIRA risk rating labels
+  decision: MERGE
+  into_key: hira
+  reason: from K15
+- term: Personnel roles named in HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K16
+- term: Contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K17
+- term: HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K18
+- term: Instrumentation Department
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K19
+- term: process fluid
+  decision: KEEP
+  as: T21
+  key: process-fluid
+  reason: ensure substances

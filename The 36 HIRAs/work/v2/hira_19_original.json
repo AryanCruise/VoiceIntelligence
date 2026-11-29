@@ -1,0 +1,265 @@
+{
+  "source_file": "QSHE-H-C&I-G-19.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-19",
+    "title": "RECORD OF REVISIONS WITH THE APPROVAL OF DOCUMENT CONTROLLING AUTHORITY",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance of Hot Metal Detectors (HMDs)."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.2 | Causes | ----------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Slip and fall. | Injury/ill-health: Cuts, muscle pull, fracture and sprains\nHazard 2: Material handling | Injury/ill-health: Cut injury, crush injury, muscle pull and sprains"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job..\nHazard 1, control 2: Good housekeeping.\nHazard 1, control 3: Usage of PPEs\nHazard 2, control 1: HMD box to be kept at designated place with proper support\nHazard 2, control 2: Usage of PPEs during maintenance of HMDs\nHazard 2, control 3: Stoppage  of rolling to be ensured.\nHazard 2, control 4: Clearance is to be taken from Operation in-charge of respective area before start of work.\nHazard 2, control 5: Safety training on material handling"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Section 32 of Factories act 1948 for access/approach.\nRule 61 E of AP factories rules 1950 for PPE\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04, PPE Management – SG -18)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 and2 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard No1: Safe working Environment.\nOpportunity against Hazard No2: Improvement of Skills and Competence."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 and2 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard No1: Safe working Environment.\nOpportunity against Hazard No2: Improvement of Skills and Competence.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance of Hot Metal Detectors (HMDs).",
+  "scope": "missing",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "Causes",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.2 | Causes | ----------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Slip and fall.",
+      "ill_health_injury": "Cuts, muscle pull, fracture and sprains"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Material handling",
+      "ill_health_injury": "Cut injury, crush injury, muscle pull and sprains"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job..",
+        "Good housekeeping.",
+        "Usage of PPEs"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "HMD box to be kept at designated place with proper support",
+        "Usage of PPEs during maintenance of HMDs",
+        "Stoppage  of rolling to be ensured.",
+        "Clearance is to be taken from Operation in-charge of respective area before start of work.",
+        "Safety training on material handling"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Section 32 of Factories act 1948 for access/approach.",
+    "Rule 61 E of AP factories rules 1950 for PPE"
+  ],
+  "other_requirements": [
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04, PPE Management – SG -18)",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1 and2 :",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities:",
+    "Opportunity against Hazard No1: Safe working Environment.",
+    "Opportunity against Hazard No2: Improvement of Skills and Competence."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 and2 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard No1: Safe working Environment.\nOpportunity against Hazard No2: Improvement of Skills and Competence.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nSection 32 of Factories act 1948 for access/approach.\nRule 61 E of AP factories rules 1950 for PPE\nOther Requirements:\nSafety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04, PPE Management – SG -18)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 and2 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard No1: Safe working Environment.\nOpportunity against Hazard No2: Improvement of Skills and Competence."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job..",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job.."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Good housekeeping.",
+      "text_raw": "Good housekeeping."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Usage of PPEs",
+      "text_raw": "Usage of PPEs"
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "HMD box to be kept at designated place with proper support",
+      "text_raw": "HMD box to be kept at designated place with proper support"
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Usage of PPEs during maintenance of HMDs",
+      "text_raw": "Usage of PPEs during maintenance of HMDs"
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Stoppage  of rolling to be ensured.",
+      "text_raw": "Stoppage  of rolling to be ensured."
+    },
+    {
+      "id": "C2d",
+      "hazard_no": "2",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Clearance is to be taken from Operation in-charge of respective area before start of work.",
+      "text_raw": "Clearance is to be taken from Operation in-charge of respective area before start of work."
+    },
+    {
+      "id": "C2e",
+      "hazard_no": "2",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Safety training on material handling",
+      "text_raw": "Safety training on material handling"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Section 32 of Factories act 1948 for access/approach."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "Rule 61 E of AP factories rules 1950 for PPE"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04, PPE Management – SG -18)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "For hazards 1 and2 :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "OH & S Opportunities:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "Opportunity against Hazard No1: Safe working Environment."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No2: Improvement of Skills and Competence."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_19\\QSHE-H-C&I-G-19.docx"
+}

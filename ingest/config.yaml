@@ -1,0 +1,37 @@
+# Graph ingest config. Secrets come only from the environment.
+
+paths:
+  # Relative to the VoiceIntelligence project root (parent of ingest/)
+  project_root: .
+  hira_root: The 36 HIRAs
+  output_v2: The 36 HIRAs/output_v2
+  work_v2: The 36 HIRAs/work/v2
+  build_dir: build
+
+scope:
+  hira_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+
+embedding:
+  model: openai/text-embedding-3-small
+  dim: 1536
+  similarity: cosine
+  batch_size: 64
+  tier: default   # default | fake
+
+ai:
+  chat:
+    default: qwen/qwen3.8-27b
+    strong: qwen/qwen3.8-27b
+  embed:
+    default: openai/text-embedding-3-small
+    fake: fake
+
+neo4j:
+  database: voiceintelligence-1
+  batch_size: 500
+
+tmpl_version: tmpl_v1
+schema_version: schema_v1
+
+near_duplicate:
+  similarity_threshold: 0.92
