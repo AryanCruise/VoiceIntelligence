@@ -53,10 +53,13 @@ class ConfigurableLLMClient:
         settings: Settings | None = None,
         http_client: httpx.Client | None = None,
         custom_responder: Callable[[str, str, str], dict[str, Any]] | None = None,
+        session_affinity_id: str = "hira-plant-voice-session-v1",
     ) -> None:
         self.settings = settings or get_settings()
         self._http_client = http_client
         self._custom_responder = custom_responder
+        self.session_affinity_id = session_affinity_id
+        self.last_provider_cached_tokens: int = 0
 
     def _resolve_model(self, tier: ModelTier) -> str:
         if tier == "reasoner":
@@ -110,6 +113,7 @@ class ConfigurableLLMClient:
             headers = {
                 "api-subscription-key": self.settings.sarvam_api_key,
                 "Content-Type": "application/json",
+                "x-session-affinity": self.session_affinity_id,
             }
             payload: dict[str, Any] = {
                 "model": model,
@@ -198,6 +202,9 @@ class ConfigurableLLMClient:
             raise LLMError(f"OpenAI-compatible chat HTTP {response.status_code}: {response.text}")
 
         data = response.json()
+        usage = data.get("usage") or {}
+        prompt_details = usage.get("prompt_tokens_details") or {}
+        self.last_provider_cached_tokens = int(prompt_details.get("cached_tokens", 0) or 0)
         content = data["choices"][0]["message"]["content"]
         return extract_json_object(str(content))
 

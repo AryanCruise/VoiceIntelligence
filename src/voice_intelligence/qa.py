@@ -212,7 +212,12 @@ class GroundedQAEngine:
         return [chunk for _, chunk in scored[:top_k]]
 
     def build_user_prompt(self, question: str, chunks: list[RetrievedChunk]) -> str:
-        blocks: list[str] = ["[VERBATIM HIRA CHUNKS]"]
+        blocks: list[str] = [
+            "[STATIC SCHEMA & VERIFICATION INSTRUCTIONS]\n"
+            "Output valid JSON with keys: found (bool), answer_en (string), citations (list of {doc_id, section, quote}).\n"
+            "Preserve all numbers, units, standard codes (SG-*, RAL-*), and HIRA document IDs (QSHE-*) verbatim.\n",
+            "[VERBATIM HIRA CHUNKS]",
+        ]
         for idx, chunk in enumerate(chunks, start=1):
             blocks.append(
                 f"--- Chunk {idx} ---\n"
