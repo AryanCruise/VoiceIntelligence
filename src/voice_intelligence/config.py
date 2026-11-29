@@ -7,7 +7,7 @@ from typing import Literal
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-LLMProviderType = Literal["openai", "gemini", "groq", "ollama", "mock"]
+LLMProviderType = Literal["sarvam", "openai", "gemini", "groq", "ollama", "mock"]
 LogLevelType = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
 
 
@@ -28,10 +28,11 @@ class Settings(BaseSettings):
     sarvam_base_url: str = Field(default="https://api.sarvam.ai")
     sarvam_stt_model: str = Field(default="saaras:v3")
     sarvam_translate_model: str = Field(default="mayura:v1")
-    sarvam_tts_model: str = Field(default="bulbul:v2")
-    sarvam_tts_speaker: str = Field(default="anushka")
+    sarvam_tts_model: str = Field(default="bulbul:v3")
+    sarvam_tts_speaker: str = Field(default="shubh")
+    sarvam_chat_model: str = Field(default="sarvam-105b")
 
-    llm_provider: LLMProviderType = Field(default="gemini")
+    llm_provider: LLMProviderType = Field(default="sarvam")
 
     openai_api_key: str = Field(default="")
     openai_base_url: str = Field(default="https://api.openai.com/v1")
@@ -70,6 +71,8 @@ class Settings(BaseSettings):
 
     @property
     def active_fast_model(self) -> str:
+        if self.llm_provider == "sarvam":
+            return self.sarvam_chat_model
         if self.llm_provider == "openai":
             return self.openai_fast_model
         if self.llm_provider == "gemini":
@@ -82,6 +85,8 @@ class Settings(BaseSettings):
 
     @property
     def active_reasoner_model(self) -> str:
+        if self.llm_provider == "sarvam":
+            return self.sarvam_chat_model
         if self.llm_provider == "openai":
             return self.openai_reasoner_model
         if self.llm_provider == "gemini":
