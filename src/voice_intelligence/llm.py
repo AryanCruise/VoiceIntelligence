@@ -9,6 +9,7 @@ from sarvamai import SarvamAI
 
 from voice_intelligence.config import Settings, get_settings
 from voice_intelligence.logging_utils import get_logger
+from voice_intelligence.resilience import call_with_retry, request_with_retry
 
 logger = get_logger("llm")
 
@@ -121,7 +122,13 @@ class ConfigurableLLMClient:
             }
             if model == "sarvam-105b":
                 payload["reasoning_effort"] = "low"
-            response = self._http_client.post(url, headers=headers, json=payload)
+            response = request_with_retry(
+                self._http_client,
+                "POST",
+                url,
+                headers=headers,
+                json=payload,
+            )
             if response.status_code != 200:
                 raise LLMError(f"Sarvam chat HTTP {response.status_code}: {response.text}")
             data = response.json()
@@ -140,7 +147,7 @@ class ConfigurableLLMClient:
         }
         if model == "sarvam-105b":
             kwargs["reasoning_effort"] = "low"
-        res = client.chat.completions(**kwargs)
+        res = call_with_retry(lambda: client.chat.completions(**kwargs))
         content = res.choices[0].message.content or ""
         return extract_json_object(str(content))
 
@@ -170,10 +177,22 @@ class ConfigurableLLMClient:
             ],
         }
         if self._http_client is not None:
-            response = self._http_client.post(url, headers=headers, json=payload)
+            response = request_with_retry(
+                self._http_client,
+                "POST",
+                url,
+                headers=headers,
+                json=payload,
+            )
         else:
             with httpx.Client(timeout=30.0) as client:
-                response = client.post(url, headers=headers, json=payload)
+                response = request_with_retry(
+                    client,
+                    "POST",
+                    url,
+                    headers=headers,
+                    json=payload,
+                )
 
         if response.status_code != 200:
             raise LLMError(f"OpenAI-compatible chat HTTP {response.status_code}: {response.text}")

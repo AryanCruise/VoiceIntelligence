@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 
 from voice_intelligence.config import Settings, get_settings
 from voice_intelligence.logging_utils import get_logger
+from voice_intelligence.resilience import request_with_retry
 from voice_intelligence.voice import SarvamAPIError
 
 logger = get_logger("translate")
@@ -284,10 +285,22 @@ class SarvamTranslator:
         }
 
         if self._http_client is not None:
-            response = self._http_client.post(url, headers=headers, json=payload)
+            response = request_with_retry(
+                self._http_client,
+                "POST",
+                url,
+                headers=headers,
+                json=payload,
+            )
         else:
             with httpx.Client(timeout=30.0) as client:
-                response = client.post(url, headers=headers, json=payload)
+                response = request_with_retry(
+                    client,
+                    "POST",
+                    url,
+                    headers=headers,
+                    json=payload,
+                )
 
         if response.status_code != 200:
             logger.error("Sarvam Translate failed: status=%s body=%s", response.status_code, response.text)

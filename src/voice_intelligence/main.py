@@ -19,6 +19,10 @@ from voice_intelligence.translate import (
     detect_language_code,
     normalize_language_code,
 )
+from voice_intelligence.validation import (
+    validate_audio_upload,
+    validate_question_input,
+)
 from voice_intelligence.voice import SarvamAPIError, SarvamVoiceClient, VoiceLoopResult
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -122,8 +126,14 @@ def create_app(
         client: SarvamVoiceClient = Depends(get_voice_client),
     ) -> VoiceLoopResult:
         audio_bytes = await file.read()
-        if not audio_bytes:
-            raise HTTPException(status_code=400, detail="Uploaded audio file is empty.")
+        try:
+            validate_audio_upload(
+                audio_bytes=audio_bytes,
+                filename=file.filename,
+                content_type=file.content_type,
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
         try:
             return client.run_echo_voice_loop(
@@ -142,13 +152,17 @@ def create_app(
         tr_client: SarvamTranslator = Depends(get_translator),
         v_client: SarvamVoiceClient = Depends(get_voice_client),
     ) -> GroundedAnswer:
-        question = request.question.strip()
-        if not question:
-            raise HTTPException(status_code=400, detail="Question cannot be empty.")
+        try:
+            question, validated_lang = validate_question_input(
+                question=request.question,
+                language_code=request.language_code,
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
         target_lang = detect_language_code(
             question,
-            preferred_language_code=request.language_code,
+            preferred_language_code=validated_lang,
         )
 
         try:
@@ -184,8 +198,15 @@ def create_app(
         tr_client: SarvamTranslator = Depends(get_translator),
     ) -> VoiceQAResult:
         audio_bytes = await file.read()
-        if not audio_bytes:
-            raise HTTPException(status_code=400, detail="Uploaded audio file is empty.")
+        try:
+            validate_audio_upload(
+                audio_bytes=audio_bytes,
+                filename=file.filename,
+                content_type=file.content_type,
+                language_code=language_code,
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
         timings: dict[str, float] = {}
         try:

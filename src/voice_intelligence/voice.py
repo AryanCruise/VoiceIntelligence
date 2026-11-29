@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 
 from voice_intelligence.config import Settings, get_settings
 from voice_intelligence.logging_utils import StageTimer, get_logger
+from voice_intelligence.resilience import request_with_retry
 
 logger = get_logger("voice")
 
@@ -108,10 +109,24 @@ class SarvamVoiceClient:
         }
 
         if self._http_client is not None:
-            response = self._http_client.post(url, headers=self._headers(), data=form_data, files=files)
+            response = request_with_retry(
+                self._http_client,
+                "POST",
+                url,
+                headers=self._headers(),
+                data=form_data,
+                files=files,
+            )
         else:
             with httpx.Client(timeout=30.0) as client:
-                response = client.post(url, headers=self._headers(), data=form_data, files=files)
+                response = request_with_retry(
+                    client,
+                    "POST",
+                    url,
+                    headers=self._headers(),
+                    data=form_data,
+                    files=files,
+                )
 
         if response.status_code != 200:
             logger.error("Sarvam STT failed: status=%s body=%s", response.status_code, response.text)
@@ -160,10 +175,22 @@ class SarvamVoiceClient:
 
         headers = {**self._headers(), "Content-Type": "application/json"}
         if self._http_client is not None:
-            response = self._http_client.post(url, headers=headers, json=body)
+            response = request_with_retry(
+                self._http_client,
+                "POST",
+                url,
+                headers=headers,
+                json=body,
+            )
         else:
             with httpx.Client(timeout=30.0) as client:
-                response = client.post(url, headers=headers, json=body)
+                response = request_with_retry(
+                    client,
+                    "POST",
+                    url,
+                    headers=headers,
+                    json=body,
+                )
 
         if response.status_code != 200:
             logger.error("Sarvam TTS failed: status=%s body=%s", response.status_code, response.text)
