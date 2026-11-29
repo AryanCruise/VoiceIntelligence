@@ -1,6 +1,5 @@
-"""Tests for the configuration module."""
-
 from pathlib import Path
+
 import pytest
 from pydantic import ValidationError
 
@@ -8,7 +7,6 @@ from voice_intelligence.config import Settings, get_settings
 
 
 def test_default_settings_load_cleanly(monkeypatch: pytest.MonkeyPatch) -> None:
-    """Default settings should use safe free-tier defaults when env vars are unset."""
     monkeypatch.delenv("LLM_PROVIDER", raising=False)
     monkeypatch.delenv("SARVAM_STT_MODEL", raising=False)
     settings = Settings(_env_file=None)
@@ -22,7 +20,11 @@ def test_default_settings_load_cleanly(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_provider_model_resolution() -> None:
-    """Active fast and reasoner models should reflect the chosen LLM provider."""
+    openai_settings = Settings(_env_file=None, llm_provider="OPENAI")
+    assert openai_settings.llm_provider == "openai"
+    assert openai_settings.active_fast_model == "gpt-4o-mini"
+    assert openai_settings.active_reasoner_model == "gpt-4o-mini"
+
     groq_settings = Settings(_env_file=None, llm_provider="GROQ")
     assert groq_settings.llm_provider == "groq"
     assert groq_settings.active_fast_model == "llama-3.1-8b-instant"
@@ -37,21 +39,22 @@ def test_provider_model_resolution() -> None:
     assert mock_settings.active_reasoner_model == "mock-reasoner"
 
 
-def test_sarvam_key_placeholder_detection() -> None:
-    """Placeholder or blank Sarvam keys should report has_sarvam_key() == False."""
+def test_sarvam_and_openai_key_placeholder_detection() -> None:
     assert not Settings(_env_file=None, sarvam_api_key="").has_sarvam_key()
     assert not Settings(_env_file=None, sarvam_api_key="your_sarvam_api_key_here").has_sarvam_key()
     assert Settings(_env_file=None, sarvam_api_key="sk_live_valid_test").has_sarvam_key()
 
+    assert not Settings(_env_file=None, openai_api_key="").has_openai_key()
+    assert not Settings(_env_file=None, openai_api_key="your_openai_api_key_here").has_openai_key()
+    assert Settings(_env_file=None, openai_api_key="sk-proj-valid-key").has_openai_key()
+
 
 def test_invalid_provider_rejected() -> None:
-    """Unsupported LLM providers should raise a ValidationError."""
     with pytest.raises(ValidationError):
-        Settings(_env_file=None, llm_provider="paid_proprietary_cloud")
+        Settings(_env_file=None, llm_provider="unsupported_provider")
 
 
 def test_get_settings_returns_settings_instance() -> None:
-    """get_settings() helper should return a valid Settings object."""
     get_settings.cache_clear()
     settings = get_settings()
     assert isinstance(settings, Settings)

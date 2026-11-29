@@ -1,12 +1,3 @@
-"""Parser and section-aware chunker for RINL-VSP HIRA/SOP documents and context packs.
-
-Enforces hira_agent_schema.yaml rules during chunk creation:
-- Preserves verbatim numbers, units, legal limits, and risk ratings (R5, R7).
-- Tags chunks with `doc_id`, `section`, `source_tier` (`hira_verbatim` vs `part_b_gaps`),
-  and `safety_critical` so downstream retrieval and verification never confuse
-  inferences or missing Part B fields with plant facts (R3, R4, R6).
-"""
-
 from __future__ import annotations
 
 import json
@@ -21,25 +12,16 @@ SourceTier = Literal["hira_verbatim", "part_b_gaps"]
 
 
 class HIRAChunk(BaseModel):
-    """A single section-scoped knowledge chunk ready for ChromaDB indexing."""
-
-    chunk_id: str = Field(description="Deterministic unique ID: <doc_id>::<section_slug>")
-    doc_id: str = Field(description="Controlled HIRA reference, e.g. QSHE-H-C&I-G-01")
-    title: str = Field(description="Document title from header")
-    department: str = Field(default="Instrumentation Department", description="Owning department")
-    section: str = Field(description="Human-readable section number and title")
-    source_tier: SourceTier = Field(
-        default="hira_verbatim",
-        description="Whether chunk holds verbatim HIRA facts or documented Part B missing gaps",
-    )
-    safety_critical: bool = Field(
-        default=False,
-        description="True if chunk contains hazards, safety controls, exposure limits, or legal requirements",
-    )
-    text: str = Field(description="Self-contained English text of the chunk")
+    chunk_id: str
+    doc_id: str
+    title: str
+    department: str = Field(default="Instrumentation Department")
+    section: str
+    source_tier: SourceTier = Field(default="hira_verbatim")
+    safety_critical: bool = Field(default=False)
+    text: str
 
     def to_chroma_metadata(self) -> dict[str, str | bool]:
-        """Serialize metadata into flat ChromaDB-compatible primitive types."""
         return {
             "doc_id": self.doc_id,
             "title": self.title,
@@ -59,7 +41,6 @@ def chunk_hira_extracted_dict(
     data: dict[str, Any],
     reading_guide: dict[str, Any] | None = None,
 ) -> list[HIRAChunk]:
-    """Convert a parsed `hira_extracted.json` payload (and optional `partA_part2.yaml`) into chunks."""
     header = data.get("header") or {}
     doc_id = str(header.get("ref") or data.get("source_file") or "UNKNOWN-HIRA").strip()
     title = str(header.get("title") or "Untitled HIRA").strip()
@@ -68,7 +49,6 @@ def chunk_hira_extracted_dict(
 
     chunks: list[HIRAChunk] = []
 
-    # 1. Overview, Activity, Scope & Personnel at Risk (Sections 1.0 - 3.0)
     activity = str(data.get("activity") or "missing").strip()
     scope = str(data.get("scope") or "missing").strip()
     personnel = str(data.get("personnel_at_risk") or "missing").strip()
@@ -94,7 +74,6 @@ def chunk_hira_extracted_dict(
         )
     )
 
-    # 2. Hazards, Existing Controls & Risk Ratings grouped by hazard_no (Sections 5.0 & 8.0/9.0)
     hazards_by_no: dict[str, dict[str, Any]] = {}
     for h in data.get("hazard_identification") or []:
         h_no = str(h.get("hazard_no") or "").strip()
@@ -169,7 +148,6 @@ def chunk_hira_extracted_dict(
             )
         )
 
-    # 3. Legal Requirements, Other Safety Guidelines & Risk Action Plan (Sections 6.0 - 8.0)
     legal_reqs = [str(x).strip() for x in (data.get("legal_requirements") or []) if str(x).strip()]
     other_reqs = [str(x).strip() for x in (data.get("other_requirements") or []) if str(x).strip()]
     risk_assessment = data.get("risk_assessment") or {}
@@ -205,7 +183,6 @@ def chunk_hira_extracted_dict(
             )
         )
 
-    # 4. Documented Part B Gaps / What the HIRA Does Not Say (Rule R6 compliance)
     if reading_guide and isinstance(reading_guide.get("sections"), list):
         missing_items: list[str] = []
         for sec in reading_guide["sections"]:
@@ -246,7 +223,6 @@ def discover_and_chunk_hiras(
     data_root: Path,
     limit: int | None = None,
 ) -> list[HIRAChunk]:
-    """Discover all HIRA extracted JSONs and optional reading guides under `data_root` and chunk them."""
     work_dir = data_root / "work"
     output_dir = data_root / "output"
 
@@ -266,7 +242,7 @@ def discover_and_chunk_hiras(
 
     all_chunks: list[HIRAChunk] = []
     for json_path in json_paths:
-        folder_name = json_path.parent.name  # e.g., hira_1 or hira1
+        folder_name = json_path.parent.name
         raw_data = json.loads(json_path.read_text(encoding="utf-8"))
 
         reading_guide: dict[str, Any] | None = None

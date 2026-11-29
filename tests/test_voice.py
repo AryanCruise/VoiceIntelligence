@@ -1,5 +1,3 @@
-"""Unit tests for Sarvam AI STT (saaras:v3 translate mode), Bulbul TTS, and voice loop."""
-
 import base64
 import json
 
@@ -26,7 +24,6 @@ def _make_test_settings() -> Settings:
 
 
 def test_speech_to_english_sends_saaras_v3_translate_request() -> None:
-    """speech_to_english should POST multipart audio with model='saaras:v3' and mode='translate'."""
     captured_requests: list[httpx.Request] = []
 
     def handler(request: httpx.Request) -> httpx.Response:
@@ -63,7 +60,6 @@ def test_speech_to_english_sends_saaras_v3_translate_request() -> None:
 
 
 def test_text_to_speech_sends_bulbul_request_and_decodes_audio() -> None:
-    """text_to_speech should POST JSON to /text-to-speech and return base64 WAV audio."""
     sample_wav = generate_silent_wav_bytes(duration_ms=50)
     encoded_wav = base64.b64encode(sample_wav).decode("ascii")
 
@@ -96,7 +92,6 @@ def test_text_to_speech_sends_bulbul_request_and_decodes_audio() -> None:
 
 
 def test_run_echo_voice_loop_end_to_end_with_mocked_transport() -> None:
-    """run_echo_voice_loop should chain STT translate -> echo reply -> TTS audio and record timings."""
     sample_wav = generate_silent_wav_bytes(duration_ms=50)
     encoded_wav = base64.b64encode(sample_wav).decode("ascii")
 
@@ -134,7 +129,6 @@ def test_run_echo_voice_loop_end_to_end_with_mocked_transport() -> None:
 
 
 def test_sarvam_error_handling_and_missing_key() -> None:
-    """SarvamVoiceClient should raise SarvamAPIError on missing API key or HTTP 403/500."""
     no_key_client = SarvamVoiceClient(settings=Settings(_env_file=None, sarvam_api_key=""))
     with pytest.raises(SarvamAPIError, match="SARVAM_API_KEY is missing"):
         no_key_client.speech_to_english(b"audio")

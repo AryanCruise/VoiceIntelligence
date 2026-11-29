@@ -1,5 +1,3 @@
-"""Structured logging and stage-latency tracking utilities."""
-
 from __future__ import annotations
 
 import logging
@@ -13,7 +11,6 @@ DATE_FORMAT = "%Y-%m-%d %H:%M:%S"
 
 
 def configure_logging(level: str = "INFO") -> logging.Logger:
-    """Configure and return the root package logger without duplicating handlers."""
     logger = logging.getLogger(LOGGER_NAME)
     numeric_level = getattr(logging, level.upper(), logging.INFO)
     logger.setLevel(numeric_level)
@@ -33,15 +30,12 @@ def configure_logging(level: str = "INFO") -> logging.Logger:
 
 
 def get_logger(component: str | None = None) -> logging.Logger:
-    """Return a child logger under the voice_intelligence namespace."""
     if not component:
         return logging.getLogger(LOGGER_NAME)
     return logging.getLogger(f"{LOGGER_NAME}.{component}")
 
 
 class StageTimer:
-    """Context manager that measures elapsed milliseconds for a pipeline stage."""
-
     def __init__(
         self,
         stage: str,

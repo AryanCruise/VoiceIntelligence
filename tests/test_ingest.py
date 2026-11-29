@@ -1,5 +1,3 @@
-"""Unit tests for ChromaDB HIRA ingestion, idempotency, and metadata-preserving retrieval."""
-
 from pathlib import Path
 
 from voice_intelligence.ingest import ingest_hiras
@@ -7,7 +5,6 @@ from voice_intelligence.store import HIRAChromaStore
 
 
 def test_ingest_is_idempotent_and_preserves_metadata() -> None:
-    """Running ingest_hiras multiple times on the same store must not duplicate chunks."""
     store = HIRAChromaStore(collection_name="test_hira_idempotent", in_memory=True)
 
     first_run = ingest_hiras(
@@ -20,7 +17,6 @@ def test_ingest_is_idempotent_and_preserves_metadata() -> None:
     assert first_count > 0
     assert first_run["chunks_upserted"] == first_count
 
-    # Second run with the exact same 3 HIRAs must leave collection_count unchanged
     second_run = ingest_hiras(
         data_dir=Path("The 36 HIRAs"),
         limit=3,
@@ -31,7 +27,6 @@ def test_ingest_is_idempotent_and_preserves_metadata() -> None:
 
 
 def test_chroma_retrieval_returns_expected_hira_chunk_and_section() -> None:
-    """Querying the ingested store for carbon monoxide 50 ppm TWA should retrieve QSHE-H-C&I-G-01."""
     store = HIRAChromaStore(collection_name="test_hira_query", in_memory=True)
     ingest_hiras(data_dir=Path("The 36 HIRAs"), limit=5, store=store)
 

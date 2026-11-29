@@ -1,5 +1,3 @@
-"""CLI entry point for the Phase 1 voice loop (audio in -> English text -> echo reply -> TTS audio out)."""
-
 from __future__ import annotations
 
 import argparse
@@ -19,30 +17,10 @@ from voice_intelligence.voice import (
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Create CLI argument parser for the voice echo loop."""
-    parser = argparse.ArgumentParser(
-        prog="voice-intelligence-cli",
-        description="Run the voice loop: audio in -> English text -> echo reply -> TTS audio out",
-    )
-    parser.add_argument(
-        "--input",
-        "-i",
-        type=Path,
-        default=None,
-        help="Path to input audio file (WAV/MP3/WebM). If omitted with --mock, synthetic WAV bytes are used.",
-    )
-    parser.add_argument(
-        "--output",
-        "-o",
-        type=Path,
-        default=None,
-        help="Optional path to write the synthesized output WAV audio.",
-    )
-    parser.add_argument(
-        "--mock",
-        action="store_true",
-        help="Run with offline mocked Sarvam responses (zero API cost / no key needed).",
-    )
+    parser = argparse.ArgumentParser(prog="voice-intelligence-cli")
+    parser.add_argument("--input", "-i", type=Path, default=None)
+    parser.add_argument("--output", "-o", type=Path, default=None)
+    parser.add_argument("--mock", action="store_true")
     return parser
 
 
@@ -50,7 +28,6 @@ def execute_voice_cli(
     args_list: Sequence[str] | None = None,
     voice_client: SarvamVoiceClient | None = None,
 ) -> VoiceLoopResult:
-    """Parse CLI arguments, execute the voice echo loop, write output audio, and print JSON summary."""
     parser = build_parser()
     args = parser.parse_args(args_list)
 
@@ -88,11 +65,10 @@ def execute_voice_cli(
 
 
 def main() -> int:
-    """CLI entry point returning POSIX exit code."""
     try:
         execute_voice_cli()
         return 0
-    except Exception as exc:  # pragma: no cover - top-level CLI guard
+    except Exception as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
 

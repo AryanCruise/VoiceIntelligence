@@ -1,5 +1,3 @@
-"""Local ChromaDB vector store and zero-cost deterministic embedding function for HIRA chunks."""
-
 from __future__ import annotations
 
 import hashlib
@@ -52,12 +50,6 @@ _STOPWORDS = frozenset(
 
 
 class LocalHashEmbeddingFunction(EmbeddingFunction[Documents]):
-    """Zero-cost, deterministic L2-normalized feature-hashing embedding function (512-dim).
-
-    Preserves exact industrial alphanumeric identifiers (e.g. QSHE-H-C&I-G-01, SG-21, 50 ppm, RAL-4),
-    domain unigrams, and word bigrams without requiring external API calls or model downloads.
-    """
-
     def __init__(self, dim: int = 512) -> None:
         self.dim = dim
 
@@ -89,7 +81,6 @@ class LocalHashEmbeddingFunction(EmbeddingFunction[Documents]):
             return vec
 
         for idx, tok in enumerate(tokens):
-            # Boost alphanumeric codes, standards, and numbers (e.g., qshe-h-c&i-g-01, sg-21, 50)
             has_digit = any(ch.isdigit() for ch in tok)
             weight = 2.2 if has_digit else 1.0
             bucket, sign = self._hash_feature(f"u:{tok}")
@@ -110,8 +101,6 @@ class LocalHashEmbeddingFunction(EmbeddingFunction[Documents]):
 
 
 class RetrievedChunk(BaseModel):
-    """A chunk returned from ChromaDB retrieval along with its metadata and distance."""
-
     chunk_id: str
     doc_id: str
     title: str
@@ -120,12 +109,10 @@ class RetrievedChunk(BaseModel):
     source_tier: str
     safety_critical: bool
     text: str
-    distance: float = Field(default=0.0, description="Vector distance (lower means more similar)")
+    distance: float = Field(default=0.0)
 
 
 class HIRAChromaStore:
-    """Wrapper around a local ChromaDB collection for HIRA/SOP chunks."""
-
     def __init__(
         self,
         persist_dir: Path | str = Path(".chroma"),
@@ -150,11 +137,9 @@ class HIRAChromaStore:
         )
 
     def count(self) -> int:
-        """Return total number of chunks currently stored in the collection."""
         return int(self._collection.count())
 
     def upsert_chunks(self, chunks: Sequence[HIRAChunk], batch_size: int = 64) -> int:
-        """Idempotently upsert HIRAChunks into the Chroma collection by deterministic chunk_id."""
         if not chunks:
             return 0
 
@@ -183,7 +168,6 @@ class HIRAChromaStore:
         doc_id: str | None = None,
         source_tier: str | None = None,
     ) -> list[RetrievedChunk]:
-        """Retrieve top_k relevant HIRA chunks with optional metadata filtering."""
         total = self.count()
         if total == 0:
             return []

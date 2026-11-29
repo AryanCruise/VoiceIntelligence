@@ -1,5 +1,3 @@
-"""Tests for logging configuration and stage latency measurement."""
-
 import logging
 
 import pytest
@@ -8,7 +6,6 @@ from voice_intelligence.logging_utils import StageTimer, configure_logging, get_
 
 
 def test_configure_logging_sets_level_and_handler() -> None:
-    """configure_logging should attach a stream handler and set the requested level."""
     logger = configure_logging("DEBUG")
     assert logger.level == logging.DEBUG
     assert len(logger.handlers) >= 1
@@ -18,7 +15,6 @@ def test_configure_logging_sets_level_and_handler() -> None:
 
 
 def test_stage_timer_records_elapsed_ms_and_logs(caplog: pytest.LogCaptureFixture) -> None:
-    """StageTimer should populate the timings dictionary and emit a structured log entry."""
     configure_logging("INFO")
     timings: dict[str, float] = {}
 

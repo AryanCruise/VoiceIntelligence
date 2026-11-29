@@ -1,10 +1,3 @@
-"""Centralized environment configuration using pydantic-settings.
-
-All secrets are loaded strictly from environment variables or a local .env file.
-Supports free-tier and local open-source providers (Gemini Free Tier, Groq Free Tier,
-local Ollama, or offline Mock) behind a single configuration interface.
-"""
-
 from __future__ import annotations
 
 from functools import lru_cache
@@ -14,13 +7,11 @@ from typing import Literal
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-LLMProviderType = Literal["gemini", "groq", "ollama", "mock"]
+LLMProviderType = Literal["openai", "gemini", "groq", "ollama", "mock"]
 LogLevelType = Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
 
 
 class Settings(BaseSettings):
-    """Application settings loaded from environment variables or .env."""
-
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
@@ -28,84 +19,40 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
-    # Application & Server
-    app_env: str = Field(default="development", description="Runtime environment name")
-    app_host: str = Field(default="127.0.0.1", description="Bind host for FastAPI server")
-    app_port: int = Field(default=8000, ge=1, le=65535, description="Bind port for FastAPI server")
-    log_level: LogLevelType = Field(default="INFO", description="Root logging level")
+    app_env: str = Field(default="development")
+    app_host: str = Field(default="127.0.0.1")
+    app_port: int = Field(default=8000, ge=1, le=65535)
+    log_level: LogLevelType = Field(default="INFO")
 
-    # Sarvam AI Voice & Translation Stack
-    sarvam_api_key: str = Field(default="", description="Sarvam AI subscription key")
-    sarvam_base_url: str = Field(
-        default="https://api.sarvam.ai",
-        description="Base URL for Sarvam AI REST APIs",
-    )
-    sarvam_stt_model: str = Field(
-        default="saaras:v3",
-        description="Sarvam speech-to-text / speech-to-English translate model",
-    )
-    sarvam_translate_model: str = Field(
-        default="mayura:v1",
-        description="Sarvam text translation model",
-    )
-    sarvam_tts_model: str = Field(
-        default="bulbul:v2",
-        description="Sarvam Bulbul text-to-speech model",
-    )
-    sarvam_tts_speaker: str = Field(
-        default="anushka",
-        description="Default Sarvam Bulbul voice speaker",
-    )
+    sarvam_api_key: str = Field(default="")
+    sarvam_base_url: str = Field(default="https://api.sarvam.ai")
+    sarvam_stt_model: str = Field(default="saaras:v3")
+    sarvam_translate_model: str = Field(default="mayura:v1")
+    sarvam_tts_model: str = Field(default="bulbul:v2")
+    sarvam_tts_speaker: str = Field(default="anushka")
 
-    # Configurable LLM Provider (Free-tier friendly)
-    llm_provider: LLMProviderType = Field(
-        default="gemini",
-        description="Active LLM backend: gemini, groq, ollama, or mock",
-    )
+    llm_provider: LLMProviderType = Field(default="gemini")
 
-    # Google Gemini Free Tier
-    gemini_api_key: str = Field(default="", description="Google AI Studio API key")
-    gemini_fast_model: str = Field(default="gemini-2.5-flash", description="Fast/Talker Gemini model")
-    gemini_reasoner_model: str = Field(
-        default="gemini-2.5-flash",
-        description="Reasoner/Verifier Gemini model",
-    )
+    openai_api_key: str = Field(default="")
+    openai_base_url: str = Field(default="https://api.openai.com/v1")
+    openai_fast_model: str = Field(default="gpt-4o-mini")
+    openai_reasoner_model: str = Field(default="gpt-4o-mini")
 
-    # Groq Cloud Free Tier
-    groq_api_key: str = Field(default="", description="Groq Cloud free-tier API key")
-    groq_fast_model: str = Field(
-        default="llama-3.1-8b-instant",
-        description="Fast/Talker Groq model",
-    )
-    groq_reasoner_model: str = Field(
-        default="llama-3.3-70b-versatile",
-        description="Reasoner/Verifier Groq model",
-    )
+    gemini_api_key: str = Field(default="")
+    gemini_fast_model: str = Field(default="gemini-2.5-flash")
+    gemini_reasoner_model: str = Field(default="gemini-2.5-flash")
 
-    # Local Ollama (Zero API cost)
-    ollama_base_url: str = Field(
-        default="http://localhost:11434",
-        description="Local Ollama server URL",
-    )
-    ollama_fast_model: str = Field(default="qwen2.5:3b", description="Fast local Ollama model")
-    ollama_reasoner_model: str = Field(
-        default="qwen2.5:7b",
-        description="Reasoner local Ollama model",
-    )
+    groq_api_key: str = Field(default="")
+    groq_fast_model: str = Field(default="llama-3.1-8b-instant")
+    groq_reasoner_model: str = Field(default="llama-3.3-70b-versatile")
 
-    # Local Chroma Vector Store & HIRA Data Paths
-    chroma_persist_dir: Path = Field(
-        default=Path(".chroma"),
-        description="Local directory for ChromaDB persistence",
-    )
-    chroma_collection_name: str = Field(
-        default="hira_knowledge",
-        description="ChromaDB collection name for HIRA/SOP chunks",
-    )
-    hira_data_dir: Path = Field(
-        default=Path("The 36 HIRAs"),
-        description="Root directory containing the 36 HIRA documents and extracted context packs",
-    )
+    ollama_base_url: str = Field(default="http://localhost:11434")
+    ollama_fast_model: str = Field(default="qwen2.5:3b")
+    ollama_reasoner_model: str = Field(default="qwen2.5:7b")
+
+    chroma_persist_dir: Path = Field(default=Path(".chroma"))
+    chroma_collection_name: str = Field(default="hira_knowledge")
+    hira_data_dir: Path = Field(default=Path("The 36 HIRAs"))
 
     @field_validator("log_level", mode="before")
     @classmethod
@@ -123,7 +70,8 @@ class Settings(BaseSettings):
 
     @property
     def active_fast_model(self) -> str:
-        """Return the configured fast/talker model for the selected LLM provider."""
+        if self.llm_provider == "openai":
+            return self.openai_fast_model
         if self.llm_provider == "gemini":
             return self.gemini_fast_model
         if self.llm_provider == "groq":
@@ -134,7 +82,8 @@ class Settings(BaseSettings):
 
     @property
     def active_reasoner_model(self) -> str:
-        """Return the configured reasoner model for the selected LLM provider."""
+        if self.llm_provider == "openai":
+            return self.openai_reasoner_model
         if self.llm_provider == "gemini":
             return self.gemini_reasoner_model
         if self.llm_provider == "groq":
@@ -144,12 +93,14 @@ class Settings(BaseSettings):
         return "mock-reasoner"
 
     def has_sarvam_key(self) -> bool:
-        """Check whether a non-placeholder Sarvam API key is configured."""
         key = self.sarvam_api_key.strip()
         return bool(key and key != "your_sarvam_api_key_here")
+
+    def has_openai_key(self) -> bool:
+        key = self.openai_api_key.strip()
+        return bool(key and key != "your_openai_api_key_here")
 
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-    """Return cached application settings instance."""
     return Settings()

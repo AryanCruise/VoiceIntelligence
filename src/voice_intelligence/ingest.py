@@ -1,5 +1,3 @@
-"""Idempotent CLI ingestion script to parse, chunk, and index HIRA documents into ChromaDB."""
-
 from __future__ import annotations
 
 import argparse
@@ -21,7 +19,6 @@ def ingest_hiras(
     in_memory: bool = False,
     store: HIRAChromaStore | None = None,
 ) -> dict[str, Any]:
-    """Parse HIRA documents, chunk with metadata, and idempotently upsert into ChromaDB."""
     settings = get_settings()
     resolved_data_dir = data_dir or settings.hira_data_dir
     resolved_persist_dir = persist_dir or settings.chroma_persist_dir
@@ -53,40 +50,15 @@ def ingest_hiras(
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Create CLI argument parser for HIRA ingestion."""
-    parser = argparse.ArgumentParser(
-        prog="voice-intelligence-ingest",
-        description="Idempotently ingest HIRA/SOP documents into the local ChromaDB knowledge store.",
-    )
-    parser.add_argument(
-        "--data-dir",
-        type=Path,
-        default=None,
-        help="Path to HIRA data folder (defaults to HIRA_DATA_DIR from config).",
-    )
-    parser.add_argument(
-        "--persist-dir",
-        type=Path,
-        default=None,
-        help="Path to ChromaDB persistence directory (defaults to CHROMA_PERSIST_DIR).",
-    )
-    parser.add_argument(
-        "--collection",
-        type=str,
-        default=None,
-        help="ChromaDB collection name (defaults to CHROMA_COLLECTION_NAME).",
-    )
-    parser.add_argument(
-        "--limit",
-        type=int,
-        default=None,
-        help="Optional limit on number of HIRA documents to ingest.",
-    )
+    parser = argparse.ArgumentParser(prog="voice-intelligence-ingest")
+    parser.add_argument("--data-dir", type=Path, default=None)
+    parser.add_argument("--persist-dir", type=Path, default=None)
+    parser.add_argument("--collection", type=str, default=None)
+    parser.add_argument("--limit", type=int, default=None)
     return parser
 
 
 def main(args_list: Sequence[str] | None = None) -> int:
-    """CLI entry point for HIRA ingestion."""
     settings = get_settings()
     configure_logging(settings.log_level)
 

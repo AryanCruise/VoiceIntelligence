@@ -1,22 +1,15 @@
-# Environment & secrets (NEVER commit .env)
 .env
 .env.local
 .env.*.local
-
-# Python bytecode & caches
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-
-# Virtual environments
 .venv/
 venv/
 ENV/
 env/
-
-# Packaging & build artifacts
 build/
 develop-eggs/
 dist/
@@ -32,8 +25,6 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
-# Testing & coverage
 .pytest_cache/
 .coverage
 htmlcov/
@@ -41,23 +32,17 @@ htmlcov/
 .nox/
 .mypy_cache/
 .ruff_cache/
-
-# Local vector store & generated runtime data
 .chroma/
 data/chroma/
 tmp/
 temp/
 *.tmp
 *.bak
-
-# Temporary generated audio files
 *.wav
 *.mp3
 *.ogg
 *.webm
 !tests/fixtures/*.wav
-
-# OS & Editor files
 .DS_Store
 Thumbs.db
 .vscode/

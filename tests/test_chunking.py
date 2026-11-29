@@ -1,5 +1,3 @@
-"""Unit tests for HIRA parsing and section-aware chunking."""
-
 from pathlib import Path
 
 from voice_intelligence.chunking import (
@@ -71,7 +69,6 @@ def _sample_hira_dict() -> dict[str, object]:
 
 
 def test_chunk_hira_extracted_dict_creates_deterministic_tagged_chunks() -> None:
-    """Chunking a HIRA dictionary should produce deterministic IDs, metadata, and verbatim safety numbers."""
     reading_guide = {
         "hira_ref": "QSHE-H-C&I-G-01",
         "sections": [
@@ -83,31 +80,26 @@ def test_chunk_hira_extracted_dict_creates_deterministic_tagged_chunks() -> None
     }
     chunks = chunk_hira_extracted_dict(_sample_hira_dict(), reading_guide=reading_guide)
 
-    # Expect: 1 overview + 2 hazards + 1 legal/action plan + 1 Part B gap chunk = 5 chunks
     assert len(chunks) == 5
     chunk_ids = [c.chunk_id for c in chunks]
     assert len(chunk_ids) == len(set(chunk_ids))
 
-    # Verify doc_id and section metadata
     for c in chunks:
         meta = c.to_chroma_metadata()
         assert meta["doc_id"] == "QSHE-H-C&I-G-01"
         assert isinstance(meta["section"], str) and len(str(meta["section"])) > 0
 
-    # Verify Hazard 1 verbatim numbers and units (Rule R5 & R7)
     hazard_1_chunk = next(c for c in chunks if "5.0_hazard_1" in c.chunk_id)
     assert hazard_1_chunk.safety_critical is True
     assert "50 ppm" in hazard_1_chunk.text
     assert "15 minutes" in hazard_1_chunk.text
     assert "RAL - 4" in hazard_1_chunk.text
 
-    # Verify Part B gaps chunk (Rule R6)
     gap_chunk = next(c for c in chunks if c.source_tier == "part_b_gaps")
     assert "Specific BA / respirator model" in gap_chunk.text
 
 
 def test_discover_and_chunk_real_hira_repository_files() -> None:
-    """discover_and_chunk_hiras should parse the real HIRA documents in 'The 36 HIRAs'."""
     repo_data_dir = Path("The 36 HIRAs")
     chunks = discover_and_chunk_hiras(repo_data_dir, limit=3)
 

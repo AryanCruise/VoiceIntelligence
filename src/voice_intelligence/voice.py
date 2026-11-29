@@ -1,11 +1,3 @@
-"""Sarvam AI Speech-to-Text (saaras:v3 translate mode) and Text-to-Speech (Bulbul) client.
-
-Endpoints verified against docs.sarvam.ai:
-- POST https://api.sarvam.ai/speech-to-text (multipart/form-data: file, model="saaras:v3", mode="translate")
-- POST https://api.sarvam.ai/text-to-speech (application/json: text, language_code, target_language_code, model, speaker)
-- Authentication header: api-subscription-key
-"""
-
 from __future__ import annotations
 
 import base64
@@ -23,8 +15,6 @@ logger = get_logger("voice")
 
 
 class SarvamAPIError(RuntimeError):
-    """Raised when Sarvam AI returns a non-200 HTTP response or invalid payload."""
-
     def __init__(self, message: str, status_code: int | None = None, response_body: str = "") -> None:
         super().__init__(message)
         self.status_code = status_code
@@ -32,48 +22,31 @@ class SarvamAPIError(RuntimeError):
 
 
 class STTResult(BaseModel):
-    """Result from Sarvam speech-to-text in translate mode (Indic audio -> English text)."""
-
-    transcript: str = Field(description="Translated English transcript of the spoken audio")
-    detected_language_code: str = Field(
-        default="en-IN",
-        description="BCP-47 language code detected from the input speech (e.g., hi-IN, mr-IN, ta-IN)",
-    )
-    language_probability: float | None = Field(
-        default=None,
-        description="Confidence score of language detection if returned by Sarvam",
-    )
-    request_id: str | None = Field(default=None, description="Sarvam API request identifier")
+    transcript: str
+    detected_language_code: str = Field(default="en-IN")
+    language_probability: float | None = Field(default=None)
+    request_id: str | None = Field(default=None)
 
 
 class TTSResult(BaseModel):
-    """Result from Sarvam Bulbul text-to-speech synthesis."""
-
-    audio_base64: str = Field(description="Base64-encoded WAV audio payload")
-    language_code: str = Field(default="en-IN", description="BCP-47 language code synthesized")
-    request_id: str | None = Field(default=None, description="Sarvam API request identifier")
+    audio_base64: str
+    language_code: str = Field(default="en-IN")
+    request_id: str | None = Field(default=None)
 
     @property
     def audio_bytes(self) -> bytes:
-        """Decode the base64 audio payload into raw WAV bytes."""
         return base64.b64decode(self.audio_base64)
 
 
 class VoiceLoopResult(BaseModel):
-    """Output of the Phase 1 end-to-end voice echo loop."""
-
-    transcript_en: str = Field(description="English transcript from STT translate mode")
-    detected_language_code: str = Field(description="Detected input language code")
-    reply_text: str = Field(description="Echo reply text sent to TTS")
-    audio_base64: str = Field(description="Base64-encoded WAV audio response")
-    timings_ms: dict[str, float] = Field(
-        default_factory=dict,
-        description="Per-stage latency measurements in milliseconds",
-    )
+    transcript_en: str
+    detected_language_code: str
+    reply_text: str
+    audio_base64: str
+    timings_ms: dict[str, float] = Field(default_factory=dict)
 
 
 def generate_silent_wav_bytes(duration_ms: int = 200, sample_rate: int = 16000) -> bytes:
-    """Create a small valid 16-bit mono PCM WAV byte buffer for CLI smoke tests and offline mocks."""
     num_samples = int(sample_rate * (duration_ms / 1000.0))
     buf = io.BytesIO()
     with wave.open(buf, "wb") as wav_file:
@@ -85,8 +58,6 @@ def generate_silent_wav_bytes(duration_ms: int = 200, sample_rate: int = 16000) 
 
 
 class SarvamVoiceClient:
-    """HTTP client wrapper for Sarvam AI saaras:v3 STT (translate mode) and Bulbul TTS."""
-
     def __init__(
         self,
         settings: Settings | None = None,
@@ -113,7 +84,6 @@ class SarvamVoiceClient:
         content_type: str = "audio/wav",
         language_code: str | None = None,
     ) -> STTResult:
-        """Transcribe and translate Indic/code-mixed speech directly to English using saaras:v3."""
         if not audio_bytes:
             raise ValueError("audio_bytes cannot be empty")
 
@@ -167,7 +137,6 @@ class SarvamVoiceClient:
         language_code: str = "en-IN",
         speaker: str | None = None,
     ) -> TTSResult:
-        """Synthesize spoken audio using Sarvam Bulbul TTS."""
         cleaned_text = text.strip()
         if not cleaned_text:
             raise ValueError("text for TTS cannot be empty")
@@ -225,7 +194,6 @@ class SarvamVoiceClient:
         filename: str = "input.wav",
         content_type: str = "audio/wav",
     ) -> VoiceLoopResult:
-        """Execute Phase 1 voice loop: audio in -> English text -> echo reply -> TTS audio out."""
         timings: dict[str, float] = {}
 
         with StageTimer("stt_translate", timings=timings):

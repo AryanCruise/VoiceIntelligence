@@ -1,5 +1,3 @@
-"""FastAPI application entry point for Plant Voice Intelligence."""
-
 from __future__ import annotations
 
 from fastapi import Depends, FastAPI, File, HTTPException, UploadFile
@@ -11,7 +9,6 @@ from voice_intelligence.voice import SarvamAPIError, SarvamVoiceClient, VoiceLoo
 
 
 def get_voice_client(cfg: Settings = Depends(get_settings)) -> SarvamVoiceClient:
-    """Dependency provider for SarvamVoiceClient."""
     mock_mode = cfg.llm_provider == "mock" and not cfg.has_sarvam_key()
     return SarvamVoiceClient(settings=cfg, mock_mode=mock_mode)
 
@@ -20,7 +17,6 @@ def create_app(
     settings: Settings | None = None,
     voice_client: SarvamVoiceClient | None = None,
 ) -> FastAPI:
-    """Create and configure the FastAPI application instance."""
     resolved_settings = settings or get_settings()
     configure_logging(resolved_settings.log_level)
     logger = get_logger("app")
@@ -38,7 +34,6 @@ def create_app(
 
     @app.get("/health", tags=["system"])
     def health_check(cfg: Settings = Depends(get_settings)) -> dict[str, object]:
-        """Return service health and active configuration summary (no secrets exposed)."""
         logger.debug("Health check requested")
         return {
             "status": "ok",
@@ -51,15 +46,15 @@ def create_app(
             "sarvam_tts_model": cfg.sarvam_tts_model,
             "sarvam_translate_model": cfg.sarvam_translate_model,
             "sarvam_key_configured": cfg.has_sarvam_key(),
+            "openai_key_configured": cfg.has_openai_key(),
             "chroma_collection": cfg.chroma_collection_name,
         }
 
     @app.post("/voice/echo", response_model=VoiceLoopResult, tags=["voice"])
     async def voice_echo_loop(
-        file: UploadFile = File(..., description="Spoken audio file (WAV, MP3, WebM, OGG)"),
+        file: UploadFile = File(...),
         client: SarvamVoiceClient = Depends(get_voice_client),
     ) -> VoiceLoopResult:
-        """Phase 1 voice loop: audio in -> English text -> echo reply -> TTS audio out."""
         audio_bytes = await file.read()
         if not audio_bytes:
             raise HTTPException(status_code=400, detail="Uploaded audio file is empty.")
