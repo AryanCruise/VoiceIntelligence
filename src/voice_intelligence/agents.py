@@ -154,7 +154,7 @@ class VerificationResult(BaseModel):
 
 class RouterAgent:
     def route(self, question: str) -> RoutingDecision:
-        lowered = question.lower()
+        lowered = question.lower().replace("personnel at risk", "personnel_lookup")
         words = set(re.findall(r"[a-z0-9-]+", lowered))
         matched_safety = sorted(words & _SAFETY_OR_REASONER_KEYWORDS)
 
