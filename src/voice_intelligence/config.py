@@ -55,6 +55,12 @@ class Settings(BaseSettings):
     chroma_collection_name: str = Field(default="hira_knowledge")
     hira_data_dir: Path = Field(default=Path("The 36 HIRAs"))
 
+    cache_enabled: bool = Field(default=True)
+    cache_hit_threshold: float = Field(default=0.92, ge=0.0, le=1.0)
+    cache_safety_threshold: str = Field(default="0.95")
+    cache_ttl_hours: float = Field(default=24.0, gt=0.0)
+    cache_dir: Path = Field(default=Path(".cache"))
+
     @field_validator("log_level", mode="before")
     @classmethod
     def normalize_log_level(cls, value: str) -> str:
