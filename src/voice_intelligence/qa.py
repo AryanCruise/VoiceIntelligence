@@ -126,10 +126,15 @@ class GroundedAnswer(BaseModel):
     detected_language_code: str = Field(default="en-IN")
     protected_terms: list[str] = Field(default_factory=list)
     audio_base64: str = Field(default="")
+    image_context: dict[str, Any] | None = Field(default=None)
     citations: list[Citation] = Field(default_factory=list)
     agent_path: Literal["fast", "reasoner"] = Field(default="fast")
     verified: bool = Field(default=True)
     verification_reason: str = Field(default="verified")
+    cache_status: str = Field(default="miss")
+    cache_layer: str = Field(default="none")
+    cache_similarity: float = Field(default=0.0)
+    tokens_saved: int = Field(default=0)
     rules_checked: list[str] = Field(
         default_factory=lambda: ["R1", "R3", "R4", "R5", "R6", "R7"]
     )
@@ -207,7 +212,12 @@ class GroundedQAEngine:
         return [chunk for _, chunk in scored[:top_k]]
 
     def build_user_prompt(self, question: str, chunks: list[RetrievedChunk]) -> str:
-        blocks: list[str] = ["[VERBATIM HIRA CHUNKS]"]
+        blocks: list[str] = [
+            "[STATIC SCHEMA & VERIFICATION INSTRUCTIONS]\n"
+            "Output valid JSON with keys: found (bool), answer_en (string), citations (list of {doc_id, section, quote}).\n"
+            "Preserve all numbers, units, standard codes (SG-*, RAL-*), and HIRA document IDs (QSHE-*) verbatim.\n",
+            "[VERBATIM HIRA CHUNKS]",
+        ]
         for idx, chunk in enumerate(chunks, start=1):
             blocks.append(
                 f"--- Chunk {idx} ---\n"

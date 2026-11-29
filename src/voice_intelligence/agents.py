@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import re
-from typing import Literal
+from typing import TYPE_CHECKING, Literal
 
 from pydantic import BaseModel, Field
 
@@ -15,6 +15,10 @@ from voice_intelligence.qa import (
     is_part_b_missing_question,
 )
 from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
+from voice_intelligence.vision import ImageVectorContext
+
+if TYPE_CHECKING:
+    from voice_intelligence.cache import HIRACacheManager
 
 _SAFETY_OR_REASONER_KEYWORDS = frozenset(
     {
@@ -360,29 +364,87 @@ class HIRAOrchestrator:
         self,
         store: HIRAChromaStore,
         llm_client: ConfigurableLLMClient,
+        cache_manager: HIRACacheManager | None = None,
     ) -> None:
         self.store = store
         self.llm_client = llm_client
+        self.cache_manager = cache_manager
         self.qa_engine = GroundedQAEngine(store=store, llm_client=llm_client)
         self.router = RouterAgent()
         self.fast_agent = FastPathAgent(qa_engine=self.qa_engine)
         self.reasoner_agent = ReasonerPathAgent(qa_engine=self.qa_engine)
         self.verifier = VerifierAgent()
 
-    def answer_question(self, question: str) -> GroundedAnswer:
+    def answer_question(
+        self,
+        question: str,
+        image_context: ImageVectorContext | None = None,
+    ) -> GroundedAnswer:
         timings: dict[str, float] = {}
+        effective_question = question
+        if image_context is not None:
+            doc_hint = ", ".join(image_context.matched_doc_ids[:2])
+            cue_hint = " ".join(image_context.detected_cues[:6])
+            effective_question = f"{question} ({doc_hint} {cue_hint})".strip()
+
+        img_summary_dict = (
+            image_context.model_dump(exclude={"image_vector", "augmented_query_terms"})
+            if image_context is not None
+            else None
+        )
 
         with StageTimer("router", timings=timings):
-            decision = self.router.route(question)
+            decision = self.router.route(effective_question)
 
-        if decision.path == "fast":
-            draft, chunks = self.fast_agent.run(question, timings=timings)
+        cache_status = "miss"
+        cache_layer = "none"
+        cache_similarity = 0.0
+        concept_chunks: list[RetrievedChunk] | None = None
+
+        if self.cache_manager is not None:
+            with StageTimer("cache_lookup", timings=timings):
+                lookup_res = self.cache_manager.lookup(
+                    effective_question,
+                    safety_critical=decision.safety_critical,
+                )
+            cache_status = lookup_res.status
+            cache_layer = lookup_res.layer
+            cache_similarity = lookup_res.similarity
+
+            if lookup_res.status == "hit" and lookup_res.answer is not None:
+                hit_ans = lookup_res.answer.model_copy(deep=True)
+                hit_ans.question = question
+                hit_ans.image_context = img_summary_dict
+                hit_ans.cache_status = "hit"
+                hit_ans.cache_layer = lookup_res.layer
+                hit_ans.cache_similarity = lookup_res.similarity
+                hit_ans.tokens_saved = lookup_res.tokens_saved
+                hit_ans.timings_ms = timings
+                return hit_ans
+
+            if lookup_res.status == "hit" and lookup_res.layer == "concept":
+                concept_chunks = lookup_res.concept_chunks
+
+        if concept_chunks is not None:
+            chunks = concept_chunks
+            tier_to_use = "reasoner" if decision.path == "reasoner" else "fast"
+            draft = self.qa_engine.answer_from_chunks(
+                question=effective_question,
+                chunks=chunks,
+                tier=tier_to_use,
+                agent_path=decision.path,
+                timings=timings,
+            )
+        elif decision.path == "fast":
+            draft, chunks = self.fast_agent.run(effective_question, timings=timings)
         else:
-            draft, chunks = self.reasoner_agent.run(question, decision=decision, timings=timings)
+            draft, chunks = self.reasoner_agent.run(effective_question, decision=decision, timings=timings)
+
+        draft.question = question
 
         with StageTimer("verifier", timings=timings):
             verification = self.verifier.verify(
-                question=question,
+                question=effective_question,
                 draft=draft,
                 retrieved_chunks=chunks,
             )
@@ -392,10 +454,15 @@ class HIRAOrchestrator:
                 question=question,
                 found=False,
                 answer_en=NOT_FOUND_MESSAGE,
+                image_context=img_summary_dict,
                 citations=[],
                 agent_path=decision.path,
                 verified=False,
                 verification_reason=verification.reason,
+                cache_status=cache_status,
+                cache_layer=cache_layer,
+                cache_similarity=cache_similarity,
+                tokens_saved=0,
                 rules_checked=verification.rules_checked,
                 timings_ms=timings,
             )
@@ -404,5 +471,19 @@ class HIRAOrchestrator:
         draft.verified = True
         draft.verification_reason = verification.reason
         draft.rules_checked = verification.rules_checked
+        draft.image_context = img_summary_dict
+        draft.cache_status = cache_status
+        draft.cache_layer = cache_layer
+        draft.cache_similarity = cache_similarity
+        draft.tokens_saved = 0
         draft.timings_ms = timings
+
+        if self.cache_manager is not None:
+            self.cache_manager.store_verified_result(
+                question=effective_question,
+                answer=draft,
+                retrieved_chunks=chunks,
+                safety_critical=decision.safety_critical,
+            )
+
         return draft

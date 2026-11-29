@@ -276,6 +276,8 @@ def build_eval_responder() -> Any:
             and not ln.startswith("---")
             and not ln.startswith("[")
             and not ln.startswith("Safety Critical:")
+            and not ln.startswith("Output valid JSON")
+            and not ln.startswith("Preserve all numbers")
         ]
         summary_lines = " ".join(content_lines[:6])
         return {

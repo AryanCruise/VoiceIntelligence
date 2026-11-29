@@ -104,8 +104,9 @@ class SarvamVoiceClient:
         if language_code:
             form_data["language_code"] = language_code
 
+        clean_content_type = (content_type or "audio/wav").split(";")[0].strip().lower() or "audio/wav"
         files = {
-            "file": (filename, audio_bytes, content_type),
+            "file": (filename, audio_bytes, clean_content_type),
         }
 
         if self._http_client is not None:

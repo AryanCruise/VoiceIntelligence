@@ -51,8 +51,15 @@ def test_speech_to_english_sends_saaras_v3_translate_request() -> None:
         http_client=httpx.Client(transport=transport),
     )
 
-    result = client.speech_to_english(b"RIFF_FAKE_WAV_BYTES", filename="worker.wav")
+    result = client.speech_to_english(
+        b"RIFF_FAKE_WAV_BYTES",
+        filename="worker.webm",
+        content_type="audio/webm;codecs=opus",
+    )
     assert len(captured_requests) == 1
+    sent_body = captured_requests[0].content.decode("latin-1")
+    assert "Content-Type: audio/webm\r\n" in sent_body
+    assert "codecs=opus" not in sent_body
     assert result.transcript == "Check CO concentration before isolating impulse lines."
     assert result.detected_language_code == "hi-IN"
     assert result.language_probability == 0.97
