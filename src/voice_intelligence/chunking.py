@@ -223,6 +223,16 @@ def discover_and_chunk_hiras(
     data_root: Path,
     limit: int | None = None,
 ) -> list[HIRAChunk]:
+    if not (data_root / "work").exists():
+        repo_root = Path(__file__).resolve().parents[2]
+        for candidate in (
+            Path("dataset") / data_root,
+            repo_root / "dataset" / "The 36 HIRAs",
+            repo_root / "The 36 HIRAs",
+        ):
+            if (candidate / "work").exists():
+                data_root = candidate
+                break
     work_dir = data_root / "work"
     output_dir = data_root / "output"
 

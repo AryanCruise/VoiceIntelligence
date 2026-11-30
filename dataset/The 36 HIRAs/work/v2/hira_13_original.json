@@ -1,0 +1,239 @@
+{
+  "source_file": "QSHE-H-C&I-G-13.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-13",
+    "title": "WALKING ON FLOOR AND CLIMBING UP AND DOWN THE STAIRS AND WHILE DOING MAINTENANCE JOBS",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Walking in the plant, shop floor etc. and climbing up and down staircases and ladders and while doing maintenance jobs."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all zones of the plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | ------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Slip and Fall | Injury/ill-health: Muscle pull /sprains/fracture/cut.\nHazard 2: Surrounding  rotating / running equipment/Machinery | Injury/ill-health: Fatal / Fracture / Cut or other physical injury"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Use of PPEs.\nHazard 1, control 3: Good housekeeping.\nHazard 1, control 4: Hand rails to be held while climbing up/down staircases/ ladders.\nHazard 1, control 5: Torch light to be carried wherever required.\nHazard 2, control 1: Use of permit to work."
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Section 32 of factories act 1948 for access\nthe guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.\nSafety Guide lines for Iron & Steel Industry (Working at height SG-02), SG-18(PPE Management).\nRisk assessment:\nRisk control action plan :\nFor hazard 1 and 2\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.\nOpportunity against Hazard 2 : Adherence to Work permit system"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazard 1 and 2\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.\nOpportunity against Hazard 2 : Adherence to Work permit system\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Severe Harm; category=Very Low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Walking in the plant, shop floor etc. and climbing up and down staircases and ladders and while doing maintenance jobs.",
+  "scope": "all zones of the plant",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | ------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Slip and Fall",
+      "ill_health_injury": "Muscle pull /sprains/fracture/cut."
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Surrounding  rotating / running equipment/Machinery",
+      "ill_health_injury": "Fatal / Fracture / Cut or other physical injury"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Use of PPEs.",
+        "Good housekeeping.",
+        "Hand rails to be held while climbing up/down staircases/ ladders.",
+        "Torch light to be carried wherever required."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Use of permit to work."
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Section 32 of factories act 1948 for access"
+  ],
+  "other_requirements": [
+    "the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.",
+    "Safety Guide lines for Iron & Steel Industry (Working at height SG-02), SG-18(PPE Management).",
+    "Risk assessment:",
+    "Risk control action plan :",
+    "For hazard 1 and 2",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities:",
+    "Opportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.",
+    "Opportunity against Hazard 2 : Adherence to Work permit system"
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazard 1 and 2\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.\nOpportunity against Hazard 2 : Adherence to Work permit system",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements\nSection 32 of factories act 1948 for access\nOther Requirements:\nSafety Guide lines for Iron & Steel Industry (Working at height SG-02), SG-18(PPE Management).\nRisk assessment:\nRisk control action plan :\nFor hazard 1 and 2\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nOpportunity against Hazard 1. Safe working environment, display of safety poster /Caution board.\nOpportunity against Hazard 2 : Adherence to Work permit system"
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Severe Harm",
+      "risk_category": "Very Low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of PPEs.",
+      "text_raw": "Use of PPEs."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Good housekeeping.",
+      "text_raw": "Good housekeeping."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Hand rails to be held while climbing up/down staircases/ ladders.",
+      "text_raw": "Hand rails to be held while climbing up/down staircases/ ladders."
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Torch light to be carried wherever required.",
+      "text_raw": "Torch light to be carried wherever required."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of permit to work.",
+      "text_raw": "Use of permit to work."
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Section 32 of factories act 1948 for access"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guide lines for Iron & Steel Industry (Working at height SG-02), SG-18(PPE Management)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Risk assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk control action plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "For hazard 1 and 2"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "OH & S Opportunities:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "Opportunity against Hazard 1. Safe working environment, display of safety poster /Caution board."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard 2 : Adherence to Work permit system"
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_13\\QSHE-H-C&I-G-13.docx"
+}

@@ -1,0 +1,315 @@
+terms:
+- id: T01
+  key: rinl-vsp
+  name: RINL - VSP
+  aliases:
+  - RINL
+  - VSP
+  - Rashtriya Ispat Nigam Limited
+  - Visakhapatnam Steel Plant
+  - Vizag Steel
+  kind: system
+  meaning: RINL (Rashtriya Ispat Nigam Limited) is the company that owns Visakhapatnam Steel Plant (VSP),
+    a shore-based integrated steel plant in Andhra Pradesh.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs:
+  - T01
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+- id: T02
+  key: integrated-steel-plant
+  name: integrated steel plant
+  aliases:
+  - ISP
+  - shore-based integrated steel plant
+  kind: system
+  meaning: An integrated steel plant makes iron and steel on one site through linked process units from
+    raw materials to finished steel products.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+  explanation: Integrated works typically share by-product fuel gases between units. This HIRA sits in
+    that plant-wide gas and instrumentation setting.
+- id: T03
+  key: instrumentation-department
+  name: Instrumentation Department
+  aliases:
+  - Instrumentation department
+  - Instrumentation department employees
+  kind: role
+  meaning: Instrumentation Department appears in this HIRA. It is treated as plant-internal or unconfirmed
+    in this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T04
+  key: hira
+  name: HIRA
+  aliases:
+  - Hazard Identification and Risk Assessment
+  - hazard identification and assessment of risks and opportunities
+  - QSHE-P
+  - MRS-01
+  - QSHE-H
+  kind: method
+  meaning: 'HIRA means hazard identification and risk assessment: a structured record of hazards, controls
+    and risk ratings for an activity.'
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 HIRA reference
+- id: T05
+  key: contract-workman
+  name: contract workman
+  aliases:
+  - contract workmen
+  - contractor worker
+  kind: role
+  meaning: A contract workman is a worker engaged through a contractor rather than as a direct employee
+    of the plant.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel RINL brief (workforce context)
+- id: T06
+  key: competent-authority
+  name: competent authority
+  aliases:
+  - competent  authority
+  kind: role
+  meaning: competent authority appears in this HIRA. It is treated as plant-internal or unconfirmed in
+    this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T07
+  key: personal-protective-equipment
+  name: personal protective equipment
+  aliases:
+  - PPE
+  - PPEs
+  kind: control
+  meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard
+    when other controls are not enough on their own.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/18
+- id: T08
+  key: ral
+  name: RAL
+  aliases:
+  - RAL - 4
+  - risk assessment level
+  kind: acronym
+  meaning: RAL appears in this HIRA. It is treated as plant-internal or unconfirmed in this run; only
+    the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T09
+  key: occupational-health-and-safety
+  name: occupational health and safety
+  aliases:
+  - OH&S
+  - OHS
+  kind: acronym
+  meaning: Occupational health and safety (OH&S) means protecting workers from work-related injury and
+    ill-health.
+  role_here: Appears in the organisational or document context of hira_30.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel safety guidelines page
+- id: T10
+  key: field-instrument
+  name: field instrument
+  aliases:
+  - field instruments
+  - different field instruments
+  kind: equipment
+  meaning: A field instrument is a measuring or sensing device installed on plant equipment or piping,
+    away from the control room.
+  role_here: 'The activity is about field instruments: Repair / Replacement of Manual Temperature lances
+    used for measuring the Liquid Iron/Liquid Steel Temperature.'
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+    publisher: Yokogawa
+- id: T11
+  key: high-pressure-steam
+  name: high-pressure steam
+  aliases:
+  - steam
+  - Steam services
+  - high pressure steam
+  kind: substance
+  meaning: High-pressure steam is water vapour held above atmospheric pressure in industrial piping. It
+    can release large amounts of heat and energy if it escapes.
+  role_here: Burns from steam in H1.
+  used_in:
+  - H1
+  needs: []
+  sources:
+  - url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba
+    publisher: Spirax Sarco
+  - url: https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters
+    publisher: Industrial Monitor Direct
+  explanation: Opening instrument connections on steam services without isolation and draining can release
+    steam or hot condensate that causes burns. Allow systems to cool after isolation.
+  hazards: Contact with escaping steam or hot condensate causes thermal burns, sometimes severe, even
+    from small instrument lines.
+- id: T12
+  key: factories-act-section-36
+  name: Factories Act Section 36
+  aliases:
+  - Section 36 of factories act 1948
+  kind: standard
+  meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined
+    spaces, including testing or breathing apparatus before entry.
+  role_here: Cited as Factories Act 1948 Section 36 of Factories act 1948 for dangerous gas and fumes..
+  used_in:
+  - Factories Act 1948 Section 36 of Factories act 1948 for dangerous gas and fumes.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T13
+  key: factories-act-1948
+  name: Factories Act 1948
+  aliases:
+  - factories act 1948
+  - The Factories Act, 1948
+  kind: standard
+  meaning: The Factories Act 1948 was the central Indian law on factory safety and health, including exposure
+    schedules and confined-space gas precautions.
+  role_here: Parent Act for cited section.
+  used_in:
+  - Factories Act 1948 Section 36 of Factories act 1948 for dangerous gas and fumes.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB release
+- id: T14
+  key: oshwc-code-2020
+  name: Occupational Safety, Health and Working Conditions Code 2020
+  aliases:
+  - OSHWC Code 2020
+  - OSH Code 2020
+  kind: standard
+  meaning: The Occupational Safety, Health and Working Conditions Code 2020 is the central Indian code
+    that consolidates workplace safety laws and, once in force, repeals the Factories Act 1948 subject
+    to savings.
+  role_here: Current-status note for Factories Act citations.
+  used_in:
+  - legal
+  needs: []
+  sources:
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB
+  - url: https://www.indiacode.nic.in/handle/123456789/22041?locale=en
+    publisher: India Code
+- id: T15
+  key: qshe
+  name: QSHE
+  aliases:
+  - QSHE-P-S-MRS-01
+  - QSHE document prefix
+  kind: acronym
+  meaning: QSHE-P-S-MRS-01 appears in this HIRA. It is treated as plant-internal or unconfirmed in this
+    run; only the HIRA wording is relied on.
+  role_here: 'Plant procedure cited: QSHE-P-S-MRS-01.'
+  used_in:
+  - the guidelines given in the MRS procedure no. QSHE…
+  - legal
+  needs: []
+  sources: []
+- id: T16
+  key: sg-04-permit-to-work
+  name: SG-04 Permit to Work
+  aliases:
+  - SG-04
+  - SG/04
+  - Permit to work operation & maintenance
+  - Permit to Work
+  kind: standard
+  meaning: SG/04 is the Ministry of Steel safety guideline for Permit to Work (Operation and Maintenance),
+    effective 14 October 2019. It describes documented authorisation for higher-risk work.
+  role_here: Cited as SG-04.
+  used_in:
+  - SG-04
+  - legal
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel
+- id: T17
+  key: sg-18-ppe
+  name: SG-18 PPE Management
+  aliases:
+  - SG-18
+  - SG/18
+  - Management & use of PPEs
+  kind: standard
+  meaning: SG/18 is the Ministry of Steel safety guideline on personal protective equipment management
+    for the iron and steel sector, effective 14 October 2019.
+  role_here: Cited as SG-18.
+  used_in:
+  - SG-18
+  - legal
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel guidelines page
+- id: T18
+  key: c-and-i
+  name: C&I
+  aliases:
+  - C and I
+  - control and instrumentation
+  kind: acronym
+  meaning: C&I appears in the middle of this document reference string. The HIRA does not expand it; it
+    is treated here as plant-internal labelling linked to instrumentation documents.
+  role_here: Reusable concept from prior pack, used in hira_30.
+  used_in:
+  - context
+  needs: []
+  sources: []

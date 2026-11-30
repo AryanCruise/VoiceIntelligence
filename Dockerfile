@@ -4,18 +4,20 @@ WORKDIR /app
 
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
-ENV PYTHONPATH=/app/src
+ENV PYTHONPATH=/app:/app/src
 ENV APP_HOST=0.0.0.0
 ENV APP_PORT=8000
 
 COPY requirements.txt /app/requirements.txt
-RUN pip install --no-cache-dir -r /app/requirements.txt
+RUN pip install --default-timeout=120 --retries 10 --no-cache-dir -r /app/requirements.txt
 
-COPY pyproject.toml README.md hira_agent_schema.yaml plant-voice-intelligence-spec.md .env.example /app/
+COPY pyproject.toml README.md hira_agent_schema.yaml .env.example /app/
 COPY src /app/src
-COPY ["The 36 HIRAs", "/app/The 36 HIRAs"]
-
-RUN python -m voice_intelligence.ingest
+COPY ingest /app/ingest
+COPY high_level_retrieval /app/high_level_retrieval
+COPY graph_app /app/graph_app
+COPY ["dataset/The 36 HIRAs", "/app/dataset/The 36 HIRAs"]
+COPY ["dataset/The 36 HIRAs", "/app/The 36 HIRAs"]
 
 EXPOSE 8000
 

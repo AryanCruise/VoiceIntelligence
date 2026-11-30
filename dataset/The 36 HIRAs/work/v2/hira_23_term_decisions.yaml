@@ -1,0 +1,196 @@
+hira: hira_23
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Contact to the hazardous liquid
+  decision: KEEP
+  as: T11
+  key: contact-to-the-hazardous-liquid
+  reason: hazard concept
+- term: high-pressure steam
+  decision: KEEP
+  as: T12
+  key: high-pressure-steam
+  reason: burn
+- term: Slip & Fall
+  decision: KEEP
+  as: T13
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: safety data sheet
+  decision: KEEP
+  as: T14
+  key: safety-data-sheet
+  reason: sds
+- term: personal protective equipment
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: ppe
+- term: safety data sheet
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: sds
+- term: Factories Act Section 36
+  decision: KEEP
+  as: T15
+  key: factories-act-section-36
+  reason: s36
+- term: Factories Act 1948
+  decision: KEEP
+  as: T16
+  key: factories-act-1948
+  reason: fa
+- term: Occupational Safety, Health and Working Conditions Code 2020
+  decision: KEEP
+  as: T17
+  key: oshwc-code-2020
+  reason: oshwc
+- term: AP Factories Rules 1950 Rule 95
+  decision: KEEP
+  as: T18
+  key: ap-factories-rules-1950-rule-95
+  reason: rule95
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T19
+  key: qshe
+  reason: proc
+- term: SG-04 Permit to Work
+  decision: KEEP
+  as: T20
+  key: sg-04-permit-to-work
+  reason: sg04
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Sensor cleaning and calibration of concentration meters in acid/alkali CWTP
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K02
+  term: Concentration meters / sensors
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Acids
+  decision: KEEP
+  as: T21
+  key: contact-with-acid
+  reason: from K03
+- old_id: K04
+  term: Alkalis
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K05
+  term: Chemical Water treatment Plant (CWTP) in TPP & BH
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K06
+  term: Exposure to fumes and vapors of Hazardous liquid
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- term: Contact to the hazardous liquid
+  decision: MERGE
+  into_key: contact-to-the-hazardous-liquid
+  reason: from K07
+- term: Slip & Fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: from K08
+- term: Face shield / nose mask / gloves / apron / MSDS
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K09
+- old_id: K10
+  term: Pre-job briefing / housekeeping / caution / training
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Section 36 / Rule 61E / SG-04 / SG-18
+  decision: KEEP
+  as: T22
+  key: sg-18-ppe
+  reason: from K11
+- old_id: K12
+  term: Sensor calibration / cleaning method
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: MSDS
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K13
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K14
+- term: HIRA risk rating labels
+  decision: MERGE
+  into_key: hira
+  reason: from K15
+- term: Personnel roles named in HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K16
+- term: Contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K17
+- term: HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K18
+- term: Instrumentation Department
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K19

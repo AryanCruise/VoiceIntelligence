@@ -1,0 +1,254 @@
+{
+  "source_file": "QSHE-H-C&I-G-05.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-05",
+    "title": "MAINTENANCE OF RADIOACTIVE SOURCES AND DETECTOR",
+    "department": "Instrumentation Department",
+    "issue_date": "20-01-2024",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of radioactive sources and detectors."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------------------\n4.3 | Causes | --------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Radiation hazard | Injury/ill-health: Nausea.\nHazard 2: Material Handling hazard | Injury/ill-health: Cuts, crush, muscle pull and sprains\nHazard 3: Accidental fall of source | Injury/ill-health: Contamination of product/by product\nHazard 4: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "missing"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause S 72)\nNo adult male unaided by other person, lift, carry or move by hand any material\nmore than 50kg and no woman more than 30kg, Excessive weights, Rule 57,\nA.P  Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to cause him injury., Excessive weights, Section 34(a),The Factories\nAct –1948.\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).\nRisk Assessment:\nRisk Control Action Plan :\nHazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: Hazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4\nHazard 4: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL-4"
+    }
+  },
+  "activity": "Maintenance / Replacement of radioactive sources and detectors.",
+  "scope": "missing",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------------------\n4.3 | Causes | --------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Radiation hazard",
+      "ill_health_injury": "Nausea."
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Material Handling hazard",
+      "ill_health_injury": "Cuts, crush, muscle pull and sprains"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Accidental fall of source",
+      "ill_health_injury": "Contamination of product/by product"
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    }
+  ],
+  "existing_controls": [],
+  "legal_requirements": [
+    "Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause S 72)",
+    "No adult male unaided by other person, lift, carry or move by hand any material",
+    "more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,",
+    "A.P  Factories Rules - 1950",
+    "No person shall be employed in any factory to lift, carry or move any load so heavy as to cause him injury., Excessive weights, Section 34(a),The Factories",
+    "Act –1948."
+  ],
+  "other_requirements": [
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "Hazards 1 , 2, 3 and 4:",
+    "Since the risk levels are trivial, the existing control measures are adequate and they",
+    "Will be monitored on each occasion.",
+    "9.0   OH & S Opportunities :",
+    "Opportunity against Hazard No: 1: Use of Radiation survey meter.",
+    "Opportunity against Hazard No: 2: Improvement of skills and competence.",
+    "Opportunity against Hazard No: 3: Compliance to legal and other requirements.",
+    "Opportunity against Hazard No: 4: Safe Working Environment."
+  ],
+  "risk_assessment": {
+    "action_plan": "Hazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable Legal And Other Requirements:\nRadiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause S 72)\nNo adult male unaided by other person, lift, carry or move by hand any material\nmore than 50kg and no woman more than 30kg, Excessive weights, Rule 57,\nA.P  Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to cause him injury., Excessive weights, Section 34(a),The Factories\nAct –1948.\nOther Requirements:\nSafety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).\nRisk Assessment:\nRisk Control Action Plan :\nHazards 1 , 2, 3 and 4:\nSince the risk levels are trivial, the existing control measures are adequate and they\nWill be monitored on each occasion.\n9.0   OH & S Opportunities :\nOpportunity against Hazard No: 1: Use of Radiation survey meter.\nOpportunity against Hazard No: 2: Improvement of skills and competence.\nOpportunity against Hazard No: 3: Compliance to legal and other requirements.\nOpportunity against Hazard No: 4: Safe Working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL-4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL-4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL-4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL-4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope",
+    "Standard form field missing or empty: existing_controls",
+    "Hazard 1 has no dedicated controls row",
+    "Hazard 2 has no dedicated controls row",
+    "Hazard 3 has no dedicated controls row",
+    "Hazard 4 has no dedicated controls row",
+    "Hazard 5 has no dedicated controls row",
+    "Hazard 6 has no dedicated controls row",
+    "Hazard 7 has no dedicated controls row",
+    "Hazard 8 has no dedicated controls row",
+    "Hazard 9 has no dedicated controls row",
+    "Hazard 10 has no dedicated controls row",
+    "Hazard 11 has no dedicated controls row",
+    "Hazard 12 has no dedicated controls row"
+  ],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Radiation levels less than 2 mR/hr at 1m distance or less than 20 mR/hr within 5cmdistance from source (1990 recommendations of ICRP (International Commission  for Radiation Protection), page 72 clause S 72)"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 4",
+      "text": "A.P  Factories Rules - 1950"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 5",
+      "text": "No person shall be employed in any factory to lift, carry or move any load so heavy as to cause him injury., Excessive weights, Section 34(a),The Factories"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 6",
+      "text": "Act –1948."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "Hazards 1 , 2, 3 and 4:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "Since the risk levels are trivial, the existing control measures are adequate and they"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "Will be monitored on each occasion."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "9.0   OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "Opportunity against Hazard No: 1: Use of Radiation survey meter."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No: 2: Improvement of skills and competence."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Opportunity against Hazard No: 3: Compliance to legal and other requirements."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 12",
+      "text": "Opportunity against Hazard No: 4: Safe Working Environment."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_5\\QSHE-H-C&I-G-05.docx"
+}

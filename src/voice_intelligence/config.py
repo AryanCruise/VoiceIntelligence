@@ -55,6 +55,10 @@ class Settings(BaseSettings):
     chroma_collection_name: str = Field(default="hira_knowledge")
     hira_data_dir: Path = Field(default=Path("The 36 HIRAs"))
 
+    hlr_top_k: int = Field(default=5, ge=1, le=20)
+    hlr_threshold: float = Field(default=0.5, ge=0.0, le=1.0)
+    hlr_provider: str = Field(default="openrouter")
+
     cache_enabled: bool = Field(default=True)
     cache_hit_threshold: float = Field(default=0.92, ge=0.0, le=1.0)
     cache_safety_threshold: str = Field(default="0.95")

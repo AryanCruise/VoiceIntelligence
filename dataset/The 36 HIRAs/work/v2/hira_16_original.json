@@ -1,0 +1,382 @@
+{
+  "source_file": "QSHE-H-C&I-G-16.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-16",
+    "title": "MAINTENANCE OF GAS ANALYZERS INCLUDING HANDLING OF CALIBRATION CYLINDERS",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all areas of plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation dept. employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | ---------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Inhalation of gases and vapors. | Injury/ill-health: Gas poisoning, Irritation of eyes, nose, throat\nHazard 2: Gas cylinder handling and usage | Injury/ill-health: Burns, Cuts, crush, muscle pull and sprains.\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury , Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable for each analyzer.\nHazard 1, control 3: Checking the ambient condition with appropriate calibrated portable gas meter (CO, H2, O2 ) as applicable to ensure safe condition before staring of job.\nHazard 1, control 4: After the door is opened, only enter the room after 5 minutes.\nHazard 1, control 5: Keep the door open or ensure that there is proper ventilation.\nHazard 1, control 6: Once Work is completed , the cylinders are  placed back in the cylinder room.\nHazard 1, control 7: Proper isolation of the sample lines to be ensured as required.\nHazard 1, control 8: Usage of PPEs.\nHazard 1, control 9: Caution board with “CLOSE THE VALVE ON CYLINDER AFTER USE .\nHazard 2, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 2, control 2: The leakage of gas at cylinder will be checked by soap solution before using.\nHazard 2, control 3: Exposure of cylinder to hot/ high temperature is to be avoided, especially in case of hydrogen and other hazardous gas mixtures.\nHazard 2, control 4: Open flames, lights, mobile phones, lighting of fires, welding and smoking shall be prohibited in close proximity to any cylinder.\nHazard 2, control 5: While carrying the cylinder to analyzer room, dropping of cylinder is to be avoided. Rolling of the cylinder on the floor/ stair case is prohibited.\nHazard 2, control 6: Cylinder is to be transported in a trolley and lift to analyzer room\nHazard 2, control 7: Before shifting the cylinder, ensure the valve is closed.\nHazard 2, control 8: Usage of PPEs\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Gas cylinder rules 2016.\nSection 36 of Factories act 1948 for dangerous fumes and gases.\nSecond schedule of factories act 1948 for CO gas exposure.\nActivity: Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.This is applicable to all areas of plant.\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nd)  Safety Guidelines for Iron & Steel Industry (Storage, Handling, use of Gas Cylinders SG-01).\ne)  Management and Use of PPEs (SG-18)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 , 2  and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nNil."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 , 2  and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nNil.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Moderate harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Moderate harm; category=low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.",
+  "scope": "all areas of plant",
+  "personnel_at_risk": "Instrumentation dept. employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | --------\n4.3 | Causes | ---------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Inhalation of gases and vapors.",
+      "ill_health_injury": "Gas poisoning, Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Gas cylinder handling and usage",
+      "ill_health_injury": "Burns, Cuts, crush, muscle pull and sprains."
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut injury , Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable for each analyzer.",
+        "Checking the ambient condition with appropriate calibrated portable gas meter (CO, H2, O2 ) as applicable to ensure safe condition before staring of job.",
+        "After the door is opened, only enter the room after 5 minutes.",
+        "Keep the door open or ensure that there is proper ventilation.",
+        "Once Work is completed , the cylinders are  placed back in the cylinder room.",
+        "Proper isolation of the sample lines to be ensured as required.",
+        "Usage of PPEs.",
+        "Caution board with “CLOSE THE VALVE ON CYLINDER AFTER USE ."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "The leakage of gas at cylinder will be checked by soap solution before using.",
+        "Exposure of cylinder to hot/ high temperature is to be avoided, especially in case of hydrogen and other hazardous gas mixtures.",
+        "Open flames, lights, mobile phones, lighting of fires, welding and smoking shall be prohibited in close proximity to any cylinder.",
+        "While carrying the cylinder to analyzer room, dropping of cylinder is to be avoided. Rolling of the cylinder on the floor/ stair case is prohibited.",
+        "Cylinder is to be transported in a trolley and lift to analyzer room",
+        "Before shifting the cylinder, ensure the valve is closed.",
+        "Usage of PPEs"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Gas cylinder rules 2016.",
+    "Section 36 of Factories act 1948 for dangerous fumes and gases.",
+    "Second schedule of factories act 1948 for CO gas exposure."
+  ],
+  "other_requirements": [
+    "Activity: Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.This is applicable to all areas of plant.",
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "d)  Safety Guidelines for Iron & Steel Industry (Storage, Handling, use of Gas Cylinders SG-01).",
+    "e)  Management and Use of PPEs (SG-18)",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1 , 2  and 3:",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities:",
+    "Nil."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 , 2  and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nNil.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nGas cylinder rules 2016.\nSection 36 of Factories act 1948 for dangerous fumes and gases.\nSecond schedule of factories act 1948 for CO gas exposure.\nOther Requirements:\nd)  Safety Guidelines for Iron & Steel Industry (Storage, Handling, use of Gas Cylinders SG-01).\ne)  Management and Use of PPEs (SG-18)\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 , 2  and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities:\nNil."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Moderate harm",
+      "risk_category": "low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable for each analyzer.",
+      "text_raw": "Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable for each analyzer."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Checking the ambient condition with appropriate calibrated portable gas meter (CO, H2, O2 ) as applicable to ensure safe condition before staring of job.",
+      "text_raw": "Checking the ambient condition with appropriate calibrated portable gas meter (CO, H2, O2 ) as applicable to ensure safe condition before staring of job."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "After the door is opened, only enter the room after 5 minutes.",
+      "text_raw": "After the door is opened, only enter the room after 5 minutes."
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Keep the door open or ensure that there is proper ventilation.",
+      "text_raw": "Keep the door open or ensure that there is proper ventilation."
+    },
+    {
+      "id": "C1f",
+      "hazard_no": "1",
+      "letter": "f",
+      "source_ref": "6.0 f",
+      "text": "Once Work is completed , the cylinders are  placed back in the cylinder room.",
+      "text_raw": "Once Work is completed , the cylinders are  placed back in the cylinder room."
+    },
+    {
+      "id": "C1g",
+      "hazard_no": "1",
+      "letter": "g",
+      "source_ref": "6.0 g",
+      "text": "Proper isolation of the sample lines to be ensured as required.",
+      "text_raw": "Proper isolation of the sample lines to be ensured as required."
+    },
+    {
+      "id": "C1h",
+      "hazard_no": "1",
+      "letter": "h",
+      "source_ref": "6.0 h",
+      "text": "Usage of PPEs.",
+      "text_raw": "Usage of PPEs."
+    },
+    {
+      "id": "C1i",
+      "hazard_no": "1",
+      "letter": "i",
+      "source_ref": "6.0 i",
+      "text": "Caution board with “CLOSE THE VALVE ON CYLINDER AFTER USE .",
+      "text_raw": "Caution board with “CLOSE THE VALVE ON CYLINDER AFTER USE ."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "The leakage of gas at cylinder will be checked by soap solution before using.",
+      "text_raw": "The leakage of gas at cylinder will be checked by soap solution before using."
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Exposure of cylinder to hot/ high temperature is to be avoided, especially in case of hydrogen and other hazardous gas mixtures.",
+      "text_raw": "Exposure of cylinder to hot/ high temperature is to be avoided, especially in case of hydrogen and other hazardous gas mixtures."
+    },
+    {
+      "id": "C2d",
+      "hazard_no": "2",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Open flames, lights, mobile phones, lighting of fires, welding and smoking shall be prohibited in close proximity to any cylinder.",
+      "text_raw": "Open flames, lights, mobile phones, lighting of fires, welding and smoking shall be prohibited in close proximity to any cylinder."
+    },
+    {
+      "id": "C2e",
+      "hazard_no": "2",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "While carrying the cylinder to analyzer room, dropping of cylinder is to be avoided. Rolling of the cylinder on the floor/ stair case is prohibited.",
+      "text_raw": "While carrying the cylinder to analyzer room, dropping of cylinder is to be avoided. Rolling of the cylinder on the floor/ stair case is prohibited."
+    },
+    {
+      "id": "C2f",
+      "hazard_no": "2",
+      "letter": "f",
+      "source_ref": "6.0 f",
+      "text": "Cylinder is to be transported in a trolley and lift to analyzer room",
+      "text_raw": "Cylinder is to be transported in a trolley and lift to analyzer room"
+    },
+    {
+      "id": "C2g",
+      "hazard_no": "2",
+      "letter": "g",
+      "source_ref": "6.0 g",
+      "text": "Before shifting the cylinder, ensure the valve is closed.",
+      "text_raw": "Before shifting the cylinder, ensure the valve is closed."
+    },
+    {
+      "id": "C2h",
+      "hazard_no": "2",
+      "letter": "h",
+      "source_ref": "6.0 h",
+      "text": "Usage of PPEs",
+      "text_raw": "Usage of PPEs"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Gas cylinder rules 2016."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "Section 36 of Factories act 1948 for dangerous fumes and gases."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "Second schedule of factories act 1948 for CO gas exposure."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "Activity: Maintenance / Replacement / Calibration of gas analyzers which includes handling of calibration gas cylinders. The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.This is applicable to all areas of plant."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 d)",
+      "text": "d)  Safety Guidelines for Iron & Steel Industry (Storage, Handling, use of Gas Cylinders SG-01)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 e)",
+      "text": "e)  Management and Use of PPEs (SG-18)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "For hazards 1 , 2  and 3:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "OH & S Opportunities:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Nil."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_16\\QSHE-H-C&I-G-16.docx"
+}

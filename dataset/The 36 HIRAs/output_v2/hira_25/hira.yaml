@@ -1,0 +1,77 @@
+hira:
+  id: hira_25
+  ref: QSHE-H-C&I-G-25
+  title: PEOPLE VISITING OR ENTERING INTO INSTRUMENTATION DEPT.  WITH COVID-19 LIKE SYMPTOMS OR AN ASYMPTOMATIC
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-25) covers: People visiting or entering into Instrumentation Dept.  with
+      Covid-19 like Symptoms or an asymptomatic It applies to missing, for Employees +  Contractual  workmen.
+      Main hazards assessed: Close contact with the persons with Covid-19 like symptoms (not stated);
+      Gatherings/meetings/training programmes (not stated). The document''s risk conclusion is that listed
+      risks are addressed by the existing controls as stated in the action plan.'
+    activity: People visiting or entering into Instrumentation Dept.  with Covid-19 like Symptoms or an
+      asymptomatic
+    scope: missing
+    people_at_risk: Employees +  Contractual  workmen
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T14
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Close contact with the persons with Covid-19 like symptoms
+    harm: not stated
+    explanation: In this job (People visiting or entering into Instrumentation Dept.  with Covid-19 like
+      Symptoms or an asymptomatic), the situation 'Close contact with the persons with Covid-19 like symptoms'
+      can lead to 'not stated'. The HIRA lists controls against this outcome; follow those controls as
+      written.
+    controls: []
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H2
+    source_ref: '5.0'
+    situation: Gatherings/meetings/training programmes
+    harm: not stated
+    explanation: In this job (People visiting or entering into Instrumentation Dept.  with Covid-19 like
+      Symptoms or an asymptomatic), the situation 'Gatherings/meetings/training programmes' can lead to
+      'not stated'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls: []
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  controls: []
+  legal:
+  - ref: Health & Safety aspects including behavioral  aspe…
+    source_ref: 7.0 other 1
+    text: Health & Safety aspects including behavioral  aspects are discussed before the start of the
+      work as per work procedure  QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: missing
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Approver/revision
+  - Full procedure
+  - Zone list
+  - Headcounts
+  - Blank means zero or not recorded
+  - Site specifics
+  - Owner/verification
+  - Controlled copies
+  - Acceptance authority
+  - Scale definitions
+  - Site procedure detail

@@ -1,0 +1,40 @@
+# Starter questions for high-level retrieval threshold calibration.
+# Document ids match the live graph (hira_1, not hira_01).
+questions:
+  - question: >-
+      blocked impulse line on a differential pressure transmitter during
+      maintenance on poisonous fuel gas field instruments
+    expected_doc_ids: [hira_1]
+
+  - question: >-
+      carbon monoxide leakage while replacing pressure transmitters on coke oven
+      gas and blast furnace gas services
+    expected_doc_ids: [hira_1]
+
+  - question: >-
+      cryogenic cold burn hazards when maintaining field instruments on liquid
+      oxygen or nitrogen lines
+    expected_doc_ids: [hira_10]
+
+  - question: >-
+      acid and alkali splash risk during instrument maintenance on chemical
+      dosing lines
+    expected_doc_ids: [hira_11]
+
+  - question: >-
+      LPG leak and fire risk while working on field instruments in LPG handling
+      systems
+    expected_doc_ids: [hira_12]
+
+  - question: >-
+      slip trip fall while walking on floor and climbing stairs during plant
+      maintenance
+    expected_doc_ids: [hira_13]
+
+  - question: >-
+      hot steam burns when maintaining instruments on steam services
+    expected_doc_ids: [hira_2]
+
+  - question: >-
+      calibration cylinder handling and gas analyzer maintenance hazards
+    expected_doc_ids: [hira_16]

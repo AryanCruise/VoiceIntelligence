@@ -1,0 +1,81 @@
+hira:
+  id: hira_35
+  ref: QSHE-H-C&I-G-35
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN FEEDER FLOOR AREA OF BOILER’S WITH EXPOSURE TO DUST AND FLUE
+    GAS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-35) covers: Maintenance / Replacement of instruments like Hot Air
+      Gate’s, Cold Air Gate’s, Hot Air Dampers, Cold Air Dampers, Limit Switches in feeder floor of all
+      Boiler’s. It applies to all zones of the plant, for Instrumentation dept. employees & Contract workmen..
+      Main hazards assessed: . The document''s risk conclusion is that listed risks are addressed by the
+      existing controls as stated in the action plan.'
+    activity: Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers,
+      Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s.
+    scope: all zones of the plant
+    people_at_risk: Instrumentation dept. employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T16
+    substances:
+    - T18
+  hazards: []
+  controls: []
+  legal:
+  - ref: Factories Act 1948 Section 36 of factories act 1948 for dangerous fumes and gases.
+    source_ref: 7.0 legal 1
+    text: Section 36 of factories act 1948 for dangerous fumes and gases.
+    requires: 'Section 36 of the Factories Act 1948 set confined-space precautions against dangerous fumes
+      and gases. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force
+      on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites
+      Section 36 as written.'
+  - ref: SG-21
+    source_ref: 7.0 a)
+    text: 'a)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management
+      – SG 18,  Fire Safety – SG 16)'
+    requires: Ministry of Steel guideline SG/21 covers safe handling of fuel gases in iron and steel plants,
+      including poisoning, fire and explosion precautions.
+  - ref: SG-21
+    source_ref: 7.0 a)
+    text: "a)\tSafety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management\
+      \ – SG 18,  Fire Safety – SG 16)"
+    requires: Ministry of Steel guideline SG/21 covers safe handling of fuel gases in iron and steel plants,
+      including poisoning, fire and explosion precautions.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 3
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 and 2 and 3 :
+
+      These risks are considered acceptable
+
+      Since the risk level is very low, existing controls are adequate and monitored.
+
+      9.0OH & S Opportunities :
+
+      Nil'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Full hazard identification
+  - Existing controls list
+  - Risk ratings
+  - Boiler list
+  - Which boilers actually in scope
+  - Training
+  - Blank meaning
+  - Authoritative hazard table
+  - Actual control list
+  - Controlled copies
+  - Completed tables
+  - Rating table
+  - Re-extract source document

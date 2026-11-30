@@ -1,0 +1,491 @@
+terms:
+- id: T01
+  key: rinl-vsp
+  name: RINL - VSP
+  aliases:
+  - RINL
+  - VSP
+  - Rashtriya Ispat Nigam Limited
+  - Visakhapatnam Steel Plant
+  - Vizag Steel
+  kind: system
+  meaning: RINL (Rashtriya Ispat Nigam Limited) is the company that owns Visakhapatnam Steel Plant (VSP),
+    a shore-based integrated steel plant in Andhra Pradesh.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs:
+  - T01
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+- id: T02
+  key: integrated-steel-plant
+  name: integrated steel plant
+  aliases:
+  - ISP
+  - shore-based integrated steel plant
+  kind: system
+  meaning: An integrated steel plant makes iron and steel on one site through linked process units from
+    raw materials to finished steel products.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+  explanation: Integrated works typically share by-product fuel gases between units. This HIRA sits in
+    that plant-wide gas and instrumentation setting.
+- id: T03
+  key: instrumentation-department
+  name: Instrumentation Department
+  aliases:
+  - Instrumentation department
+  - Instrumentation department employees
+  kind: role
+  meaning: Instrumentation Department appears in this HIRA. It is treated as plant-internal or unconfirmed
+    in this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T04
+  key: hira
+  name: HIRA
+  aliases:
+  - Hazard Identification and Risk Assessment
+  - hazard identification and assessment of risks and opportunities
+  - QSHE-P
+  - MRS-01
+  - QSHE-H
+  kind: method
+  meaning: 'HIRA means hazard identification and risk assessment: a structured record of hazards, controls
+    and risk ratings for an activity.'
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 HIRA reference
+- id: T05
+  key: contract-workman
+  name: contract workman
+  aliases:
+  - contract workmen
+  - contractor worker
+  kind: role
+  meaning: A contract workman is a worker engaged through a contractor rather than as a direct employee
+    of the plant.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel RINL brief (workforce context)
+- id: T06
+  key: competent-authority
+  name: competent authority
+  aliases:
+  - competent  authority
+  kind: role
+  meaning: competent authority appears in this HIRA. It is treated as plant-internal or unconfirmed in
+    this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T07
+  key: personal-protective-equipment
+  name: personal protective equipment
+  aliases:
+  - PPE
+  - PPEs
+  kind: control
+  meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard
+    when other controls are not enough on their own.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs:
+  - T25
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/18
+- id: T08
+  key: ral
+  name: RAL
+  aliases:
+  - RAL - 4
+  - risk assessment level
+  kind: acronym
+  meaning: RAL appears in this HIRA. It is treated as plant-internal or unconfirmed in this run; only
+    the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T09
+  key: occupational-health-and-safety
+  name: occupational health and safety
+  aliases:
+  - OH&S
+  - OHS
+  kind: acronym
+  meaning: Occupational health and safety (OH&S) means protecting workers from work-related injury and
+    ill-health.
+  role_here: Appears in the organisational or document context of hira_2.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel safety guidelines page
+- id: T10
+  key: field-instrument
+  name: field instrument
+  aliases:
+  - field instruments
+  - different field instruments
+  kind: equipment
+  meaning: A field instrument is a measuring or sensing device installed on plant equipment or piping,
+    away from the control room.
+  role_here: 'The activity is about field instruments: Maintenance / replacement of different field instruments
+    installed in Steam services .'
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+    publisher: Yokogawa
+- id: T11
+  key: high-pressure-steam
+  name: high-pressure steam
+  aliases:
+  - steam
+  - Steam services
+  - high pressure steam
+  kind: substance
+  meaning: High-pressure steam is water vapour held above atmospheric pressure in industrial piping. It
+    can release large amounts of heat and energy if it escapes.
+  role_here: Steam contact is hazard H1 in this HIRA.
+  used_in:
+  - H1
+  - context
+  needs: []
+  sources:
+  - url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba
+    publisher: Spirax Sarco
+  - url: https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters
+    publisher: Industrial Monitor Direct
+  explanation: Opening instrument connections on steam services without isolation and draining can release
+    steam or hot condensate that causes burns. Allow systems to cool after isolation.
+  hazards: Contact with escaping steam or hot condensate causes thermal burns, sometimes severe, even
+    from small instrument lines.
+- id: T12
+  key: occupational-noise
+  name: occupational noise
+  aliases:
+  - Noise
+  - noise
+  - hearing loss
+  - deafness
+  kind: hazard
+  meaning: Occupational noise is unwanted workplace sound loud enough to damage hearing over time or at
+    high levels.
+  role_here: 'Hazard situation in H2: Noise leading to Hearing loss (deafness).'
+  used_in:
+  - H2
+  needs: []
+  sources:
+  - url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH / CDC
+  - url: https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf
+    publisher: Andhra Pradesh Factories Rules 1950
+  hazards: Loud noise can cause permanent noise-induced hearing loss. Hearing protectors and limiting
+    exposure time reduce risk.
+- id: T13
+  key: ear-plug
+  name: ear plug
+  aliases:
+  - ear plugs
+  - ear plugsetc
+  - hearing protection
+  kind: control
+  meaning: Ear plugs are hearing protectors inserted in the ear canal to reduce the sound reaching the
+    eardrum.
+  role_here: Ear plugs are named under noise controls.
+  used_in:
+  - H2
+  needs: []
+  sources:
+  - url: https://www.cdc.gov/niosh/topics/noise/
+    publisher: NIOSH / CDC
+- id: T14
+  key: decibel
+  name: decibel
+  aliases:
+  - dB
+  - dBA
+  - dB TWA
+  kind: acronym
+  meaning: The decibel (dB) is a logarithmic unit for sound level. dB(A) means A-weighted sound level
+    used for workplace noise assessment.
+  role_here: Noise limit is stated in dB in legal requirements.
+  used_in:
+  - legal
+  needs: []
+  sources:
+  - url: https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf
+    publisher: Government of Andhra Pradesh
+- id: T15
+  key: slip-and-fall
+  name: slip and fall
+  aliases:
+  - Slip &  Fall
+  - Slip & Fall
+  - slip
+  - fall
+  kind: hazard
+  meaning: A slip and fall is an incident where a person loses footing or balance and falls, often causing
+    sprain, cut or fracture.
+  role_here: 'Hazard situation in H3: Slip &  Fall leading to Sprain, cut injury, fracture.'
+  used_in:
+  - H3
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book (workplace safety context)
+- id: T16
+  key: work-clearance
+  name: work clearance
+  aliases:
+  - Clearance
+  - Permission
+  - clearance / permission
+  kind: method
+  meaning: Work clearance or permission is formal authorisation to start a job from the person or role
+    allowed to grant it.
+  role_here: Clearance/permission in C1b.
+  used_in:
+  - C1b
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 work permits clause
+- id: T17
+  key: root-valve
+  name: root valve
+  aliases:
+  - Root valves
+  - root valves
+  - Isolation valves
+  - isolation valve
+  kind: equipment
+  meaning: A root valve is the first isolation valve at a process pressure tap, used to separate the instrument
+    hook-up from the live process line.
+  role_here: Root/isolation valve check appears in C1c.
+  used_in:
+  - C1c
+  needs: []
+  sources:
+  - url: https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters
+    publisher: Industrial Monitor Direct
+  explanation: For steam instruments, the root or isolation valve must be confirmed healthy before work
+    so the process can be shut off and the impulse line drained safely.
+- id: T18
+  key: impulse-line
+  name: impulse line
+  aliases:
+  - impulse lines
+  - impulse piping
+  - impulse tubing
+  kind: equipment
+  meaning: An impulse line is the tubing or piping that carries process pressure from a tap on the process
+    to a pressure or differential pressure instrument.
+  role_here: Impulse-line isolation/drain appears in C1d.
+  used_in:
+  - C1d
+  needs:
+  - T03
+  - T04
+  sources:
+  - url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+    publisher: Yokogawa installation manual
+  explanation: If gas collects or drains plug in impulse piping, pressure is not conveyed correctly and
+    opening the line can release process fluid or gas.
+- id: T19
+  key: ap-factories-rules-1950-rule-95
+  name: AP Factories Rules 1950 Rule 95
+  aliases:
+  - Rule 95
+  - Schedule of AP Factories Rules
+  - 1950
+  - Andhra Pradesh Factories Rules 1950
+  kind: standard
+  meaning: Rule 95 of the Andhra Pradesh Factories Rules, 1950, and its Schedule address dangerous operations
+    including high noise. High noise level is defined as 90 dB(A) or above, and factories must keep worker
+    exposure within the Schedule limits.
+  role_here: 'Cited for noise/legal: AP Factories Rules 1950 Rule 95.'
+  used_in:
+  - AP Factories Rules 1950 Rule 95
+  - legal
+  needs: []
+  sources:
+  - url: https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf
+    publisher: Government of Andhra Pradesh
+- id: T20
+  key: factories-act-section-36
+  name: Factories Act Section 36
+  aliases:
+  - Section 36 of factories act 1948
+  kind: standard
+  meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined
+    spaces, including testing or breathing apparatus before entry.
+  role_here: Cited as Factories Act 1948 Section 36 of factories act 1948 for dangerous fumes and gases..
+  used_in:
+  - Factories Act 1948 Section 36 of factories act 1948 for dangerous fumes and gases.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T21
+  key: factories-act-1948
+  name: Factories Act 1948
+  aliases:
+  - factories act 1948
+  - The Factories Act, 1948
+  kind: standard
+  meaning: The Factories Act 1948 was the central Indian law on factory safety and health, including exposure
+    schedules and confined-space gas precautions.
+  role_here: Parent Act for cited section.
+  used_in:
+  - Factories Act 1948 Section 36 of factories act 1948 for dangerous fumes and gases.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB release
+- id: T22
+  key: oshwc-code-2020
+  name: Occupational Safety, Health and Working Conditions Code 2020
+  aliases:
+  - OSHWC Code 2020
+  - OSH Code 2020
+  kind: standard
+  meaning: The Occupational Safety, Health and Working Conditions Code 2020 is the central Indian code
+    that consolidates workplace safety laws and, once in force, repeals the Factories Act 1948 subject
+    to savings.
+  role_here: Current-status note for Factories Act citations.
+  used_in:
+  - legal
+  needs: []
+  sources:
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB
+  - url: https://www.indiacode.nic.in/handle/123456789/22041?locale=en
+    publisher: India Code
+- id: T23
+  key: sg-04-permit-to-work
+  name: SG-04 Permit to Work
+  aliases:
+  - SG-04
+  - SG/04
+  - Permit to work operation & maintenance
+  - Permit to Work
+  kind: standard
+  meaning: SG/04 is the Ministry of Steel safety guideline for Permit to Work (Operation and Maintenance),
+    effective 14 October 2019. It describes documented authorisation for higher-risk work.
+  role_here: Cited as SG-04.
+  used_in:
+  - SG-04
+  - legal
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel
+- id: T24
+  key: sg-18-ppe
+  name: SG-18 PPE Management
+  aliases:
+  - SG-18
+  - SG/18
+  - Management & use of PPEs
+  kind: standard
+  meaning: SG/18 is the Ministry of Steel safety guideline on personal protective equipment management
+    for the iron and steel sector, effective 14 October 2019.
+  role_here: Cited as SG-18.
+  used_in:
+  - SG-18
+  - legal
+  needs:
+  - T23
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel guidelines page
+- id: T25
+  key: qshe
+  name: QSHE
+  aliases:
+  - QSHE-P-S-MRS-01
+  - QSHE document prefix
+  kind: acronym
+  meaning: QSHE-P-S-MRS-01 appears in this HIRA. It is treated as plant-internal or unconfirmed in this
+    run; only the HIRA wording is relied on.
+  role_here: 'Plant procedure cited: QSHE-P-S-MRS-01.'
+  used_in:
+  - per the guidelines given in the MRS procedure no.…
+  - legal
+  needs: []
+  sources: []
+- id: T26
+  key: c-and-i
+  name: C&I
+  aliases:
+  - C and I
+  - control and instrumentation
+  kind: acronym
+  meaning: C&I appears in the middle of this document reference string. The HIRA does not expand it; it
+    is treated here as plant-internal labelling linked to instrumentation documents.
+  role_here: Reusable concept from prior pack, used in hira_2.
+  used_in:
+  - context
+  needs:
+  - T21
+  sources: []
+- id: T27
+  key: time-weighted-average
+  name: time-weighted average
+  aliases:
+  - TWA
+  - Time Weighted Average
+  - Time WeightedAverage
+  - 8-hour TWA
+  kind: acronym
+  meaning: A time-weighted average is an exposure concentration averaged over a set period, weighting
+    each level by how long it lasted. An eight-hour TWA covers a normal work shift.
+  role_here: Reusable concept from prior pack, used in hira_2.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1000
+    publisher: OSHA 1910.1000
+  - url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act Schedule II

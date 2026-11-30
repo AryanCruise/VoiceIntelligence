@@ -1,0 +1,268 @@
+{
+  "source_file": "QSHE-H-C&I-G-15.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-15",
+    "title": "MAINTENANCE OF INSTRUMENTS IN BENZOL PRODUCTS  SYSTEMS AND SERVICES",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement / Calibration of instruments in Benzol products systems."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "COCCP"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": ": Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------------------\n4.3 | Causes | -------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Contact with fumes /vapors. | Injury/ill-health: Irritation of eyes, nose, throat\nHazard 2: Contact with hazardous Liquid. | Injury/ill-health: Burns to areas of contact, Irritation.\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, Cut injury , Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Isolation and draining of impulse line prior to commencement of job.\nHazard 1, control 3: Usage of PPEs like nose mask, hand gloves, goggles, face shield etc\nHazard 2, control 1: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron.\nHazard 2, control 2: Following Guidelines of MSDS for relevant material while working\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Exposure to benzene maximum 10 ppm TWA. Second schedule of factories Act.\nthe guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.\nSafety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance\nSG-04, PPE Management- SG 18).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 ,  2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2:  Compliance to legal and Other Requirements.\nOpportunity against Hazard No3:  Safe Working Environment."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 ,  2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2:  Compliance to legal and Other Requirements.\nOpportunity against Hazard No3:  Safe Working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement / Calibration of instruments in Benzol products systems.",
+  "scope": "COCCP",
+  "personnel_at_risk": ": Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------------------\n4.3 | Causes | -------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Contact with fumes /vapors.",
+      "ill_health_injury": "Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Contact with hazardous Liquid.",
+      "ill_health_injury": "Burns to areas of contact, Irritation."
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut injury , Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Isolation and draining of impulse line prior to commencement of job.",
+        "Usage of PPEs like nose mask, hand gloves, goggles, face shield etc"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron.",
+        "Following Guidelines of MSDS for relevant material while working"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Exposure to benzene maximum 10 ppm TWA. Second schedule of factories Act."
+  ],
+  "other_requirements": [
+    "the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.",
+    "Safety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance",
+    "SG-04, PPE Management- SG 18).",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1 ,  2 and 3 :",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities :",
+    "Opportunity against Hazard No1: Compliance to legal and Other Requirements.",
+    "Opportunity against Hazard No2:  Compliance to legal and Other Requirements.",
+    "Opportunity against Hazard No3:  Safe Working Environment."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 ,  2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2:  Compliance to legal and Other Requirements.\nOpportunity against Hazard No3:  Safe Working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements:\nExposure to benzene maximum 10 ppm TWA. Second schedule of factories Act.\nOther Requirements:\nSafety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance\nSG-04, PPE Management- SG 18).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1 ,  2 and 3 :\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2:  Compliance to legal and Other Requirements.\nOpportunity against Hazard No3:  Safe Working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before the start of the work.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before the start of the work."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Isolation and draining of impulse line prior to commencement of job.",
+      "text_raw": "Isolation and draining of impulse line prior to commencement of job."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Usage of PPEs like nose mask, hand gloves, goggles, face shield etc",
+      "text_raw": "Usage of PPEs like nose mask, hand gloves, goggles, face shield etc"
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron.",
+      "text_raw": "Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron."
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Following Guidelines of MSDS for relevant material while working",
+      "text_raw": "Following Guidelines of MSDS for relevant material while working"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Exposure to benzene maximum 10 ppm TWA. Second schedule of factories Act."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guidelines for Iron & Steel Industry (Permit to work operation and maintenance"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "SG-04, PPE Management- SG 18)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "For hazards 1 ,  2 and 3 :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No1: Compliance to legal and Other Requirements."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Opportunity against Hazard No2:  Compliance to legal and Other Requirements."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 12",
+      "text": "Opportunity against Hazard No3:  Safe Working Environment."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_15\\QSHE-H-C&I-G-15.docx"
+}

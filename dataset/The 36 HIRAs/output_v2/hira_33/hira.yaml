@@ -1,0 +1,235 @@
+hira:
+  id: hira_33
+  ref: QSHE-H-C&I-G-33
+  title: MAINTENANCE OF SLAG DETECTION SYSTEMS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-33) covers: Maintenance of Slag Detection System. It applies to
+      SMS zone, for Officers, Chargemen, Technicians, Khalasis & Contract workmen.. Main hazards assessed:
+      1 (Inhaling of Particulate matter (Dusts)); 2 (Contact with Metal Splashes / Slag Splashes/Flames);
+      3 (Contact with Live wires); 4 (Slip & Fall). The document''s risk conclusion is that listed risks
+      are addressed by the existing controls as stated in the action plan.'
+    activity: Maintenance of Slag Detection System.
+    scope: SMS zone
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T21
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: '1'
+    harm: Inhaling of Particulate matter (Dusts)
+    explanation: In this job (Maintenance of Slag Detection System), the situation '1' can lead to 'Inhaling
+      of Particulate matter (Dusts)'. The HIRA lists controls against this outcome; follow those controls
+      as written.
+    controls:
+    - C1a
+    - C1b
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: '2'
+    harm: Contact with Metal Splashes / Slag Splashes/Flames
+    explanation: In this job (Maintenance of Slag Detection System), the situation '2' can lead to 'Contact
+      with Metal Splashes / Slag Splashes/Flames'. The HIRA lists controls against this outcome; follow
+      those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: '3'
+    harm: Contact with Live wires
+    explanation: In this job (Maintenance of Slag Detection System), the situation '3' can lead to 'Contact
+      with Live wires'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    - C3b
+    - C3c
+    - C3d
+    - C3e
+    - C3f
+    - C3g
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H4
+    source_ref: '5.0'
+    situation: '4'
+    harm: Slip & Fall
+    explanation: In this job (Maintenance of Slag Detection System), the situation '4' can lead to 'Slip
+      & Fall'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C4a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Use of PPEs like dust mask, etc.
+    explanation: 'This control requires: Use of PPEs like dust mask, etc. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: a. Use of PPEs like hand gloves, etc
+    explanation: 'This control requires: a. Use of PPEs like hand gloves, etc. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Electrical supply is to be isolated.
+    explanation: 'This control requires: Electrical supply is to be isolated. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3b
+    hazard: H3
+    source_ref: 6.0 b
+    text: Shut down to be taken.
+    explanation: 'This control requires: Shut down to be taken. It reduces the chance that the linked
+      hazard harms someone during the job.'
+  - id: C3c
+    hazard: H3
+    source_ref: 6.0 c
+    text: PPEs to be used.
+    explanation: 'This control requires: PPEs to be used. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C3d
+    hazard: H3
+    source_ref: 6.0 d
+    text: Qualified people only to be allowed to work on electrical installations.
+    explanation: 'This control requires: Qualified people only to be allowed to work on electrical installations.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3e
+    hazard: H3
+    source_ref: 6.0 e
+    text: Proper earthling of JBs and control panels to be ensured.
+    explanation: 'This control requires: Proper earthling of JBs and control panels to be ensured. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3f
+    hazard: H3
+    source_ref: 6.0 f
+    text: Usage of insulated tools to be ensured.
+    explanation: 'This control requires: Usage of insulated tools to be ensured. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C3g
+    hazard: H3
+    source_ref: 6.0 g
+    text: Rubber gloves to be used to avoid shock.
+    explanation: 'This control requires: Rubber gloves to be used to avoid shock. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C4a
+    hazard: H4
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Rule 61E of AP factories rules 1950 for PPE
+    source_ref: 7.0 legal 1
+    text: Rule 61E of AP factories rules 1950 for PPE
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 1
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-16
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry – SG-16 (Fire Safety), SG-18(PPE Management).
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1, 2, 3 & 4  :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1, 2, 3 & 4  :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk level is very  low, existing contro…
+    source_ref: 7.0 other 7
+    text: Since the risk level is very  low, existing controls are adequate and monitored.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Nil.
+    source_ref: 7.0 other 9
+    text: Nil.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1, 2, 3 & 4  :
+
+      These risks are considered acceptable
+
+      Since the risk level is very  low, existing controls are adequate and monitored.
+
+      OH & S Opportunities :
+
+      Nil.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Technology type on site
+  - OEM procedure
+  - Units inside SMS
+  - Headcounts
+  - Blank meaning
+  - True hazard source wording
+  - Authoritative hazard statements
+  - Owner
+  - Mask type
+  - Glove type
+  - Isolator IDs
+  - Training ID
+  - Any electrical rules cited on site
+  - Who accepted
+  - Scale definitions
+  - OEM + electrical one-line diagram

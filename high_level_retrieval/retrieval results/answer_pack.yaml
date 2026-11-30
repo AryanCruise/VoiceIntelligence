@@ -1,0 +1,381 @@
+query: In QSHE-H-C&I-G-01, what is the permissible Carbon Monoxide concentration limit in ppm? legal requirements safety guidelines risk rating RAL
+matches: true
+settings:
+  vector_top_k: 3
+  reranker: fake/token-overlap
+  threshold: 0.02
+  units_scored: 147
+  units_passed: 40
+results:
+- rank: 1
+  doc_id: hira_23
+  ref: QSHE-H-C&I-G-23
+  title: |-
+    IN-SITU CLEANING AND CALIBRATION OF SENSOR FOR CONCENTRATION METERS OF CWTP OF TPP BH
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  summary: |-
+    This HIRA (QSHE-H-C&I-G-23) covers: Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like Acids and Alkalis of Chemical Water treatment Plant in TPP & BH . It applies to missing, for Officers, Chargemen, Technicians, Khalasis & Contract workmen.. Main hazards assessed: Exposure to fumes and vapors of Hazardous liquid (Irritation of eyes, nose and throat); Contact to the hazardous liquid (Burns, Irritation of skin); Slip & Fall (Sprain, Cut injury , Fracture). The document's risk conclusion is that listed risks are addressed by the existing controls as stated in the action plan.
+  vector_similarity: 0.5878
+  relevance: 0.1707
+  passed_units: 15
+  hazards:
+  - id: hira_23:H1
+    situation: Exposure to fumes and vapors of Hazardous liquid
+    harm: Irritation of eyes, nose and throat
+    explanation: |-
+      In this job (Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like Acids and Alkalis of Chemic), the situation 'Exposure to fumes and vapors of Hazardous liquid' can lead to 'Irritation of eyes, nose and throat'. The HIRA lists controls against this outcome; follow those controls as written.
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_23:C1a
+      text: |-
+        Safety aspects including behavior aspects are discussed before the start of the work.
+      explanation: |-
+        This control requires: Safety aspects including behavior aspects are discussed before the start of the work. It reduces the chance that the linked hazard harms someone during the job.
+      source_ref: 6.0 a
+      score: 0.08
+  legal:
+  - id: hira_23:L3
+    ref: guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    text: guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 1
+    score: 0.17073170731707318
+  - id: hira_23:L5
+    ref: 'Risk Assessment:'
+    text: 'Risk Assessment:'
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 3
+    score: 0.1111111111111111
+  - id: hira_23:L6
+    ref: 'Risk Control Action Plan :'
+    text: 'Risk Control Action Plan :'
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 4
+    score: 0.10526315789473684
+  - id: hira_23:L9
+    ref: No further action is necessary other than to ensur…
+    text: |-
+      No further action is necessary other than to ensure that the controls are maintained.
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 7
+    score: 0.10416666666666667
+  - id: hira_23:L4
+    ref: SG-04
+    text: |-
+      Safety Guidelines for Iron & Steel Industry (Permit to work operation & Maintenance SG-04, PPE Management – SG 18)
+    requires: |-
+      Ministry of Steel guideline SG/18 covers management and use of personal protective equipment in the iron and steel sector.
+    source_ref: 7.0 other 2
+    score: 0.10416666666666667
+  - id: hira_23:L11
+    ref: 'Opportunity against Hazard No1: Compliance to lega…'
+    text: 'Opportunity against Hazard No1: Compliance to legal & other Requirements.'
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 9
+    score: 0.09302325581395349
+  - id: hira_23:L7
+    ref: 'For hazards 1, 2  and 3 :'
+    text: 'For hazards 1, 2  and 3 :'
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 5
+    score: 0.07692307692307693
+  terms:
+  - key: sg-04-permit-to-work
+    name: SG-04 Permit to Work
+    kind: standard
+    meaning: |-
+      SG/04 is the Ministry of Steel safety guideline for Permit to Work (Operation and Maintenance), effective 14 October 2019. It describes documented authorisation for higher-risk work.
+    role_in_this_hira: Cited as SG-04.
+    score: 0.10344827586206896
+  - key: ral
+    name: RAL
+    kind: acronym
+    meaning: |-
+      RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+    role_in_this_hira: Appears in the organisational or document context of hira_23.
+    score: 0.1016949152542373
+  - key: qshe
+    name: QSHE
+    kind: acronym
+    meaning: |-
+      QSHE is the leading segment of this document reference (the full ref is given in the HIRA header). The HIRA does not expand the letters; treat it as a plant document-coding prefix.
+    role_in_this_hira: 'Plant procedure cited: QSHE-P-S-MRS-01.'
+    score: 0.09836065573770492
+  - key: instrumentation-department
+    name: Instrumentation Department
+    kind: role
+    meaning: |-
+      The Instrumentation Department is the plant department named on this HIRA as owning the activity and as personnel at risk. Internal structure is not given in the HIRA.
+    role_in_this_hira: Appears in the organisational or document context of hira_23.
+    score: 0.08771929824561403
+  - key: safety-data-sheet
+    name: safety data sheet
+    kind: method
+    meaning: |-
+      A safety data sheet (older name: material safety data sheet) is the supplier document that states hazards and safe-handling information for a chemical or gas.
+    role_in_this_hira: SDS/MSDS follow-up in C1d.
+    score: 0.0847457627118644
+  - key: sg-18-ppe
+    name: SG-18 PPE Management
+    kind: standard
+    meaning: |-
+      SG/18 is the Ministry of Steel safety guideline on personal protective equipment management for the iron and steel sector, effective 14 October 2019.
+    role_in_this_hira: Reusable concept from prior pack, used in hira_23.
+    score: 0.08196721311475409
+  - key: oshwc-code-2020
+    name: Occupational Safety, Health and Working Conditions Code 2020
+    kind: standard
+    meaning: |-
+      The Occupational Safety, Health and Working Conditions Code 2020 is the central Indian code that consolidates workplace safety laws and, once in force, repeals the Factories Act 1948 subject to savings.
+    role_in_this_hira: Current-status note for Factories Act citations.
+    score: 0.08064516129032258
+- rank: 2
+  doc_id: hira_2
+  ref: QSHE-H-C&I-G-02
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN STEAM SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: |-
+    This HIRA (QSHE-H-C&I-G-02) covers: Maintenance / replacement of different field instruments installed in Steam services . It applies to all the zones in the plant where steam is in use, for Instrumentation dept. Employees & Contract workmen.. Main hazards assessed: Contact with high pressure steam (Burns.); Noise (Hearing loss (deafness)); Slip &  Fall (Sprain, cut injury, fracture). The document's risk conclusion is that listed risks are addressed by the existing controls as stated in the action plan.
+  vector_similarity: 0.6162
+  relevance: 0.1622
+  passed_units: 8
+  legal:
+  - id: hira_2:L5
+    ref: per the guidelines given in the MRS procedure no.…
+    text: per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: |-
+      The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced in the document; plant-controlled copies may give further detail not reproduced here.
+    source_ref: 7.0 other 3
+    score: 0.16216216216216217
+  - id: hira_2:L3
+    ref: SG-04
+    text: |-
+      a)    Safety Guidelines for Iron & Steel Industry (Permit to work operation & maintenance: SG-04).
+    requires: |-
+      Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and maintenance, including documented authorisation before higher-risk jobs.
+    source_ref: 7.0 a)
+    score: 0.0975609756097561
+  terms:
+  - key: decibel
+    name: decibel
+    kind: acronym
+    meaning: |-
+      The decibel (dB) is a logarithmic unit for sound level. dB(A) means A-weighted sound level used for workplace noise assessment.
+    role_in_this_hira: Noise limit is stated in dB in legal requirements.
+    score: 0.1276595744680851
+  - key: ral
+    name: RAL
+    kind: acronym
+    meaning: |-
+      RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+    role_in_this_hira: Appears in the organisational or document context of hira_2.
+    score: 0.09259259259259259
+  - key: sg-04-permit-to-work
+    name: SG-04 Permit to Work
+    kind: standard
+    meaning: |-
+      SG/04 is the Ministry of Steel safety guideline for Permit to Work (Operation and Maintenance), effective 14 October 2019. It describes documented authorisation for higher-risk work.
+    role_in_this_hira: Cited as SG-04.
+    score: 0.09259259259259259
+  - key: qshe
+    name: QSHE
+    kind: acronym
+    meaning: |-
+      QSHE is the leading segment of this document reference (the full ref is given in the HIRA header). The HIRA does not expand the letters; treat it as a plant document-coding prefix.
+    role_in_this_hira: 'Plant procedure cited: QSHE-P-S-MRS-01.'
+    score: 0.08928571428571429
+  - key: c-and-i
+    name: C&I
+    kind: acronym
+    meaning: |-
+      C&I appears in the middle of this document reference string. The HIRA does not expand it; it is treated here as plant-internal labelling linked to instrumentation documents.
+    role_in_this_hira: Reusable concept from prior pack, used in hira_2.
+    score: 0.08620689655172414
+  - key: instrumentation-department
+    name: Instrumentation Department
+    kind: role
+    meaning: |-
+      The Instrumentation Department is the plant department named on this HIRA as owning the activity and as personnel at risk. Internal structure is not given in the HIRA.
+    role_in_this_hira: Appears in the organisational or document context of hira_2.
+    score: 0.07547169811320754
+- rank: 3
+  doc_id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: |-
+    MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: |-
+    This HIRA covers maintenance or replacement of field instruments (pressure transmitters, differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas, converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall are also assessed. With the listed controls kept in place, the document rates all three hazards very low (RAL - 4) and states the risks are acceptable.
+  vector_similarity: 1.0
+  relevance: 0.1212
+  passed_units: 17
+  hazards:
+  - id: hira_1:H1
+    situation: Exposure to leakage of gases
+    harm: Gas poisoning, Irritation of eyes, nose, throat
+    explanation: |-
+      During maintenance or replacement, opening or disturbing transmitters, impulse lines or fittings on coke oven gas, blast furnace gas, converter gas or mixed gas can release process gas into the breathing zone. Those fuel gases contain carbon monoxide, which can poison a person, and other constituents that can irritate eyes, nose and throat.
+    rating:
+      likelihood: Un Likely
+      severity: Slight harm
+      category: Very Low risk
+      ral: RAL - 4
+    source_ref: '5.0'
+    context_only: true
+    controls:
+    - id: hira_1:C1e
+      text: |-
+        Measuring the concentration of Carbon Monoxide (CO) gas with properly calibrated portablemonitor before and after isolating impulse lines.
+      explanation: |-
+        Use a calibrated portable carbon monoxide monitor to check the air before and after impulse-line isolation so workers know whether carbon monoxide is present around the job.
+      source_ref: 6.0 e
+      score: 0.1
+  legal:
+  - id: hira_1:L1
+    ref: Factories Act 1948 Second Schedule
+    text: The second Schedule of the Factories Act 1948, Carbon Mono Oxide gas 50 ppm TWA.
+    requires: |-
+      The Second Schedule (under Section 41F) lists workplace exposure limits. For carbon monoxide it sets an 8-hour time-weighted average of 50 ppm (55 mg/m3) and a 15-minute short-term exposure limit of 400 ppm (440 mg/m3). Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites the Factories Act text as written.
+    source_ref: 7.0 legal 1
+    score: 0.11627906976744186
+  - id: hira_1:L3
+    ref: SG-21
+    text: |-
+      a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)
+    requires: |-
+      Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) sets basic safety requirements for blast furnace gas, coke oven gas, LD/converter gas, mixed gas and LPG/propane, covering fire, explosion and gas poisoning controls, including carbon monoxide awareness, non-sparking tools and monitoring practices.
+    source_ref: 7.0 a)
+    score: 0.09090909090909091
+  terms:
+  - key: short-term-exposure-limit
+    name: short-term exposure limit
+    kind: acronym
+    meaning: |-
+      A short-term exposure limit is a 15-minute time-weighted average concentration that should not be exceeded during the workday.
+    role_in_this_hira: |-
+      The Second Schedule lists a 400 ppm fifteen-minute STEL for carbon monoxide. This HIRA separately caps exposure time at 15 minutes without stating the 400 ppm STEL value.
+    score: 0.12121212121212122
+  - key: factories-act-second-schedule
+    name: Factories Act Second Schedule
+    kind: standard
+    meaning: |-
+      The Second Schedule to the Factories Act 1948 lists permissible workplace air concentrations for chemical substances, including carbon monoxide.
+    role_in_this_hira: |-
+      The HIRA cites the Second Schedule for carbon monoxide 50 ppm TWA as a legal requirement tied to the job controls.
+    score: 0.11864406779661017
+  - key: time-weighted-average
+    name: time-weighted average
+    kind: acronym
+    meaning: |-
+      A time-weighted average is an exposure concentration averaged over a set period, weighting each level by how long it lasted. An eight-hour TWA covers a normal work shift.
+    role_in_this_hira: |-
+      Control C1f and the Second Schedule citation use a 50 ppm carbon monoxide limit as an eight-hour TWA.
+    score: 0.11594202898550725
+  - key: carbon-monoxide
+    name: carbon monoxide
+    kind: substance
+    meaning: |-
+      Carbon monoxide is a colorless, odorless toxic gas that binds to haemoglobin and reduces oxygen delivery in the body.
+    role_in_this_hira: |-
+      This HIRA focuses carbon monoxide measurement and a 50 ppm eight-hour TWA limit because the fuel gases on the instrument lines contain carbon monoxide.
+    score: 0.11475409836065574
+  - key: portable-co-monitor
+    name: portable carbon monoxide monitor
+    kind: equipment
+    meaning: |-
+      A portable carbon monoxide monitor is a hand-carried instrument that measures carbon monoxide concentration in air, used for spot checks at a worksite.
+    role_in_this_hira: |-
+      The HIRA requires measuring carbon monoxide with a properly calibrated portable monitor before and after isolating impulse lines.
+    score: 0.09836065573770492
+  - key: sg-21-fuel-gases
+    name: SG-21 Handling of Fuel Gases
+    kind: standard
+    meaning: |-
+      SG/21 is the Ministry of Steel safety guideline on handling fuel gases in the iron and steel sector, effective 14 October 2019. It also covers liquefied petroleum gas (LPG) and propane.
+    role_in_this_hira: |-
+      Listed under other requirements as Safety Guidelines for Iron and Steel Industry (Handling of Fuel Gases : SG-21).
+    score: 0.09375
+  - key: converter-gas
+    name: converter gas
+    kind: substance
+    meaning: |-
+      Converter gas (also called LD gas or basic oxygen furnace gas) is the carbon-monoxide-rich off-gas recovered from oxygen steelmaking in a converter.
+    role_in_this_hira: |-
+      Instruments on converter gas systems and services are in the activity scope of this HIRA.
+    score: 0.09259259259259259
+  - key: parts-per-million
+    name: parts per million
+    kind: acronym
+    meaning: |-
+      Parts per million (ppm) for gases means parts of vapour or gas per million parts of air by volume.
+    role_in_this_hira: |-
+      Carbon monoxide limits in the controls and Second Schedule citation are stated in ppm.
+    score: 0.09259259259259259
+  - key: blast-furnace-gas
+    name: blast furnace gas
+    kind: substance
+    meaning: |-
+      Blast furnace gas is a low-calorific by-product gas from the blast furnace. Its main combustible part is carbon monoxide, diluted with nitrogen and carbon dioxide.
+    role_in_this_hira: |-
+      Instruments on blast furnace gas systems and services are in the activity scope of this HIRA.
+    score: 0.08928571428571429
+  - key: coke-oven-gas
+    name: coke oven gas
+    kind: substance
+    meaning: |-
+      Coke oven gas is a by-product fuel gas from coke making. After cleaning it is rich in hydrogen and methane and also contains carbon monoxide.
+    role_in_this_hira: |-
+      Instruments on coke oven gas systems and services are in the activity scope of this HIRA.
+    score: 0.08928571428571429
+  - key: c-and-i
+    name: C&I
+    kind: acronym
+    meaning: |-
+      C&I appears in the middle of this document reference string. The HIRA does not expand it; it is treated here as plant-internal labelling linked to instrumentation documents.
+    role_in_this_hira: Part of the document reference for this instrumentation HIRA.
+    score: 0.08771929824561403
+  - key: impulse-line
+    name: impulse line
+    kind: equipment
+    meaning: |-
+      An impulse line is the tubing or piping that carries process pressure from a tap on the process to a pressure or differential pressure instrument.
+    role_in_this_hira: |-
+      Controls require shutdown or isolation and draining of impulse lines before the job, and carbon monoxide checks before and after that isolation.
+    score: 0.07936507936507936
+  - key: safety-data-sheet
+    name: safety data sheet
+    kind: method
+    meaning: |-
+      A safety data sheet (older name: material safety data sheet) is the supplier document that states hazards and safe-handling information for a chemical or gas.
+    role_in_this_hira: |-
+      Control C1i requires following the MSDS guidelines for the related gas on the line being worked.
+    score: 0.07936507936507936
+  - key: ral
+    name: RAL
+    kind: acronym
+    meaning: |-
+      RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+    role_in_this_hira: All three hazards are scored RAL - 4 together with very low risk categories.
+    score: 0.078125
+omitted:
+  below_threshold_units: 1
+  truncated_units: 106
+  retrieved_hiras_without_matches: []

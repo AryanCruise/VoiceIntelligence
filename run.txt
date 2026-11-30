@@ -1,0 +1,75 @@
+VoiceIntelligence — run commands (venv already active)
+======================================================
+Assumes:
+  - You are in the repo root
+  - The virtualenv is already activated
+  - Use: python ...
+
+
+======== A) ORIGINAL WEBSITE — src / Chroma ========
+Port: 8000
+Open: http://127.0.0.1:8000/
+Code: src/voice_intelligence
+Cache/Chroma: repo .cache / .chroma
+
+Remove-Item Env:PYTHONPATH -ErrorAction SilentlyContinue
+python -m uvicorn voice_intelligence.main:app --app-dir src --host 127.0.0.1 --port 8000 --reload
+
+
+======== B) GRAPH SANDBOX — graph_app / Neo4j ========
+Port: 8001
+Open: http://127.0.0.1:8001/
+Code: graph_app/src/voice_intelligence
+Cache/Chroma: graph_app/.cache / graph_app/.chroma
+Pack YAML: graph_app/high_level_retrieval/retrieval results/answer_pack.yaml
+Stage log (refreshed each ask): graph_app/qa_stage_log.txt
+Retrieval: graph_app/high_level_retrieval + graph_app/ingest (NOT root high level retrieval/)
+
+# 1) Start Neo4j first (VoiceIntelligence-1 / voiceintelligence-1). Skip if already up.
+powershell -ExecutionPolicy Bypass -File graph_app\start_neo4j.ps1
+
+# 2) Then start the website
+$env:PYTHONPATH = "graph_app;graph_app\src"
+python -m uvicorn voice_intelligence.main:app --app-dir graph_app/src --host 127.0.0.1 --port 8001 --reload
+
+
+======== C) HIGH-LEVEL RETRIEVAL ONLY (root, no website) ========
+Edit QUERY in: high level retrieval\main.py
+Pack: high level retrieval\retrieval results\answer_pack.yaml
+
+Remove-Item Env:PYTHONPATH -ErrorAction SilentlyContinue
+python "high level retrieval\main.py"
+
+
+======== D) HIGH-LEVEL RETRIEVAL ONLY (graph_app copy) ========
+Edit QUERY in: graph_app\high_level_retrieval\main.py
+Pack: graph_app\high_level_retrieval\retrieval results\answer_pack.yaml
+
+$env:PYTHONPATH = "graph_app"
+python -m high_level_retrieval.main
+
+
+======== Health checks ========
+curl http://127.0.0.1:8000/health
+curl http://127.0.0.1:8001/health
+
+
+======== Independence checklist ========
+SEPARATE (no cross-talk if you follow run.txt):
+  - Python package tree (src vs graph_app/src)
+  - HTTP port (8000 vs 8001)
+  - PYTHONPATH (cleared for A; set for B)
+  - Answer cache dir (.cache vs graph_app/.cache)
+  - Chroma dir/collection (.chroma vs graph_app/.chroma / graph_app_unused)
+  - Retrieval stack (Chroma in A vs Neo4j HLR copy in B)
+  - Pack YAML path (root HLR vs graph_app HLR)
+
+STILL SHARED BY DESIGN (cannot fully split without duplicating secrets/infra):
+  - Same venv (env/)
+  - Same repo-root .env for API keys
+  - Same The 36 HIRAs source files on disk (read-only for B cache hashing)
+  - Same external APIs (Sarvam / LLM / OpenRouter) if both use them
+  - Neo4j is used by B only (A does not touch it)
+
+Do NOT run A with PYTHONPATH pointing at graph_app.
+Do NOT run B without the PYTHONPATH line above.

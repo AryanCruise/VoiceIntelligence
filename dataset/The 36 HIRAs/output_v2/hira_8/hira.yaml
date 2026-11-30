@@ -1,0 +1,268 @@
+hira:
+  id: hira_8
+  ref: QSHE-H-C&I-G-08
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN OXYGEN SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-08) covers: Maintenance / Replacement of instruments like pressure
+      transmitters, differential pressure transmitters, switches and other instruments which are used
+      in oxygen service applications like oxygen compressors, pressurized headers, pressure reducing stations,
+      LD convertors etc. It applies to the entire plant, and laboratories, where oxygen service instruments
+      are used repaired or calibrated, for Instrumentation Dept. employees & Contract workmen.. Main hazards
+      assessed: not stated (not stated); not stated (not stated); not stated (not stated). The document''s
+      risk conclusion is that listed risks are addressed by the existing controls as stated in the action
+      plan.'
+    activity: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+      transmitters, switches and other instruments which are used in oxygen service applications like
+      oxygen compressors, pressurized headers, pressure reducing stations, LD convertors etc.
+    scope: the entire plant, and laboratories, where oxygen service instruments are used repaired or calibrated
+    people_at_risk: Instrumentation Dept. employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T12
+    - T13
+    - T14
+    - T18
+    substances:
+    - T21
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: not stated
+    harm: not stated
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'not stated' can lead to 'not stated'. The
+      HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    - C1f
+    - C1g
+    - C1h
+    - C1i
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H2
+    source_ref: '5.0'
+    situation: not stated
+    harm: not stated
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'not stated' can lead to 'not stated'. The
+      HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  - id: H3
+    source_ref: '5.0'
+    situation: not stated
+    harm: not stated
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'not stated' can lead to 'not stated'. The
+      HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: missing
+      severity: missing
+      category: missing
+      RAL: missing
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: a.Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: a.Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Shut down to be taken to work on instruments, and impulse lines.
+    explanation: 'This control requires: Shut down to be taken to work on instruments, and impulse lines.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: All the first isolation valves are closed before removing the instrument from line.
+    explanation: 'This control requires: All the first isolation valves are closed before removing the
+      instrument from line. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Non-Sparking tools are used for the job.
+    explanation: 'This control requires: Non-Sparking tools are used for the job. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Ensure no maintenance activity that generates heat or sparks is carried out in the vicinity.
+    explanation: 'This control requires: Ensure no maintenance activity that generates heat or sparks
+      is carried out in the vicinity. It reduces the chance that the linked hazard harms someone during
+      the job.'
+  - id: C1f
+    hazard: H1
+    source_ref: 6.0 f
+    text: Ensuring the hands of persons, and tools, equipments used for the job are clean and oil free.
+    explanation: 'This control requires: Ensuring the hands of persons, and tools, equipments used for
+      the job are clean and oil free. It reduces the chance that the linked hazard harms someone during
+      the job.'
+  - id: C1g
+    hazard: H1
+    source_ref: 6.0 g
+    text: Usage of cleaning agent after the job to clean any traces of oil/grease, if required.
+    explanation: 'This control requires: Usage of cleaning agent after the job to clean any traces of
+      oil/grease, if required. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1h
+    hazard: H1
+    source_ref: 6.0 h
+    text: Usage of all applicable PPEs.
+    explanation: 'This control requires: Usage of all applicable PPEs. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C1i
+    hazard: H1
+    source_ref: 6.0 i
+    text: Before replacement we have to ensure that the instruments used for oxygen service are oxygen
+      compatible.
+    explanation: 'This control requires: Before replacement we have to ensure that the instruments used
+      for oxygen service are oxygen compatible. It reduces the chance that the linked hazard harms someone
+      during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Before removing the instrument, the instrument is to be electrically isolated at PLC panel.
+    explanation: 'This control requires: Before removing the instrument, the instrument is to be electrically
+      isolated at PLC panel. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: The power levels of the oxygen service instruments are ensured to be low (intrinsically safe).
+    explanation: 'This control requires: The power levels of the oxygen service instruments are ensured
+      to be low (intrinsically safe). It reduces the chance that the linked hazard harms someone during
+      the job.'
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Usage of all applicable PPEs
+    explanation: 'This control requires: Usage of all applicable PPEs. It reduces the chance that the
+      linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practices
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practices. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Rule 61E of AP factories Rules 1950 for PPE.
+    source_ref: 7.0 legal 1
+    text: Rule 61E of AP factories Rules 1950 for PPE.
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 1
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-20
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry (Oxygen and Nitrogen gas lines SG-20
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-18
+    source_ref: 7.0 other 3
+    text: Management and the use of PPEs. (SG-18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: "7.0\tRisk Assessment:"
+    source_ref: 7.0 other 4
+    text: "7.0\tRisk Assessment:"
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '8.0          Risk Control Action Plan :'
+    source_ref: 7.0 other 5
+    text: '8.0          Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1 , 2 and 3 :'
+    source_ref: 7.0 other 6
+    text: 'For hazards 1 , 2 and 3 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 7
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk level is very  low, existing contro…
+    source_ref: 7.0 other 8
+    text: Since the risk level is very  low, existing controls are adequate and monitored.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '9.0         OH & S Opportunities :'
+    source_ref: 7.0 other 9
+    text: '9.0         OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Nil.
+    source_ref: 7.0 other 10
+    text: Nil.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 , 2 and 3 :
+
+      These risks are considered acceptable
+
+      Since the risk level is very  low, existing controls are adequate and monitored.
+
+      9.0         OH & S Opportunities :
+
+      Nil.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision confirmation
+  - Approver / review interval
+  - Step-by-step site procedure
+  - Concrete zone/unit list
+  - Training/competency requirements
+  - Whether blank means zero or not recorded
+  - Authoritative hazard statements and ratings
+  - Checklist
+  - Shutdown boundary
+  - Which valves
+  - Tool standard
+  - Hot-work boundary
+  - Cleaning standard
+  - Approved cleaner
+  - PPE list
+  - Compatibility standard
+  - PLC isolator
+  - IS certification
+  - Owner
+  - Plant-controlled copies and versions

@@ -1,0 +1,184 @@
+hira: hira_1
+date: '2026-11-29'
+entries:
+- key: rinl-vsp
+  searched: RINL Visakhapatnam Steel Plant
+  url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+  confirmed: 'Ministry of Steel brief: RINL is corporate entity of Visakhapatnam Steel Plant, shore-based
+    integrated steel plant.'
+  date: '2026-11-29'
+- key: integrated-steel-plant
+  searched: integrated steel plant RINL
+  url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+  confirmed: RINL/VSP described as integrated steel plant with iron and steelmaking activities.
+  date: '2026-11-29'
+- key: sg-21-fuel-gases
+  searched: SG-21 Handling of Fuel Gases Ministry of Steel
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: Doc SG/21 Handling Fuel Gas, effective 14.10.2019; covers BFG, COG, LDG, MG, LPG; CO toxicity
+    and non-sparking tools; CO check <=50 ppm for hot work.
+  date: '2026-11-29'
+- key: sg-21-fuel-gases
+  searched: Ministry of Steel safety guidelines page
+  url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+  confirmed: 25 safety guidelines for Iron & Steel Sector published; book downloadable from Ministry site.
+  date: '2026-11-29'
+- key: sg-18-ppe
+  searched: SG-18 PPE Management
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: Doc SG/18 Personal Protective Equipment (PPEs) Management, effective 14.10.2019; outlines
+    PPE usage/handling/maintenance.
+  date: '2026-11-29'
+- key: factories-act-second-schedule
+  searched: Factories Act Second Schedule carbon monoxide
+  url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  confirmed: 'Schedule II entry 27 Carbon monoxide: TWA 50 ppm / 55 mg/m3; STEL 400 ppm / 440 mg/m3.'
+  date: '2026-11-29'
+- key: factories-act-1948
+  searched: Factories Act 1948 PDF DGFASLI
+  url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  confirmed: Official Act text includes Section 41F pointing to Second Schedule for exposure limits; Section
+    36 on dangerous fumes/gases.
+  date: '2026-11-29'
+- key: factories-act-section-36
+  searched: Factories Act Section 36
+  url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  confirmed: Section 36 requires confined-space egress and, before entry, atmosphere within permissible
+    limits plus competent-person certificate or breathing apparatus with lifeline.
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: OSHWC Code 2020 commencement Factories Act repeal
+  url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+  confirmed: S.O. 5321(E) appoints 21 November 2025 as date OSHWC Code 2020 comes into force.
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: Labour Codes in force PIB
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+  confirmed: 'PIB: four Labour Codes including OSHWC Code 2020 came into force on 21.11.2025.'
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: OSHWC Code India Code
+  url: https://www.indiacode.nic.in/handle/123456789/22041?locale=en
+  confirmed: India Code lists Act 37 of 2020 with enforcement date 21-11-2025; includes Section 143 Repeal
+    and Savings.
+  date: '2026-11-29'
+- key: carbon-monoxide
+  searched: NIOSH carbon monoxide
+  url: https://www.cdc.gov/niosh/npg/npgd0105.html
+  confirmed: CO colorless odorless gas; OSHA PEL TWA 50 ppm; IDLH 1200 ppm; LEL 12.5% UEL 74%; relative
+    density 0.97; symptoms headache nausea dizziness.
+  date: '2026-11-29'
+- key: carbon-monoxide
+  searched: NIOSH IDLH carbon monoxide
+  url: https://www.cdc.gov/niosh/idlh/630080.html
+  confirmed: Revised IDLH 1200 ppm; substance colorless odorless.
+  date: '2026-11-29'
+- key: blast-furnace-gas
+  searched: blast furnace gas composition IFRF
+  url: https://ifrf.net/research/handbook/what-is-the-composition-of-blast-furnace-gas-bfg/
+  confirmed: BFG by-product of blast furnaces; main combustibles CO and H2; example plants ~20-26% CO,
+    large N2/CO2 fraction.
+  date: '2026-11-29'
+- key: blast-furnace-gas
+  searched: blast furnace gas SDS flammable limits
+  url: https://stelco.com/wp-content/uploads/2025/09/Stelco-SDS-Blast-Furnace-Gas.pdf
+  confirmed: 'SDS: CO about 19-25%; flammable; explosive limits 27%-75%; vapor density air=1 about 1.02;
+    odor not reliable warning.'
+  date: '2026-11-29'
+- key: coke-oven-gas
+  searched: coke oven gas composition
+  url: https://www.mdpi.com/1996-1073/17/19/4804
+  confirmed: Purified COG typically high H2 (~54-59%) and CH4 (~24-28%) with CO ~5-8%; flammable and toxic.
+  date: '2026-11-29'
+- key: coke-oven-gas
+  searched: SG-21 COG properties
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'SG/21 table: COG toxic, inflammable; CO 6-10%; LEL 6% HEL 31%; smell burning tar/rotten
+    egg/fish.'
+  date: '2026-11-29'
+- key: converter-gas
+  searched: converter gas BOFG composition
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9317860/
+  confirmed: Crude BOFG/converter gas about 56-70% CO, plus N2/CO2/H2; low-medium calorific fuel by-product
+    of oxygen converter.
+  date: '2026-11-29'
+- key: converter-gas
+  searched: SG-21 LDG properties
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'SG/21 LDG (converter/LD gas): extremely toxic, inflammable; CO 60-70%; LEL 15% HEL 72%;
+    odourless.'
+  date: '2026-11-29'
+- key: mixed-gas
+  searched: mixed gas steel plant MEG
+  url: https://assets.publishing.service.gov.uk/media/5a81774ce5274a2e87dbdc78/Reg_60_response_dated_02-09-13.pdf
+  confirmed: Integrated works blend BFG/BOS/COG in mixing station to controlled calorific mixed gas for
+    plant consumers.
+  date: '2026-11-29'
+- key: mixed-gas
+  searched: SG-21 MG properties
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'SG/21 MG (mixtures): highly toxic, inflammable; CO 10-60% depending on composition; odourless.'
+  date: '2026-11-29'
+- key: differential-pressure-transmitter
+  searched: differential pressure transmitter principle
+  url: https://control.com/textbook/continuous-pressure-measurement/differential-pressure-transmitters/
+  confirmed: DP transmitter senses pressure difference between high and low ports and outputs a signal
+    for the calibrated range.
+  date: '2026-11-29'
+- key: impulse-line
+  searched: impulse piping pressure transmitter
+  url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+  confirmed: Impulse piping conveys process pressure to transmitter; gas collection or drain plugging
+    causes measurement error; H/L sides for DP.
+  date: '2026-11-29'
+- key: pressure-transmitter
+  searched: pressure transmitter impulse piping Rosemount/Yokogawa manuals
+  url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+  confirmed: Pressure/DP transmitters connect to process via impulse piping; installation must keep pressure
+    path clear.
+  date: '2026-11-29'
+- key: non-sparking-tool
+  searched: non-sparking tools CCOHS
+  url: https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/nonsparking.html
+  confirmed: Non-sparking tools made of brass/bronze/copper alloys; reduce but do not eliminate spark
+    risk; used where flammable vapours/gases present.
+  date: '2026-11-29'
+- key: non-sparking-tool
+  searched: OSHA hand tools spark-resistant
+  url: https://www.osha.gov/sites/default/files/publications/OSHA3080.pdf
+  confirmed: 'OSHA booklet: where flammable gases present, spark-resistant non-ferrous tools should be
+    used.'
+  date: '2026-11-29'
+- key: safety-data-sheet
+  searched: OSHA SDS MSDS Hazard Communication
+  url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200
+  confirmed: Employers must have SDS for each hazardous chemical; SDS is the current document formerly
+    often called MSDS.
+  date: '2026-11-29'
+- key: time-weighted-average
+  searched: OSHA 8-hour TWA
+  url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1000
+  confirmed: 8-hour TWA is average airborne exposure over any 8-hour work shift; formula weights concentration
+    by duration.
+  date: '2026-11-29'
+- key: short-term-exposure-limit
+  searched: OSHA STEL definition
+  url: https://www.osha.gov/otm/section-2-health-hazards/chapter-1
+  confirmed: STEL is a 15-minute TWA exposure that must not be exceeded during the workday.
+  date: '2026-11-29'
+- key: personal-protective-equipment
+  searched: SG-18 PPE and OSHA tools booklet context
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: SG/18 defines PPE as equipment/clothing protecting the wearer; last line of defence after
+    other controls.
+  date: '2026-11-29'
+- key: parts-per-million
+  searched: Factories Act Schedule II ppm definition
+  url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  confirmed: ppm defined as parts of vapour or gas per million parts of contaminated air by volume.
+  date: '2026-11-29'
+- key: fuel-gas-system
+  searched: SG-21 fuel gases scope
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: SG/21 covers handling BFG, COG, LDG and mixtures (MG) and LPG/propane in iron and steel industry.
+  date: '2026-11-29'

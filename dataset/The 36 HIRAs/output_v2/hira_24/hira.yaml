@@ -1,0 +1,248 @@
+hira:
+  id: hira_24
+  ref: QSHE-H-C&I-G-24
+  title: MAINTENANCE OF STACK MONITORING INSTRUMENTS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-24) covers: Collection of air emission samples from chimneys for
+      checking quality. Maintenance of other Instruments installed at the Stacks. It applies to missing,
+      for Officers, Chargemen, Technicians, Khalasis& Contract workmen.. Main hazards assessed: Falling
+      from height (Fatal/Major fracture); Inhalation gases/vapors (Irritation of eyes, nose , throat.);
+      Inhalation of particulate matter (Irritation of eyes, nose , throat.); Exposure to honey bees (Insect
+      poisoning). The document''s risk conclusion is that listed risks are addressed by the existing controls
+      as stated in the action plan.'
+    activity: Collection of air emission samples from chimneys for checking quality. Maintenance of other
+      Instruments installed at the Stacks.
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T21
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Falling from height
+    harm: Fatal/Major fracture
+    explanation: In this job (Collection of air emission samples from chimneys for checking quality. Maintenance
+      of other Instruments installed at the), the situation 'Falling from height' can lead to 'Fatal/Major
+      fracture'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    rating:
+      likelihood: Very unlikely
+      severity: Extreme harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Inhalation gases/vapors
+    harm: Irritation of eyes, nose , throat.
+    explanation: In this job (Collection of air emission samples from chimneys for checking quality. Maintenance
+      of other Instruments installed at the), the situation 'Inhalation gases/vapors' can lead to 'Irritation
+      of eyes, nose , throat.'. The HIRA lists controls against this outcome; follow those controls as
+      written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    rating:
+      likelihood: Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Inhalation of particulate matter
+    harm: Irritation of eyes, nose , throat.
+    explanation: In this job (Collection of air emission samples from chimneys for checking quality. Maintenance
+      of other Instruments installed at the), the situation 'Inhalation of particulate matter' can lead
+      to 'Irritation of eyes, nose , throat.'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H4
+    source_ref: '5.0'
+    situation: Exposure to honey bees
+    harm: Insect poisoning
+    explanation: In this job (Collection of air emission samples from chimneys for checking quality. Maintenance
+      of other Instruments installed at the), the situation 'Exposure to honey bees' can lead to 'Insect
+      poisoning'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C4a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before the start of the work.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      the start of the work. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Usage of Safety belt.
+    explanation: 'This control requires: Usage of Safety belt. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Usage Nose mask and other suitable mask .
+    explanation: 'This control requires: Usage Nose mask and other suitable mask . It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Use of face shield.
+    explanation: 'This control requires: Use of face shield. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: MSDS guide lines for the related gas /vapor.
+    explanation: 'This control requires: MSDS guide lines for the related gas /vapor. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Usage Nose mask and other suitable mask.
+    explanation: 'This control requires: Usage Nose mask and other suitable mask. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  - id: C4a
+    hazard: H4
+    source_ref: 6.0 a
+    text: Visual inspection before attending.
+    explanation: 'This control requires: Visual inspection before attending. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 61J of Factories act 1948 for  use of safety belt.
+    source_ref: 7.0 legal 1
+    text: Section 61J of Factories act 1948 for  use of safety belt.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: Factories Act 1948 Section 32  of Factories Act 1948 for floors
+    source_ref: 7.0 legal 2
+    text: Section 32  of Factories Act 1948 for floors, stairs , and means of access
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: AP factories rules 1950 for permissible exposure to dust.
+    source_ref: 7.0 legal 3
+    text: AP factories rules 1950 for permissible exposure to dust.
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: Factories Act 1948 Section 36  of factories act 1948 for dangerous fumes and gases
+    source_ref: 7.0 legal 4
+    text: Section 36  of factories act 1948 for dangerous fumes and gases
+    requires: 'Section 36 of the Factories Act 1948 set confined-space precautions against dangerous fumes
+      and gases. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force
+      on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites
+      Section 36 as written.'
+  - ref: discussed as per  the guidelines given in the MRS…
+    source_ref: 7.0 other 1
+    text: discussed as per  the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-02
+    source_ref: 7.0 other 2
+    text: Safety Guidelines for Iron & Steel Industry (For working at height - SG-02)
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1, 2  and 3 and 4  :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1, 2  and 3 and 4  :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '9.0 OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: '9.0 OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No1: Compliance to lega…'
+    source_ref: 7.0 other 9
+    text: 'Opportunity against Hazard No1: Compliance to legal & other Requirements.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No2: Improvement of ski…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No2: Improvement of skills and competence.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No3: Safe working environment.'
+    source_ref: 7.0 other 11
+    text: 'Opportunity against Hazard No3: Safe working environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:4: Safe working environment.'
+    source_ref: 7.0 other 12
+    text: 'Opportunity against Hazard No:4: Safe working environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1, 2  and 3 and 4  :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      9.0 OH & S Opportunities :
+
+      Opportunity against Hazard No1: Compliance to legal & other Requirements.
+
+      Opportunity against Hazard No2: Improvement of skills and competence.
+
+      Opportunity against Hazard No3: Safe working environment.
+
+      Opportunity against Hazard No:4: Safe working environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Approver/revision
+  - Full procedure
+  - Zone list
+  - Headcounts
+  - Blank means zero or not recorded
+  - Site specifics
+  - Owner/verification
+  - Controlled copies
+  - Acceptance authority
+  - Scale definitions
+  - Site procedure detail

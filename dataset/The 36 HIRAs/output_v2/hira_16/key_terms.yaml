@@ -1,0 +1,465 @@
+terms:
+- id: T01
+  key: rinl-vsp
+  name: RINL - VSP
+  aliases:
+  - RINL
+  - VSP
+  - Rashtriya Ispat Nigam Limited
+  - Visakhapatnam Steel Plant
+  - Vizag Steel
+  kind: system
+  meaning: RINL (Rashtriya Ispat Nigam Limited) is the company that owns Visakhapatnam Steel Plant (VSP),
+    a shore-based integrated steel plant in Andhra Pradesh.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs:
+  - T01
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+- id: T02
+  key: integrated-steel-plant
+  name: integrated steel plant
+  aliases:
+  - ISP
+  - shore-based integrated steel plant
+  kind: system
+  meaning: An integrated steel plant makes iron and steel on one site through linked process units from
+    raw materials to finished steel products.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+  explanation: Integrated works typically share by-product fuel gases between units. This HIRA sits in
+    that plant-wide gas and instrumentation setting.
+- id: T03
+  key: instrumentation-department
+  name: Instrumentation Department
+  aliases:
+  - Instrumentation department
+  - Instrumentation department employees
+  kind: role
+  meaning: Instrumentation Department appears in this HIRA. It is treated as plant-internal or unconfirmed
+    in this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T04
+  key: hira
+  name: HIRA
+  aliases:
+  - Hazard Identification and Risk Assessment
+  - hazard identification and assessment of risks and opportunities
+  - QSHE-P
+  - CLOSE
+  - VALVE
+  - AFTER
+  - TWA
+  - QSHE-H
+  kind: method
+  meaning: 'HIRA means hazard identification and risk assessment: a structured record of hazards, controls
+    and risk ratings for an activity.'
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 HIRA reference
+- id: T05
+  key: contract-workman
+  name: contract workman
+  aliases:
+  - contract workmen
+  - contractor worker
+  kind: role
+  meaning: A contract workman is a worker engaged through a contractor rather than as a direct employee
+    of the plant.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel RINL brief (workforce context)
+- id: T06
+  key: competent-authority
+  name: competent authority
+  aliases:
+  - competent  authority
+  kind: role
+  meaning: competent authority appears in this HIRA. It is treated as plant-internal or unconfirmed in
+    this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T07
+  key: personal-protective-equipment
+  name: personal protective equipment
+  aliases:
+  - PPE
+  - PPEs
+  kind: control
+  meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard
+    when other controls are not enough on their own.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/18
+- id: T08
+  key: ral
+  name: RAL
+  aliases:
+  - RAL - 4
+  - risk assessment level
+  kind: acronym
+  meaning: RAL appears in this HIRA. It is treated as plant-internal or unconfirmed in this run; only
+    the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T09
+  key: occupational-health-and-safety
+  name: occupational health and safety
+  aliases:
+  - OH&S
+  - OHS
+  kind: acronym
+  meaning: Occupational health and safety (OH&S) means protecting workers from work-related injury and
+    ill-health.
+  role_here: Appears in the organisational or document context of hira_16.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel safety guidelines page
+- id: T10
+  key: field-instrument
+  name: field instrument
+  aliases:
+  - field instruments
+  - different field instruments
+  kind: equipment
+  meaning: A field instrument is a measuring or sensing device installed on plant equipment or piping,
+    away from the control room.
+  role_here: 'The activity is about field instruments: Maintenance / Replacement / Calibration of gas
+    analyzers which includes handling of calibration gas cylinders. The calibration will be carried out
+    as per work p'
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+    publisher: Yokogawa
+- id: T11
+  key: inhalation-of-gases-and-vapor
+  name: Inhalation of gases and vapors.
+  aliases:
+  - Inhalation of gases and vapors.
+  kind: hazard
+  meaning: Inhalation of gases and vapors. is named in this HIRA. Details beyond the HIRA wording were
+    not confirmed from a public source in this run; treat plant-specific meaning as not stated.
+  role_here: 'Hazard situation in H1: Inhalation of gases and vapors. leading to Gas poisoning, Irritation
+    of eyes, nose, throat.'
+  used_in:
+  - H1
+  needs: []
+  sources: []
+- id: T12
+  key: gas-poisoning
+  name: gas poisoning
+  aliases:
+  - Carbon monoxide poisoning
+  - CO poisoning
+  kind: hazard
+  meaning: Gas poisoning here means illness from breathing toxic gas, especially carbon monoxide, which
+    reduces the blood's oxygen-carrying capacity.
+  role_here: Gas poisoning appears in H1.
+  used_in:
+  - H1
+  needs:
+  - T13
+  sources:
+  - url: https://www.cdc.gov/niosh/npg/npgd0105.html
+    publisher: NIOSH Pocket Guide
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 CO effects
+- id: T13
+  key: gas-cylinder-handling-and-usage
+  name: Gas cylinder handling and usage
+  aliases:
+  - Gas cylinder handling and usage
+  kind: hazard
+  meaning: Gas cylinder handling and usage is named in this HIRA. Details beyond the HIRA wording were
+    not confirmed from a public source in this run; treat plant-specific meaning as not stated.
+  role_here: 'Hazard situation in H2: Gas cylinder handling and usage leading to Burns, Cuts, crush, muscle
+    pull and sprains..'
+  used_in:
+  - H2
+  needs: []
+  sources: []
+- id: T14
+  key: high-pressure-steam
+  name: high-pressure steam
+  aliases:
+  - steam
+  - Steam services
+  - high pressure steam
+  kind: substance
+  meaning: High-pressure steam is water vapour held above atmospheric pressure in industrial piping. It
+    can release large amounts of heat and energy if it escapes.
+  role_here: Burns from steam in H2.
+  used_in:
+  - H2
+  needs: []
+  sources:
+  - url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba
+    publisher: Spirax Sarco
+  - url: https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters
+    publisher: Industrial Monitor Direct
+  explanation: Opening instrument connections on steam services without isolation and draining can release
+    steam or hot condensate that causes burns. Allow systems to cool after isolation.
+  hazards: Contact with escaping steam or hot condensate causes thermal burns, sometimes severe, even
+    from small instrument lines.
+- id: T15
+  key: slip-and-fall
+  name: slip and fall
+  aliases:
+  - Slip & Fall
+  - slip
+  - fall
+  kind: hazard
+  meaning: A slip and fall is an incident where a person loses footing or balance and falls, often causing
+    sprain, cut or fracture.
+  role_here: 'Hazard situation in H3: Slip & Fall leading to Sprain, Cut injury , Fracture.'
+  used_in:
+  - H3
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book (workplace safety context)
+- id: T16
+  key: work-clearance
+  name: work clearance
+  aliases:
+  - Clearance
+  - Permission
+  - clearance / permission
+  kind: method
+  meaning: Work clearance or permission is formal authorisation to start a job from the person or role
+    allowed to grant it.
+  role_here: Clearance/permission in C1b.
+  used_in:
+  - C1b
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 work permits clause
+- id: T17
+  key: factories-act-section-36
+  name: Factories Act Section 36
+  aliases:
+  - Section 36 of factories act 1948
+  kind: standard
+  meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined
+    spaces, including testing or breathing apparatus before entry.
+  role_here: Cited as Factories Act 1948 Section 36 of Factories act 1948 for dangerous fumes and gases..
+  used_in:
+  - Factories Act 1948 Section 36 of Factories act 1948 for dangerous fumes and gases.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T18
+  key: factories-act-1948
+  name: Factories Act 1948
+  aliases:
+  - factories act 1948
+  - The Factories Act, 1948
+  kind: standard
+  meaning: The Factories Act 1948 was the central Indian law on factory safety and health, including exposure
+    schedules and confined-space gas precautions.
+  role_here: Parent Act for cited section.
+  used_in:
+  - Factories Act 1948 Section 36 of Factories act 1948 for dangerous fumes and gases.
+  - legal
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB release
+- id: T19
+  key: oshwc-code-2020
+  name: Occupational Safety, Health and Working Conditions Code 2020
+  aliases:
+  - OSHWC Code 2020
+  - OSH Code 2020
+  kind: standard
+  meaning: The Occupational Safety, Health and Working Conditions Code 2020 is the central Indian code
+    that consolidates workplace safety laws and, once in force, repeals the Factories Act 1948 subject
+    to savings.
+  role_here: Current-status note for Factories Act citations.
+  used_in:
+  - legal
+  needs: []
+  sources:
+  - url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+    publisher: Gazette of India S.O. 5321(E)
+  - url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+    publisher: PIB
+  - url: https://www.indiacode.nic.in/handle/123456789/22041?locale=en
+    publisher: India Code
+- id: T20
+  key: factories-act-second-schedule
+  name: Factories Act Second Schedule
+  aliases:
+  - second Schedule
+  - Schedule II
+  - Second Schedule of the Factories Act 1948
+  kind: standard
+  meaning: The Second Schedule to the Factories Act 1948 lists permissible workplace air concentrations
+    for chemical substances, including carbon monoxide.
+  role_here: Cited as Factories Act 1948 Second Schedule.
+  used_in:
+  - Factories Act 1948 Second Schedule
+  - legal
+  needs:
+  - T13
+  - T16
+  sources:
+  - url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Schedule II text
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T21
+  key: carbon-monoxide
+  name: carbon monoxide
+  aliases:
+  - CO
+  - Carbon Monoxide
+  - Carbon Mono Oxide
+  - monoxide
+  kind: substance
+  meaning: Carbon monoxide is a colorless, odorless toxic gas that binds to haemoglobin and reduces oxygen
+    delivery in the body.
+  role_here: Second Schedule carbon monoxide limit.
+  used_in:
+  - Factories Act 1948 Second Schedule
+  - legal
+  needs:
+  - T16
+  sources:
+  - url: https://www.cdc.gov/niosh/npg/npgd0105.html
+    publisher: NIOSH Pocket Guide
+  - url: https://www.cdc.gov/niosh/idlh/630080.html
+    publisher: NIOSH IDLH
+  - url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Factories Act Schedule II text
+  explanation: The United States National Institute for Occupational Safety and Health (NIOSH) describes
+    carbon monoxide as colorless and odorless with headache, nausea, dizziness and worse effects at higher
+    exposure. It is also flammable (lower explosive limit 12.5 percent, upper explosive limit 74 percent).
+    The Immediately Dangerous to Life or Health (IDLH) value is 1200 ppm.
+  hazards: Inhalation can cause gas poisoning without smell warning. High concentrations can lead to confusion,
+    collapse or death.
+  facts:
+  - fact: Factories Act Second Schedule 8-hour TWA
+    value: '50'
+    unit: ppm
+    basis: Schedule II carbon monoxide TWA
+    source_url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  - fact: Factories Act Second Schedule 15-minute STEL
+    value: '400'
+    unit: ppm
+    basis: Schedule II carbon monoxide STEL
+    source_url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+  - fact: Immediately Dangerous to Life or Health value
+    value: '1200'
+    unit: ppm
+    basis: NIOSH IDLH documentation
+    source_url: https://www.cdc.gov/niosh/idlh/630080.html
+  - fact: Relative gas density (air = 1)
+    value: '0.97'
+    unit: air = 1
+    basis: NIOSH Pocket Guide
+    source_url: https://www.cdc.gov/niosh/npg/npgd0105.html
+  - fact: Lower explosive limit
+    value: '12.5'
+    unit: percent
+    basis: NIOSH Pocket Guide
+    source_url: https://www.cdc.gov/niosh/npg/npgd0105.html
+  - fact: Upper explosive limit
+    value: '74'
+    unit: percent
+    basis: NIOSH Pocket Guide
+    source_url: https://www.cdc.gov/niosh/npg/npgd0105.html
+- id: T22
+  key: qshe
+  name: QSHE
+  aliases:
+  - QSHE-P-Q-C
+  - QSHE document prefix
+  kind: acronym
+  meaning: QSHE-P-Q-C appears in this HIRA. It is treated as plant-internal or unconfirmed in this run;
+    only the HIRA wording is relied on.
+  role_here: 'Plant procedure cited: QSHE-P-Q-C.'
+  used_in:
+  - 'Activity: Maintenance / Replacement / Calibration…'
+  - legal
+  needs: []
+  sources: []
+- id: T23
+  key: sg-18-ppe
+  name: SG-18 PPE Management
+  aliases:
+  - SG-18
+  - SG/18
+  - Management & use of PPEs
+  kind: standard
+  meaning: SG/18 is the Ministry of Steel safety guideline on personal protective equipment management
+    for the iron and steel sector, effective 14 October 2019.
+  role_here: Cited as SG-18.
+  used_in:
+  - SG-18
+  - legal
+  needs:
+  - T23
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel guidelines page
+- id: T24
+  key: process-analyzer
+  name: process analyzer
+  aliases:
+  - Maintenance/calibration of gas analyzers including calibration cylinders
+  - Analyzer
+  - analyser
+  - gas analyzer
+  kind: equipment
+  meaning: Maintenance/calibration of gas analyzers including calibration cylinders appears in this HIRA.
+    It is treated as plant-internal or unconfirmed in this run; only the HIRA wording is relied on.
+  role_here: Reusable concept from prior pack, used in hira_16.
+  used_in:
+  - context
+  needs: []
+  sources: []

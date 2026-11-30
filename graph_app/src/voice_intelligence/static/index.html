@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Voice Intelligence — HIRA & SOP Voice Assistant</title>
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #121215;
+      --surface-elevated: #18181c;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --text: #fafafa;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --primary: #fafafa;
+      --primary-fg: #09090b;
+      --danger-border: #7f1d1d;
+      --danger-bg: #1f1215;
+      --danger-text: #fecaca;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.25rem;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .subtitle {
+      margin: 0.2rem 0 0;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+    .controls-card, .result-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .ptt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ptt-btn {
+      flex: 1 1 260px;
+      min-height: 64px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .ptt-btn:hover {
+      border-color: var(--text-secondary);
+      background: #202026;
+    }
+    .ptt-btn.recording {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: var(--primary-fg);
+      transform: scale(0.995);
+    }
+    .ptt-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .lang-select {
+      padding: 0.6rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 0.875rem;
+      outline: none;
+    }
+    .lang-select:focus {
+      border-color: var(--text-secondary);
+    }
+    .image-row {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      justify-content: space-between;
+    }
+    .image-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .sec-btn {
+      padding: 0.45rem 0.8rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .sec-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .img-preview-wrap {
+      display: none;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .img-preview-wrap.visible {
+      display: flex;
+    }
+    .img-thumb {
+      width: 42px;
+      height: 42px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+    }
+    .text-form {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .text-input {
+      flex: 1 1 320px;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.925rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .text-input:focus {
+      border-color: var(--text-secondary);
+    }
+    .text-input:is(:user-invalid, .user-invalid-fallback) {
+      border-color: var(--danger-border);
+    }
+    .ask-btn {
+      padding: 0.75rem 1.35rem;
+      border-radius: 8px;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: var(--primary-fg);
+      font-weight: 600;
+      font-size: 0.925rem;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+    .ask-btn:hover {
+      opacity: 0.9;
+    }
+    .error-banner {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .error-banner.visible {
+      display: block;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+    .badge {
+      padding: 0.28rem 0.7rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: var(--surface-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    .badge.fast, .badge.reasoner, .badge.verified {
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .badge.rejected {
+      color: var(--danger-text);
+      border-color: var(--danger-border);
+      background: var(--danger-bg);
+    }
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+    .box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.925rem;
+      color: var(--text);
+    }
+    .vector-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 0.4rem;
+      word-break: break-all;
+    }
+    .citation-item {
+      border-left: 2px solid var(--border-strong);
+      padding-left: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+    .citation-header {
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.875rem;
+    }
+    .citation-quote {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      margin-top: 0.2rem;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .chip {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 0.18rem 0.55rem;
+      border-radius: 5px;
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    audio {
+      width: 100%;
+      height: 38px;
+      filter: grayscale(100%) contrast(95%);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Plant Voice Intelligence</h1>
+        <p class="subtitle">Grounded HIRA & SOP Voice Assistant · RINL-VSP Instrumentation</p>
+      </div>
+      <div>
+        <label for="langSelect" class="section-label" style="display:block;">Language</label>
+        <select id="langSelect" class="lang-select">
+          <option value="">Auto-Detect</option>
+          <option value="hi-IN">Hindi (hi-IN)</option>
+          <option value="mr-IN">Marathi (mr-IN)</option>
+          <option value="ta-IN">Tamil (ta-IN)</option>
+          <option value="te-IN">Telugu (te-IN)</option>
+          <option value="kn-IN">Kannada (kn-IN)</option>
+          <option value="bn-IN">Bengali (bn-IN)</option>
+          <option value="en-IN">English (en-IN)</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="controls-card" aria-label="Voice, Image, and Text Controls">
+      <div class="ptt-row">
+        <button id="pttBtn" type="button" class="ptt-btn">
+          Click to Start Recording (Push-to-Talk)
+        </button>
+      </div>
+
+      <div class="image-row">
+        <div class="image-controls">
+          <label for="imageInput" class="section-label" style="margin:0;">Equipment Image:</label>
+          <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif" class="sec-btn">
+          <button id="demoGasImgBtn" type="button" class="sec-btn">Sample Gas Monitor</button>
+          <button id="demoSteamImgBtn" type="button" class="sec-btn">Sample Steam Valve</button>
+        </div>
+        <div id="imgPreviewWrap" class="img-preview-wrap">
+          <img id="imageThumb" class="img-thumb" alt="Selected equipment preview">
+          <span id="imageNameLabel" style="font-size:0.8rem;color:var(--text-secondary);"></span>
+          <button id="clearImageBtn" type="button" class="sec-btn">Clear</button>
+        </div>
+      </div>
+
+      <form id="textForm" class="text-form">
+        <input
+          id="questionInput"
+          type="text"
+          class="text-input"
+          placeholder="Ask or dictate a HIRA question (e.g. CO limit in QSHE-H-C&I-G-01 ka ppm kitna hai?)"
+          aria-invalid="false"
+        >
+        <button id="askBtn" type="submit" class="ask-btn">Ask HIRA</button>
+      </form>
+
+      <div id="errorBanner" class="error-banner" role="alert" aria-live="polite"></div>
+    </section>
+
+    <section class="result-card" aria-label="Grounded Response">
+      <div class="badges">
+        <span id="pathBadge" class="badge fast">Path: Standby</span>
+        <span id="verifyBadge" class="badge verified">Verifier: Ready</span>
+        <span id="langBadge" class="badge">Language: --</span>
+        <span id="latencyBadge" class="badge">Latency: --</span>
+      </div>
+
+      <div class="section-label">Visual Vector Inspection (64-D Feature Vector → Chroma HIRA Match)</div>
+      <div id="imageVectorBox" class="box" style="color:var(--text-secondary);">No image attached. Upload an equipment image or select a sample above to extract visual features.</div>
+
+      <div class="section-label">Transcript / Query</div>
+      <div id="transcriptBox" class="box">Speak or submit a question above.</div>
+
+      <div class="section-label">Localized Answer</div>
+      <div id="localizedAnswerBox" class="box">--</div>
+
+      <div class="section-label">Grounded English Answer (Verified R1–R7)</div>
+      <div id="englishAnswerBox" class="box">--</div>
+
+      <div class="section-label">Audio Response</div>
+      <div class="box">
+        <audio id="audioPlayer" controls></audio>
+      </div>
+
+      <div class="section-label">Verbatim Citations</div>
+      <div id="citationsBox" class="box" style="color:var(--text-secondary);">No citations yet.</div>
+
+      <div class="section-label">Protected Glossary Terms</div>
+      <div id="glossaryBox" class="box"><div class="chips" id="glossaryChips">--</div></div>
+    </section>
+  </div>
+
+  <script>
+    const pttBtn = document.getElementById("pttBtn");
+    const langSelect = document.getElementById("langSelect");
+    const imageInput = document.getElementById("imageInput");
+    const demoGasImgBtn = document.getElementById("demoGasImgBtn");
+    const demoSteamImgBtn = document.getElementById("demoSteamImgBtn");
+    const imgPreviewWrap = document.getElementById("imgPreviewWrap");
+    const imageThumb = document.getElementById("imageThumb");
+    const imageNameLabel = document.getElementById("imageNameLabel");
+    const clearImageBtn = document.getElementById("clearImageBtn");
+    const textForm = document.getElementById("textForm");
+    const questionInput = document.getElementById("questionInput");
+    const errorBanner = document.getElementById("errorBanner");
+    const pathBadge = document.getElementById("pathBadge");
+    const verifyBadge = document.getElementById("verifyBadge");
+    const langBadge = document.getElementById("langBadge");
+    const latencyBadge = document.getElementById("latencyBadge");
+    const imageVectorBox = document.getElementById("imageVectorBox");
+    const transcriptBox = document.getElementById("transcriptBox");
+    const localizedAnswerBox = document.getElementById("localizedAnswerBox");
+    const englishAnswerBox = document.getElementById("englishAnswerBox");
+    const audioPlayer = document.getElementById("audioPlayer");
+    const citationsBox = document.getElementById("citationsBox");
+    const glossaryChips = document.getElementById("glossaryChips");
+
+    let mediaRecorder = null;
+    let recordedChunks = [];
+    let isRecording = false;
+    let currentImageDataUrl = null;
+    let currentImageBlob = null;
+    let currentImageFilename = null;
+
+    function showError(msg) {
+      errorBanner.textContent = msg;
+      errorBanner.classList.add("visible");
+    }
+
+    function clearError() {
+      errorBanner.textContent = "";
+      errorBanner.classList.remove("visible");
+    }
+
+    function setSelectedImage(dataUrl, blob, filename) {
+      currentImageDataUrl = dataUrl;
+      currentImageBlob = blob;
+      currentImageFilename = filename;
+      imageThumb.src = dataUrl;
+      imageNameLabel.textContent = filename;
+      imgPreviewWrap.classList.add("visible");
+    }
+
+    function clearSelectedImage() {
+      currentImageDataUrl = null;
+      currentImageBlob = null;
+      currentImageFilename = null;
+      imageInput.value = "";
+      imageThumb.src = "";
+      imageNameLabel.textContent = "";
+      imgPreviewWrap.classList.remove("visible");
+    }
+
+    imageInput.addEventListener("change", () => {
+      clearError();
+      const file = imageInput.files && imageInput.files[0];
+      if (!file) {
+        clearSelectedImage();
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        setSelectedImage(e.target.result, file, file.name);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    clearImageBtn.addEventListener("click", () => {
+      clearSelectedImage();
+    });
+
+    function generateSampleCanvasImage(bgColor, accentColor, labelText, filename) {
+      const canvas = document.createElement("canvas");
+      canvas.width = 96;
+      canvas.height = 96;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = bgColor;
+      ctx.fillRect(0, 0, 96, 96);
+      ctx.strokeStyle = accentColor;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(10, 10, 76, 76);
+      ctx.fillStyle = "#09090b";
+      ctx.font = "bold 13px monospace";
+      ctx.fillText(labelText, 16, 52);
+      const dataUrl = canvas.toDataURL("image/png");
+      canvas.toBlob((blob) => {
+        setSelectedImage(dataUrl, blob, filename);
+      }, "image/png");
+    }
+
+    demoGasImgBtn.addEventListener("click", () => {
+      clearError();
+      generateSampleCanvasImage("#eab308", "#18181c", "CO 50PPM", "co_gas_transmitter_G01.png");
+    });
+
+    demoSteamImgBtn.addEventListener("click", () => {
+      clearError();
+      generateSampleCanvasImage("#dc2626", "#fafafa", "STEAM G02", "steam_valve_G02.png");
+    });
+
+    function renderResponse(data) {
+      const path = (data.agent_path || "fast").toLowerCase();
+      pathBadge.textContent = "Path: " + path.toUpperCase();
+      pathBadge.className = "badge " + (path === "reasoner" ? "reasoner" : "fast");
+
+      const ok = Boolean(data.verified && data.found);
+      verifyBadge.textContent = data.verified
+        ? (data.found ? "Verifier: Verified (R1-R7)" : "Verifier: Not in HIRA (R6)")
+        : "Verifier: Rejected (" + (data.verification_reason || "unsupported") + ")";
+      verifyBadge.className = "badge " + (ok ? "verified" : "rejected");
+
+      langBadge.textContent = "Language: " + (data.detected_language_code || "en-IN");
+
+      const timings = data.timings_ms || {};
+      const totalMs = Object.values(timings).reduce((acc, v) => acc + Number(v || 0), 0);
+      latencyBadge.textContent = "Latency: " + Math.round(totalMs) + " ms";
+
+      if (data.image_context) {
+        const ic = data.image_context;
+        imageVectorBox.innerHTML = "";
+        const titleDiv = document.createElement("div");
+        titleDiv.style.fontWeight = "600";
+        titleDiv.style.color = "var(--text)";
+        titleDiv.textContent = ic.visual_archetype + " (" + ic.width + "x" + ic.height + " " + ic.format + ")";
+        const sumDiv = document.createElement("div");
+        sumDiv.style.fontSize = "0.875rem";
+        sumDiv.style.color = "var(--text-secondary)";
+        sumDiv.style.marginTop = "0.25rem";
+        sumDiv.textContent = ic.context_summary;
+        const vecDiv = document.createElement("div");
+        vecDiv.className = "vector-code";
+        vecDiv.textContent =
+          "64-D Vector: [" +
+          (ic.vector_preview || []).join(", ") +
+          ", ...] · L2 Norm: " +
+          ic.vector_norm +
+          " · Matched HIRAs: " +
+          (ic.matched_doc_ids || []).join(", ") +
+          " · Visual Cues: " +
+          (ic.detected_cues || []).slice(0, 6).join(", ");
+        imageVectorBox.appendChild(titleDiv);
+        imageVectorBox.appendChild(sumDiv);
+        imageVectorBox.appendChild(vecDiv);
+      } else {
+        imageVectorBox.textContent = "No image attached to this query.";
+      }
+
+      transcriptBox.textContent = data.transcript_en || data.question || "--";
+      localizedAnswerBox.textContent = data.translated_answer || data.answer_en || "--";
+      englishAnswerBox.textContent = data.answer_en || "--";
+
+      const citations = data.citations || [];
+      if (citations.length === 0) {
+        citationsBox.textContent = "No citations (Refused or not found in documents).";
+      } else {
+        citationsBox.innerHTML = "";
+        citations.forEach((c) => {
+          const item = document.createElement("div");
+          item.className = "citation-item";
+          const hdr = document.createElement("div");
+          hdr.className = "citation-header";
+          hdr.textContent = c.doc_id + " — " + c.section;
+          const qt = document.createElement("div");
+          qt.className = "citation-quote";
+          qt.textContent = c.quote;
+          item.appendChild(hdr);
+          item.appendChild(qt);
+          citationsBox.appendChild(item);
+        });
+      }
+
+      const terms = data.protected_terms || [];
+      glossaryChips.innerHTML = "";
+      if (terms.length === 0) {
+        glossaryChips.textContent = "None";
+      } else {
+        terms.forEach((t) => {
+          const span = document.createElement("span");
+          span.className = "chip";
+          span.textContent = t;
+          glossaryChips.appendChild(span);
+        });
+      }
+
+      if (data.audio_base64) {
+        audioPlayer.src = "data:audio/wav;base64," + data.audio_base64;
+        audioPlayer.play().catch(() => {});
+      }
+    }
+
+    async function sendAudioBlob(blob) {
+      clearError();
+      pttBtn.disabled = true;
+      pttBtn.textContent = "Processing Voice Query...";
+      try {
+        const formData = new FormData();
+        formData.append("file", blob, "recording.webm");
+        if (currentImageBlob) {
+          formData.append("image", currentImageBlob, currentImageFilename || "plant_image.png");
+        }
+        if (langSelect.value) {
+          formData.append("language_code", langSelect.value);
+        }
+        const res = await fetch("/voice/ask", {
+          method: "POST",
+          body: formData,
+        });
+        const payload = await res.json();
+        if (!res.ok) {
+          throw new Error(payload.detail || "Voice request failed with HTTP " + res.status);
+        }
+        renderResponse(payload);
+      } catch (err) {
+        showError("Voice Query Error: " + (err.message || String(err)));
+      } finally {
+        pttBtn.disabled = false;
+        pttBtn.textContent = "Click to Start Recording (Push-to-Talk)";
+      }
+    }
+
+    pttBtn.addEventListener("click", async () => {
+      clearError();
+      if (!isRecording) {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          showError("Microphone API is not available in this browser context. Use HTTPS/localhost or type your query below.");
+          return;
+        }
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            audio: {
+              echoCancellation: true,
+              noiseSuppression: true,
+              autoGainControl: true,
+            }
+          });
+          recordedChunks = [];
+          mediaRecorder = new MediaRecorder(stream);
+          mediaRecorder.ondataavailable = (evt) => {
+            if (evt.data && evt.data.size > 0) {
+              recordedChunks.push(evt.data);
+            }
+          };
+          mediaRecorder.onstop = () => {
+            stream.getTracks().forEach((track) => track.stop());
+            const cleanMime = (mediaRecorder.mimeType || "audio/webm").split(";")[0].trim() || "audio/webm";
+            const blob = new Blob(recordedChunks, { type: cleanMime });
+            if (blob.size === 0) {
+              showError("Recorded audio was empty. Please speak clearly while recording.");
+              return;
+            }
+            sendAudioBlob(blob);
+          };
+          mediaRecorder.start();
+          isRecording = true;
+          pttBtn.classList.add("recording");
+          pttBtn.textContent = "Recording... Click to Stop & Send";
+        } catch (err) {
+          if (err.name === "NotAllowedError" || err.name === "PermissionDeniedError") {
+            showError("Microphone permission was denied. Please allow microphone access in your browser address bar or use the text box below.");
+          } else if (err.name === "NotFoundError") {
+            showError("No microphone device was detected. Please connect a mic or use the text box below.");
+          } else {
+            showError("Could not access microphone: " + (err.message || String(err)));
+          }
+        }
+      } else {
+        isRecording = false;
+        pttBtn.classList.remove("recording");
+        if (mediaRecorder && mediaRecorder.state !== "inactive") {
+          mediaRecorder.stop();
+        }
+      }
+    });
+
+    textForm.addEventListener("submit", async (evt) => {
+      evt.preventDefault();
+      clearError();
+      const q = questionInput.value.trim();
+      if (!q && !currentImageDataUrl) {
+        questionInput.setAttribute("aria-invalid", "true");
+        showError("Please enter a question or insert a plant/equipment image first.");
+        return;
+      }
+      questionInput.setAttribute("aria-invalid", "false");
+      try {
+        const res = await fetch("/qa/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            question: q,
+            language_code: langSelect.value || null,
+            include_audio: true,
+            image_base64: currentImageDataUrl,
+            image_filename: currentImageFilename,
+          }),
+        });
+        const payload = await res.json();
+        if (!res.ok) {
+          throw new Error(payload.detail || "Request failed with HTTP " + res.status);
+        }
+        renderResponse(payload);
+      } catch (err) {
+        showError("Query Error: " + (err.message || String(err)));
+      }
+    });
+  </script>
+</body>
+</html>

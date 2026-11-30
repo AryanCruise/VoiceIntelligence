@@ -1,0 +1,300 @@
+{
+  "source_file": "QSHE-H-C&I-G-06.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-06",
+    "title": "MAINTENANCE OF WEIGHING SYSTEMS",
+    "department": "Instrumentation Department",
+    "issue_date": "20-01-2024",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of instrument installations in belt weigh scales and weigh batchers. Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration weights, maintenance of tachometer etc."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | ----------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Exposure to Dust | Injury/ill-health: Irritation of eyes, nose, throat\nHazard 2: Material handling | Injury/ill-health: Cut injury, crush injury, muscle pull and sprains\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Shutdown/ Work permit as applicable is to be taken.\nHazard 1, control 3: Usage of PPEs like dust masks, etc\nHazard 2, control 1: Use of proper tools/ tackles for the required job\nHazard 2, control 2: Use of proper tools / tackles for lifting of equipment, instruments, etc\nHazard 2, control 3: Weight for lifting should not be more than 50 Kgs per man.\nHazard 2, control 4: Safety Training on Material handling\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948.\nSection 32 of Factories act 1948 for means to access.\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guide lines For Iron & Steel Industry(Permit to Work Operation &\nMaintenance SG-04)\nRisk assessment  :\nRisk control action plan :\nFor hazards 1, 2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH  & S Opportunities:\nOpportunity against Hazard No: 1: Improvement of awareness about safety guidelines.\nOpportunity against Hazard No: 2: Improvement of Skills and Competence.\nOpportunity against Hazard No: 3:  Safe working Environment."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1, 2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH  & S Opportunities:\nOpportunity against Hazard No: 1: Improvement of awareness about safety guidelines.\nOpportunity against Hazard No: 2: Improvement of Skills and Competence.\nOpportunity against Hazard No: 3:  Safe working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance / Replacement of instrument installations in belt weigh scales and weigh batchers. Weigh bridge.  This includes calibration, replacement of load cells and handling of calibration weights, maintenance of tachometer etc.",
+  "scope": "missing",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -----------------\n4.3 | Causes | ----------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Exposure to Dust",
+      "ill_health_injury": "Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Material handling",
+      "ill_health_injury": "Cut injury, crush injury, muscle pull and sprains"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Shutdown/ Work permit as applicable is to be taken.",
+        "Usage of PPEs like dust masks, etc"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Use of proper tools/ tackles for the required job",
+        "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+        "Weight for lifting should not be more than 50 Kgs per man.",
+        "Safety Training on Material handling"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950",
+    "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948.",
+    "Section 32 of Factories act 1948 for means to access."
+  ],
+  "other_requirements": [
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guide lines For Iron & Steel Industry(Permit to Work Operation &",
+    "Maintenance SG-04)",
+    "Risk assessment  :",
+    "Risk control action plan :",
+    "For hazards 1, 2 and 3:",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH  & S Opportunities:",
+    "Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines.",
+    "Opportunity against Hazard No: 2: Improvement of Skills and Competence.",
+    "Opportunity against Hazard No: 3:  Safe working Environment."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1, 2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH  & S Opportunities:\nOpportunity against Hazard No: 1: Improvement of awareness about safety guidelines.\nOpportunity against Hazard No: 2: Improvement of Skills and Competence.\nOpportunity against Hazard No: 3:  Safe working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable legal and other requirements :\nNo adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948.\nSection 32 of Factories act 1948 for means to access.\nOther Requirements:\nSafety Guide lines For Iron & Steel Industry(Permit to Work Operation &\nMaintenance SG-04)\nRisk assessment  :\nRisk control action plan :\nFor hazards 1, 2 and 3:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH  & S Opportunities:\nOpportunity against Hazard No: 1: Improvement of awareness about safety guidelines.\nOpportunity against Hazard No: 2: Improvement of Skills and Competence.\nOpportunity against Hazard No: 3:  Safe working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Shutdown/ Work permit as applicable is to be taken.",
+      "text_raw": "Shutdown/ Work permit as applicable is to be taken."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Usage of PPEs like dust masks, etc",
+      "text_raw": "Usage of PPEs like dust masks, etc"
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of proper tools/ tackles for the required job",
+      "text_raw": "Use of proper tools/ tackles for the required job"
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+      "text_raw": "Use of proper tools / tackles for lifting of equipment, instruments, etc"
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Weight for lifting should not be more than 50 Kgs per man.",
+      "text_raw": "Weight for lifting should not be more than 50 Kgs per man."
+    },
+    {
+      "id": "C2d",
+      "hazard_no": "2",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Safety Training on Material handling",
+      "text_raw": "Safety Training on Material handling"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act –1948."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "Section 32 of Factories act 1948 for means to access."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guide lines For Iron & Steel Industry(Permit to Work Operation &"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Maintenance SG-04)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk assessment  :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "Risk control action plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "For hazards 1, 2 and 3:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "OH  & S Opportunities:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No: 1: Improvement of awareness about safety guidelines."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Opportunity against Hazard No: 2: Improvement of Skills and Competence."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 12",
+      "text": "Opportunity against Hazard No: 3:  Safe working Environment."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_6\\QSHE-H-C&I-G-06.docx"
+}

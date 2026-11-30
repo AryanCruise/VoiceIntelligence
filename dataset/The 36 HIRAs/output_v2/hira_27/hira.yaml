@@ -1,0 +1,217 @@
+hira:
+  id: hira_27
+  ref: QSHE-H-C&I-G-27
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN MOVING EQUIPMENTS LIKE RECLAIMERS AND STACKERS
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-27) covers: Maintenance / Replacement of field instruments in Moving
+      Equipments like Stackers and Reclaimers in RMHP and Sinter Plant It applies to missing, for Instrumentation
+      Employees & Contract workmen.. Main hazards assessed: Surrounding  rotating / running equipment/Machinery
+      (Fatal / Fracture / Cut or other physical injury); Heat Due to Lubrication Oil (Burns); Exposure
+      to High pressure liquid (Physical injury to body parts); Slip & Fall (Muscle Pull, Sprain, cut injury,
+      fracture.). The document''s risk conclusion is that listed risks are addressed by the existing controls
+      as stated in the action plan.'
+    activity: Maintenance / Replacement of field instruments in Moving Equipments like Stackers and Reclaimers
+      in RMHP and Sinter Plant
+    scope: missing
+    people_at_risk: Instrumentation Employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T13
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Surrounding  rotating / running equipment/Machinery
+    harm: Fatal / Fracture / Cut or other physical injury
+    explanation: In this job (Maintenance / Replacement of field instruments in Moving Equipments like
+      Stackers and Reclaimers in RMHP and Sinter Plan), the situation 'Surrounding  rotating / running
+      equipment/Machinery' can lead to 'Fatal / Fracture / Cut or other physical injury'. The HIRA lists
+      controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Heat Due to Lubrication Oil
+    harm: Burns
+    explanation: In this job (Maintenance / Replacement of field instruments in Moving Equipments like
+      Stackers and Reclaimers in RMHP and Sinter Plan), the situation 'Heat Due to Lubrication Oil' can
+      lead to 'Burns'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Exposure to High pressure liquid
+    harm: Physical injury to body parts
+    explanation: In this job (Maintenance / Replacement of field instruments in Moving Equipments like
+      Stackers and Reclaimers in RMHP and Sinter Plan), the situation 'Exposure to High pressure liquid'
+      can lead to 'Physical injury to body parts'. The HIRA lists controls against this outcome; follow
+      those controls as written.
+    controls:
+    - C3a
+    - C3b
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H4
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Muscle Pull, Sprain, cut injury, fracture.
+    explanation: In this job (Maintenance / Replacement of field instruments in Moving Equipments like
+      Stackers and Reclaimers in RMHP and Sinter Plan), the situation 'Slip & Fall' can lead to 'Muscle
+      Pull, Sprain, cut injury, fracture.'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C4a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Use of PPEs
+    explanation: 'This control requires: Use of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Hand rails to be held while climbing up/down staircases/ ladders.
+    explanation: 'This control requires: Hand rails to be held while climbing up/down staircases/ ladders.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Observe the surroundings for running equipment before climbing up and down the equipment.
+    explanation: 'This control requires: Observe the surroundings for running equipment before climbing
+      up and down the equipment. It reduces the chance that the linked hazard harms someone during the
+      job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: a.   Usage of PPEs like gloves, Safety Shoes etc
+    explanation: 'This control requires: a.   Usage of PPEs like gloves, Safety Shoes etc. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: a.   Isolation from high pressure line and depressurization before
+    explanation: 'This control requires: a.   Isolation from high pressure line and depressurization before.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3b
+    hazard: H3
+    source_ref: 6.0 b
+    text: Work.
+    explanation: 'This control requires: Work. It reduces the chance that the linked hazard harms someone
+      during the job.'
+  - id: C4a
+    hazard: H4
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Rule 61 E of AP factories rule 1950 for PPE.
+    source_ref: 7.0 legal 1
+    text: Rule 61 E of AP factories rule 1950 for PPE.
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: per   the guidelines given in the MRS procedure no…
+    source_ref: 7.0 other 1
+    text: per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1, 2 ,3 and 4 :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1, 2 ,3 and 4 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk level is very  low, existing contro…
+    source_ref: 7.0 other 7
+    text: Since the risk level is very  low, existing controls are adequate and monitored.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Nil.
+    source_ref: 7.0 other 9
+    text: Nil.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1, 2 ,3 and 4 :
+
+      These risks are considered acceptable
+
+      Since the risk level is very  low, existing controls are adequate and monitored.
+
+      OH & S Opportunities :
+
+      Nil.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Approver/revision
+  - Full procedure
+  - Zone list
+  - Headcounts
+  - Blank means zero or not recorded
+  - Site specifics
+  - Owner/verification
+  - Controlled copies
+  - Acceptance authority
+  - Scale definitions
+  - Site procedure detail

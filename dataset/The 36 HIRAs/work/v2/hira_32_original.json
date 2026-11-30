@@ -1,0 +1,331 @@
+{
+  "source_file": "QSHE-H-C&I-G-32.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-32",
+    "title": "MAINTENANCE OF CRANE  WEIGHING SYSTEMS",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing and crane overload weighing systems. This includes calibration, replacement of load cells and handling of calibration weights, maintenance of giant displays, ground station transmission system etc."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": ":"
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of Injuries | -----------\n4.3 | Causes | ----------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Exposure to Dust | Injury/ill-health: Irritation of eyes, nose, throat\nHazard 2: Material handling | Injury/ill-health: Cut injury, crush injury, muscle pull and sprains\nHazard 3: Slip & Fall | Injury/ill-health: Sprain, cut injury, fracture\nHazard 4: Contact with live equipment | Injury/ill-health: Electric shock / flash over /"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Shutdown/ Work permit as applicable is to be taken.\nHazard 1, control 3: Usage of PPEs like dust masks, etc\nHazard 2, control 1: Use of proper tools/ tackles for the required job\nHazard 2, control 2: Use of proper tools / tackles for lifting of equipment, instruments, etc\nHazard 2, control 3: Weight for lifting should not be more than 50 Kgs per man.\nHazard 2, control 4: Safety Training on Material handling\nHazard 3, control 1: Housekeeping, Caution boards , Training on safe practice\nHazard 4, control 1: Work permit or shut down procedure\nHazard 4, control 2: ELECTRICAL SAFETY RULES, Electrical safety training.\nHazard 4, control 3: Usage of PPE’s"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act\n–1948.\nSection 32 of Factories act 1948 for means to access.\nCEA Regulations, 2010\nDesignating person(s) to operate and carry out the work on electrical lines and\napparatus.(3.1 Regulation 3 of CEA)\nHandling of electric supply lines and apparatus (3.4 Regulation 19 of CEA )\nConnection to Earth (3.11 Regulation 41 of CEA )\na)\tSafety Guide lines For Iron & Steel Industry (Electrical Safety : SG-15,Permit to Work Operation & Maintenance SG-04)\n7.0  Risk assessment :\nFor all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: missing\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 2: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 3: likelihood=missing; severity=missing; category=missing; RAL=missing\nHazard 4: likelihood=missing; severity=missing; category=missing; RAL=missing"
+    }
+  },
+  "activity": "Maintenance / Replacement of instrument installations in crane hot metal/steel ladle weighing and crane overload weighing systems. This includes calibration, replacement of load cells and handling of calibration weights, maintenance of giant displays, ground station transmission system etc.",
+  "scope": "missing",
+  "personnel_at_risk": ":",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of Injuries | -----------\n4.3 | Causes | ----------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Exposure to Dust",
+      "ill_health_injury": "Irritation of eyes, nose, throat"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Material handling",
+      "ill_health_injury": "Cut injury, crush injury, muscle pull and sprains"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, cut injury, fracture"
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Contact with live equipment",
+      "ill_health_injury": "Electric shock / flash over /"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Shutdown/ Work permit as applicable is to be taken.",
+        "Usage of PPEs like dust masks, etc"
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "Use of proper tools/ tackles for the required job",
+        "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+        "Weight for lifting should not be more than 50 Kgs per man.",
+        "Safety Training on Material handling"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Housekeeping, Caution boards , Training on safe practice"
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        "Work permit or shut down procedure",
+        "ELECTRICAL SAFETY RULES, Electrical safety training.",
+        "Usage of PPE’s"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950",
+    "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act",
+    "–1948.",
+    "Section 32 of Factories act 1948 for means to access.",
+    "CEA Regulations, 2010",
+    "Designating person(s) to operate and carry out the work on electrical lines and",
+    "apparatus.(3.1 Regulation 3 of CEA)",
+    "Handling of electric supply lines and apparatus (3.4 Regulation 19 of CEA )",
+    "Connection to Earth (3.11 Regulation 41 of CEA )"
+  ],
+  "other_requirements": [
+    "a)\tSafety Guide lines For Iron & Steel Industry (Electrical Safety : SG-15,Permit to Work Operation & Maintenance SG-04)",
+    "7.0  Risk assessment :",
+    "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+  ],
+  "risk_assessment": {
+    "action_plan": "missing",
+    "ohs_opportunities": "missing",
+    "verbatim": "missing"
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "missing",
+      "severity": "missing",
+      "risk_category": "missing",
+      "ral": "missing"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope",
+    "Standard form field missing or empty: risk_assessment",
+    "Standard form field missing or empty: risk_ratings",
+    "Hazard 5 has no dedicated controls row",
+    "Hazard 6 has no dedicated controls row",
+    "Hazard 7 has no dedicated controls row"
+  ],
+  "conversion_method": "cached",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Shutdown/ Work permit as applicable is to be taken.",
+      "text_raw": "Shutdown/ Work permit as applicable is to be taken."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Usage of PPEs like dust masks, etc",
+      "text_raw": "Usage of PPEs like dust masks, etc"
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of proper tools/ tackles for the required job",
+      "text_raw": "Use of proper tools/ tackles for the required job"
+    },
+    {
+      "id": "C2b",
+      "hazard_no": "2",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of proper tools / tackles for lifting of equipment, instruments, etc",
+      "text_raw": "Use of proper tools / tackles for lifting of equipment, instruments, etc"
+    },
+    {
+      "id": "C2c",
+      "hazard_no": "2",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Weight for lifting should not be more than 50 Kgs per man.",
+      "text_raw": "Weight for lifting should not be more than 50 Kgs per man."
+    },
+    {
+      "id": "C2d",
+      "hazard_no": "2",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Safety Training on Material handling",
+      "text_raw": "Safety Training on Material handling"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": "Housekeeping, Caution boards , Training on safe practice"
+    },
+    {
+      "id": "C4a",
+      "hazard_no": "4",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Work permit or shut down procedure",
+      "text_raw": "Work permit or shut down procedure"
+    },
+    {
+      "id": "C4b",
+      "hazard_no": "4",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "ELECTRICAL SAFETY RULES, Electrical safety training.",
+      "text_raw": "ELECTRICAL SAFETY RULES, Electrical safety training."
+    },
+    {
+      "id": "C4c",
+      "hazard_no": "4",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Usage of PPE’s",
+      "text_raw": "Usage of PPE’s"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a),The Factories Act"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "–1948."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 4",
+      "text": "Section 32 of Factories act 1948 for means to access."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 5",
+      "text": "CEA Regulations, 2010"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 6",
+      "text": "Designating person(s) to operate and carry out the work on electrical lines and"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 7",
+      "text": "apparatus.(3.1 Regulation 3 of CEA)"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 8",
+      "text": "Handling of electric supply lines and apparatus (3.4 Regulation 19 of CEA )"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 9",
+      "text": "Connection to Earth (3.11 Regulation 41 of CEA )"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 a)",
+      "text": "a)\tSafety Guide lines For Iron & Steel Industry (Electrical Safety : SG-15,Permit to Work Operation & Maintenance SG-04)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "7.0  Risk assessment :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_32\\QSHE-H-C&I-G-32.docx"
+}

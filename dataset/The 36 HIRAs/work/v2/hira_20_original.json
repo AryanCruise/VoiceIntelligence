@@ -1,0 +1,167 @@
+{
+  "source_file": "QSHE-H-C&I-G-20.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-20",
+    "title": "MAINTENANCE OF HOOK READING SYSTEM",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance of hook reading system."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "missing"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------------------\n4.2 | Causes | -------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Slip and fall. | Injury/ill-health: Cuts, muscle pull, fracture and sprains"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before start of the job.\nHazard 1, control 2: Hand rails to be used.\nHazard 1, control 3: Good housekeeping.\nHazard 1, control 4: Usage of PPEs\nHazard 1, control 5: Use of proper Ladder"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Section 32 of Factories act 1948 for access/approach.\nSafety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,  PPE Management- SG 18)\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S opportunities:\nOpportunity against Hazard No1: Safe working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance of hook reading system.",
+  "scope": "missing",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "Causes",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | -------------------\n4.2 | Causes | -------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Slip and fall.",
+      "ill_health_injury": "Cuts, muscle pull, fracture and sprains"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before start of the job.",
+        "Hand rails to be used.",
+        "Good housekeeping.",
+        "Usage of PPEs",
+        "Use of proper Ladder"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Section 32 of Factories act 1948 for access/approach."
+  ],
+  "other_requirements": [
+    "Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,  PPE Management- SG 18)",
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S opportunities:\nOpportunity against Hazard No1: Safe working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Risk Assessment:\nRisk Control Action Plan :\nFor hazards 1:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S opportunities:\nOpportunity against Hazard No1: Safe working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [
+    "Standard form field missing or empty: scope"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before start of the job.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before start of the job."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Hand rails to be used.",
+      "text_raw": "Hand rails to be used."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Good housekeeping.",
+      "text_raw": "Good housekeeping."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Usage of PPEs",
+      "text_raw": "Usage of PPEs"
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Use of proper Ladder",
+      "text_raw": "Use of proper Ladder"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Section 32 of Factories act 1948 for access/approach."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "Safety Guidelines for Iron & Steel Industry (Permit to Work operation and Maintenance SG-04,  PPE Management- SG 18)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_20\\QSHE-H-C&I-G-20.docx"
+}

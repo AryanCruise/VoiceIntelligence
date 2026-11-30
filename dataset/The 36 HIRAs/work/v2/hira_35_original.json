@@ -1,0 +1,109 @@
+{
+  "source_file": "QSHE-H-C&I-G-35.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-35",
+    "title": "MAINTENANCE OF FIELD INSTRUMENTS IN FEEDER FLOOR AREA OF BOILER’S WITH EXPOSURE TO DUST AND FLUE GAS",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers, Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all zones of the plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Instrumentation dept. employees & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 with injury: missing; without injury: missing; total: missing\n4.2 Nature of injuries: missing\n4.3 Causes: missing"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "missing"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "missing"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Section 36 of factories act 1948 for dangerous fumes and gases.\na)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)\na)\tSafety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)\nFor all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\n9.0OH & S Opportunities :\nNil\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "missing"
+    }
+  },
+  "activity": "Maintenance / Replacement of instruments like Hot Air Gate’s, Cold Air Gate’s, Hot Air Dampers, Cold Air Dampers, Limit Switches in feeder floor of all Boiler’s.",
+  "scope": "all zones of the plant",
+  "personnel_at_risk": "Instrumentation dept. employees & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "missing",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "missing"
+  },
+  "hazard_identification": [],
+  "existing_controls": [],
+  "legal_requirements": [
+    "Section 36 of factories act 1948 for dangerous fumes and gases."
+  ],
+  "other_requirements": [
+    "a)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)",
+    "a)\tSafety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)",
+    "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\n9.0OH & S Opportunities :\nNil",
+    "ohs_opportunities": "missing",
+    "verbatim": "7.0Risk Assessment:\nRisk Control Action Plan :\nFor hazards 1 and 2 and 3 :\nThese risks are considered acceptable\nSince the risk level is very low, existing controls are adequate and monitored.\n9.0OH & S Opportunities :\nNil"
+  },
+  "risk_ratings": [],
+  "deviations": [
+    "Standard form field missing or empty: hazard_identification",
+    "Standard form field missing or empty: existing_controls",
+    "Standard form field missing or empty: risk_ratings"
+  ],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Section 36 of factories act 1948 for dangerous fumes and gases."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 a)",
+      "text": "a)Safety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 a)",
+      "text": "a)\tSafety Guidelines for Iron & Steel Industry (Handling of Fuel Gases : SG-21, PPE Management – SG 18,  Fire Safety – SG 16)"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "For all the above hazards, Safety aspects including behavioral safety aspects are discussed as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_35\\QSHE-H-C&I-G-35.docx"
+}

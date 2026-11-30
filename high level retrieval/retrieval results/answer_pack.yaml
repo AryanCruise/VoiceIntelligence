@@ -1,0 +1,18 @@
+query: what is on the cafeteria lunch menu today vegetarian specials
+matches: false
+settings:
+  vector_top_k: 5
+  reranker: fake/token-overlap
+  threshold: 0.55
+  units_scored: 185
+  units_passed: 0
+results: []
+omitted:
+  below_threshold_units: 185
+  truncated_units: 0
+  retrieved_hiras_without_matches:
+  - hira_14
+  - hira_2
+  - hira_17
+  - hira_30
+  - hira_31

@@ -1,0 +1,357 @@
+terms:
+- id: T01
+  key: rinl-vsp
+  name: RINL - VSP
+  aliases:
+  - RINL
+  - VSP
+  - Rashtriya Ispat Nigam Limited
+  - Visakhapatnam Steel Plant
+  - Vizag Steel
+  kind: system
+  meaning: RINL (Rashtriya Ispat Nigam Limited) is the company that owns Visakhapatnam Steel Plant (VSP),
+    a shore-based integrated steel plant in Andhra Pradesh.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs:
+  - T01
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+- id: T02
+  key: integrated-steel-plant
+  name: integrated steel plant
+  aliases:
+  - ISP
+  - shore-based integrated steel plant
+  kind: system
+  meaning: An integrated steel plant makes iron and steel on one site through linked process units from
+    raw materials to finished steel products.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel (RINL brief)
+  explanation: Integrated works typically share by-product fuel gases between units. This HIRA sits in
+    that plant-wide gas and instrumentation setting.
+- id: T03
+  key: instrumentation-department
+  name: Instrumentation Department
+  aliases:
+  - Instrumentation department
+  - Instrumentation department employees
+  kind: role
+  meaning: Instrumentation Department appears in this HIRA. It is treated as plant-internal or unconfirmed
+    in this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T04
+  key: hira
+  name: HIRA
+  aliases:
+  - Hazard Identification and Risk Assessment
+  - hazard identification and assessment of risks and opportunities
+  - QSHE-P
+  - MRS-01
+  - SG-16
+  - QSHE-H
+  - SMS
+  kind: method
+  meaning: 'HIRA means hazard identification and risk assessment: a structured record of hazards, controls
+    and risk ratings for an activity.'
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/21 HIRA reference
+- id: T05
+  key: contract-workman
+  name: contract workman
+  aliases:
+  - contract workmen
+  - contractor worker
+  kind: role
+  meaning: A contract workman is a worker engaged through a contractor rather than as a direct employee
+    of the plant.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+    publisher: Ministry of Steel RINL brief (workforce context)
+- id: T06
+  key: competent-authority
+  name: competent authority
+  aliases:
+  - competent  authority
+  kind: role
+  meaning: competent authority appears in this HIRA. It is treated as plant-internal or unconfirmed in
+    this run; only the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T07
+  key: personal-protective-equipment
+  name: personal protective equipment
+  aliases:
+  - PPE
+  - PPEs
+  kind: control
+  meaning: Personal protective equipment is clothing or equipment worn to protect a worker from a hazard
+    when other controls are not enough on their own.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG/18
+- id: T08
+  key: ral
+  name: RAL
+  aliases:
+  - RAL - 4
+  - risk assessment level
+  kind: acronym
+  meaning: RAL appears in this HIRA. It is treated as plant-internal or unconfirmed in this run; only
+    the HIRA wording is relied on.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T09
+  key: occupational-health-and-safety
+  name: occupational health and safety
+  aliases:
+  - OH&S
+  - OHS
+  kind: acronym
+  meaning: Occupational health and safety (OH&S) means protecting workers from work-related injury and
+    ill-health.
+  role_here: Appears in the organisational or document context of hira_33.
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel safety guidelines page
+- id: T10
+  key: field-instrument
+  name: field instrument
+  aliases:
+  - field instruments
+  - different field instruments
+  kind: equipment
+  meaning: A field instrument is a measuring or sensing device installed on plant equipment or piping,
+    away from the control room.
+  role_here: 'The activity is about field instruments: Maintenance of Slag Detection System.'
+  used_in:
+  - context
+  needs: []
+  sources:
+  - url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+    publisher: Yokogawa
+- id: T11
+  key: factories-act-second-schedule
+  name: Factories Act Second Schedule
+  aliases:
+  - '1'
+  - second Schedule
+  - Schedule II
+  - Second Schedule of the Factories Act 1948
+  kind: standard
+  meaning: The Second Schedule to the Factories Act 1948 lists permissible workplace air concentrations
+    for chemical substances, including carbon monoxide.
+  role_here: 'Hazard situation in H1: 1 leading to Inhaling of Particulate matter (Dusts).'
+  used_in:
+  - H1
+  needs:
+  - T13
+  - T16
+  sources:
+  - url: https://mynation.net/laws/bare-acts/factoriesact/fac-sch2.htm
+    publisher: Schedule II text
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T12
+  key: sg-21-fuel-gases
+  name: SG-21 Handling of Fuel Gases
+  aliases:
+  - '2'
+  - SG-21
+  - SG/21
+  - Handling of Fuel Gases
+  kind: standard
+  meaning: SG/21 is the Ministry of Steel safety guideline on handling fuel gases in the iron and steel
+    sector, effective 14 October 2019. It also covers liquefied petroleum gas (LPG) and propane.
+  role_here: 'Hazard situation in H2: 2 leading to Contact with Metal Splashes / Slag Splashes/Flames.'
+  used_in:
+  - H2
+  needs:
+  - T09
+  - T10
+  - T11
+  - T12
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel guidelines page
+- id: T13
+  key: factories-act-section-36
+  name: Factories Act Section 36
+  aliases:
+  - '3'
+  - Section 36 of factories act 1948
+  kind: standard
+  meaning: Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined
+    spaces, including testing or breathing apparatus before entry.
+  role_here: 'Hazard situation in H3: 3 leading to Contact with Live wires.'
+  used_in:
+  - H3
+  needs: []
+  sources:
+  - url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+    publisher: DGFASLI Factories Act PDF
+- id: T14
+  key: slip-and-fall
+  name: slip and fall
+  aliases:
+  - Slip & Fall
+  - slip
+  - fall
+  kind: hazard
+  meaning: A slip and fall is an incident where a person loses footing or balance and falls, often causing
+    sprain, cut or fracture.
+  role_here: Slip and fall is hazard H4.
+  used_in:
+  - H4
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book (workplace safety context)
+- id: T15
+  key: ap-factories-rules-1950-rule-95
+  name: AP Factories Rules 1950 Rule 95
+  aliases:
+  - Rule 95
+  - Schedule of AP Factories Rules
+  - 1950
+  - Andhra Pradesh Factories Rules 1950
+  kind: standard
+  meaning: Rule 95 of the Andhra Pradesh Factories Rules, 1950, and its Schedule address dangerous operations
+    including high noise. High noise level is defined as 90 dB(A) or above, and factories must keep worker
+    exposure within the Schedule limits.
+  role_here: 'Cited for noise/legal: Rule 61E of AP factories rules 1950 for PPE.'
+  used_in:
+  - Rule 61E of AP factories rules 1950 for PPE
+  - legal
+  needs: []
+  sources:
+  - url: https://factories.ap.gov.in/Documents/AP_Factories_Rules_1950.pdf
+    publisher: Government of Andhra Pradesh
+- id: T16
+  key: qshe
+  name: QSHE
+  aliases:
+  - QSHE-P-S-MRS-01
+  - QSHE document prefix
+  kind: acronym
+  meaning: QSHE-P-S-MRS-01 appears in this HIRA. It is treated as plant-internal or unconfirmed in this
+    run; only the HIRA wording is relied on.
+  role_here: 'Plant procedure cited: QSHE-P-S-MRS-01.'
+  used_in:
+  - For all the above hazards, Safety aspects includin…
+  - legal
+  needs: []
+  sources: []
+- id: T17
+  key: sg-18-ppe
+  name: SG-18 PPE Management
+  aliases:
+  - SG-18
+  - SG/18
+  - Management & use of PPEs
+  kind: standard
+  meaning: SG/18 is the Ministry of Steel safety guideline on personal protective equipment management
+    for the iron and steel sector, effective 14 October 2019.
+  role_here: Cited as SG-16.
+  used_in:
+  - SG-16
+  - legal
+  needs: []
+  sources:
+  - url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+    publisher: Ministry of Steel SG book
+  - url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+    publisher: Ministry of Steel guidelines page
+- id: T18
+  key: hazard-2
+  name: Hazard 2
+  aliases:
+  - Hand/tool injury (inferred hazard 2)
+  - Material handling (inferred from controls hazard 2)
+  - Hazard 2
+  kind: hazard
+  meaning: Hazard 2 is named in this HIRA. Details beyond the HIRA wording were not confirmed from a public
+    source in this run; treat plant-specific meaning as not stated.
+  role_here: Reusable concept from prior pack, used in hira_33.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T19
+  key: hazard-3
+  name: Hazard 3
+  aliases:
+  - Electrical hazard (hazard 3 controls)
+  - Hazard 3
+  kind: hazard
+  meaning: Hazard 3 is named in this HIRA. Details beyond the HIRA wording were not confirmed from a public
+    source in this run; treat plant-specific meaning as not stated.
+  role_here: Reusable concept from prior pack, used in hira_33.
+  used_in:
+  - context
+  needs: []
+  sources: []
+- id: T20
+  key: c-and-i
+  name: C&I
+  aliases:
+  - C and I
+  - control and instrumentation
+  kind: acronym
+  meaning: C&I appears in the middle of this document reference string. The HIRA does not expand it; it
+    is treated here as plant-internal labelling linked to instrumentation documents.
+  role_here: Reusable concept from prior pack, used in hira_33.
+  used_in:
+  - context
+  needs:
+  - T21
+  sources: []
+- id: T21
+  key: process-fluid
+  name: process fluid
+  aliases:
+  - process fluid
+  kind: substance
+  meaning: process fluid is named in this HIRA. Details beyond the HIRA wording were not confirmed from
+    a public source in this run; treat plant-specific meaning as not stated.
+  role_here: Process fluid or media associated with the instruments in this HIRA; specific media named
+    only where the HIRA states them.
+  used_in:
+  - context
+  needs: []
+  sources: []

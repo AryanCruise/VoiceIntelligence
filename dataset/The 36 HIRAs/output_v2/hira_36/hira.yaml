@@ -1,0 +1,220 @@
+hira:
+  id: hira_36
+  ref: QSHE-H-C&I-G-36
+  title: MAINTENANCE OF WEIGHING SYSTEM OF COAL CONVEYOR CC63 AND CC64 (TPP)
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-36) covers: Maintenance / Replacement / Calibration of Belt Scales
+      of Coal Conveyor CC63 and CC64 which includes handling and of calibration of Load cells, and Tachometer.
+      The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03. It applies
+      to all areas of plant, for Instrumentation employees & Contract workmen.. Main hazards assessed:
+      Exposure to dust (Irritation of eyes, nose and throat); Material handling (Cut injury, crush injury,
+      muscle pull & sprain); Slip and fall (Sprain, Cut injury, fracture). The document''s risk conclusion
+      is that listed risks are addressed by the existing controls as stated in the action plan.'
+    activity: 'Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and CC64 which
+      includes handling and of calibration of Load cells, and Tachometer. The calibration will be carried
+      out as per work procedure vide Ref: QSHE-P-Q-C&I-03.'
+    scope: all areas of plant
+    people_at_risk: Instrumentation employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T19
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Exposure to dust
+    harm: Irritation of eyes, nose and throat
+    explanation: In this job (Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor
+      CC63 and CC64 which includes handling and of cal), the situation 'Exposure to dust' can lead to
+      'Irritation of eyes, nose and throat'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: Very Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Material handling
+    harm: Cut injury, crush injury, muscle pull & sprain
+    explanation: In this job (Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor
+      CC63 and CC64 which includes handling and of cal), the situation 'Material handling' can lead to
+      'Cut injury, crush injury, muscle pull & sprain'. The HIRA lists controls against this outcome;
+      follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    rating:
+      likelihood: Very Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip and fall
+    harm: Sprain, Cut injury, fracture
+    explanation: In this job (Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor
+      CC63 and CC64 which includes handling and of cal), the situation 'Slip and fall' can lead to 'Sprain,
+      Cut injury, fracture'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Shutdown / Work permit as applicable is to be taken
+    explanation: 'This control requires: Shutdown / Work permit as applicable is to be taken. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPE’s like dust mask’s, safety goggles etc.
+    explanation: 'This control requires: Usage of PPE’s like dust mask’s, safety goggles etc. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Usage of proper tools / tackles for the required job.
+    explanation: 'This control requires: Usage of proper tools / tackles for the required job. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Usage of proper tools / tackles for lifting of equipment, Instruments etc.
+    explanation: 'This control requires: Usage of proper tools / tackles for lifting of equipment, Instruments
+      etc. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: Safety training on material handling.
+    explanation: 'This control requires: Safety training on material handling. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: a.  Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: a.  Housekeeping, Caution boards , Training on safe practice.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: 50kg and no woman more than 30kg, Excessive weight…
+    source_ref: 7.0 legal 1
+    text: 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Factories Act 1948 Section 32 of Factories act 1948 for means to access.
+    source_ref: 7.0 legal 2
+    text: d)    Section 32 of Factories act 1948 for means to access.
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: 'Activity: Maintenance / Replacement / Calibration…'
+    source_ref: 7.0 other 1
+    text: 'Activity: Maintenance / Replacement / Calibration of Belt Scales of Coal Conveyor CC63 and
+      CC64 which includes handling and of calibration of Load cells, and Tachometer. The calibration will
+      be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.This is applicable to all areas of
+      plant.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 2
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 3
+    text: Safety Guidelines for Iron & Steel Industry(Permit to work Operation and Maintenance SG-04)
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: Management  and use of PPEs (SG- 18)
+    source_ref: 7.0 other 4
+    text: Management  and use of PPEs (SG- 18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: "7.0\tRisk Assessment:"
+    source_ref: 7.0 other 5
+    text: "7.0\tRisk Assessment:"
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '8.0  Risk Control Action Plan :'
+    source_ref: 7.0 other 6
+    text: '8.0  Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1 , 2 , 3 and 4:'
+    source_ref: 7.0 other 7
+    text: 'For hazards 1 , 2 , 3 and 4:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 8
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk level is very  low, existing contro…
+    source_ref: 7.0 other 9
+    text: Since the risk level is very  low, existing controls are adequate and monitored.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '9.0 OH & S Opportunities:'
+    source_ref: 7.0 other 10
+    text: '9.0 OH & S Opportunities:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Nil.
+    source_ref: 7.0 other 11
+    text: Nil.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 , 2 , 3 and 4:
+
+      These risks are considered acceptable
+
+      Since the risk level is very  low, existing controls are adequate and monitored.
+
+      9.0 OH & S Opportunities:
+
+      Nil.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Full hazard texts for 2–4
+  - Attach procedure
+  - Confirm only CC63/CC64 vs plant-wide
+  - Training
+  - Blank meaning
+  - Dust monitoring
+  - Authoritative hazard statements
+  - Owner
+  - LOTO points
+  - PPE list
+  - Tackle certificates
+  - Any conveyor electrical rules used
+  - Who accepted
+  - Hazard 4 statement text
+  - Scale definitions
+  - Full hazard 2–4 text

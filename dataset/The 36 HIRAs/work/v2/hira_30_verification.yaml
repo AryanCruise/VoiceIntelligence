@@ -1,0 +1,104 @@
+hira: hira_30
+date: '2026-11-29'
+entries:
+- key: rinl-vsp
+  searched: RINL - VSP
+  url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+  confirmed: 'Reused/confirmed source for rinl-vsp: Ministry of Steel (RINL brief)'
+  date: '2026-11-29'
+- key: integrated-steel-plant
+  searched: integrated steel plant
+  url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+  confirmed: 'Reused/confirmed source for integrated-steel-plant: Ministry of Steel (RINL brief)'
+  date: '2026-11-29'
+- key: hira
+  searched: HIRA
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'Reused/confirmed source for hira: Ministry of Steel SG/21 HIRA reference'
+  date: '2026-11-29'
+- key: contract-workman
+  searched: contract workman
+  url: https://steel.gov.in/sites/default/files/RINL%2C%20EIL%2C%20BSLC%20and%20OMDC.pdf
+  confirmed: 'Reused/confirmed source for contract-workman: Ministry of Steel RINL brief (workforce context)'
+  date: '2026-11-29'
+- key: personal-protective-equipment
+  searched: personal protective equipment
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'Reused/confirmed source for personal-protective-equipment: Ministry of Steel SG/18'
+  date: '2026-11-29'
+- key: occupational-health-and-safety
+  searched: occupational health and safety
+  url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+  confirmed: 'Reused/confirmed source for occupational-health-and-safety: Ministry of Steel safety guidelines
+    page'
+  date: '2026-11-29'
+- key: field-instrument
+  searched: field instrument
+  url: https://www.yokogawa.com/pdf/provide/E/GW/IM/0000023634/0/IM01C25A01-01EN.pdf
+  confirmed: 'Reused/confirmed source for field-instrument: Yokogawa'
+  date: '2026-11-29'
+- key: high-pressure-steam
+  searched: high-pressure steam
+  url: https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/im/ilva-im-p337-04-en.ashx?rev=dbf3698c49404c5aa8343bffa48cd7ba
+  confirmed: 'Reused/confirmed source for high-pressure-steam: Spirax Sarco'
+  date: '2026-11-29'
+- key: high-pressure-steam
+  searched: high-pressure steam
+  url: https://industrialmonitordirect.com/blogs/knowledgebase/selecting-steam-isolation-valves-for-pressure-transmitters
+  confirmed: 'Reused/confirmed source for high-pressure-steam: Industrial Monitor Direct'
+  date: '2026-11-29'
+- key: factories-act-section-36
+  searched: Factories Act Section 36
+  url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  confirmed: 'Reused/confirmed source for factories-act-section-36: DGFASLI Factories Act PDF'
+  date: '2026-11-29'
+- key: factories-act-1948
+  searched: Factories Act 1948
+  url: https://dgfasli.gov.in/public/Admin/Cms/AllPdf/factories-act-1948.pdf
+  confirmed: 'Reused/confirmed source for factories-act-1948: DGFASLI Factories Act PDF'
+  date: '2026-11-29'
+- key: factories-act-1948
+  searched: Factories Act 1948
+  url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+  confirmed: 'Reused/confirmed source for factories-act-1948: Gazette of India S.O. 5321(E)'
+  date: '2026-11-29'
+- key: factories-act-1948
+  searched: Factories Act 1948
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+  confirmed: 'Reused/confirmed source for factories-act-1948: PIB release'
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: Occupational Safety, Health and Working Conditions Code 2020
+  url: https://egazette.gov.in/WriteReadData/2025/267884.pdf
+  confirmed: 'Reused/confirmed source for oshwc-code-2020: Gazette of India S.O. 5321(E)'
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: Occupational Safety, Health and Working Conditions Code 2020
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200433
+  confirmed: 'Reused/confirmed source for oshwc-code-2020: PIB'
+  date: '2026-11-29'
+- key: oshwc-code-2020
+  searched: Occupational Safety, Health and Working Conditions Code 2020
+  url: https://www.indiacode.nic.in/handle/123456789/22041?locale=en
+  confirmed: 'Reused/confirmed source for oshwc-code-2020: India Code'
+  date: '2026-11-29'
+- key: sg-04-permit-to-work
+  searched: SG-04 Permit to Work
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'Reused/confirmed source for sg-04-permit-to-work: Ministry of Steel'
+  date: '2026-11-29'
+- key: sg-04-permit-to-work
+  searched: SG-04 Permit to Work
+  url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+  confirmed: 'Reused/confirmed source for sg-04-permit-to-work: Ministry of Steel'
+  date: '2026-11-29'
+- key: sg-18-ppe
+  searched: SG-18 PPE Management
+  url: https://www.steel.gov.in/sites/default/files/2025-02/Safety%20Guidelines%20For%20Iron%20%26%20Steel%20Sector.pdf
+  confirmed: 'Reused/confirmed source for sg-18-ppe: Ministry of Steel SG book'
+  date: '2026-11-29'
+- key: sg-18-ppe
+  searched: SG-18 PPE Management
+  url: https://steel.gov.in/safety-guidelines-iron-steel-sector
+  confirmed: 'Reused/confirmed source for sg-18-ppe: Ministry of Steel guidelines page'
+  date: '2026-11-29'

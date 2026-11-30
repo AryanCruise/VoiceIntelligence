@@ -86,13 +86,17 @@ def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
     store = HIRAChromaStore(
         persist_dir=cfg.chroma_persist_dir,
         collection_name=cfg.chroma_collection_name,
+        in_memory=True,
     )
-    data_dir = _resolve_hira_data_dir(cfg.hira_data_dir)
-    if store.count() < 200 and data_dir.exists():
-        ingest_hiras(data_dir=data_dir, store=store)
     effective_cfg = cfg if cfg.has_active_llm_key() else cfg.model_copy(update={"llm_provider": "mock"})
     llm_client = ConfigurableLLMClient(settings=effective_cfg)
-    return HIRAOrchestrator(store=store, llm_client=llm_client)
+    return HIRAOrchestrator(
+        store=store,
+        llm_client=llm_client,
+        hlr_top_k=cfg.hlr_top_k,
+        hlr_threshold=cfg.hlr_threshold,
+        hlr_provider=cfg.hlr_provider,
+    )
 
 
 def _decode_base64_image(raw_b64: str) -> bytes:
@@ -193,8 +197,9 @@ def create_app(
                 if cfg.has_active_llm_key() and cfg.has_sarvam_key()
                 else "Key not set: running in offline local HIRA mode (set SARVAM_API_KEY in .env for live voice & LLM)"
             ),
+            "retrieval_backend": "neo4j_graph",
             "chroma_collection": cfg.chroma_collection_name,
-            "chroma_chunk_count": agent_orchestrator.store.count(),
+            "chroma_chunk_count": agent_orchestrator.store.count() if agent_orchestrator.store else 0,
         }
 
     @app.post("/voice/echo", response_model=VoiceLoopResult, tags=["voice"])

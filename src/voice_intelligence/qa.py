@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 
 from voice_intelligence.llm import ConfigurableLLMClient, ModelTier
 from voice_intelligence.logging_utils import StageTimer
+from voice_intelligence import stage_log
 from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
 
 NOT_FOUND_MESSAGE = "Not found in documents, ask your supervisor."
@@ -77,46 +78,6 @@ _QUERY_STOPWORDS = frozenset(
         "with",
         "work",
         "worker",
-        "aahe",
-        "aahet",
-        "agar",
-        "ahe",
-        "ani",
-        "aur",
-        "batao",
-        "bhai",
-        "chahiye",
-        "hai",
-        "hain",
-        "ho",
-        "hona",
-        "ka",
-        "kaise",
-        "kar",
-        "karna",
-        "karte",
-        "kay",
-        "ke",
-        "ki",
-        "kiti",
-        "kitna",
-        "kitne",
-        "ko",
-        "konte",
-        "kya",
-        "lagana",
-        "lena",
-        "liye",
-        "madhe",
-        "mein",
-        "mujhe",
-        "par",
-        "pe",
-        "sakta",
-        "sathi",
-        "se",
-        "toh",
-        "waqt",
     }
 )
 
@@ -136,23 +97,58 @@ GROUNDED_SYSTEM_PROMPT = (
     "Follow hira_agent_schema.yaml rules strictly:\n"
     "- R1 Provenance: Every answer MUST include citations in the citations array.\n"
     "- R3 No Inferences as Fact: Never state inferences or external assumptions as plant facts.\n"
-    "- R4 & R6 Boundary / Missing Info: Answer ONLY from [VERBATIM HIRA CHUNKS]. If the answer is listed under "
-    "unprovided Part B gaps, is 'missing', or is not explicitly present in the chunks, set found=false and "
+    "- R4 & R6 Boundary / Missing Info: Answer ONLY from [HIGH-LEVEL HIRA ANSWER PACK — VERBATIM] and "
+    "[VERBATIM HIRA CHUNKS]. If the asked fact is not explicitly present there, set found=false and "
     f'answer_en="{NOT_FOUND_MESSAGE}".\n'
     "- R5 Safety Verbatim: Quote all safety numbers, exposure limits, durations, units (e.g. 50 ppm, 15 minutes), "
     "and standard codes (e.g. SG-21, SG-18) verbatim without rounding or altering.\n"
     "- R7 No Re-rating: Report stored risk ratings and RAL values (e.g. RAL - 4) verbatim; never re-rate.\n"
     "- Spoken Conciseness: Keep answer_en to 1-2 short, clear sentences (under 35 words) suitable for voice playback; "
-    "put full section titles in the citations array rather than repeating long section titles inside answer_en.\n\n"
+    "put full section titles in the citations array rather than repeating long section titles inside answer_en.\n"
+    "- Citation doc_id: use the pack Document ID exactly as shown on chunks (e.g. hira_1). "
+    "You may also use the document ref (e.g. QSHE-H-C&I-G-01) if it appears in the pack.\n\n"
     "Respond ONLY with a valid JSON object matching this exact schema:\n"
     "{\n"
     '  "found": true,\n'
     '  "answer_en": "Short 1-2 sentence spoken answer quoting verbatim limits/controls and the Document ID.",\n'
     '  "citations": [\n'
-    '    {"doc_id": "QSHE-H-C&I-G-01", "section": "Section name", "quote": "Exact verbatim quote from chunk"}\n'
+    '    {"doc_id": "hira_1", "section": "legal|control|hazard|term", "quote": "Exact verbatim quote from pack/chunk"}\n'
     "  ]\n"
     "}"
 )
+
+
+def expand_valid_doc_ids(chunks: list[RetrievedChunk]) -> set[str]:
+    ids: set[str] = set()
+    for c in chunks:
+        did = (c.doc_id or "").strip()
+        if not did:
+            continue
+        ids.add(did)
+        ids.add(did.upper())
+        m = re.match(r"^hira_(\d+)$", did, flags=re.IGNORECASE)
+        if m:
+            qshe = f"QSHE-H-C&I-G-{int(m.group(1)):02d}"
+            ids.add(qshe)
+            ids.add(qshe.upper())
+    return ids
+
+
+def normalize_citation_doc_id(doc_id: str, chunks: list[RetrievedChunk]) -> str:
+    raw = (doc_id or "").strip()
+    chunk_ids = {(c.doc_id or "").strip() for c in chunks}
+    if raw in chunk_ids:
+        return raw
+    m = re.search(r"QSHE-H-C&I-G-(\d{1,2})", raw, flags=re.IGNORECASE)
+    if m:
+        num = int(m.group(1))
+        candidate = f"hira_{num}"
+        if candidate in chunk_ids:
+            return candidate
+        for cid in chunk_ids:
+            if re.match(rf"^hira_0*{num}$", cid, flags=re.IGNORECASE):
+                return cid
+    return raw
 
 
 class Citation(BaseModel):
@@ -220,7 +216,7 @@ def is_part_b_missing_question(question: str) -> bool:
 class GroundedQAEngine:
     def __init__(
         self,
-        store: HIRAChromaStore,
+        store: HIRAChromaStore | None,
         llm_client: ConfigurableLLMClient,
     ) -> None:
         self.store = store
@@ -231,6 +227,8 @@ class GroundedQAEngine:
         question: str,
         top_k: int = 4,
     ) -> list[RetrievedChunk]:
+        if self.store is None:
+            return []
         target_doc_id = extract_target_doc_id(question)
         candidates = self.store.query(
             query_text=question,
@@ -275,13 +273,21 @@ class GroundedQAEngine:
 
         return top_chunks
 
-    def build_user_prompt(self, question: str, chunks: list[RetrievedChunk]) -> str:
+    def build_user_prompt(
+        self,
+        question: str,
+        chunks: list[RetrievedChunk],
+        *,
+        pack_yaml: str | None = None,
+    ) -> str:
         blocks: list[str] = [
             "[STATIC SCHEMA & VERIFICATION INSTRUCTIONS]\n"
             "Output valid JSON with keys: found (bool), answer_en (string), citations (list of {doc_id, section, quote}).\n"
             "Preserve all numbers, units, standard codes (SG-*, RAL-*), and HIRA document IDs (QSHE-*) verbatim.\n",
-            "[VERBATIM HIRA CHUNKS]",
         ]
+        if pack_yaml:
+            blocks.append("[HIGH-LEVEL HIRA ANSWER PACK — VERBATIM]\n" + pack_yaml)
+        blocks.append("[VERBATIM HIRA CHUNKS]")
         for idx, chunk in enumerate(chunks, start=1):
             blocks.append(
                 f"--- Chunk {idx} ---\n"
@@ -300,10 +306,36 @@ class GroundedQAEngine:
         tier: ModelTier = "fast",
         agent_path: Literal["fast", "reasoner"] = "fast",
         timings: dict[str, float] | None = None,
+        *,
+        pack_yaml: str | None = None,
+        from_graph_pack: bool = False,
     ) -> GroundedAnswer:
         active_timings = timings if timings is not None else {}
 
+        stage_log.stage(
+            "qa_answer_from_chunks_input",
+            question=question,
+            agent_path=agent_path,
+            tier=tier,
+            from_graph_pack=from_graph_pack,
+            n_chunks=len(chunks),
+            chunk_ids=[c.chunk_id for c in chunks],
+            chunk_doc_ids=[c.doc_id for c in chunks],
+            pack_yaml_chars=len(pack_yaml or ""),
+            part_b_missing_flag=is_part_b_missing_question(question),
+        )
+
         if is_part_b_missing_question(question) or not chunks:
+            reason = (
+                "part_b_missing_question"
+                if is_part_b_missing_question(question)
+                else "no_chunks"
+            )
+            stage_log.stage(
+                "qa_early_not_found",
+                reason=reason,
+                verification_reason="unprovided_or_no_matching_chunks",
+            )
             return GroundedAnswer(
                 question=question,
                 found=False,
@@ -315,20 +347,32 @@ class GroundedQAEngine:
                 timings_ms=active_timings,
             )
 
-        best_overlap = max(compute_lexical_overlap(question, c.text) for c in chunks)
-        if best_overlap < 0.12 and extract_target_doc_id(question) is None:
-            return GroundedAnswer(
-                question=question,
-                found=False,
-                answer_en=NOT_FOUND_MESSAGE,
-                citations=[],
-                agent_path=agent_path,
-                verified=True,
-                verification_reason="below_lexical_relevance_threshold",
-                timings_ms=active_timings,
-            )
+        if not from_graph_pack:
+            best_overlap = max(compute_lexical_overlap(question, c.text) for c in chunks)
+            if best_overlap < 0.15 and extract_target_doc_id(question) is None:
+                stage_log.stage(
+                    "qa_early_not_found",
+                    reason="below_lexical_relevance_threshold",
+                    best_overlap=best_overlap,
+                )
+                return GroundedAnswer(
+                    question=question,
+                    found=False,
+                    answer_en=NOT_FOUND_MESSAGE,
+                    citations=[],
+                    agent_path=agent_path,
+                    verified=True,
+                    verification_reason="below_lexical_relevance_threshold",
+                    timings_ms=active_timings,
+                )
 
-        user_prompt = self.build_user_prompt(question, chunks)
+        user_prompt = self.build_user_prompt(question, chunks, pack_yaml=pack_yaml)
+        stage_log.stage(
+            "qa_llm_prompt",
+            system_prompt_preview=GROUNDED_SYSTEM_PROMPT[:500] + "...",
+            user_prompt_chars=len(user_prompt),
+            user_prompt=user_prompt,
+        )
         with StageTimer("llm_generate", timings=active_timings):
             raw_json: dict[str, Any] = self.llm_client.generate_json(
                 system_prompt=GROUNDED_SYSTEM_PROMPT,
@@ -336,21 +380,30 @@ class GroundedQAEngine:
                 tier=tier,
             )
 
+        stage_log.stage("qa_llm_raw_json", raw_json=raw_json)
+
         found = bool(raw_json.get("found", False))
         answer_en = str(raw_json.get("answer_en") or "").strip()
         raw_citations = raw_json.get("citations") or []
 
         citations: list[Citation] = []
-        valid_doc_ids = {c.doc_id.upper() for c in chunks}
+        valid_doc_ids = expand_valid_doc_ids(chunks)
+        rejected_citations: list[dict[str, Any]] = []
         for item in raw_citations:
             if isinstance(item, dict):
-                c_doc_raw = str(item.get("doc_id") or "").strip().upper()
-                doc_match = _DOC_ID_RE.search(c_doc_raw)
-                c_doc = doc_match.group(1).upper() if doc_match else c_doc_raw
+                c_doc_raw = str(item.get("doc_id") or "").strip()
+                c_doc = normalize_citation_doc_id(c_doc_raw, chunks)
                 c_sec = str(item.get("section") or "").strip()
                 c_quote = str(item.get("quote") or "").strip()
-                if c_doc in valid_doc_ids and c_sec:
-                    citations.append(Citation(doc_id=c_doc, section=c_sec, quote=c_quote or c_sec))
+                if c_doc in valid_doc_ids or c_doc.upper() in {v.upper() for v in valid_doc_ids}:
+                    canon = normalize_citation_doc_id(c_doc, chunks)
+                    citations.append(
+                        Citation(doc_id=canon, section=c_sec or "pack", quote=c_quote or c_sec)
+                    )
+                else:
+                    rejected_citations.append(
+                        {"raw_doc_id": c_doc_raw, "normalized": c_doc, "section": c_sec}
+                    )
 
         if found and not citations and chunks:
             top = chunks[0]
@@ -362,7 +415,22 @@ class GroundedQAEngine:
                 )
             )
 
+        stage_log.stage(
+            "qa_citations_resolved",
+            found_flag_from_model=found,
+            answer_en=answer_en,
+            accepted_citations=[c.model_dump() for c in citations],
+            rejected_citations=rejected_citations,
+            valid_doc_ids=sorted(valid_doc_ids),
+        )
+
         if not found or not answer_en or NOT_FOUND_MESSAGE.lower() in answer_en.lower():
+            stage_log.stage(
+                "qa_model_reported_not_found",
+                found=found,
+                answer_en=answer_en,
+                verification_reason="model_reported_not_found",
+            )
             return GroundedAnswer(
                 question=question,
                 found=False,
@@ -374,16 +442,18 @@ class GroundedQAEngine:
                 timings_ms=active_timings,
             )
 
-        return GroundedAnswer(
+        out = GroundedAnswer(
             question=question,
             found=True,
             answer_en=answer_en,
             citations=citations,
             agent_path=agent_path,
             verified=True,
-            verification_reason="verified",
+            verification_reason="draft_before_verifier",
             timings_ms=active_timings,
         )
+        stage_log.stage("qa_draft_ready", draft=out.model_dump())
+        return out
 
     def ask(self, question: str, top_k: int = 4) -> GroundedAnswer:
         timings: dict[str, float] = {}

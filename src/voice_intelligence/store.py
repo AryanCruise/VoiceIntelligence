@@ -1,13 +1,12 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import math
 import re
 from pathlib import Path
 from typing import Any, Sequence
 
-import chromadb
-from chromadb.api.types import Documents, EmbeddingFunction, Embeddings
 from pydantic import BaseModel, Field
 
 from voice_intelligence.chunking import HIRAChunk
@@ -49,7 +48,7 @@ _STOPWORDS = frozenset(
 )
 
 
-class LocalHashEmbeddingFunction(EmbeddingFunction[Documents]):
+class LocalHashEmbeddingFunction:
     def __init__(self, dim: int = 512) -> None:
         self.dim = dim
 
@@ -96,7 +95,7 @@ class LocalHashEmbeddingFunction(EmbeddingFunction[Documents]):
             vec = [v / norm for v in vec]
         return vec
 
-    def __call__(self, input: Documents) -> Embeddings:
+    def __call__(self, input: Sequence[str]) -> list[list[float]]:
         return [self._embed_text(doc) for doc in input]
 
 
@@ -123,43 +122,48 @@ class HIRAChromaStore:
         self.collection_name = collection_name
         self.in_memory = in_memory
         self._embed_fn = LocalHashEmbeddingFunction(dim=512)
+        self._records: dict[str, dict[str, Any]] = {}
+        self._persist_file = self.persist_dir / f"{self.collection_name}.json"
 
-        if in_memory:
-            self._client = chromadb.EphemeralClient()
-        else:
-            self.persist_dir.mkdir(parents=True, exist_ok=True)
-            self._client = chromadb.PersistentClient(path=str(self.persist_dir))
+        if not self.in_memory and self._persist_file.exists():
+            try:
+                loaded = json.loads(self._persist_file.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict):
+                    self._records = loaded
+            except Exception:
+                self._records = {}
 
-        self._collection = self._client.get_or_create_collection(
-            name=self.collection_name,
-            embedding_function=self._embed_fn,
-            metadata={"hnsw:space": "cosine"},
+    def _save(self) -> None:
+        if self.in_memory:
+            return
+        self.persist_dir.mkdir(parents=True, exist_ok=True)
+        self._persist_file.write_text(
+            json.dumps(self._records, ensure_ascii=False),
+            encoding="utf-8",
         )
 
     def count(self) -> int:
-        return int(self._collection.count())
+        return len(self._records)
 
     def upsert_chunks(self, chunks: Sequence[HIRAChunk], batch_size: int = 64) -> int:
         if not chunks:
             return 0
 
-        total_upserted = 0
-        for start in range(0, len(chunks), batch_size):
-            batch = chunks[start : start + batch_size]
-            self._collection.upsert(
-                ids=[c.chunk_id for c in batch],
-                documents=[c.text for c in batch],
-                metadatas=[c.to_chroma_metadata() for c in batch],
-            )
-            total_upserted += len(batch)
-
+        for c in chunks:
+            self._records[c.chunk_id] = {
+                "id": c.chunk_id,
+                "text": c.text,
+                "metadata": c.to_chroma_metadata(),
+                "vec": self._embed_fn._embed_text(c.text),
+            }
+        self._save()
         logger.info(
             "Upserted %d chunks into collection=%s (total_count=%d)",
-            total_upserted,
+            len(chunks),
             self.collection_name,
             self.count(),
         )
-        return total_upserted
+        return len(chunks)
 
     def query(
         self,
@@ -168,49 +172,37 @@ class HIRAChromaStore:
         doc_id: str | None = None,
         source_tier: str | None = None,
     ) -> list[RetrievedChunk]:
-        total = self.count()
-        if total == 0:
+        if not self._records:
             return []
 
-        where_clauses: list[dict[str, Any]] = []
-        if doc_id:
-            where_clauses.append({"doc_id": doc_id})
-        if source_tier:
-            where_clauses.append({"source_tier": source_tier})
+        q_vec = self._embed_fn._embed_text(query_text)
+        scored: list[tuple[float, dict[str, Any]]] = []
+        for rec in self._records.values():
+            meta = rec.get("metadata") or {}
+            if doc_id and str(meta.get("doc_id", "")) != doc_id:
+                continue
+            if source_tier and str(meta.get("source_tier", "")) != source_tier:
+                continue
+            r_vec = rec.get("vec") or []
+            dot = sum(a * b for a, b in zip(q_vec, r_vec))
+            dist = max(0.0, 1.0 - dot)
+            scored.append((dist, rec))
 
-        where_filter: dict[str, Any] | None = None
-        if len(where_clauses) == 1:
-            where_filter = where_clauses[0]
-        elif len(where_clauses) > 1:
-            where_filter = {"$and": where_clauses}
-
-        n_results = min(top_k, total)
-        raw = self._collection.query(
-            query_texts=[query_text],
-            n_results=n_results,
-            where=where_filter,
-        )
-
-        ids = (raw.get("ids") or [[]])[0]
-        docs = (raw.get("documents") or [[]])[0]
-        metas = (raw.get("metadatas") or [[]])[0]
-        distances = (raw.get("distances") or [[]])[0]
-
+        scored.sort(key=lambda item: item[0])
         results: list[RetrievedChunk] = []
-        for idx, chunk_id in enumerate(ids):
-            meta = metas[idx] or {}
-            dist = float(distances[idx]) if idx < len(distances) and distances[idx] is not None else 0.0
+        for dist, rec in scored[:top_k]:
+            meta = rec.get("metadata") or {}
             results.append(
                 RetrievedChunk(
-                    chunk_id=str(chunk_id),
+                    chunk_id=str(rec.get("id", "")),
                     doc_id=str(meta.get("doc_id", "")),
                     title=str(meta.get("title", "")),
                     department=str(meta.get("department", "Instrumentation Department")),
                     section=str(meta.get("section", "")),
                     source_tier=str(meta.get("source_tier", "hira_verbatim")),
                     safety_critical=bool(meta.get("safety_critical", False)),
-                    text=str(docs[idx]),
-                    distance=round(dist, 4),
+                    text=str(rec.get("text", "")),
+                    distance=round(float(dist), 4),
                 )
             )
         return results

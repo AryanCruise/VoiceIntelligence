@@ -1,0 +1,172 @@
+hira: hira_26
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Material handling
+  decision: KEEP
+  as: T11
+  key: hazards-of-material-handling
+  reason: hazard concept
+- term: Slip & Fall
+  decision: KEEP
+  as: T12
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: Injury from rotating parts of the Gauge
+  decision: ADD
+  as: T13
+  key: injury-from-rotating-parts-of-the-gauge
+  reason: hazard concept
+- term: Injury from Laser beam
+  decision: ADD
+  as: T14
+  key: injury-from-laser-beam
+  reason: hazard concept
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T15
+  key: qshe
+  reason: proc
+- term: SG-04 Permit to Work
+  decision: KEEP
+  as: T16
+  key: sg-04-permit-to-work
+  reason: sg04
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Breakdown and preventive maintenance of Profile Gauges in Rolling Mills
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K02
+  term: Profile Gauges
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K03
+  term: Rolling Mills
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Material handling
+  decision: MERGE
+  into_key: hazards-of-material-handling
+  reason: from K04
+- term: Slip & Fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: from K05
+- term: Injury from rotating parts of the Gauge
+  decision: MERGE
+  into_key: injury-from-rotating-parts-of-the-gauge
+  reason: from K06
+- term: Injury from Laser beam
+  decision: MERGE
+  into_key: injury-from-laser-beam
+  reason: from K07
+- old_id: K08
+  term: Proper tools/tackles and material handling training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K09
+  term: Housekeeping / caution boards / behavioural training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K10
+  term: Power Isolation during maintenance
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: SG-04 / SG-13 / SG-18
+  decision: KEEP
+  as: T17
+  key: sg-18-ppe
+  reason: from K11
+- old_id: K12
+  term: Laser source in profile gauge
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K13
+  term: Rotating parts / machine guarding concept
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K14
+- term: HIRA risk rating labels
+  decision: MERGE
+  into_key: hira
+  reason: from K15
+- term: Personnel roles named in HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K16
+- term: Contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K17
+- term: HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K18
+- term: Instrumentation Department
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K19
+- term: process fluid
+  decision: KEEP
+  as: T18
+  key: process-fluid
+  reason: ensure substances

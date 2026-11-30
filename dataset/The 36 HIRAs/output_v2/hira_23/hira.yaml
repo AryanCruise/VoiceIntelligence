@@ -1,0 +1,231 @@
+hira:
+  id: hira_23
+  ref: QSHE-H-C&I-G-23
+  title: IN-SITU CLEANING AND CALIBRATION OF SENSOR FOR CONCENTRATION METERS OF CWTP OF TPP BH
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-23) covers: Sensor cleaning and calibration for Concentration meters
+      installed in hazardous liquid  like Acids and Alkalis of Chemical Water treatment Plant in TPP &
+      BH . It applies to missing, for Officers, Chargemen, Technicians, Khalasis & Contract workmen..
+      Main hazards assessed: Exposure to fumes and vapors of Hazardous liquid (Irritation of eyes, nose
+      and throat); Contact to the hazardous liquid (Burns, Irritation of skin); Slip & Fall (Sprain, Cut
+      injury , Fracture). The document''s risk conclusion is that listed risks are addressed by the existing
+      controls as stated in the action plan.'
+    activity: Sensor cleaning and calibration for Concentration meters installed in hazardous liquid  like
+      Acids and Alkalis of Chemical Water treatment Plant in TPP & BH .
+    scope: missing
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    substances:
+    - T12
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Exposure to fumes and vapors of Hazardous liquid
+    harm: Irritation of eyes, nose and throat
+    explanation: In this job (Sensor cleaning and calibration for Concentration meters installed in hazardous
+      liquid  like Acids and Alkalis of Chemic), the situation 'Exposure to fumes and vapors of Hazardous
+      liquid' can lead to 'Irritation of eyes, nose and throat'. The HIRA lists controls against this
+      outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Contact to the hazardous liquid
+    harm: Burns, Irritation of skin
+    explanation: In this job (Sensor cleaning and calibration for Concentration meters installed in hazardous
+      liquid  like Acids and Alkalis of Chemic), the situation 'Contact to the hazardous liquid' can lead
+      to 'Burns, Irritation of skin'. The HIRA lists controls against this outcome; follow those controls
+      as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    rating:
+      likelihood: Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, Cut injury , Fracture
+    explanation: In this job (Sensor cleaning and calibration for Concentration meters installed in hazardous
+      liquid  like Acids and Alkalis of Chemic), the situation 'Slip & Fall' can lead to 'Sprain, Cut
+      injury , Fracture'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before the start of the work.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      the start of the work. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Usage of Face shield.
+    explanation: 'This control requires: Usage of Face shield. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Use of  nose mask.
+    explanation: 'This control requires: Use of  nose mask. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Following MSDS guide lines for the related liquid.
+    explanation: 'This control requires: Following MSDS guide lines for the related liquid. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Use of Hand gloves.
+    explanation: 'This control requires: Use of Hand gloves. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Use of face shield.
+    explanation: 'This control requires: Use of face shield. It reduces the chance that the linked hazard
+      harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: Use of apron..
+    explanation: 'This control requires: Use of apron. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Following MSDS guide lines for the related liquid
+    explanation: 'This control requires: Following MSDS guide lines for the related liquid. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 36 of Factories act 1948 for dangerous fumes and gases.
+    source_ref: 7.0 legal 1
+    text: Section 36 of Factories act 1948 for dangerous fumes and gases.
+    requires: 'Section 36 of the Factories Act 1948 set confined-space precautions against dangerous fumes
+      and gases. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force
+      on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites
+      Section 36 as written.'
+  - ref: Rule 61E of AP factories rules 1950 for PPE
+    source_ref: 7.0 legal 2
+    text: Rule 61E of AP factories rules 1950 for PPE
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    source_ref: 7.0 other 1
+    text: guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: Safety Guidelines for Iron & Steel Industry (Permit to work operation & Maintenance SG-04, PPE
+      Management – SG 18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1, 2  and 3 :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1, 2  and 3 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: '9.0 OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: '9.0 OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No1: Compliance to lega…'
+    source_ref: 7.0 other 9
+    text: 'Opportunity against Hazard No1: Compliance to legal & other Requirements.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No2: Improvement of ski…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No2: Improvement of skills and competence.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No3: Safe working environment.'
+    source_ref: 7.0 other 11
+    text: 'Opportunity against Hazard No3: Safe working environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1, 2  and 3 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      9.0 OH & S Opportunities :
+
+      Opportunity against Hazard No1: Compliance to legal & other Requirements.
+
+      Opportunity against Hazard No2: Improvement of skills and competence.
+
+      Opportunity against Hazard No3: Safe working environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Approver/revision
+  - Full procedure
+  - Zone list
+  - Headcounts
+  - Blank means zero or not recorded
+  - Site specifics
+  - Owner/verification
+  - Controlled copies
+  - Acceptance authority
+  - Scale definitions
+  - Site procedure detail

@@ -1,0 +1,202 @@
+hira:
+  id: hira_11
+  ref: QSHE-H-C&I-G-11
+  title: MAINTENANCE OF INSTRUMENTS IN ACID AND ALKALI HANDLING SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-11) covers: Maintenance / Replacement / Calibration of instruments
+      in acid and alkali handling systems. It applies to COCCP and TPP, for Officers, Chargemen, Technicians,
+      Khalasis& Contract workmen.. Main hazards assessed: Contact with acid fumes /vapors. (Irritation
+      of eyes, nose, throat); Contact with acids. (Burns to areas of contact.); Slip & Fall (Sprain, Cut
+      injury, Fracture). The document''s risk conclusion is that listed risks are addressed by the existing
+      controls as stated in the action plan.'
+    activity: Maintenance / Replacement / Calibration of instruments in acid and alkali handling systems.
+    scope: COCCP and TPP
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T14
+    substances:
+    - T12
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Contact with acid fumes /vapors.
+    harm: Irritation of eyes, nose, throat
+    explanation: In this job (Maintenance / Replacement / Calibration of instruments in acid and alkali
+      handling systems), the situation 'Contact with acid fumes /vapors.' can lead to 'Irritation of eyes,
+      nose, throat'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Contact with acids.
+    harm: Burns to areas of contact.
+    explanation: In this job (Maintenance / Replacement / Calibration of instruments in acid and alkali
+      handling systems), the situation 'Contact with acids.' can lead to 'Burns to areas of contact.'.
+      The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, Cut injury, Fracture
+    explanation: In this job (Maintenance / Replacement / Calibration of instruments in acid and alkali
+      handling systems), the situation 'Slip & Fall' can lead to 'Sprain, Cut injury, Fracture'. The HIRA
+      lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before the start of the work.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      the start of the work. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Isolation and draining of impulse line prior to commencement of job.
+    explanation: 'This control requires: Isolation and draining of impulse line prior to commencement
+      of job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs like nose mask, hand gloves, goggles, etc
+    explanation: 'This control requires: Usage of PPEs like nose mask, hand gloves, goggles, etc. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Usage of PPEs like nose mask, hand gloves, goggles, face shield, Apron etc
+    explanation: 'This control requires: Usage of PPEs like nose mask, hand gloves, goggles, face shield,
+      Apron etc. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards , Training on safe practice
+    explanation: 'This control requires: Housekeeping, Caution boards , Training on safe practice. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Factories Act 1948 Section 36of Factories act 1948 for dangerous gas and fumes.
+    source_ref: 7.0 legal 1
+    text: Section 36of Factories act 1948 for dangerous gas and fumes.
+    requires: 'Section 36 of the Factories Act 1948 set confined-space precautions against dangerous fumes
+      and gases. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force
+      on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites
+      Section 36 as written.'
+  - ref: Rul3 61 E of AP factories rules  1950 for PPE
+    source_ref: 7.0 legal 2
+    text: Rul3 61 E of AP factories rules  1950 for PPE
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: the guidelines given in the MRS procedure no. QSHE…
+    source_ref: 7.0 other 1
+    text: the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 other 2
+    text: Safety Guide lines For Iron & Steel Industry(Permit to Work Operation & Maintenance SG-04)
+    requires: Ministry of Steel guideline SG/04 describes the permit-to-work system for operation and
+      maintenance, including documented authorisation before higher-risk jobs.
+  - ref: 'Risk Assessment:'
+    source_ref: 7.0 other 3
+    text: 'Risk Assessment:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 4
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1 , 2 and 3 :'
+    source_ref: 7.0 other 5
+    text: 'For hazards 1 , 2 and 3 :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 6
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: No further action is necessary other than to ensur…
+    source_ref: 7.0 other 7
+    text: No further action is necessary other than to ensure that the controls are maintained.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities :'
+    source_ref: 7.0 other 8
+    text: 'OH & S Opportunities :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:1: Compliance to leg…'
+    source_ref: 7.0 other 9
+    text: 'Opportunity against Hazard No:1: Compliance to legal & other requirements.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:2: Improvement of sk…'
+    source_ref: 7.0 other 10
+    text: 'Opportunity against Hazard No:2: Improvement of skills and competence.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Opportunity against Hazard No:3: Safe working Environment.'
+    source_ref: 7.0 other 11
+    text: 'Opportunity against Hazard No:3: Safe working Environment.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 , 2 and 3 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities :
+
+      Opportunity against Hazard No:1: Compliance to legal & other requirements.
+
+      Opportunity against Hazard No:2: Improvement of skills and competence.
+
+      Opportunity against Hazard No:3: Safe working Environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Exact acids/alkalis on lines
+  - Step-by-step restore-to-service procedure
+  - Official zone boundaries
+  - Headcounts and training requirements
+  - Whether blank means zero or not recorded
+  - Which acids fume at job points
+  - Whether alkali burns are intended under this row
+  - Wet-floor hotspots
+  - Verification method and owner
+  - Controlled copy versions
+  - Who accepted and when
+  - Plant scale definitions
+  - Plant procedure linking isolation to SG-04

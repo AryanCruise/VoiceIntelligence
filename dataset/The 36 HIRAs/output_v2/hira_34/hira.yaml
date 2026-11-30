@@ -1,0 +1,309 @@
+hira:
+  id: hira_34
+  ref: QSHE-H-C&I-G-34
+  title: INSTRUMENTATION       DEPARTMENT
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-34) covers: Maintenance/ Replacement/ Calibration of PRDS control
+      valves which includes handling, calibration of Control Valves positioner and Pressure Transmitter
+      in hazard area with less Oxygen level, high Temperature, high Noise and high rise working platform
+      . The calibration will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03. It applies
+      to missing, for Instrumentation dept. employees & Contract workmen.. Main hazards assessed: High
+      Temperature, Pressure, Noise (Burn due to heat and pressure, hearing loss.); Lack of Oxygen and
+      Dehydration. (Difficulty breathing or shortness of breath, Headache,); Sudden movement of Valve
+      and Dampers. (Cut Injury, Crush Injury, Muscle pull and Sprain.); Slip & Fall while climbing monkey
+      ladder and working on the Platform. (Sprain, Cut injury , Fracture, crush, muscle pull, fall.).
+      The document''s risk conclusion is that listed risks are addressed by the existing controls as stated
+      in the action plan.'
+    activity: 'Maintenance/ Replacement/ Calibration of PRDS control valves which includes handling, calibration
+      of Control Valves positioner and Pressure Transmitter in hazard area with less Oxygen level, high
+      Temperature, high Noise and high rise working platform . The calibration will be carried out as
+      per work procedure vide Ref: QSHE-P-Q-C&I-03.'
+    scope: missing
+    people_at_risk: Instrumentation dept. employees & Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T23
+    substances:
+    - T14
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: High Temperature, Pressure, Noise
+    harm: Burn due to heat and pressure, hearing loss.
+    explanation: In this job (Maintenance/ Replacement/ Calibration of PRDS control valves which includes
+      handling, calibration of Control Valves posi), the situation 'High Temperature, Pressure, Noise'
+      can lead to 'Burn due to heat and pressure, hearing loss.'. The HIRA lists controls against this
+      outcome; follow those controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    - C1d
+    - C1e
+    rating:
+      likelihood: Very Unlikely
+      severity: Moderate  harm
+      category: low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Lack of Oxygen and Dehydration.
+    harm: Difficulty breathing or shortness of breath, Headache,
+    explanation: In this job (Maintenance/ Replacement/ Calibration of PRDS control valves which includes
+      handling, calibration of Control Valves posi), the situation 'Lack of Oxygen and Dehydration.' can
+      lead to 'Difficulty breathing or shortness of breath, Headache,'. The HIRA lists controls against
+      this outcome; follow those controls as written.
+    controls:
+    - C2a
+    - C2b
+    - C2c
+    - C2d
+    - C2e
+    rating:
+      likelihood: Very Unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Sudden movement of Valve and Dampers.
+    harm: Cut Injury, Crush Injury, Muscle pull and Sprain.
+    explanation: In this job (Maintenance/ Replacement/ Calibration of PRDS control valves which includes
+      handling, calibration of Control Valves posi), the situation 'Sudden movement of Valve and Dampers.'
+      can lead to 'Cut Injury, Crush Injury, Muscle pull and Sprain.'. The HIRA lists controls against
+      this outcome; follow those controls as written.
+    controls:
+    - C3a
+    - C3b
+    rating:
+      likelihood: Unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  - id: H4
+    source_ref: '5.0'
+    situation: Slip & Fall while climbing monkey ladder and working on the Platform.
+    harm: Sprain, Cut injury , Fracture, crush, muscle pull, fall.
+    explanation: In this job (Maintenance/ Replacement/ Calibration of PRDS control valves which includes
+      handling, calibration of Control Valves posi), the situation 'Slip & Fall while climbing monkey
+      ladder and working on the Platform.' can lead to 'Sprain, Cut injury , Fracture, crush, muscle pull,
+      fall.'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C4a
+    - C4b
+    rating:
+      likelihood: Unlikely
+      severity: Moderate harm
+      category: low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Maintenance/ Calibration to be carried out with necessary clearances / shutdowns as applicable.
+    explanation: 'This control requires: Maintenance/ Calibration to be carried out with necessary clearances
+      / shutdowns as applicable. It reduces the chance that the linked hazard harms someone during the
+      job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs like hand gloves, safety goggles, ear plugs.
+    explanation: 'This control requires: Usage of PPEs like hand gloves, safety goggles, ear plugs. It
+      reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1d
+    hazard: H1
+    source_ref: 6.0 d
+    text: Limiting the time of working to 30 minutes.
+    explanation: 'This control requires: Limiting the time of working to 30 minutes. It reduces the chance
+      that the linked hazard harms someone during the job.'
+    values:
+    - value: '30'
+      unit: minutes
+      meaning: value stated in control text
+  - id: C1e
+    hazard: H1
+    source_ref: 6.0 e
+    text: Use of Material Safety data sheet
+    explanation: 'This control requires: Use of Material Safety data sheet. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2b
+    hazard: H2
+    source_ref: 6.0 b
+    text: Should carry water while on job and always keep body hydrated.
+    explanation: 'This control requires: Should carry water while on job and always keep body hydrated.
+      It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C2c
+    hazard: H2
+    source_ref: 6.0 c
+    text: Limiting the working time to 30 minute for calibration or valve change of PRDS.
+    explanation: 'This control requires: Limiting the working time to 30 minute for calibration or valve
+      change of PRDS. It reduces the chance that the linked hazard harms someone during the job.'
+    values:
+    - value: '30'
+      unit: minute
+      meaning: value stated in control text
+  - id: C2d
+    hazard: H2
+    source_ref: 6.0 d
+    text: Come out to open space every 30 minute for fresh air during PRDS job.
+    explanation: 'This control requires: Come out to open space every 30 minute for fresh air during PRDS
+      job. It reduces the chance that the linked hazard harms someone during the job.'
+    values:
+    - value: '30'
+      unit: minute
+      meaning: value stated in control text
+  - id: C2e
+    hazard: H2
+    source_ref: 6.0 e
+    text: Usage of Thermal Insulating Jackets.
+    explanation: 'This control requires: Usage of Thermal Insulating Jackets. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Moving parts of Valve / Damper of PRDS should not be touched while on job.
+    explanation: 'This control requires: Moving parts of Valve / Damper of PRDS should not be touched
+      while on job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C3b
+    hazard: H3
+    source_ref: 6.0 b
+    text: Isolation of the Control Valve and Depressurizing to be ensured before starting a job.
+    explanation: 'This control requires: Isolation of the Control Valve and Depressurizing to be ensured
+      before starting a job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C4a
+    hazard: H4
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards, Training on safe practice.
+    explanation: 'This control requires: Housekeeping, Caution boards, Training on safe practice. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  - id: C4b
+    hazard: H4
+    source_ref: 6.0 b
+    text: Use of Safety Belt while working at height.
+    explanation: 'This control requires: Use of Safety Belt while working at height. It reduces the chance
+      that the linked hazard harms someone during the job.'
+  legal:
+  - ref: AP Factories Rules 1950 Rule 95
+    source_ref: 7.0 legal 1
+    text: Permissible noise level less than 90 db TWA Rule 95, Schedule of AP Factories Rule, 1950
+    requires: Andhra Pradesh Factories Rules, 1950, Rule 95 Schedule treats high noise as 90 dB(A) or
+      above and requires measures so workers are not exposed above the Schedule limits; hearing protection
+      applies when engineering controls cannot fully reduce exposure.
+  - ref: Factories Act 1948 Section 13 and 14 of Factories act 1948
+    source_ref: 7.0 legal 2
+    text: Section 13 and 14 of Factories act 1948
+    requires: 'This cites the Factories Act 1948 as written in the HIRA. Note: The Occupational Safety,
+      Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories
+      Act 1948, subject to savings.'
+  - ref: SG-18
+    source_ref: 7.0 legal 3
+    text: Rule 61 E of AP factories rules 1950 for PPEs (Also  SG-18)
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: '1.0   Activity: Maintenance/ Replacement/ Calibrat…'
+    source_ref: 7.0 other 1
+    text: '1.0   Activity: Maintenance/ Replacement/ Calibration of PRDS control valves which includes
+      handling, calibration of Control Valves positioner and Pressure Transmitter in hazard area with
+      less Oxygen level, high Temperature, high Noise and high rise working platform . The calibration
+      will be carried out as per work procedure vide Ref: QSHE-P-Q-C&I-03.This is applicable only to PRDS
+      (Pressure Reducing De Superheater) valves of TPP.'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: For all the above hazards, Safety aspects includin…
+    source_ref: 7.0 other 2
+    text: For all the above hazards, Safety aspects including behavioral safety aspects are discussed
+      as per the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-04
+    source_ref: 7.0 a)
+    text: "a)\tSafety Guidelines for Iron & Steel Industry(Permit to work Operation and Maintenance SG-04,\
+      \ PPE Management – SG 18)"
+    requires: Ministry of Steel guideline SG/18 covers management and use of personal protective equipment
+      in the iron and steel sector.
+  - ref: "7.0\tRisk Assessment:"
+    source_ref: 7.0 other 4
+    text: "7.0\tRisk Assessment:"
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'Risk Control Action Plan :'
+    source_ref: 7.0 other 5
+    text: 'Risk Control Action Plan :'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'For hazards 1 , 2 , 3 and 4:'
+    source_ref: 7.0 other 6
+    text: 'For hazards 1 , 2 , 3 and 4:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: These risks are considered acceptable
+    source_ref: 7.0 other 7
+    text: These risks are considered acceptable
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Since the risk level is very  low, existing contro…
+    source_ref: 7.0 other 8
+    text: Since the risk level is very  low, existing controls are adequate and monitored.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: 'OH & S Opportunities:'
+    source_ref: 7.0 other 9
+    text: 'OH & S Opportunities:'
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Nil
+    source_ref: 7.0 other 10
+    text: Nil
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  conclusion:
+    action_plan: 'For hazards 1 , 2 , 3 and 4:
+
+      These risks are considered acceptable
+
+      Since the risk level is very  low, existing controls are adequate and monitored.
+
+      OH & S Opportunities:
+
+      Nil'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Scope zone
+  - True title (header noisy)
+  - Attach procedure
+  - Zone list
+  - Training
+  - Blank meaning
+  - Measured noise at point
+  - O2 alarm setpoints
+  - Actuator energy type
+  - Anchor points
+  - Owner
+  - PPE list
+  - Enforcement rules
+  - Isolation points
+  - Harness standard
+  - Controlled copies
+  - Who accepted
+  - Scale definitions
+  - Zone + O2 monitoring rules

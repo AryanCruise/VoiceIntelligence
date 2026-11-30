@@ -1,0 +1,158 @@
+hira:
+  id: hira_12
+  ref: QSHE-H-C&I-G-12
+  title: MAINTENANCE OF FIELD INSTRUMENTS IN LPG HANDLING SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: '20'
+  revision_note: revision table empty, revision date blank
+  context:
+    summary: 'This HIRA (QSHE-H-C&I-G-12) covers: Maintenance / Replacement of instruments like pressure
+      transmitters, differential pressure transmitters, switches and other instruments which are used
+      in LPG handling in LPG storage and distribution facility. It applies to Auxiliary Shops, for Officers,
+      Chargemen, Technicians, Khalasis& Contract workmen.. Main hazards assessed: Inhalation of gases
+      and vapors. (Irritation of eyes, nose, throat); Fire and explosion. (Burns.); Slip & Fall (Sprain,
+      Cut injury , Fracture). The document''s risk conclusion is that listed risks are addressed by the
+      existing controls as stated in the action plan.'
+    activity: Maintenance / Replacement of instruments like pressure transmitters, differential pressure
+      transmitters, switches and other instruments which are used in LPG handling in LPG storage and distribution
+      facility.
+    scope: Auxiliary Shops
+    people_at_risk: Officers, Chargemen, Technicians, Khalasis& Contract workmen.
+    systems:
+    - T01
+    - T02
+    equipment:
+    - T10
+    - T15
+    - T17
+    substances:
+    - T13
+  hazards:
+  - id: H1
+    source_ref: '5.0'
+    situation: Inhalation of gases and vapors.
+    harm: Irritation of eyes, nose, throat
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'Inhalation of gases and vapors.' can lead
+      to 'Irritation of eyes, nose, throat'. The HIRA lists controls against this outcome; follow those
+      controls as written.
+    controls:
+    - C1a
+    - C1b
+    - C1c
+    rating:
+      likelihood: Very unlikely
+      severity: Slight harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H2
+    source_ref: '5.0'
+    situation: Fire and explosion.
+    harm: Burns.
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'Fire and explosion.' can lead to 'Burns.'.
+      The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C2a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate  harm
+      category: Very low risk
+      RAL: RAL - 4
+  - id: H3
+    source_ref: '5.0'
+    situation: Slip & Fall
+    harm: Sprain, Cut injury , Fracture
+    explanation: In this job (Maintenance / Replacement of instruments like pressure transmitters, differential
+      pressure transmitters, switches and ot), the situation 'Slip & Fall' can lead to 'Sprain, Cut injury
+      , Fracture'. The HIRA lists controls against this outcome; follow those controls as written.
+    controls:
+    - C3a
+    rating:
+      likelihood: Very unlikely
+      severity: Moderate  harm
+      category: Very low risk
+      RAL: RAL - 4
+  controls:
+  - id: C1a
+    hazard: H1
+    source_ref: 6.0 a
+    text: Safety aspects including behavior aspects are discussed before start of the job.
+    explanation: 'This control requires: Safety aspects including behavior aspects are discussed before
+      start of the job. It reduces the chance that the linked hazard harms someone during the job.'
+  - id: C1b
+    hazard: H1
+    source_ref: 6.0 b
+    text: Shutdown / isolation of the impulse lines and draining of impulse lines prior to commencement
+      of job.
+    explanation: 'This control requires: Shutdown / isolation of the impulse lines and draining of impulse
+      lines prior to commencement of job. It reduces the chance that the linked hazard harms someone during
+      the job.'
+  - id: C1c
+    hazard: H1
+    source_ref: 6.0 c
+    text: Usage of PPEs.
+    explanation: 'This control requires: Usage of PPEs. It reduces the chance that the linked hazard harms
+      someone during the job.'
+  - id: C2a
+    hazard: H2
+    source_ref: 6.0 a
+    text: Using explosion proof instruments
+    explanation: 'This control requires: Using explosion proof instruments. It reduces the chance that
+      the linked hazard harms someone during the job.'
+  - id: C3a
+    hazard: H3
+    source_ref: 6.0 a
+    text: Housekeeping, Caution boards, Training on safe practice.
+    explanation: 'This control requires: Housekeeping, Caution boards, Training on safe practice. It reduces
+      the chance that the linked hazard harms someone during the job.'
+  legal:
+  - ref: Gas cylinder rules 2004.
+    source_ref: 7.0 legal 1
+    text: Gas cylinder rules 2004.
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: Rule 61E of AP  factories rules 1950 for PPE
+    source_ref: 7.0 legal 2
+    text: Rule 61E of AP  factories rules 1950 for PPE
+    requires: The HIRA cites this legal or other requirement. Apply the named rule or guideline as referenced
+      in the document; plant-controlled copies may give further detail not reproduced here.
+  - ref: SG-21
+    source_ref: 7.0 other 1
+    text: Safety guide lines for Iron & steel Industry (Handling of Fuel gases SG-21)
+    requires: Ministry of Steel guideline SG/21 covers safe handling of fuel gases in iron and steel plants,
+      including poisoning, fire and explosion precautions.
+  conclusion:
+    action_plan: 'For hazards 1, 2  and 3 :
+
+      These risks are considered acceptable
+
+      No further action is necessary other than to ensure that the controls are maintained.
+
+      OH & S Opportunities:
+
+      Opportunity against Hazard No:1: Compliance to legal & other requirements.
+
+      Opportunity against Hazard No:2: Improvement of Fire prevention and mitigation methods.
+
+      Opportunity against Hazard No:3: Safe working environment.'
+    incident_history: blank
+    opportunities: missing
+  not_stated:
+  - Live revision/approver
+  - Linked procedure IDs
+  - Step-by-step site procedure
+  - Concrete zone inventory
+  - Headcounts
+  - Training requirements
+  - Blank means zero vs not recorded
+  - Detector alarm setpoints
+  - Area classification drawing
+  - Floor conditions
+  - Owner/verification
+  - Controlled copy versions
+  - Who accepted risks and when
+  - Plant scale definitions
+  - Site procedure detail
+  - Scale definitions

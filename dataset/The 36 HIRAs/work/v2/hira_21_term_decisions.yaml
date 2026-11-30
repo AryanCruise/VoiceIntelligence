@@ -1,0 +1,164 @@
+hira: hira_21
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: high-pressure steam
+  decision: KEEP
+  as: T11
+  key: high-pressure-steam
+  reason: burn
+- term: Material handling
+  decision: KEEP
+  as: T12
+  key: hazards-of-material-handling
+  reason: hazard concept
+- term: Slip & Fall
+  decision: KEEP
+  as: T13
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: personal protective equipment
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: ppe
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T14
+  key: qshe
+  reason: proc
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Maintenance / Replacement of panel secondary instruments / PLC/DCS cards
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K02
+  term: PLC / DCS panels and modules
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K03
+  term: secondary instruments in panels
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K04
+  term: Contact with live wires / equipment
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K05
+  term: electrical energy / live conductors
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Material handling
+  decision: MERGE
+  into_key: hazards-of-material-handling
+  reason: from K06
+- term: Slip & Fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: from K07
+- old_id: K08
+  term: properly insulated tools
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K09
+  term: proper tools/tackles / PPE / material handling training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K10
+  term: CEA Regulations / SG-15 Electrical Safety
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K11
+  term: material handling tools and tackles
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K12
+  term: Housekeeping, Caution boards, Training on safe practice
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K13
+  term: Pre-job safety discussion
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K14
+- term: HIRA risk rating labels
+  decision: MERGE
+  into_key: hira
+  reason: from K15
+- term: Instrumentation Department
+  decision: MERGE
+  into_key: instrumentation-department
+  reason: from K16
+- old_id: K17
+  term: Officers, Chargemen, Technicians, Khalasis
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K18
+- term: HIRA
+  decision: MERGE
+  into_key: hira
+  reason: from K19
+- term: integrated steel plant zones
+  decision: MERGE
+  into_key: integrated-steel-plant
+  reason: from K20

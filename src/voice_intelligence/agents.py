@@ -11,9 +11,13 @@ from voice_intelligence.qa import (
     NOT_FOUND_MESSAGE,
     GroundedAnswer,
     GroundedQAEngine,
+    expand_valid_doc_ids,
     extract_content_tokens,
     is_part_b_missing_question,
+    normalize_citation_doc_id,
 )
+from voice_intelligence.graph_retrieval import retrieve_pack_as_chunks
+from voice_intelligence import stage_log
 from voice_intelligence.store import HIRAChromaStore, RetrievedChunk
 from voice_intelligence.vision import ImageVectorContext
 
@@ -191,16 +195,56 @@ class RouterAgent:
 
 
 class FastPathAgent:
-    def __init__(self, qa_engine: GroundedQAEngine) -> None:
+    def __init__(
+        self,
+        qa_engine: GroundedQAEngine,
+        *,
+        hlr_top_k: int = 5,
+        hlr_threshold: float = 0.5,
+        hlr_provider: str = "openrouter",
+    ) -> None:
         self.qa_engine = qa_engine
+        self.hlr_top_k = hlr_top_k
+        self.hlr_threshold = hlr_threshold
+        self.hlr_provider = hlr_provider
 
     def run(
         self,
         question: str,
         timings: dict[str, float],
     ) -> tuple[GroundedAnswer, list[RetrievedChunk]]:
+        if (
+            self.qa_engine.store is not None
+            and getattr(self.qa_engine.store, "in_memory", False)
+            and self.qa_engine.store.count() > 0
+        ):
+            with StageTimer("retrieval", timings=timings):
+                chunks = self.qa_engine.retrieve_relevant_chunks(question, top_k=3)
+            answer = self.qa_engine.answer_from_chunks(
+                question=question,
+                chunks=chunks,
+                tier="fast",
+                agent_path="fast",
+                timings=timings,
+                from_graph_pack=False,
+            )
+            return answer, chunks
+
         with StageTimer("retrieval", timings=timings):
-            chunks = self.qa_engine.retrieve_relevant_chunks(question, top_k=3)
+            graph = retrieve_pack_as_chunks(
+                question,
+                top_k=self.hlr_top_k,
+                threshold=self.hlr_threshold,
+                provider=self.hlr_provider,
+            )
+            chunks = graph.chunks
+        stage_log.stage(
+            "fast_retrieval_done",
+            matches=graph.pack.get("matches"),
+            n_chunks=len(chunks),
+            doc_ids=[r.get("doc_id") for r in (graph.pack.get("results") or [])],
+            units_passed=(graph.pack.get("settings") or {}).get("units_passed"),
+        )
 
         answer = self.qa_engine.answer_from_chunks(
             question=question,
@@ -208,13 +252,25 @@ class FastPathAgent:
             tier="fast",
             agent_path="fast",
             timings=timings,
+            pack_yaml=graph.yaml_text,
+            from_graph_pack=True,
         )
         return answer, chunks
 
 
 class ReasonerPathAgent:
-    def __init__(self, qa_engine: GroundedQAEngine) -> None:
+    def __init__(
+        self,
+        qa_engine: GroundedQAEngine,
+        *,
+        hlr_top_k: int = 5,
+        hlr_threshold: float = 0.5,
+        hlr_provider: str = "openrouter",
+    ) -> None:
         self.qa_engine = qa_engine
+        self.hlr_top_k = hlr_top_k
+        self.hlr_threshold = hlr_threshold
+        self.hlr_provider = hlr_provider
 
     def run(
         self,
@@ -225,41 +281,76 @@ class ReasonerPathAgent:
         queries = decision.sub_queries or [question]
         merged_chunks: list[RetrievedChunk] = []
         seen_ids: set[str] = set()
+        yaml_parts: list[str] = []
+
+        if (
+            self.qa_engine.store is not None
+            and getattr(self.qa_engine.store, "in_memory", False)
+            and self.qa_engine.store.count() > 0
+        ):
+            with StageTimer("retrieval", timings=timings):
+                for idx, sub_q in enumerate(queries):
+                    k = 4 if idx == 0 else 2
+                    sub_chunks = self.qa_engine.retrieve_relevant_chunks(sub_q, top_k=k)
+                    for chunk in sub_chunks:
+                        if chunk.chunk_id not in seen_ids:
+                            seen_ids.add(chunk.chunk_id)
+                            merged_chunks.append(chunk)
+            selected_chunks = merged_chunks[:7]
+            answer = self.qa_engine.answer_from_chunks(
+                question=question,
+                chunks=selected_chunks,
+                tier="reasoner",
+                agent_path="reasoner",
+                timings=timings,
+                from_graph_pack=False,
+            )
+            return answer, selected_chunks
 
         with StageTimer("retrieval", timings=timings):
-            primary_chunks = self.qa_engine.retrieve_relevant_chunks(question, top_k=5)
-            for chunk in primary_chunks:
+            primary = retrieve_pack_as_chunks(
+                question,
+                top_k=self.hlr_top_k,
+                threshold=self.hlr_threshold,
+                provider=self.hlr_provider,
+            )
+            yaml_parts.append(primary.yaml_text)
+            for chunk in primary.chunks:
                 if chunk.chunk_id not in seen_ids:
                     seen_ids.add(chunk.chunk_id)
                     merged_chunks.append(chunk)
 
-            primary_doc_id = merged_chunks[0].doc_id if merged_chunks else None
-            if primary_doc_id:
-                doc_siblings = self.qa_engine.store.query(
-                    query_text=question,
-                    top_k=8,
-                    doc_id=primary_doc_id,
-                    source_tier="hira_verbatim",
-                )
-                for sib in doc_siblings:
-                    if sib.chunk_id not in seen_ids:
-                        seen_ids.add(sib.chunk_id)
-                        merged_chunks.append(sib)
-
             for sub_q in queries[1:]:
-                sub_chunks = self.qa_engine.retrieve_relevant_chunks(sub_q, top_k=3)
-                for chunk in sub_chunks:
+                sub = retrieve_pack_as_chunks(
+                    sub_q,
+                    top_k=min(3, self.hlr_top_k),
+                    threshold=self.hlr_threshold,
+                    provider=self.hlr_provider,
+                )
+                yaml_parts.append(sub.yaml_text)
+                for chunk in sub.chunks:
                     if chunk.chunk_id not in seen_ids:
                         seen_ids.add(chunk.chunk_id)
                         merged_chunks.append(chunk)
 
-        selected_chunks = merged_chunks[:7]
+        selected_chunks = merged_chunks[:40]
+        pack_yaml = "\n---\n".join(yaml_parts) if yaml_parts else None
+        stage_log.stage(
+            "reasoner_retrieval_done",
+            queries=queries,
+            n_chunks=len(selected_chunks),
+            chunk_ids=[c.chunk_id for c in selected_chunks],
+            primary_matches=primary.pack.get("matches"),
+            primary_docs=[r.get("doc_id") for r in (primary.pack.get("results") or [])],
+        )
         answer = self.qa_engine.answer_from_chunks(
             question=question,
             chunks=selected_chunks,
             tier="reasoner",
             agent_path="reasoner",
             timings=timings,
+            pack_yaml=pack_yaml,
+            from_graph_pack=True,
         )
         return answer, selected_chunks
 
@@ -288,8 +379,9 @@ class VerifierAgent:
                 unsupported_claims=[draft.answer_en],
             )
 
-        valid_doc_ids = {c.doc_id.upper() for c in retrieved_chunks}
+        valid_doc_ids = {v.upper() for v in expand_valid_doc_ids(retrieved_chunks)}
         if not draft.citations:
+            stage_log.stage("verifier_reject", reason="R1_missing_citations")
             return VerificationResult(
                 approved=False,
                 reason="R1_missing_citations",
@@ -297,7 +389,14 @@ class VerifierAgent:
             )
 
         for citation in draft.citations:
-            if citation.doc_id.upper() not in valid_doc_ids:
+            norm = normalize_citation_doc_id(citation.doc_id, retrieved_chunks)
+            if norm.upper() not in valid_doc_ids and citation.doc_id.upper() not in valid_doc_ids:
+                stage_log.stage(
+                    "verifier_reject",
+                    reason=f"R1_cited_doc_not_in_retrieved_chunks:{citation.doc_id}",
+                    normalized=norm,
+                    valid_doc_ids=sorted(valid_doc_ids),
+                )
                 return VerificationResult(
                     approved=False,
                     reason=f"R1_cited_doc_not_in_retrieved_chunks:{citation.doc_id}",
@@ -314,17 +413,15 @@ class VerifierAgent:
         combined_source = "\n".join(c.text for c in retrieved_chunks)
         combined_source_lower = combined_source.lower()
 
+        source_numbers = set(_NUMBER_RE.findall(combined_source))
+        answer_numbers = _NUMBER_RE.findall(draft.answer_en)
+        unsupported_nums = [n for n in answer_numbers if n not in source_numbers]
+
         norm_source_codes = {re.sub(r"\s+", "", code.upper()) for code in _CODE_RE.findall(combined_source)}
         answer_codes = _CODE_RE.findall(draft.answer_en)
         unsupported_codes = [
             code for code in answer_codes if re.sub(r"\s+", "", code.upper()) not in norm_source_codes
         ]
-
-        source_Without_codes = _CODE_RE.sub(" ", combined_source)
-        answer_without_codes = _CODE_RE.sub(" ", draft.answer_en)
-        source_numbers = set(_NUMBER_RE.findall(source_Without_codes)) | set(_NUMBER_RE.findall(combined_source))
-        answer_numbers = _NUMBER_RE.findall(answer_without_codes)
-        unsupported_nums = [n for n in answer_numbers if n not in source_numbers]
 
         if unsupported_nums or unsupported_codes:
             return VerificationResult(
@@ -343,59 +440,21 @@ class VerifierAgent:
         attribution_words = {
             "allowed",
             "allowable",
-            "applicable",
-            "apply",
-            "before",
-            "carried",
             "cited",
             "controls",
-            "discussed",
-            "document",
-            "ensure",
             "existing",
-            "follow",
-            "followed",
-            "following",
-            "guidelines",
             "hazard",
-            "include",
-            "includes",
-            "including",
-            "job",
             "limit",
-            "limited",
-            "limits",
-            "maintenance",
             "maximum",
             "mentioned",
             "minimum",
             "per",
-            "permissible",
-            "precautions",
-            "prior",
-            "procedure",
             "reference",
-            "referenced",
-            "required",
-            "requirements",
-            "risk",
             "rule",
-            "rules",
             "safe",
-            "safety",
             "section",
             "specified",
-            "start",
-            "starting",
             "stated",
-            "stored",
-            "take",
-            "taken",
-            "taking",
-            "use",
-            "used",
-            "using",
-            "vide",
         }
         unsupported_sentences: list[str] = []
         for sentence in sentences:
@@ -405,7 +464,7 @@ class VerifierAgent:
                 continue
             matched = s_tokens & source_tokens
             support_ratio = len(matched) / len(s_tokens)
-            if support_ratio < 0.25:
+            if support_ratio < 0.30:
                 unsupported_sentences.append(sentence)
 
         if unsupported_sentences:
@@ -421,17 +480,31 @@ class VerifierAgent:
 class HIRAOrchestrator:
     def __init__(
         self,
-        store: HIRAChromaStore,
+        store: HIRAChromaStore | None,
         llm_client: ConfigurableLLMClient,
         cache_manager: HIRACacheManager | None = None,
+        *,
+        hlr_top_k: int = 5,
+        hlr_threshold: float = 0.5,
+        hlr_provider: str = "openrouter",
     ) -> None:
         self.store = store
         self.llm_client = llm_client
         self.cache_manager = cache_manager
         self.qa_engine = GroundedQAEngine(store=store, llm_client=llm_client)
         self.router = RouterAgent()
-        self.fast_agent = FastPathAgent(qa_engine=self.qa_engine)
-        self.reasoner_agent = ReasonerPathAgent(qa_engine=self.qa_engine)
+        self.fast_agent = FastPathAgent(
+            qa_engine=self.qa_engine,
+            hlr_top_k=hlr_top_k,
+            hlr_threshold=hlr_threshold,
+            hlr_provider=hlr_provider,
+        )
+        self.reasoner_agent = ReasonerPathAgent(
+            qa_engine=self.qa_engine,
+            hlr_top_k=hlr_top_k,
+            hlr_threshold=hlr_threshold,
+            hlr_provider=hlr_provider,
+        )
         self.verifier = VerifierAgent()
 
     def answer_question(
@@ -440,6 +513,9 @@ class HIRAOrchestrator:
         image_context: ImageVectorContext | None = None,
     ) -> GroundedAnswer:
         timings: dict[str, float] = {}
+        stage_log.begin_run("GRAPH_APP QA STAGE LOG")
+        stage_log.stage("request_received", question=question)
+
         effective_question = question
         if image_context is not None:
             doc_hint = ", ".join(image_context.matched_doc_ids[:2])
@@ -451,9 +527,17 @@ class HIRAOrchestrator:
             if image_context is not None
             else None
         )
+        stage_log.stage("effective_question", effective_question=effective_question)
 
         with StageTimer("router", timings=timings):
             decision = self.router.route(effective_question)
+        stage_log.stage(
+            "router",
+            path=decision.path,
+            safety_critical=decision.safety_critical,
+            sub_queries=decision.sub_queries,
+            reason=decision.reason,
+        )
 
         cache_status = "miss"
         cache_layer = "none"
@@ -479,6 +563,8 @@ class HIRAOrchestrator:
                 hit_ans.cache_similarity = lookup_res.similarity
                 hit_ans.tokens_saved = lookup_res.tokens_saved
                 hit_ans.timings_ms = timings
+                stage_log.stage("cache_hit_full_answer", output=hit_ans.model_dump())
+                stage_log.end_run(summary="CACHE HIT full answer")
                 return hit_ans
 
             if lookup_res.status == "hit" and lookup_res.layer == "concept":
@@ -501,6 +587,15 @@ class HIRAOrchestrator:
 
         draft.question = question
 
+        stage_log.stage(
+            "pre_verifier_draft",
+            found=draft.found,
+            answer_en=draft.answer_en,
+            verification_reason=draft.verification_reason,
+            citations=[c.model_dump() for c in draft.citations],
+            n_chunks=len(chunks),
+        )
+
         with StageTimer("verifier", timings=timings):
             verification = self.verifier.verify(
                 question=effective_question,
@@ -508,8 +603,17 @@ class HIRAOrchestrator:
                 retrieved_chunks=chunks,
             )
 
+        stage_log.stage(
+            "verifier_result",
+            approved=verification.approved,
+            reason=verification.reason,
+            unsupported_claims=verification.unsupported_claims,
+            unsupported_numbers_or_codes=verification.unsupported_numbers_or_codes,
+            rules_checked=verification.rules_checked,
+        )
+
         if not verification.approved:
-            return GroundedAnswer(
+            out = GroundedAnswer(
                 question=question,
                 found=False,
                 answer_en=NOT_FOUND_MESSAGE,
@@ -525,6 +629,9 @@ class HIRAOrchestrator:
                 rules_checked=verification.rules_checked,
                 timings_ms=timings,
             )
+            stage_log.stage("final_output_not_found_after_verifier", output=out.model_dump())
+            stage_log.end_run(summary=f"REJECTED by verifier: {verification.reason}")
+            return out
 
         draft.agent_path = decision.path
         draft.verified = True
@@ -545,4 +652,6 @@ class HIRAOrchestrator:
                 safety_critical=decision.safety_critical,
             )
 
+        stage_log.stage("final_output", output=draft.model_dump())
+        stage_log.end_run(summary=f"OK found={draft.found} path={draft.agent_path}")
         return draft

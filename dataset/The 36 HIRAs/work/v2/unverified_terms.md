@@ -1,0 +1,283 @@
+# Unverified terms
+
+Plant-internal or web-unconfirmable terms. Format per entry:
+
+- hira_id | key | reason
+
+- hira_1 | qshe | Prefix in document reference QSHE-H-C&I-G-01; expansion not stated in HIRA and not confirmed from an authoritative public expansion in this run.
+- hira_1 | c-and-i | Segment in document ID; HIRA does not expand C&I; treated as plant-internal instrumentation labelling.
+- hira_1 | ral | Rating label "RAL - 4" appears in risk table; HIRA does not define RAL scale or required actions.
+- hira_1 | competent-authority | Named in clearance control; role title/person and permit form not stated in HIRA.
+- hira_1 | instrumentation-department | Department named on form; internal structure and competencies not published in HIRA.
+- hira_1 | process-analyzer | HIRA says "Analyzer" without type; specific analyser technology not stated.
+- hira_1 | process-switch | HIRA says "switches" without type; trip/alarm function not detailed.
+- hira_2 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_2 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_2 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_2 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_2 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_2 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | sudden-movement | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | of-valve-damper | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | 3-exposure-to-hazardous-gase | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_3 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_3 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | sudden-movement | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | exposure-to-poisonous-ga | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_4 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_4 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | radiation-hazard | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | material-handling-hazard | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | hazard-2 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | missing | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | hazard-3 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | hazard-4 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_5 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_5 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | exposure-to-dust | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_6 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_6 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | heat | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_7 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_7 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_8 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | inhaling-of-particulate-matter-dust | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | contact-with-live-wire | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_9 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_10 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_10 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_10 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_10 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_10 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | contact-with-acid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_11 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_12 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_12 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_12 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_12 | inhalation-of-gases-and-vapor | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_12 | fire-and-explosion | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | surrounding-rotating-running-equipment-machinery | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_13 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_13 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | contact-with-live-wire | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | gas-cylinders-oxygen-cylinder | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_14 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_15 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_15 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_15 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_15 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_15 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_16 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | inhalation-of-gases-and-vapor | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | gas-cylinder-handling-and-usage | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_16 | qshe-p-q-c | Plant-internal procedure ID; text not in HIRA.
+- hira_16 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_16 | process-analyzer | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_17 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_17 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_17 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_17 | heat | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | contact-with-live-wire | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | inhaling-cleansing-sprays-orion-77-contact-cleaners-etc | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_18 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_18 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_19 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_19 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_20 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_20 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_20 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_20 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_20 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_20 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_21 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_22 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | contact-to-the-hazardous-liquid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_22 | contact-with-acid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_22 | process-switch | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | contact-to-the-hazardous-liquid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_23 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_23 | contact-with-acid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | inhalation-gases-vapor | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | inhalation-of-particulate-matter | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | exposure-to-honey-bee | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_24 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_24 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_25 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_26 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | surrounding-rotating-running-equipment-machinery | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | heat | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_27 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_28 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_28 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_28 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_28 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_28 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_28 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | equipment-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_29 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_30 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_30 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_30 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_30 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_30 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_30 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_31 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_31 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_31 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_31 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_31 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_31 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | exposure-to-dust | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | 2-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | missing | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | 5-contact-with-moving-parts-like-rope-drum | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | 6-gas-leakage-at-crane-walkway | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_32 | hazard-2 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | hazard-4 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_33 | hazard-2 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | hazard-3 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_33 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | lack-of-oxygen-and-dehydration | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | sudden-movement | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_34 | qshe-p-q-c | Plant-internal procedure ID; text not in HIRA.
+- hira_34 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_34 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_35 | process-switch | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_35 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | instrumentation-department | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | competent-authority | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | ral | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | exposure-to-dust | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | qshe | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | qshe-p-q-c | Plant-internal procedure ID; text not in HIRA.
+- hira_36 | qshe-p-s-mrs-01 | Plant-internal procedure ID; text not in HIRA.
+- hira_36 | hazard-2 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | hazard-4 | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | c-and-i | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_36 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_8 | not-stated | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | close-contact-with-the-persons-with-covid-19-like-symptom | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_25 | gatherings-meetings-training-programme | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | injury-from-rotating-parts-of-the-gauge | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_26 | injury-from-laser-beam | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | hazards-of-material-handling | No authoritative web confirmation in this run; HIRA-only wording used.
+- hira_32 | process-fluid | No authoritative web confirmation in this run; HIRA-only wording used.

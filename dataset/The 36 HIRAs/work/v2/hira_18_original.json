@@ -1,0 +1,381 @@
+{
+  "source_file": "QSHE-H-C&I-G-18.doc",
+  "header": {
+    "ref": "QSHE-H-C&I-G-18",
+    "title": "RECORD OF REVISIONS WITH THE APPROVAL OF DOCUMENT CONTROLLING AUTHORITY",
+    "department": "Instrumentation Department",
+    "issue_date": "20",
+    "revision_rows": [],
+    "organisation": "RINL - VSP"
+  },
+  "sections": {
+    "1.0_activity": {
+      "section": "1.0 Activity",
+      "text": "Maintenance of l junction boxes and marshaling  panels used for instrumentation equipment."
+    },
+    "2.0_scope": {
+      "section": "2.0 Scope / applicability",
+      "text": "all zones of the plant"
+    },
+    "3.0_personnel": {
+      "section": "3.0 Personnel at risk",
+      "text": "Officers, Chargemen, Technicians, Khalasis & Contract workmen."
+    },
+    "4.0_incidents": {
+      "section": "4.0 Incident history",
+      "text": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | -------------------"
+    },
+    "5.0_hazards": {
+      "section": "5.0 Hazard identification",
+      "text": "Hazard 1: Contact with live wires | Injury/ill-health: Shock, burns\nHazard 2: Inhaling cleansing sprays (Orion 77, Contact cleaners etc) | Injury/ill-health: Irritation to eyes, nose, throat\nHazard 3: Material handling. | Injury/ill-health: Cut , crush , fracture, muscle pull and sprains.\nHazard 4: Slip & Fall | Injury/ill-health: Sprain, Cut injury , Fracture"
+    },
+    "6.0_controls": {
+      "section": "6.0 Existing controls",
+      "text": "Hazard 1, control 1: Safety aspects including behavior aspects are discussed before the start of the work.\nHazard 1, control 2: Electrical supply is to be isolated.\nHazard 1, control 3: Shut down to be taken.\nHazard 1, control 4: PPEs to be used.\nHazard 1, control 5: Qualified people only to be allowed to work on electrical installations.\nHazard 1, control 6: Proper earthling of JBs and control panels to be ensured.\nHazard 1, control 7: Usage of insulated tools to be ensured.\nHazard 1, control 8: Rubber gloves to be used to avoid shock.\nHazard 2, control 1: a. Usage of PPE like dust mask\nHazard 3, control 1: Use of proper tools/ tackles for the required job\nHazard 3, control 2: Use of proper tools / tackles for lifting of equipment, instruments, etc.\nHazard 3, control 3: Weight for lifting should not be more than 50 Kgs per man.\nHazard 3, control 4: Safety training on material handling\nHazard 4, control 1: .Housekeeping, Caution boards , Training on safe practice"
+    },
+    "7.0_legal": {
+      "section": "7.0 Legal / other requirements",
+      "text": "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III.\nNo adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a), The Factories Act – 1948.\nRule 61E of AP factories rules 1950  for PPE.\nSection 32 of Factories act 1948 for access/approach\nper   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01\nSafety Guidelines for Iron & Steel Industry (Fire Safety SG-16).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2 ,3 and  4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2: Better Personal protection.\nOpportunity against Hazard No3: Improvement of Skills and Competence.\nOpportunity against Hazard No4: Safe working Environment."
+    },
+    "8.0_risk_assessment": {
+      "section": "8.0 Risk assessment",
+      "text": "Risk Control Action Plan: For hazards 1, 2 ,3 and  4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2: Better Personal protection.\nOpportunity against Hazard No3: Improvement of Skills and Competence.\nOpportunity against Hazard No4: Safe working Environment.\nOH&S Opportunities: missing"
+    },
+    "9.0_risk_ratings": {
+      "section": "9.0 Risk ratings",
+      "text": "Hazard 1: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 2: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 3: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4\nHazard 4: likelihood=Very unlikely; severity=Slight harm; category=Very low risk; RAL=RAL - 4"
+    }
+  },
+  "activity": "Maintenance of l junction boxes and marshaling  panels used for instrumentation equipment.",
+  "scope": "all zones of the plant",
+  "personnel_at_risk": "Officers, Chargemen, Technicians, Khalasis & Contract workmen.",
+  "incidents_history": {
+    "section_no": "4.1",
+    "with_injury": "missing",
+    "without_injury": "missing",
+    "total": "4.2",
+    "nature_of_injuries": "missing",
+    "causes": "missing",
+    "verbatim": "4.1 | Number of incidents | With injury: | Without injury: | Total:\n4.2 | Nature of injuries | ------------------\n4.3 | Causes | -------------------"
+  },
+  "hazard_identification": [
+    {
+      "hazard_no": "1",
+      "source_situation": "Contact with live wires",
+      "ill_health_injury": "Shock, burns"
+    },
+    {
+      "hazard_no": "2",
+      "source_situation": "Inhaling cleansing sprays (Orion 77, Contact cleaners etc)",
+      "ill_health_injury": "Irritation to eyes, nose, throat"
+    },
+    {
+      "hazard_no": "3",
+      "source_situation": "Material handling.",
+      "ill_health_injury": "Cut , crush , fracture, muscle pull and sprains."
+    },
+    {
+      "hazard_no": "4",
+      "source_situation": "Slip & Fall",
+      "ill_health_injury": "Sprain, Cut injury , Fracture"
+    }
+  ],
+  "existing_controls": [
+    {
+      "hazard_no": "1",
+      "controls": [
+        "Safety aspects including behavior aspects are discussed before the start of the work.",
+        "Electrical supply is to be isolated.",
+        "Shut down to be taken.",
+        "PPEs to be used.",
+        "Qualified people only to be allowed to work on electrical installations.",
+        "Proper earthling of JBs and control panels to be ensured.",
+        "Usage of insulated tools to be ensured.",
+        "Rubber gloves to be used to avoid shock."
+      ]
+    },
+    {
+      "hazard_no": "2",
+      "controls": [
+        "a. Usage of PPE like dust mask"
+      ]
+    },
+    {
+      "hazard_no": "3",
+      "controls": [
+        "Use of proper tools/ tackles for the required job",
+        "Use of proper tools / tackles for lifting of equipment, instruments, etc.",
+        "Weight for lifting should not be more than 50 Kgs per man.",
+        "Safety training on material handling"
+      ]
+    },
+    {
+      "hazard_no": "4",
+      "controls": [
+        ".Housekeeping, Caution boards , Training on safe practice"
+      ]
+    }
+  ],
+  "legal_requirements": [
+    "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III.",
+    "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950",
+    "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a), The Factories Act – 1948.",
+    "Rule 61E of AP factories rules 1950  for PPE.",
+    "Section 32 of Factories act 1948 for access/approach"
+  ],
+  "other_requirements": [
+    "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01",
+    "Safety Guidelines for Iron & Steel Industry (Fire Safety SG-16).",
+    "Risk Assessment:",
+    "Risk Control Action Plan :",
+    "For hazards 1, 2 ,3 and  4:",
+    "These risks are considered acceptable",
+    "No further action is necessary other than to ensure that the controls are maintained.",
+    "OH & S Opportunities :",
+    "Opportunity against Hazard No1: Compliance to legal and Other Requirements.",
+    "Opportunity against Hazard No2: Better Personal protection.",
+    "Opportunity against Hazard No3: Improvement of Skills and Competence.",
+    "Opportunity against Hazard No4: Safe working Environment."
+  ],
+  "risk_assessment": {
+    "action_plan": "For hazards 1, 2 ,3 and  4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2: Better Personal protection.\nOpportunity against Hazard No3: Improvement of Skills and Competence.\nOpportunity against Hazard No4: Safe working Environment.",
+    "ohs_opportunities": "missing",
+    "verbatim": "Applicable Legal And Other Requirements:\nHandling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III.\nNo adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950\nNo person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a), The Factories Act – 1948.\nRule 61E of AP factories rules 1950  for PPE.\nSection 32 of Factories act 1948 for access/approach\nOther Requirements:\nSafety Guidelines for Iron & Steel Industry (Fire Safety SG-16).\nRisk Assessment:\nRisk Control Action Plan :\nFor hazards 1, 2 ,3 and  4:\nThese risks are considered acceptable\nNo further action is necessary other than to ensure that the controls are maintained.\nOH & S Opportunities :\nOpportunity against Hazard No1: Compliance to legal and Other Requirements.\nOpportunity against Hazard No2: Better Personal protection.\nOpportunity against Hazard No3: Improvement of Skills and Competence.\nOpportunity against Hazard No4: Safe working Environment."
+  },
+  "risk_ratings": [
+    {
+      "hazard_no": "1",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "2",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "3",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    },
+    {
+      "hazard_no": "4",
+      "likelihood": "Very unlikely",
+      "severity": "Slight harm",
+      "risk_category": "Very low risk",
+      "ral": "RAL - 4"
+    }
+  ],
+  "deviations": [],
+  "conversion_method": "word_com",
+  "extracted_on": "2026-11-29",
+  "controls_flat": [
+    {
+      "id": "C1a",
+      "hazard_no": "1",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Safety aspects including behavior aspects are discussed before the start of the work.",
+      "text_raw": "Safety aspects including behavior aspects are discussed before the start of the work."
+    },
+    {
+      "id": "C1b",
+      "hazard_no": "1",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Electrical supply is to be isolated.",
+      "text_raw": "Electrical supply is to be isolated."
+    },
+    {
+      "id": "C1c",
+      "hazard_no": "1",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Shut down to be taken.",
+      "text_raw": "Shut down to be taken."
+    },
+    {
+      "id": "C1d",
+      "hazard_no": "1",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "PPEs to be used.",
+      "text_raw": "PPEs to be used."
+    },
+    {
+      "id": "C1e",
+      "hazard_no": "1",
+      "letter": "e",
+      "source_ref": "6.0 e",
+      "text": "Qualified people only to be allowed to work on electrical installations.",
+      "text_raw": "Qualified people only to be allowed to work on electrical installations."
+    },
+    {
+      "id": "C1f",
+      "hazard_no": "1",
+      "letter": "f",
+      "source_ref": "6.0 f",
+      "text": "Proper earthling of JBs and control panels to be ensured.",
+      "text_raw": "Proper earthling of JBs and control panels to be ensured."
+    },
+    {
+      "id": "C1g",
+      "hazard_no": "1",
+      "letter": "g",
+      "source_ref": "6.0 g",
+      "text": "Usage of insulated tools to be ensured.",
+      "text_raw": "Usage of insulated tools to be ensured."
+    },
+    {
+      "id": "C1h",
+      "hazard_no": "1",
+      "letter": "h",
+      "source_ref": "6.0 h",
+      "text": "Rubber gloves to be used to avoid shock.",
+      "text_raw": "Rubber gloves to be used to avoid shock."
+    },
+    {
+      "id": "C2a",
+      "hazard_no": "2",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "a. Usage of PPE like dust mask",
+      "text_raw": "a. Usage of PPE like dust mask"
+    },
+    {
+      "id": "C3a",
+      "hazard_no": "3",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": "Use of proper tools/ tackles for the required job",
+      "text_raw": "Use of proper tools/ tackles for the required job"
+    },
+    {
+      "id": "C3b",
+      "hazard_no": "3",
+      "letter": "b",
+      "source_ref": "6.0 b",
+      "text": "Use of proper tools / tackles for lifting of equipment, instruments, etc.",
+      "text_raw": "Use of proper tools / tackles for lifting of equipment, instruments, etc."
+    },
+    {
+      "id": "C3c",
+      "hazard_no": "3",
+      "letter": "c",
+      "source_ref": "6.0 c",
+      "text": "Weight for lifting should not be more than 50 Kgs per man.",
+      "text_raw": "Weight for lifting should not be more than 50 Kgs per man."
+    },
+    {
+      "id": "C3d",
+      "hazard_no": "3",
+      "letter": "d",
+      "source_ref": "6.0 d",
+      "text": "Safety training on material handling",
+      "text_raw": "Safety training on material handling"
+    },
+    {
+      "id": "C4a",
+      "hazard_no": "4",
+      "letter": "a",
+      "source_ref": "6.0 a",
+      "text": ".Housekeeping, Caution boards , Training on safe practice",
+      "text_raw": ".Housekeeping, Caution boards , Training on safe practice"
+    }
+  ],
+  "legal_flat": [
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 1",
+      "text": "Handling of electric supply lines and apparatus (CEA Regulations clause 3, 19(1,2,3,5,6),28,37,41 of chapter III."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 2",
+      "text": "No adult male unaided by other person, lift, carry or move by hand any material more than 50kg and no woman more than 30kg, Excessive weights, Rule 57,A.P Factories Rules - 1950"
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 3",
+      "text": "No person shall be employed in any factory to lift, carry or move any load so heavy as to be likely to cause him injury, Excessive weights, Section 34(a), The Factories Act – 1948."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 4",
+      "text": "Rule 61E of AP factories rules 1950  for PPE."
+    },
+    {
+      "kind": "legal",
+      "source_ref": "7.0 legal 5",
+      "text": "Section 32 of Factories act 1948 for access/approach"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 1",
+      "text": "per   the guidelines given in the MRS procedure no. QSHE-P-S-MRS-01"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 2",
+      "text": "Safety Guidelines for Iron & Steel Industry (Fire Safety SG-16)."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 3",
+      "text": "Risk Assessment:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 4",
+      "text": "Risk Control Action Plan :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 5",
+      "text": "For hazards 1, 2 ,3 and  4:"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 6",
+      "text": "These risks are considered acceptable"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 7",
+      "text": "No further action is necessary other than to ensure that the controls are maintained."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 8",
+      "text": "OH & S Opportunities :"
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 9",
+      "text": "Opportunity against Hazard No1: Compliance to legal and Other Requirements."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 10",
+      "text": "Opportunity against Hazard No2: Better Personal protection."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 11",
+      "text": "Opportunity against Hazard No3: Improvement of Skills and Competence."
+    },
+    {
+      "kind": "other",
+      "source_ref": "7.0 other 12",
+      "text": "Opportunity against Hazard No4: Safe working Environment."
+    }
+  ],
+  "parsed_for": "v2",
+  "docx_path": "C:\\Users\\msree\\OneDrive\\Desktop\\projects\\VoiceIntelligence\\The 36 HIRAs\\work\\v2\\_docx_cache\\hira_18\\QSHE-H-C&I-G-18.docx"
+}

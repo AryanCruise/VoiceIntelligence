@@ -1,0 +1,67 @@
+query: What precautions do I need to take in hazardous gas systems? legal requirements safety guidelines risk rating RAL
+matches: true
+settings:
+  vector_top_k: 3
+  reranker: openrouter/cohere/rerank-v3.5
+  threshold: 0.5
+  units_scored: 145
+  units_passed: 5
+results:
+- rank: 1
+  doc_id: hira_1
+  ref: QSHE-H-C&I-G-01
+  title: |-
+    MAINTENANCE OF FIELD INSTRUMENTS IN POISONOUS / HAZARDOUS GAS SYSTEMS AND SERVICES
+  organisation: RINL - VSP
+  department: Instrumentation Department
+  issue_date: 20-01-2024
+  summary: |-
+    This HIRA covers maintenance or replacement of field instruments (pressure transmitters, differential pressure transmitters, switches and analyzers) on coke oven gas, blast furnace gas, converter gas and mixed gas services at RINL - VSP. The main risk is poisoning or eye/nose/throat irritation if fuel gas containing carbon monoxide leaks during the job; equipment handling and slip-and-fall are also assessed. With the listed controls kept in place, the document rates all three hazards very low (RAL - 4) and states the risks are acceptable.
+  vector_similarity: 0.8074
+  relevance: 0.6576
+  passed_units: 5
+  legal:
+  - id: hira_1:L3
+    ref: SG-21
+    text: |-
+      a). Safety Guidelines for Iron & Steel Industry  (Handling of Fuel Gases : SG-21)
+    requires: |-
+      Ministry of Steel guideline SG/21 (Handling Fuel Gas, effective 14.10.2019) sets basic safety requirements for blast furnace gas, coke oven gas, LD/converter gas, mixed gas and LPG/propane, covering fire, explosion and gas poisoning controls, including carbon monoxide awareness, non-sparking tools and monitoring practices.
+    source_ref: 7.0 a)
+    score: 0.657561
+  - id: hira_1:L4
+    ref: SG-18
+    text: b). Management & use of PPEs. (SG-18)
+    requires: |-
+      Ministry of Steel guideline SG/18 (Personal Protective Equipment Management, effective 14.10.2019) outlines selection, use, handling and maintenance of personal protective equipment for iron and steel workplaces.
+    source_ref: 7.0 b)
+    score: 0.650934
+  - id: hira_1:L2
+    ref: Factories Act 1948 Section 36
+    text: Section 36 of factories act 1948 for dangerous fumes and gases.
+    requires: |-
+      Section 36 deals with precautions against dangerous fumes, gases and similar atmospheres in confined spaces: safe means of egress, practicable measures to bring the atmosphere within permissible limits, and either a competent-person written certificate after testing or suitable breathing apparatus with a lifeline held outside. Note: The Occupational Safety, Health and Working Conditions Code 2020 came into force on 21 November 2025 and repeals the Factories Act 1948, subject to savings; this HIRA still cites Section 36 as written.
+    source_ref: 7.0 legal 2
+    score: 0.5052006
+  terms:
+  - key: factories-act-section-36
+    name: Factories Act Section 36
+    kind: standard
+    meaning: |-
+      Section 36 of the Factories Act 1948 set precautions against dangerous fumes and gases in confined spaces, including testing or breathing apparatus before entry.
+    role_in_this_hira: |-
+      The HIRA cites Section 36 for dangerous fumes and gases as a legal requirement for this fuel-gas instrument work.
+    score: 0.59089786
+  - key: ral
+    name: RAL
+    kind: acronym
+    meaning: |-
+      RAL appears in this HIRA risk table as the label RAL - 4. The HIRA does not define what RAL means or what actions RAL - 4 requires; treat it as a plant risk-method code.
+    role_in_this_hira: All three hazards are scored RAL - 4 together with very low risk categories.
+    score: 0.58408195
+omitted:
+  below_threshold_units: 140
+  truncated_units: 0
+  retrieved_hiras_without_matches:
+  - hira_16
+  - hira_12

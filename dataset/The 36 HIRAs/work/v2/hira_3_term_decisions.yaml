@@ -1,0 +1,272 @@
+hira: hira_3
+decisions:
+- term: RINL - VSP
+  decision: KEEP
+  as: T01
+  key: rinl-vsp
+  reason: core context
+- term: integrated steel plant
+  decision: KEEP
+  as: T02
+  key: integrated-steel-plant
+  reason: core context
+- term: Instrumentation Department
+  decision: KEEP
+  as: T03
+  key: instrumentation-department
+  reason: core context
+- term: HIRA
+  decision: KEEP
+  as: T04
+  key: hira
+  reason: core context
+- term: contract workman
+  decision: KEEP
+  as: T05
+  key: contract-workman
+  reason: core context
+- term: competent authority
+  decision: KEEP
+  as: T06
+  key: competent-authority
+  reason: core context
+- term: personal protective equipment
+  decision: KEEP
+  as: T07
+  key: personal-protective-equipment
+  reason: core context
+- term: RAL
+  decision: KEEP
+  as: T08
+  key: ral
+  reason: core context
+- term: occupational health and safety
+  decision: KEEP
+  as: T09
+  key: occupational-health-and-safety
+  reason: core context
+- term: field instrument
+  decision: KEEP
+  as: T10
+  key: field-instrument
+  reason: activity equipment
+- term: Noise
+  decision: KEEP
+  as: T11
+  key: occupational-noise
+  reason: hazard concept
+- term: occupational noise
+  decision: MERGE
+  into_key: occupational-noise
+  reason: noise
+- term: ear plug
+  decision: KEEP
+  as: T12
+  key: ear-plug
+  reason: hearing PPE
+- term: decibel
+  decision: KEEP
+  as: T13
+  key: decibel
+  reason: noise unit
+- term: Sudden movement of valve / damper
+  decision: KEEP
+  as: T14
+  key: sudden-movement
+  reason: hazard concept
+- term: Slip & Fall
+  decision: KEEP
+  as: T15
+  key: slip-and-fall
+  reason: hazard concept
+- term: slip and fall
+  decision: MERGE
+  into_key: slip-and-fall
+  reason: slip
+- term: personal protective equipment
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: ppe
+- term: ear plug
+  decision: MERGE
+  into_key: ear-plug
+  reason: ear
+- term: personal protective equipment
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: ppe
+- term: safety data sheet
+  decision: KEEP
+  as: T16
+  key: safety-data-sheet
+  reason: sds
+- term: AP Factories Rules 1950 Rule 95
+  decision: KEEP
+  as: T17
+  key: ap-factories-rules-1950-rule-95
+  reason: rule95
+- term: Factories Act Second Schedule
+  decision: KEEP
+  as: T18
+  key: factories-act-second-schedule
+  reason: sch2
+- term: carbon monoxide
+  decision: KEEP
+  as: T19
+  key: carbon-monoxide
+  reason: co legal
+- term: Factories Act Second Schedule
+  decision: MERGE
+  into_key: factories-act-second-schedule
+  reason: sch2
+- term: carbon monoxide
+  decision: MERGE
+  into_key: carbon-monoxide
+  reason: co legal
+- term: Factories Act Section 36
+  decision: KEEP
+  as: T20
+  key: factories-act-section-36
+  reason: s36
+- term: Factories Act 1948
+  decision: KEEP
+  as: T21
+  key: factories-act-1948
+  reason: fa
+- term: Occupational Safety, Health and Working Conditions Code 2020
+  decision: KEEP
+  as: T22
+  key: oshwc-code-2020
+  reason: oshwc
+- term: QSHE-P-S-MRS-01
+  decision: KEEP
+  as: T23
+  key: qshe
+  reason: proc
+- term: SG-04 Permit to Work
+  decision: KEEP
+  as: T24
+  key: sg-04-permit-to-work
+  reason: sg04
+- term: SG-18 PPE Management
+  decision: KEEP
+  as: T25
+  key: sg-18-ppe
+  reason: sg18
+- term: QSHE-P-S-MRS-01
+  decision: MERGE
+  into_key: qshe
+  reason: mrs
+- old_id: K01
+  term: Maintenance of pneumatic actuators of control valves/dampers
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K02
+  term: Pneumatic actuator
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K03
+  term: Control valves and dampers
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K04
+  term: Pneumatic supply line
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Noise
+  decision: MERGE
+  into_key: occupational-noise
+  reason: from K05
+- old_id: K06
+  term: Moving parts / crush (implied H2)
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Gas / MSDS related exposure (implied H3)
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K07
+- old_id: K08
+  term: Slip/housekeeping (implied H4)
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K09
+  term: Pre-job safety discussion
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: Ear plugs PPE
+  decision: MERGE
+  into_key: ear-plug
+  reason: from K10
+- old_id: K12
+  term: Do not touch moving parts
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- old_id: K13
+  term: Isolate pneumatic supply
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- old_id: K14
+  term: Isolate valve and depressurize
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- term: PPE / MSDS for related gas
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K15
+- old_id: K16
+  term: Housekeeping / caution / training
+  decision: DROP
+  reason: Sentence belongs in hira.yaml, not a reusable term.
+- term: AP Factories noise / CO / benzene / Sec36 (from verbatim)
+  decision: MERGE
+  into_key: occupational-noise
+  reason: from K20
+- term: SG-04 / SG-18
+  decision: MERGE
+  into_key: sg-18-ppe
+  reason: from K21
+- old_id: K30
+  term: Risk rating method
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
+- term: integrated steel plant
+  decision: MERGE
+  into_key: integrated-steel-plant
+  reason: from K26
+- term: PPE
+  decision: MERGE
+  into_key: personal-protective-equipment
+  reason: from K40
+- term: RAL
+  decision: MERGE
+  into_key: ral
+  reason: from K41
+- term: OH&S
+  decision: MERGE
+  into_key: occupational-health-and-safety
+  reason: from K42
+- term: QSHE
+  decision: MERGE
+  into_key: qshe
+  reason: from K43
+- term: C&I
+  decision: KEEP
+  as: T26
+  key: c-and-i
+  reason: from K44
+- term: MSDS
+  decision: MERGE
+  into_key: safety-data-sheet
+  reason: from K45
+- term: competent authority
+  decision: MERGE
+  into_key: competent-authority
+  reason: from K46
+- term: contract workmen
+  decision: MERGE
+  into_key: contract-workman
+  reason: from K47
+- old_id: K48
+  term: Instrumentation employees
+  decision: DROP
+  reason: Not needed beyond activity/hazard/control fields or unverified fluff.
