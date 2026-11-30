@@ -72,12 +72,12 @@ class VoiceQAResult(BaseModel):
 
 
 def get_voice_client(cfg: Settings = Depends(get_settings)) -> SarvamVoiceClient:
-    mock_mode = cfg.llm_provider == "mock" and not cfg.has_sarvam_key()
+    mock_mode = not cfg.has_sarvam_key()
     return SarvamVoiceClient(settings=cfg, mock_mode=mock_mode)
 
 
 def get_translator(cfg: Settings = Depends(get_settings)) -> SarvamTranslator:
-    mock_mode = cfg.llm_provider == "mock" and not cfg.has_sarvam_key()
+    mock_mode = not cfg.has_sarvam_key()
     return SarvamTranslator(settings=cfg, mock_mode=mock_mode)
 
 
@@ -89,7 +89,8 @@ def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
     data_dir = _resolve_hira_data_dir(cfg.hira_data_dir)
     if store.count() < 200 and data_dir.exists():
         ingest_hiras(data_dir=data_dir, store=store)
-    llm_client = ConfigurableLLMClient(settings=cfg)
+    effective_cfg = cfg if cfg.has_active_llm_key() else cfg.model_copy(update={"llm_provider": "mock"})
+    llm_client = ConfigurableLLMClient(settings=effective_cfg)
     return HIRAOrchestrator(store=store, llm_client=llm_client)
 
 
@@ -178,6 +179,12 @@ def create_app(
             "sarvam_translate_model": cfg.sarvam_translate_model,
             "sarvam_key_configured": cfg.has_sarvam_key(),
             "openai_key_configured": cfg.has_openai_key(),
+            "active_llm_key_configured": cfg.has_active_llm_key(),
+            "key_status_message": (
+                "API key configured"
+                if cfg.has_active_llm_key() and cfg.has_sarvam_key()
+                else "Key not set: running in offline local HIRA mode (set SARVAM_API_KEY in .env for live voice & LLM)"
+            ),
             "chroma_collection": cfg.chroma_collection_name,
             "chroma_chunk_count": agent_orchestrator.store.count(),
         }

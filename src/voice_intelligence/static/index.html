@@ -351,6 +351,7 @@
       </form>
 
       <div id="errorBanner" class="error-banner" role="alert" aria-live="polite"></div>
+      <div id="keyStatusBanner" class="box" style="display:none;margin-top:1rem;margin-bottom:0;color:var(--text-secondary);font-size:0.85rem;"></div>
     </section>
 
     <section class="result-card" aria-label="Grounded Response">
@@ -399,6 +400,7 @@
     const textForm = document.getElementById("textForm");
     const questionInput = document.getElementById("questionInput");
     const errorBanner = document.getElementById("errorBanner");
+    const keyStatusBanner = document.getElementById("keyStatusBanner");
     const pathBadge = document.getElementById("pathBadge");
     const verifyBadge = document.getElementById("verifyBadge");
     const langBadge = document.getElementById("langBadge");
@@ -427,6 +429,22 @@
       errorBanner.textContent = "";
       errorBanner.classList.remove("visible");
     }
+
+    async function checkServerKeyStatus() {
+      try {
+        const res = await fetch("/health");
+        if (!res.ok) return;
+        const info = await res.json();
+        if (!info.sarvam_key_configured || !info.active_llm_key_configured) {
+          keyStatusBanner.style.display = "block";
+          keyStatusBanner.textContent = info.key_status_message || "Key not set: running in offline local HIRA mode.";
+        } else {
+          keyStatusBanner.style.display = "none";
+        }
+      } catch (_) {}
+    }
+
+    checkServerKeyStatus();
 
     function setSelectedImage(dataUrl, blob, filename) {
       currentImageDataUrl = dataUrl;

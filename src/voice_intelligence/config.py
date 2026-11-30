@@ -111,6 +111,25 @@ class Settings(BaseSettings):
         key = self.openai_api_key.strip()
         return bool(key and key != "your_openai_api_key_here")
 
+    def has_gemini_key(self) -> bool:
+        key = self.gemini_api_key.strip()
+        return bool(key and key != "your_gemini_api_key_here")
+
+    def has_groq_key(self) -> bool:
+        key = self.groq_api_key.strip()
+        return bool(key and key != "your_groq_api_key_here")
+
+    def has_active_llm_key(self) -> bool:
+        if self.llm_provider == "sarvam":
+            return self.has_sarvam_key()
+        if self.llm_provider == "openai":
+            return self.has_openai_key()
+        if self.llm_provider == "gemini":
+            return self.has_gemini_key()
+        if self.llm_provider == "groq":
+            return self.has_groq_key()
+        return True
+
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:

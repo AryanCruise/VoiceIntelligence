@@ -260,8 +260,11 @@ class ConfigurableLLMClient:
         return extract_json_object(str(content))
 
     def _call_mock(self, user_prompt: str) -> dict[str, Any]:
-        doc_match = re.search(r"Document ID:\s*([A-Z0-9&-]+)", user_prompt)
-        sec_match = re.search(r"Section:\s*([^\n]+)", user_prompt)
+        parts = user_prompt.split("[WORKER QUESTION]")
+        chunks_part = parts[0]
+        question_part = parts[1] if len(parts) > 1 else ""
+        doc_match = re.search(r"Document ID:\s*([A-Z0-9&-]+)", chunks_part)
+        sec_match = re.search(r"Section:\s*([^\n]+)", chunks_part)
         if not doc_match:
             return {
                 "found": False,
@@ -270,10 +273,37 @@ class ConfigurableLLMClient:
             }
         doc_id = doc_match.group(1).strip()
         section = sec_match.group(1).strip() if sec_match else "1.0 Activity"
-        lines = [ln.strip() for ln in user_prompt.splitlines() if ln.strip()]
-        quote = lines[-1] if lines else doc_id
+        content_lines = [
+            ln.strip()
+            for ln in chunks_part.splitlines()
+            if ln.strip()
+            and not ln.startswith("---")
+            and not ln.startswith("[")
+            and not ln.startswith("Safety Critical:")
+            and not ln.startswith("Output valid JSON")
+            and not ln.startswith("Preserve all numbers")
+        ]
+        stop_words = {
+            "in", "what", "is", "the", "of", "to", "and", "for", "on", "with", "are", "how", "qshe"
+        }
+        q_tokens = {
+            tok.lower()
+            for tok in re.findall(r"[a-zA-Z0-9]+", question_part)
+            if len(tok) >= 3 and tok.lower() not in stop_words
+        }
+        scored_lines = sorted(
+            content_lines,
+            key=lambda ln: (
+                sum(2 for tok in q_tokens if tok in ln.lower())
+                + (3 if re.search(r"\b\d+\s*(?:ppm|db|minutes|hours|bar|kg)\b", ln.lower()) else 0)
+            ),
+            reverse=True,
+        )
+        selected = scored_lines[:6] if scored_lines else content_lines[:5]
+        quote = selected[0] if selected else doc_id
+        summary = " ".join(selected) if selected else quote
         return {
             "found": True,
-            "answer_en": f"According to {doc_id} ({section}): {quote}",
+            "answer_en": summary,
             "citations": [{"doc_id": doc_id, "section": section, "quote": quote}],
         }

@@ -44,7 +44,19 @@ flowchart TD
 
 ---
 
-## Setup & Quickstart (Isolated `.venv`)
+## One-Command Docker Quickstart
+
+Start the application on port `8000` with a single command (works with or without a `.env` file or secret API keys):
+
+```bash
+docker compose up --build
+```
+
+Open `http://localhost:8000` in your browser. If no API keys are set, the main screen loads immediately in offline local HIRA mode and displays a `"Key not set"` banner for live Sarvam STT/TTS features.
+
+---
+
+## Local Setup & Quickstart (Isolated `.venv`)
 
 ### 1. Create and Activate `.venv`
 
