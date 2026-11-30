@@ -34,6 +34,21 @@ from ingest.prepare import prepare
 
 _CACHED_OFFLINE_GRAPH: tuple[IngestSettings, Any] | None = None
 _NEO4J_BOOTSTRAPPED: bool = False
+_NEO4J_UNREACHABLE: bool = False
+
+
+def _is_neo4j_tcp_reachable(uri: str, timeout: float = 0.35) -> bool:
+    import socket
+    from urllib.parse import urlparse
+
+    try:
+        parsed = urlparse(uri)
+        host = parsed.hostname or "127.0.0.1"
+        port = parsed.port or 7687
+        with socket.create_connection((host, port), timeout=timeout):
+            return True
+    except OSError:
+        return False
 
 
 @dataclass
@@ -55,7 +70,14 @@ def _resolve_neo4j_settings() -> IngestSettings:
 
 
 def _ensure_neo4j_database_and_loaded(settings: IngestSettings) -> bool:
-    global _NEO4J_BOOTSTRAPPED
+    global _NEO4J_BOOTSTRAPPED, _NEO4J_UNREACHABLE
+    if _NEO4J_BOOTSTRAPPED:
+        return True
+    if _NEO4J_UNREACHABLE:
+        raise RuntimeError("Neo4j TCP endpoint unreachable (cached fast-fail)")
+    if not _is_neo4j_tcp_reachable(settings.neo4j_uri):
+        _NEO4J_UNREACHABLE = True
+        raise RuntimeError(f"Neo4j TCP endpoint not listening at {settings.neo4j_uri}")
     cfg = HighLevelConfig(settings=settings)
     store = Neo4jDocumentStore(cfg)
     try:

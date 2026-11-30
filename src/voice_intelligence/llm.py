@@ -139,7 +139,9 @@ class ConfigurableLLMClient:
             content = data["choices"][0]["message"]["content"]
             return extract_json_object(str(content))
 
-        client = SarvamAI(api_subscription_key=self.settings.sarvam_api_key)
+        if getattr(self, "_sarvam_sdk_client", None) is None:
+            self._sarvam_sdk_client = SarvamAI(api_subscription_key=self.settings.sarvam_api_key)
+        client = self._sarvam_sdk_client
         kwargs: dict[str, Any] = {
             "model": model,
             "temperature": 0.0,

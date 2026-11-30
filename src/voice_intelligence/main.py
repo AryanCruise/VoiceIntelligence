@@ -72,31 +72,45 @@ class VoiceQAResult(BaseModel):
     timings_ms: dict[str, float] = Field(default_factory=dict)
 
 
+_CACHED_VOICE_CLIENT: SarvamVoiceClient | None = None
+_CACHED_TRANSLATOR: SarvamTranslator | None = None
+_CACHED_ORCHESTRATOR: HIRAOrchestrator | None = None
+
+
 def get_voice_client(cfg: Settings = Depends(get_settings)) -> SarvamVoiceClient:
-    mock_mode = not cfg.has_sarvam_key()
-    return SarvamVoiceClient(settings=cfg, mock_mode=mock_mode)
+    global _CACHED_VOICE_CLIENT
+    if _CACHED_VOICE_CLIENT is None:
+        mock_mode = not cfg.has_sarvam_key()
+        _CACHED_VOICE_CLIENT = SarvamVoiceClient(settings=cfg, mock_mode=mock_mode)
+    return _CACHED_VOICE_CLIENT
 
 
 def get_translator(cfg: Settings = Depends(get_settings)) -> SarvamTranslator:
-    mock_mode = not cfg.has_sarvam_key()
-    return SarvamTranslator(settings=cfg, mock_mode=mock_mode)
+    global _CACHED_TRANSLATOR
+    if _CACHED_TRANSLATOR is None:
+        mock_mode = not cfg.has_sarvam_key()
+        _CACHED_TRANSLATOR = SarvamTranslator(settings=cfg, mock_mode=mock_mode)
+    return _CACHED_TRANSLATOR
 
 
 def get_orchestrator(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:
-    store = HIRAChromaStore(
-        persist_dir=cfg.chroma_persist_dir,
-        collection_name=cfg.chroma_collection_name,
-        in_memory=True,
-    )
-    effective_cfg = cfg if cfg.has_active_llm_key() else cfg.model_copy(update={"llm_provider": "mock"})
-    llm_client = ConfigurableLLMClient(settings=effective_cfg)
-    return HIRAOrchestrator(
-        store=store,
-        llm_client=llm_client,
-        hlr_top_k=cfg.hlr_top_k,
-        hlr_threshold=cfg.hlr_threshold,
-        hlr_provider=cfg.hlr_provider,
-    )
+    global _CACHED_ORCHESTRATOR
+    if _CACHED_ORCHESTRATOR is None:
+        store = HIRAChromaStore(
+            persist_dir=cfg.chroma_persist_dir,
+            collection_name=cfg.chroma_collection_name,
+            in_memory=True,
+        )
+        effective_cfg = cfg if cfg.has_active_llm_key() else cfg.model_copy(update={"llm_provider": "mock"})
+        llm_client = ConfigurableLLMClient(settings=effective_cfg)
+        _CACHED_ORCHESTRATOR = HIRAOrchestrator(
+            store=store,
+            llm_client=llm_client,
+            hlr_top_k=cfg.hlr_top_k,
+            hlr_threshold=cfg.hlr_threshold,
+            hlr_provider=cfg.hlr_provider,
+        )
+    return _CACHED_ORCHESTRATOR
 
 
 def _decode_base64_image(raw_b64: str) -> bytes:
@@ -116,6 +130,10 @@ def create_app(
     translator: SarvamTranslator | None = None,
     cache_manager: HIRACacheManager | None = None,
 ) -> FastAPI:
+    global _CACHED_VOICE_CLIENT, _CACHED_TRANSLATOR, _CACHED_ORCHESTRATOR
+    _CACHED_VOICE_CLIENT = None
+    _CACHED_TRANSLATOR = None
+    _CACHED_ORCHESTRATOR = None
     resolved_settings = settings or get_settings()
     configure_logging(resolved_settings.log_level)
     logger = get_logger("app")

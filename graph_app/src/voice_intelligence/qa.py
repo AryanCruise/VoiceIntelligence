@@ -285,10 +285,8 @@ class GroundedQAEngine:
             "Output valid JSON with keys: found (bool), answer_en (string), citations (list of {doc_id, section, quote}).\n"
             "Preserve all numbers, units, standard codes (SG-*, RAL-*), and HIRA document IDs (QSHE-*) verbatim.\n",
         ]
-        if pack_yaml:
-            blocks.append("[HIGH-LEVEL HIRA ANSWER PACK — VERBATIM]\n" + pack_yaml)
         blocks.append("[VERBATIM HIRA CHUNKS]")
-        for idx, chunk in enumerate(chunks, start=1):
+        for idx, chunk in enumerate(chunks[:10], start=1):
             blocks.append(
                 f"--- Chunk {idx} ---\n"
                 f"Document ID: {chunk.doc_id}\n"

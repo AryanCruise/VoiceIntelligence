@@ -320,20 +320,7 @@ class ReasonerPathAgent:
                     seen_ids.add(chunk.chunk_id)
                     merged_chunks.append(chunk)
 
-            for sub_q in queries[1:]:
-                sub = retrieve_pack_as_chunks(
-                    sub_q,
-                    top_k=min(3, self.hlr_top_k),
-                    threshold=self.hlr_threshold,
-                    provider=self.hlr_provider,
-                )
-                yaml_parts.append(sub.yaml_text)
-                for chunk in sub.chunks:
-                    if chunk.chunk_id not in seen_ids:
-                        seen_ids.add(chunk.chunk_id)
-                        merged_chunks.append(chunk)
-
-        selected_chunks = merged_chunks[:40]
+        selected_chunks = merged_chunks[:25]
         pack_yaml = "\n---\n".join(yaml_parts) if yaml_parts else None
         stage_log.stage(
             "reasoner_retrieval_done",
