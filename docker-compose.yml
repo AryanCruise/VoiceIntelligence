@@ -12,4 +12,9 @@ services:
       - PYTHONPATH=/app/src
       - CHROMA_PERSIST_DIR=/app/.chroma
       - HIRA_DATA_DIR=/app/The 36 HIRAs
+      - LLM_PROVIDER=${LLM_PROVIDER:-sarvam}
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
     restart: unless-stopped

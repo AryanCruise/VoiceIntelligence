@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
@@ -132,6 +133,13 @@ def create_app(
         title="Plant Voice Intelligence",
         description="Voice-first HIRA/SOP safety assistant for manufacturing plant workers",
         version=__version__,
+    )
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=["*"],
+        allow_credentials=False,
+        allow_methods=["*"],
+        allow_headers=["*"],
     )
 
     def _default_orchestrator_with_cache(cfg: Settings = Depends(get_settings)) -> HIRAOrchestrator:

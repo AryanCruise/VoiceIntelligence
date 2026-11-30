@@ -119,6 +119,7 @@ def test_zero_comments_and_docstrings_in_code_and_config_files() -> None:
     config_files = [
         Path("Dockerfile"),
         Path("docker-compose.yml"),
+        Path("render.yaml"),
         Path(".dockerignore"),
         Path(".env.example"),
         Path("requirements.txt"),

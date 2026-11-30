@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: plant-voice-intelligence
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 8000
+      - key: PYTHONPATH
+        value: /app/src
+      - key: CHROMA_PERSIST_DIR
+        value: /app/.chroma
+      - key: HIRA_DATA_DIR
+        value: /app/The 36 HIRAs
+      - key: LLM_PROVIDER
+        value: sarvam
+      - key: SARVAM_API_KEY
+        sync: false
